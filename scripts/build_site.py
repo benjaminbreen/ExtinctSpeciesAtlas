@@ -75,8 +75,8 @@ def outputs():
         locator = build_locator.render(read('dossiers/' + map_data.stem)) if map_data.exists() else ''
         overview = (build_dossier.species_overview(s, read('dossiers/' + s['id']))
                     if '$species_overview' in template.template else '')
-        result[s['page']] = template.substitute(species_overview=overview, source_index='\n          '.join(map(catalog_row, records)),
-            source_count=f'{len(records):02d}', research_notes_link=notes_link, atlas_map=locator)
+        result[s['page']] = build_dossier.versioned(template.substitute(species_overview=overview, source_index='\n          '.join(map(catalog_row, records)),
+            source_count=f'{len(records):02d}', research_notes_link=notes_link, atlas_map=locator))
     template = Template((ROOT / 'templates/index.html').read_text(encoding='utf-8'))
     result['index.html'] = template.substitute(
         index_labels=json.dumps(index_labels(species), ensure_ascii=False).replace('<', '\\u003c'),
