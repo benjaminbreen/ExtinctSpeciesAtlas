@@ -1,0 +1,458 @@
+[
+  {
+    "record_id": "pernety-1764-chien-sauvage",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "pernety-1769-journal-historique-ii",
+    "authority_id": "pernety",
+    "author": "Antoine-Joseph Pernety",
+    "title": "Journal historique d’un voyage fait aux îles Malouïnes en 1763 & 1764",
+    "publication_date": 1769,
+    "observation_date": "February 1764 (journal entry headed Sunday 12 February)",
+    "date_label": "1769 (Feb. 1764)",
+    "printed_page": "463",
+    "scan_url": "https://archive.org/details/journalhistoriqu02pern/page/463/mode/1up",
+    "original_passage": "peut-être aussi cet animal n’est-il pas féroce, & ne venoit-il se présenter & s’approcher d’eux que parce qu’il n’avoit jamais vû d’hommes.",
+    "translation": "perhaps this animal is not fierce either, and came forward and approached them only because it had never seen men.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "falkland-islands",
+    "place_verbatim": "les Iles Malouïnes",
+    "record_label": "A “chien sauvage” approaches two men, 1764",
+    "summary": "Pernety records that Bougainville’s servant and a sailor were, as he puts it, attacked by one of the islands’ wild dogs in February 1764, and suggests that the animal approached them because it had never seen people.",
+    "edition": "Antoine-Joseph Pernety, Journal historique d’un voyage fait aux îles Malouïnes en 1763 & 1764, vol. II (Berlin: Etienne de Bourdeaux, 1769), p. 463.",
+    "credit": "John Carter Brown Library / Internet Archive · public domain",
+    "scan": "./assets/warrah-pages/pernety-1769-ii-p463.webp",
+    "scan_sha256": "0e0465502a5c1887bd459ade1c2e220f1edc16222cb428542a348a15d51c0780",
+    "regions": [
+      [
+        0.427,
+        0.4849,
+        0.312,
+        0.0235
+      ],
+      [
+        0.033,
+        0.5105,
+        0.706,
+        0.0235
+      ],
+      [
+        0.033,
+        0.536,
+        0.706,
+        0.0235
+      ],
+      [
+        0.033,
+        0.5617,
+        0.61,
+        0.0235
+      ]
+    ],
+    "evidence_type": "Journal",
+    "identification_argument": "Pernety calls the animal a “chien sauvage” and earlier (p. 459) compares it to a large fox; he says it may be the only four-footed animal on the islands. Waterhouse’s Mammalia (1838, p. 8) cites Pernety’s vol. II as the earliest notice of Canis antarcticus. The identification with Dusicyon australis is secure, since no other land mammal was reported on the islands before European introductions.",
+    "note": "Pernety reports the encounter at second hand, from M. de Belcourt, Bougainville’s servant, and a sailor; the expedition was then at anchor in the bay later called Berkeley Sound.",
+    "scholarship_check": "Waterhouse 1838 (Zoology of the Beagle, Mammalia, p. 8) cites Pernety vol. II p. 459. Mivart 1890 (Dogs, Jackals, Wolves, and Foxes, p. 26) quotes this sentence in modernized spelling from the second edition (Histoire d’un voyage, 1770). Day: the entry headed “Dimanche 12.” (p. 460) runs to p. 463; the next heading is “Mardi 14.”, so the report belongs to 12 or 13 February 1764. Page read on the JCB copy, p. 463.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "byron-1765-port-egmont",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "hawkesworth-1773-voyages-i",
+    "authority_id": "byron",
+    "author": "John Byron",
+    "title": "An Account of the Voyages undertaken by the Order of His Present Majesty for making Discoveries in the Southern Hemisphere",
+    "publication_date": 1773,
+    "observation_date": "January 1765",
+    "date_label": "1773 (Jan. 1765)",
+    "printed_page": "49",
+    "scan_url": "https://archive.org/details/b30413801_0001/page/49/mode/1up",
+    "original_passage": "the Master having been sent out one day to sound the coast upon the south shore, reported, at his return, that four creatures of great fierceness, resembling wolves, ran up to their bellies in the water to attack the people in his boat",
+    "language": "en",
+    "place_key": "falkland-islands",
+    "place_verbatim": "the south shore",
+    "record_label": "Four “wolves” run into the water at a boat, 1765",
+    "summary": "Byron’s narrative, as edited by Hawkesworth, reports that animals resembling wolves ran into the water towards a boat’s crew at Port Egmont in January 1765.",
+    "edition": "John Hawkesworth, ed., An Account of the Voyages undertaken by the Order of His Present Majesty for making Discoveries in the Southern Hemisphere, vol. I (London: W. Strahan and T. Cadell, 1773), “Commodore Byron’s Voyage Round the World,” p. 49.",
+    "credit": "Wellcome Collection / Internet Archive · public domain",
+    "scan": "./assets/warrah-pages/byron-1773-p49.webp",
+    "scan_sha256": "68e44e824d83865bdb1398715d848475854549cd0cf4e3769109309acd9afbce",
+    "regions": [
+      [
+        0.207,
+        0.6225,
+        0.588,
+        0.0245
+      ],
+      [
+        0.09,
+        0.646,
+        0.705,
+        0.0245
+      ],
+      [
+        0.09,
+        0.67,
+        0.705,
+        0.0245
+      ],
+      [
+        0.09,
+        0.6935,
+        0.705,
+        0.0245
+      ]
+    ],
+    "evidence_type": "Travel account",
+    "identification_argument": "The account is set at Port Egmont, which Byron named on p. 48. On p. 50 the narrative adds that the crew always called the animals wolves, that they were as big as a middle-sized mastiff, burrowed like a fox, and were numerous on that coast. Darwin (1839, p. 250) and Waterhouse’s Mammalia (1838, p. 9) identify these animals with Canis antarcticus. The identification is secure.",
+    "note": "The text is Hawkesworth’s first-person version of Byron’s journal. On the following page the party kills five of the animals and sets fire to the grass to drive them off.",
+    "scholarship_check": "Quoted by Darwin in Zoology of the Beagle, Mammalia (1838), p. 9, and by Mivart 1890, pp. 26–27. Byron’s ships reached Port Egmont on 15 January 1765 (Hawkesworth vol. I, pp. 47–48; margin date “1765. January.”). Long s normalized.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "bougainville-1771-loup-renard",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "bougainville-1771-voyage",
+    "authority_id": "bougainville",
+    "author": "Louis-Antoine de Bougainville",
+    "title": "Voyage autour du monde, par la frégate du roi La Boudeuse, et la flûte L’Étoile",
+    "publication_date": 1771,
+    "observation_date": "1764–1767 (French settlement at Port Saint-Louis)",
+    "printed_page": "65",
+    "scan_url": "https://archive.org/details/voyageautourdumo00boug/page/65/mode/1up",
+    "original_passage": "Le loup-renard, ainsi nommé, parce qu’il se creuse un terrier & que sa queue est plus longue & plus fournie de poil que celle du loup, habite dans les dunes sur le bord de la mer.",
+    "translation": "The wolf-fox, so named because it digs itself a burrow and because its tail is longer and more furnished with hair than the wolf’s, lives in the dunes at the edge of the sea.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "falkland-islands",
+    "place_verbatim": "les Malouines",
+    "record_label": "The “loup-renard” of the Malouines",
+    "summary": "Bougainville describes the only quadruped of the Malouines, the “loup-renard”, its burrows, its paths between bays, its leanness and its weak bark.",
+    "edition": "Louis-Antoine de Bougainville, Voyage autour du monde, par la frégate du roi La Boudeuse, et la flûte L’Étoile; en 1766, 1767, 1768 & 1769 (Paris: Saillant & Nyon, 1771), p. 65.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "scan": "./assets/warrah-pages/bougainville-1771-p65.webp",
+    "scan_sha256": "5b1c7469bde939925061acd43448f033af1ce887898627ac70ed9168d8f7103e",
+    "regions": [
+      [
+        0.098,
+        0.136,
+        0.642,
+        0.027
+      ],
+      [
+        0.067,
+        0.161,
+        0.673,
+        0.027
+      ],
+      [
+        0.067,
+        0.186,
+        0.673,
+        0.027
+      ],
+      [
+        0.067,
+        0.2105,
+        0.122,
+        0.027
+      ]
+    ],
+    "evidence_type": "Travel account",
+    "identification_argument": "Bougainville states on p. 64 that a single species of quadruped lives on the islands and that it partakes of both wolf and fox. Darwin (1839, p. 249 note) cites Bougainville for the statement that it was the only native animal. The identification is secure.",
+    "note": "The passage is part of a general description of the islands and gives no date or place for particular observations.",
+    "scholarship_check": "Mivart 1890, p. 26, lists “Loup-renard, Bougainville, Voyage autour du Monde, p. 65 (1771)” in the synonymy. The Internet Archive OCR reads “loup-fenard”; the printed page reads “loup-renard”. Long s normalized; French spacing before commas not reproduced.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "waterhouse-1838-canis-antarcticus",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "waterhouse-1838-mammalia",
+    "authority_id": "waterhouse",
+    "author": "George Robert Waterhouse",
+    "title": "The Zoology of the Voyage of H.M.S. Beagle, Part II: Mammalia",
+    "publication_date": 1838,
+    "observation_date": "Specimens collected 1833–1834",
+    "printed_page": "7",
+    "scan_url": "https://archive.org/details/zoologyofvoyageo21838fitz/page/7/mode/1up",
+    "original_passage": "This animal is considerably larger than the common fox, (Canis Vulpes, Auct.) and stouter in its proportions, and, in fact, appears to be intermediate between the ordinary foxes and the wolves.",
+    "language": "en",
+    "place_key": "falkland-islands",
+    "place_verbatim": "Falkland Islands",
+    "record_label": "Canis antarcticus described from Beagle specimens",
+    "summary": "Waterhouse describes Canis antarcticus from specimens brought to England on the Beagle, as larger and stouter than the common fox.",
+    "edition": "George R. Waterhouse, Mammalia, part II of The Zoology of the Voyage of H.M.S. Beagle, ed. Charles Darwin (London: Smith, Elder and Co., 1839; issued in numbers, no. 1, 1838), p. 7.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "scan": "./assets/warrah-pages/waterhouse-1838-p7.webp",
+    "scan_sha256": "0cca34d4b2e6e1c331979339fff14abddefb80c1bccc797929ec96866700ab4e",
+    "regions": [
+      [
+        0.241,
+        0.8015,
+        0.559,
+        0.0185
+      ],
+      [
+        0.135,
+        0.8195,
+        0.665,
+        0.0185
+      ],
+      [
+        0.135,
+        0.837,
+        0.497,
+        0.0185
+      ]
+    ],
+    "evidence_type": "Species description",
+    "identification_argument": "The entry is headed “Canis Antarcticus”, cites Pennant’s Antarctic Wolf and Shaw, gives the habitat as the Falkland Islands and is illustrated on pl. IV. Darwin’s note on p. 8 says the drawing and description were made from one of three specimens brought home by FitzRoy. The identification is secure.",
+    "note": "Waterhouse used the name Canis antarcticus; the species is now called Dusicyon australis.",
+    "scholarship_check": "Darwin Online (F8.2) records Mammalia no. 1 (1838) as ending at p. 8, so pp. 7–8 and pl. IV were first issued in 1838; the bound part has an 1839 title page. Scan from the Smithsonian bound copy.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "darwin-1838-zoology-prediction",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "waterhouse-1838-mammalia-no2",
+    "authority_id": "darwin",
+    "author": "Charles Darwin",
+    "title": "The Zoology of the Voyage of H.M.S. Beagle, Part II: Mammalia",
+    "publication_date": 1838,
+    "observation_date": "1833–1834",
+    "printed_page": "10",
+    "scan_url": "https://archive.org/details/zoologyofvoyageo21838fitz/page/10/mode/1up",
+    "original_passage": "and it cannot, I think, be doubted, that as these islands are now becoming colonized, before the paper is decayed on which this animal has been figured, it will be ranked amongst those species which have perished from the face of the earth.",
+    "language": "en",
+    "place_key": "falkland-islands",
+    "place_verbatim": "East Falkland",
+    "record_label": "Darwin predicts the animal’s extinction",
+    "summary": "Darwin reports that the animal had already disappeared from the eastern part of East Falkland and predicts that it will become extinct as the islands are colonized.",
+    "edition": "Charles Darwin, note on Canis antarcticus, in George R. Waterhouse, Mammalia, part II of The Zoology of the Voyage of H.M.S. Beagle, ed. Charles Darwin (London: Smith, Elder and Co., 1839; issued in numbers, no. 2, 1838), p. 10.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "scan": "./assets/warrah-pages/waterhouse-1838-p10.webp",
+    "scan_sha256": "312ccc033d7fde26aa6a1fb5539804ed55ca491d5ec88e234e29876940e1137c",
+    "regions": [
+      [
+        0.303,
+        0.2975,
+        0.549,
+        0.0185
+      ],
+      [
+        0.147,
+        0.315,
+        0.705,
+        0.0185
+      ],
+      [
+        0.147,
+        0.3325,
+        0.705,
+        0.0185
+      ],
+      [
+        0.147,
+        0.35,
+        0.186,
+        0.0185
+      ]
+    ],
+    "evidence_type": "Species account",
+    "identification_argument": "The note, signed “D.”, closes the entry on Canis antarcticus (pp. 8–10) and concerns the same animal. The identification is secure.",
+    "note": "In the preceding sentence Darwin states that the animals were already banished from the half of East Falkland east of the head of St. Salvador Bay and Berkeley Sound.",
+    "scholarship_check": "Cited by Byng in 1870 as “Zool. Voy. Beagle, ii. p. 10” (PZS 1870, p. 797). Darwin restated the prediction in Journal of Researches (1839), p. 250, comparing the fox with the dodo. Darwin Online (F8.4) records pp. 9–16 as Mammalia no. 2, dated 1838.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "darwin-1839-tameness",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "darwin-1839-journal-of-researches",
+    "authority_id": "darwin",
+    "author": "Charles Darwin",
+    "title": "Journal of Researches into the Geology and Natural History of the Various Countries Visited by H.M.S. Beagle",
+    "publication_date": 1839,
+    "observation_date": "March 1834",
+    "printed_page": "250",
+    "scan_url": "https://archive.org/details/b29298167/page/250/mode/1up",
+    "original_passage": "They have been observed to enter a tent, and actually pull some meat from beneath the head of a sleeping seaman. The Gauchos, also, have frequently killed them in the evening, by holding out a piece of meat in one hand, and in the other a knife ready to stick them.",
+    "language": "en",
+    "place_key": "falkland-islands",
+    "place_verbatim": "East and West Falkland",
+    "record_label": "Tameness and killing with meat and knife",
+    "summary": "Darwin reports, from what he was told on East Falkland in 1834, that the animals entered tents for meat and that gauchos killed them by tempting them with meat held in one hand and a knife in the other.",
+    "edition": "Charles Darwin, Journal of Researches into the Geology and Natural History of the Various Countries Visited by H.M.S. Beagle (London: Henry Colburn, 1839), p. 250.",
+    "credit": "Wellcome Collection / Internet Archive · public domain",
+    "scan": "./assets/warrah-pages/darwin-1839-p250.webp",
+    "scan_sha256": "6996f237855ee7eef14f3ae85c4b02a57fe60661ee07b1d1a3e31e321a7f7176",
+    "regions": [
+      [
+        0.558,
+        0.2975,
+        0.323,
+        0.023
+      ],
+      [
+        0.135,
+        0.3185,
+        0.746,
+        0.023
+      ],
+      [
+        0.134,
+        0.339,
+        0.747,
+        0.023
+      ],
+      [
+        0.134,
+        0.3595,
+        0.748,
+        0.023
+      ],
+      [
+        0.134,
+        0.3805,
+        0.744,
+        0.023
+      ]
+    ],
+    "evidence_type": "Travel account",
+    "identification_argument": "Darwin calls the animal “a large wolf-like fox”, the only native quadruped, found on both East and West Falkland (p. 249), and refers to the two specimens FitzRoy gave to the British Museum. The identification is secure.",
+    "note": "These are reports Darwin heard rather than events he says he saw. On the same page he predicts that the fox will be “classed with the dodo”.",
+    "scholarship_check": "Quoted by Mivart 1890, p. 27, citing the first edition, vol. III, p. 250. The 1839 Journal was issued both as vol. III of FitzRoy’s Narrative and separately by Colburn with the same pagination; the scan is the Wellcome copy of the separate issue.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "sclater-1868-lecomte-wolf",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "pzs-1868",
+    "authority_id": "sclater",
+    "author": "Philip Lutley Sclater",
+    "title": "Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1868",
+    "publication_date": 1868,
+    "observation_date": "Received at the Society’s Gardens, 24 August 1868",
+    "date_label": "1868",
+    "printed_page": "529",
+    "scan_url": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/529/mode/1up",
+    "original_passage": "Besides the Sea-Lion, Lecomte succeeded in bringing to the Gardens only the following animals :— 1 Antarctic Wolf (Canis antarcticus).",
+    "language": "en",
+    "place_key": "falkland-islands",
+    "place_verbatim": "Port Stanley",
+    "record_label": "A live animal reaches the London Zoo, 1868",
+    "summary": "The Zoological Society’s secretary reports that its keeper Adolphe Alexandre Lecomte shipped two live “foxes” from the Falklands in 1868 and that one Antarctic wolf reached the Society’s Gardens.",
+    "edition": "P. L. Sclater, report on additions to the Society’s menagerie, meeting of 12 November 1868, Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1868 (London, 1868), p. 529.",
+    "credit": "Internet Archive · public domain",
+    "scan": "./assets/warrah-pages/pzs-1868-p529.webp",
+    "scan_sha256": "28361b14fd027453cc4ce6a494ff5b68b92bb96a9bfc4e52fa06418ce1159108",
+    "regions": [
+      [
+        0.167,
+        0.4745,
+        0.672,
+        0.0185
+      ],
+      [
+        0.141,
+        0.4895,
+        0.364,
+        0.0185
+      ],
+      [
+        0.182,
+        0.512,
+        0.388,
+        0.0185
+      ]
+    ],
+    "evidence_type": "Specimen record",
+    "identification_argument": "The report names Canis antarcticus twice, among the animals shipped from Port Stanley (“2 Foxes”) and among those that reached London. The Society’s Revised List of 1872 records the animal as obtained by the Society’s collector on 24 August 1868. The identification is secure.",
+    "note": "The report does not say where in the islands the animals were caught.",
+    "scholarship_check": "Revised List of the Vertebrated Animals now or lately living in the Gardens of the Zoological Society of London (1872), no. 196, cites P.Z.S. 1868, p. 529. Sclater in P.Z.S. 1870, p. 797, calls this the only previous specimen known to him.",
+    "novelty_status": "not_assessed",
+    "relationships": []
+  },
+  {
+    "record_id": "sclater-1870-byng-almost-extinct",
+    "taxon_ids": [
+      "falklands-wolf"
+    ],
+    "source_id": "pzs-1870",
+    "authority_id": "sclater",
+    "author": "Philip Lutley Sclater",
+    "title": "Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1870",
+    "publication_date": 1870,
+    "observation_date": "Received at the Society’s Gardens, 8 November 1870",
+    "date_label": "1870",
+    "printed_page": "797",
+    "scan_url": "https://archive.org/details/dli.ernet.229588/page/797/mode/1up",
+    "original_passage": "Mr. Byng states that, as Mr. Darwin (Zool. Voy. Beagle, ii. p. 10) prophesied would probably be the case, this animal, formerly so common, has now become almost extinct in the Falklands, the depredations it commits upon the Sheep having rendered its extirpation necessary.",
+    "language": "en",
+    "place_key": "falkland-islands",
+    "place_verbatim": "the Falklands",
+    "record_label": "“Almost extinct in the Falklands”, 1870",
+    "summary": "Sclater reports that H. Byng, acting colonial secretary of the Falklands, sent a pair of live animals to the Zoological Society in 1870, of which one female survived, and that Byng described the species as almost extinct because it was being killed to protect sheep.",
+    "edition": "P. L. Sclater, report on additions to the Society’s menagerie in November 1870, meeting of 6 December 1870, Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1870 (London: Longmans, Green, Reader and Dyer), p. 797.",
+    "credit": "Digital Library of India / Internet Archive · public domain",
+    "scan": "./assets/warrah-pages/pzs-1870-p797.webp",
+    "scan_sha256": "b3f8cf850779e400490ec43234f81bda1943c5b3b4467a4d572ddf4b7e945a90",
+    "regions": [
+      [
+        0.131,
+        0.7695,
+        0.746,
+        0.0165
+      ],
+      [
+        0.131,
+        0.7856,
+        0.746,
+        0.0165
+      ],
+      [
+        0.131,
+        0.8017,
+        0.746,
+        0.0165
+      ],
+      [
+        0.131,
+        0.8178,
+        0.746,
+        0.0165
+      ],
+      [
+        0.131,
+        0.8339,
+        0.113,
+        0.0165
+      ]
+    ],
+    "evidence_type": "Specimen record",
+    "identification_argument": "The animal is named as the Antarctic Wolf (Canis antarcticus), and Byng’s statement refers to Darwin’s note on that species. The Society’s Revised List (1872), no. 196, records a female presented by H. Byng on 8 November 1870. The identification is secure.",
+    "note": "Byng’s statement is reported by Sclater, not quoted directly.",
+    "scholarship_check": "Revised List (1872), no. 196 b, cites P.Z.S. 1870, p. 797. The engraving “Notes at the Zoological Gardens—Wolves” in The Graphic, 18 January 1873, labels one animal “The Antarctic Wolf”. Page read on the Digital Library of India copy (IARI Library). The 1870 volume’s parts may have been issued in 1871; the volume year is used.",
+    "novelty_status": "not_assessed",
+    "relationships": []
+  }
+]

@@ -52,10 +52,10 @@ def page(key, item):
   <title>{escape(title)} — Atlas of Historically Lost Species</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="./assets/gfs-didot.ttf" as="font" type="font/ttf" crossorigin />
-  <link rel="stylesheet" href="./styles.css?v=footer-3" />
-  <link rel="stylesheet" href="./detail.css" />
+  <link rel="stylesheet" href="./styles.css?v=layout-1" />
+  <link rel="stylesheet" href="./detail.css?v=layout-1" />
   <script type="module" src="./main.js?v=footer-3"></script>
-<link rel="stylesheet" href="./ui.css?v=2" /></head>
+<link rel="stylesheet" href="./ui.css?v=layout-1" /></head>
 <body data-page="source">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="site-seal" aria-hidden="true"><span class="seal-symbol"></span></div>

@@ -8,44 +8,48 @@
   <title>Silphium — Atlas of Historically Lost Species</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="./assets/gfs-didot.ttf" as="font" type="font/ttf" crossorigin />
-  <link rel="stylesheet" href="./styles.css?v=footer-3" />
-  <link rel="stylesheet" href="./detail.css" />
+  <link rel="stylesheet" href="./styles.css?v=layout-1" />
+  <link rel="stylesheet" href="./detail.css?v=layout-1" />
   <script type="module" src="./main.js?v=footer-3"></script>
+  <link rel="stylesheet" href="./atlas-locator.css?v=layout-1" />
   <script type="module" src="./map.js"></script>
+  <script type="module" src="./atlas-locator.js?v=layout-1"></script>
   <script type="module" src="./catalog.js"></script>
-<link rel="stylesheet" href="./ui.css?v=2" /></head>
-<body data-page="detail" data-default-source="2">
+<link rel="stylesheet" href="./ui.css?v=layout-1" /></head>
+<body data-page="detail" data-default-source="2" class="silphium-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-seal" aria-hidden="true"><span class="seal-symbol"></span></div>
   <div class="page-shell">
     <header class="masthead">
       <a class="wordmark" href="./index.html" aria-label="Atlas of Historically Lost Species, home"><span class="wordmark-short" aria-hidden="true">AHLo<span class="wordmark-accent">S</span></span><span class="wordmark-long" aria-hidden="true">Atlas of Historically Lost Species</span></a>
       <nav aria-label="Main navigation"><a href="./index.html#index">Index</a><a href="./authorities.html">Authorities</a><a href="./about.html">About</a></nav>
     </header>
     <main id="main">
-      <section class="detail-hero" aria-labelledby="species-title">
-        <div class="detail-title-block">
-          <span class="folio-label">01 / Plant / Cyrenaica</span>
-          <h1 id="species-title">Silphium</h1>
-          <p class="detail-subtitle">Cyrenaica</p>
-          <div class="accent-rule"></div>
+      <section class="silphium-overview" aria-labelledby="species-title">
+        <div class="detail-hero">
+          <div class="detail-title-block">
+            <span class="folio-label"><span class="species-folio-seal" aria-hidden="true"><span class="seal-symbol"></span></span>01 / Plant / Cyrenaica</span>
+            <h1 id="species-title">Silphium</h1>
+            <p class="detail-subtitle">Cyrenaica</p>
+            <div class="accent-rule"></div>
+          </div>
+          <figure class="detail-hero-figure">
+            <img src="./assets/silphium-woodcut-isolated.webp" alt="Woodcut of a laserpitium plant in a 1644 edition of Theophrastus; its identification with ancient silphium is unverified" width="830" height="1220" />
+            <figcaption>Laserpitium woodcut, 1644 <a href="#image-note">image note ↘</a></figcaption>
+          </figure>
+          <nav class="detail-tags" aria-label="Browse the atlas by subject">
+            <span>Browse by</span>
+            <a href="./index.html?tag=classical-era#index">Classical era ↗</a>
+            <a href="./index.html?tag=mediterranean#index">Mediterranean ↗</a>
+            <a href="./index.html?tag=medicinal#index">Medicinal ↗</a>
+          </nav>
         </div>
-        <figure class="detail-hero-figure">
-          <img src="./assets/silphium-woodcut-isolated.webp" alt="Woodcut of a laserpitium plant in a 1644 edition of Theophrastus; its identification with ancient silphium is unverified" width="830" height="1220" />
-          <figcaption>Laserpitium woodcut, 1644 <a href="#image-note">image note ↘</a></figcaption>
-        </figure>
-        <nav class="detail-tags" aria-label="Browse the atlas by subject">
-          <span>Browse by</span>
-          <a href="./index.html?tag=classical-era#index">Classical era ↗</a>
-          <a href="./index.html?tag=mediterranean#index">Mediterranean ↗</a>
-          <a href="./index.html?tag=medicinal#index">Medicinal ↗</a>
-        </nav>
+        $atlas_map
       </section>
 
       <section id="record" class="record-section" aria-labelledby="record-title">
         <div class="record-left">
           <h2 id="record-title">The record</h2>
-          <p class="record-instruction">Five texts in depth. Select a source to read its passage and locate its reported places.</p>
+          <p class="record-instruction">Five texts in depth.</p>
           <div class="source-tabs" role="tablist" aria-label="Silphium sources">
             <button type="button" class="source-tab" id="source-tab-0" role="tab" aria-controls="source-panel-0" data-source-tab>
               <span class="timeline-dot"></span><span class="tab-number">01</span><span class="tab-copy"><strong>Herodotus</strong><em>Histories 4.169</em><small>Geographic range; fifth century BCE</small></span>
@@ -76,6 +80,15 @@
             </tbody></table>
             <p class="source-reading">Herodotus places the plant within his account of the Gilligamae and names several coastal landmarks.</p>
             <a class="source-link" href="./source-herodotus.html">Read more · source text and notes <span aria-hidden="true">↗</span></a>
+            <details id="map" class="record-map local-range-map">
+              <summary id="map-title">Reported coastal range</summary>
+              <div class="map-frame">
+                <div class="map-toolbar"><span>North Africa</span><div class="map-controls"><button type="button" data-zoom-out aria-label="Zoom map out">−</button><output id="zoom-level" aria-label="Map zoom">100%</output><button type="button" data-zoom-in aria-label="Zoom map in">+</button><button type="button" data-map-reset>Reset</button></div></div>
+                <div id="atlas-map" class="atlas-map" aria-label="Zoomable map of Cyrenaica showing Cyrene, Ptolemais, and a schematic coastal span reported by Herodotus"></div>
+              </div>
+              <p class="map-caveat">The shaded coast shows Herodotus’s reported range. Both endpoints are approximate.</p>
+              <a class="map-place-link" href="./index.html?place=cyrenaica#index">All atlas entries linked to Cyrenaica ↗</a>
+            </details>
           </article>
           <article id="source-panel-1" class="source-panel" role="tabpanel" aria-labelledby="source-tab-1" data-source-panel>
             <div class="source-heading"><h3><a class="panel-author-avatar" href="./authorities.html#theophrastus"><img src="./assets/authorities/theophrastus.webp" width="34" height="34" alt="" /></a><a href="./authorities.html#theophrastus">Theophrastus</a> <i>Enquiry into Plants</i></h3><span>02</span></div>
@@ -126,15 +139,6 @@
             <a class="source-link" href="./source-synesius.html">Read the source record <span aria-hidden="true">↗</span></a>
           </article>
         </div>
-        <aside id="map" class="record-map" aria-labelledby="map-title">
-          <div class="record-map-title"><h2 id="map-title">Cyrenaica</h2><span>Reported places</span></div>
-          <div class="map-frame">
-            <div class="map-toolbar"><span>North Africa</span><div class="map-controls"><button type="button" data-zoom-out aria-label="Zoom map out">−</button><output id="zoom-level" aria-label="Map zoom">100%</output><button type="button" data-zoom-in aria-label="Zoom map in">+</button><button type="button" data-map-reset>Reset</button></div></div>
-            <div id="atlas-map" class="atlas-map" aria-label="Zoomable map of Cyrenaica showing Cyrene, Ptolemais, and a schematic coastal span reported by Herodotus"></div>
-          </div>
-          <p class="map-caveat">Drag to pan; scroll or use the controls to zoom. The colored span interprets Herodotus schematically. Platea and the Syrtis are not pinned as exact endpoints.</p>
-          <a class="map-place-link" href="./index.html?place=cyrenaica#index">All atlas entries linked to Cyrenaica ↗</a>
-        </aside>
       </section>
 
       <section id="elsewhere" class="reference-section" aria-labelledby="reference-title">

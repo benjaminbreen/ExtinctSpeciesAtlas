@@ -1,0 +1,57 @@
+{
+  "folio": [
+    "Bird",
+    "Indian Ocean"
+  ],
+  "description": "A duck described from subfossil bones in 1893. One Dutch day register names “teelingen” (teal) shot on Mauritius, without describing them.",
+  "meta_description": "Mauritius duck: a passage from Lamotius’s day register of 1677, with its page scan.",
+  "place": "Mauritius",
+  "source_labels": {
+    "lamotius-1677-4-november": {
+      "author": "Lamotius",
+      "work": "Day register"
+    }
+  },
+  "map": {
+    "region": "mauritius",
+    "title": "Mauritius",
+    "places": [
+      {
+        "id": "mauritius-island",
+        "name": "Mauritius",
+        "coordinates": [
+          57.55,
+          -20.2833
+        ],
+        "precision": "Island-level. The register gives no closer locality than the west side of the island.",
+        "coordinate_source": "https://vocab.getty.edu/page/tgn/7000714",
+        "entries": [
+          {
+            "target": "lamotius-1677-4-november",
+            "label": "1677 · Fourteen teal",
+            "summary": "Shot during a visit to the west side of the island."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "The plate of the bones on which the species was described in 1893.",
+    "items": [
+      {
+        "src": "./assets/mauritius-duck-gallery/newton-gadow-1893-pl34-figs11-17.webp",
+        "alt": "Engraved plate of duck bones numbered 11 to 17: a breastbone fragment, a coracoid, two views of a humerus and a leg bone; parts of other numbered bones appear above.",
+        "href": "https://archive.org/details/transactionsofzo13zool/page/n402/mode/1up",
+        "title": "On additional bones of the Dodo and other extinct birds of Mauritius",
+        "caption": "1893 · Edward Newton and Hans Gadow · Trans. Zool. Soc. London 13, pl. XXXIV, figs. 11–17 · public domain"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/mauritius-duck-gallery/newton-gadow-1893-pl34-figs11-17.webp",
+    "alt": "Engraved plate of duck bones numbered 11 to 17: a breastbone fragment, a coracoid, two views of a humerus and a leg bone; parts of other numbered bones appear above.",
+    "caption": "Newton and Gadow, 1893, pl. XXXIV",
+    "url": "#images"
+  }
+}

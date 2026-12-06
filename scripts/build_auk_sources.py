@@ -8,6 +8,7 @@ from html import escape
 from pathlib import Path
 from atlas_data import source_contents, bibliography, read
 from string import Template
+from dossier_evidence import READER_HEAD, featured_line, line_link, line_viewer
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -32,6 +33,20 @@ def render(key, item, sources=None, reading_records=None):
     else:
         if phrase:
             raise ValueError(f"Footnote target missing: {key}")
+    reader_head = reader_dialog = ''
+    if (item.get('featured_line') or {}).get('pages'):
+        line = featured_line(item)
+        phrase_html = escape(line['quote'])
+        label = phrase_html + '<span class="line-wording-marker" aria-hidden="true"> ↗</span>'
+        anchor = line_link(key, line['pages'][0]['url'], label, 'line-reader-wording')
+        index = next(i for i, para in enumerate(item['paragraphs']) if line['quote'] in para)
+        if phrase_html in paras[index]:
+            paras[index] = paras[index].replace(phrase_html, anchor, 1)
+        else:
+            # A linked footnote can fall inside the quotation. Keep that link intact.
+            paras[index] += ' ' + line_link(key, line['pages'][0]['url'], extra_class='line-after-note')
+        reader_head = READER_HEAD
+        reader_dialog = line_viewer({key: line})
     original = ''.join(f'<p>{p}</p>' for p in paras)
     reading = ''.join(f'<li><span>{n:02d}</span><div><a href="{escape(reading_records[slug][2], quote=True)}" target="_blank" rel="noopener noreferrer">{escape(reading_records[slug][0])} ↗</a><br>{escape(reading_records[slug][1])}</div></li>' for n, slug in enumerate(item['reading'], 1))
     if item.get('reader'):
@@ -43,7 +58,7 @@ def render(key, item, sources=None, reading_records=None):
         fields['date_rows'] = ''.join(f'<div><span>{i:02d} / {escape(row["label"])}</span><strong>{escape(row["date"])}</strong><small>{row["detail_html"]}</small></div>' for i, row in enumerate(reader['dates'], 1))
         previous = item['neighbors'][0]
         fields['related_link'] = f'<a href="./source-{previous}.html">{escape(reader["related_label"])}</a>' if previous else ''
-        fields.update(original=original, reading=reading, note=escape(item['note']), author=escape(item['author']),
+        fields.update(line_reader_head=reader_head, line_reader_dialog=reader_dialog, original=original, reading=reading, note=escape(item['note']), author=escape(item['author']),
                       authority_id=item['authority_id'], facsimile=item['facsimile'],
                       facsimile_path=item.get('facsimile_path', './assets/great-auk-facsimiles/' + item['facsimile']),
                       primary_url=escape(item['primary'][1], quote=True), companion_url=escape(item['companion'][1], quote=True),
@@ -70,7 +85,7 @@ def render(key, item, sources=None, reading_records=None):
     else:
         facsimile = f'''<div class="facsimile-link"><span class="folio-label">Digitized edition</span><p><a href="{escape(item['primary'][1], quote=True)}" target="_blank" rel="noopener noreferrer">Open the historical text ↗</a></p><p>{escape(item['edition'])}</p></div>'''
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#f5f2e9" /><meta name="description" content="{escape(item['summary'], quote=True)}" /><title>{escape(item['author'])} — Great auk — Atlas of Historically Lost Species</title><link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" /><link rel="preload" href="./assets/gfs-didot.ttf" as="font" type="font/ttf" crossorigin /><link rel="stylesheet" href="./styles.css?v=footer-3" /><link rel="stylesheet" href="./detail.css" /><link rel="stylesheet" href="./great-auk.css?v=2" /><script type="module" src="./main.js?v=footer-3"></script><link rel="stylesheet" href="./ui.css?v=2" /></head>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#f5f2e9" /><meta name="description" content="{escape(item['summary'], quote=True)}" /><title>{escape(item['author'])} — Great auk — Atlas of Historically Lost Species</title><link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" /><link rel="preload" href="./assets/gfs-didot.ttf" as="font" type="font/ttf" crossorigin /><link rel="stylesheet" href="./styles.css?v=layout-1" /><link rel="stylesheet" href="./detail.css?v=layout-1" /><link rel="stylesheet" href="./great-auk.css?v=layout-1" /><script type="module" src="./main.js?v=footer-3"></script><link rel="stylesheet" href="./ui.css?v=layout-1" /></head>
 <body data-page="source" data-species="auk" class="auk-source"><a class="skip-link" href="#main">Skip to content</a><div class="site-seal" aria-hidden="true"><span class="seal-symbol"></span></div><div class="page-shell"><header class="masthead"><a class="wordmark" href="./index.html" aria-label="Atlas of Historically Lost Species, home"><span class="wordmark-short" aria-hidden="true">AHLo<span class="wordmark-accent">S</span></span><span class="wordmark-long" aria-hidden="true">Atlas of Historically Lost Species</span></a><nav aria-label="Main navigation"><a href="./index.html#index">Index</a><a href="./authorities.html">Authorities</a><a href="./about.html">About</a></nav></header><main id="main">
 <nav class="source-breadcrumb" aria-label="Breadcrumb"><a href="./great-auk.html#record">Great auk</a> / Primary source / {escape(item['author'])}</nav>
 <header class="source-head"><div><span class="folio-label">Primary source · {escape(item['period'])}</span><div class="source-author-title"><a class="source-author-avatar" href="./authorities.html#{item['authority_id']}" aria-label="{escape(item['author'])} in the authorities index"><img src="./assets/authorities/{item['authority_id']}.webp" width="84" height="84" alt="" /></a><h1><a href="./authorities.html#{item['authority_id']}">{escape(item['author'])}</a></h1></div><p class="source-deck"><i>{escape(item['work'])}</i>. {escape(item['summary'])}</p></div><div class="source-head-meta"><dl><div><dt>Passage shown</dt><dd>{escape(item['work'])}</dd></div><div><dt>Original language</dt><dd>English</dd></div><div><dt>Place in record</dt><dd><a href="./index.html?place={item['place_key']}#index">{escape(item['place'])} ↗</a></dd></div></dl></div></header>

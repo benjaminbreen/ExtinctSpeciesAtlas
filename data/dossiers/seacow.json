@@ -1,0 +1,252 @@
+{
+  "folio": [
+    "Mammal",
+    "North Pacific"
+  ],
+  "description": "This giant relative of the dugong grazed on kelp in the shallow waters of the North Pacific. Its last known herds lived around the Commander Islands.",
+  "description_source": "https://www.nature.com/articles/s41467-021-22567-5",
+  "place": "Commander Islands",
+  "source_labels": {
+    "jls-1776": {
+      "work": "Neue Nachrichten"
+    },
+    "sauer-seacow": {
+      "work": "Geographical and Astronomical Expedition"
+    },
+    "nordenskiold-seacow": {
+      "work": "The Voyage of the Vega"
+    }
+  },
+  "status": {
+    "label": "Last kill reported for 1768",
+    "href": "#sauer-seacow"
+  },
+  "figure": {
+    "src": "./assets/dossier-figures/brandt-seacow.webp",
+    "alt": "Side view of a sea cow with a broad, forked tail, its small head turned down.",
+    "caption": "J. F. Brandt’s reconstruction, 1846.",
+    "url": "https://commons.wikimedia.org/wiki/File:Extanstellersseacowea.jpg"
+  },
+  "comparisons": [
+    {
+      "id": "korovin",
+      "title": "Korovin’s provisions",
+      "root": "jls-1776"
+    }
+  ],
+  "tables": [
+    {
+      "id": "voyages",
+      "dataset": "seacow-voyages"
+    }
+  ],
+  "map": {
+    "region": "commander-islands",
+    "title": "Commander Islands",
+    "other_regions": [
+      {
+        "region": "north-pacific",
+        "title": "North Pacific"
+      }
+    ],
+    "places": [
+      {
+        "id": "bering-island",
+        "name": "Bering Island",
+        "summary": "Voyage accounts describe winter camps and sea-cow hunts on the island. Later visitors asked residents when the herds disappeared.",
+        "coordinates": [
+          166.3333,
+          55.0
+        ],
+        "precision": "Island-level",
+        "coordinate_source": "https://www.tigdvo.ru/assets/files/publications/Pacific_Geography_journal/2024_3/105-115.pdf#page=8",
+        "entries": [
+          {
+            "target": "voyage-krasilnikov-1754",
+            "label": "1754–55 · Krasilnikov’s winter stop",
+            "summary": "The crew repaired and provisioned its ship here. The account gives no catch for this voyage."
+          },
+          {
+            "target": "voyage-tolstyk-1756",
+            "label": "1756–57 · Tolstyk’s winter catch",
+            "summary": "Tolstyk’s crew took sea cows, sea lions and seals over the winter."
+          },
+          {
+            "target": "voyage-studenzow-1758",
+            "label": "1758 · Studenzow’s landing",
+            "summary": "The German account says the crew landed to hunt sea cows. It gives no catch."
+          },
+          {
+            "target": "voyage-korovin-1762",
+            "label": "1762–63 · Korovin’s voyage",
+            "summary": "Korovin’s crew carried away hides from sea cows killed on the island."
+          },
+          {
+            "target": "sauer-seacow",
+            "label": "1768 · Reported last kill",
+            "summary": "Sauer names Bering Island as the site of the last kill. His source is unknown."
+          },
+          {
+            "target": "voyage-bragin-1773",
+            "label": "1773–74 · Bragin’s winter camp",
+            "summary": "Bragin wintered on the island and listed otters, seals and sea lions. His inventory omits sea cows."
+          },
+          {
+            "target": "jls-1776",
+            "label": "1776 · The German account",
+            "summary": "The account of Korovin’s departure identifies the hides as sea cow and leaves the meat unspecified."
+          },
+          {
+            "target": "coxe-1780",
+            "label": "1780 · Coxe’s translation",
+            "summary": "Coxe describes provisions and several sea-cow skins aboard Korovin’s vessel."
+          },
+          {
+            "target": "nordenskiold-seacow",
+            "label": "1879 · Nordenskiöld’s interviews",
+            "summary": "Islanders told Nordenskiöld of later hunts and a possible sighting. Stejneger challenged both accounts."
+          },
+          {
+            "target": "nordenskiold-1881",
+            "label": "1881 · Nordenskiöld’s account",
+            "summary": "Leslie’s English translation identifies both the meat and hides on Korovin’s ship as sea cow."
+          }
+        ]
+      },
+      {
+        "id": "commander-bay",
+        "name": "Commander Bay",
+        "summary": "Steller watched sea cows from the winter camp of the wrecked St. Peter.",
+        "coordinates": [
+          166.5117,
+          54.9367
+        ],
+        "precision": "Winter camp",
+        "coordinate_source": "https://www.tigdvo.ru/assets/files/publications/Pacific_Geography_journal/2024_3/105-115.pdf#page=8",
+        "historical_source": "https://commanderislands.ru/excursii/",
+        "entries": [
+          {
+            "target": "steller-seacow-habits",
+            "label": "1741–42 · Herds off the winter camp",
+            "summary": "From his hut, Steller watched sea cows feed in the shallows."
+          },
+          {
+            "target": "steller-seacow-capture",
+            "label": "1742 · The castaways’ hunt",
+            "summary": "Steller describes how the stranded crew captured sea cows during its stay."
+          },
+          {
+            "target": "voyage-bering-1741",
+            "label": "1741–42 · Bering’s expedition",
+            "summary": "The crew of the wrecked St. Peter wintered at this bay."
+          }
+        ]
+      },
+      {
+        "id": "cape-tolstoy",
+        "name": "Cape Tolstoy",
+        "coordinates": [
+          166.5914,
+          54.911
+        ],
+        "precision": "Off the cape",
+        "coordinate_source": "https://www.geonames.org/2120533/mys-tolstyy.html",
+        "entries": [
+          {
+            "target": "nordenskiold-seacow",
+            "label": "c. 1854 · Disputed sighting",
+            "summary": "Two men recalled an unfamiliar animal off this cape. Nordenskiöld identified it as a sea cow. Stejneger disagreed."
+          }
+        ]
+      },
+      {
+        "id": "bolshaya-estuary",
+        "region": "north-pacific",
+        "name": "Bolshaya River mouth",
+        "coordinates": [
+          156.2333,
+          52.7667
+        ],
+        "precision": "Estuary-level",
+        "coordinate_source": "https://tidesandcurrents.noaa.gov/tidetables/2013/pttt2013book.pdf#page=397",
+        "entries": [
+          {
+            "target": "voyage-bragin-1773",
+            "label": "1773 · Bragin sails from Kamchatka",
+            "summary": "After repairs, Bragin’s ship left this estuary on 7 July, bound for Bering Island."
+          }
+        ]
+      },
+      {
+        "id": "unalaska-island",
+        "region": "north-pacific",
+        "name": "Unalaska Island",
+        "summary": "Korovin’s men used sea-cow hides from Bering Island here. Sauer later recorded an account of the last kill.",
+        "coordinates": [
+          -166.6483,
+          53.6733
+        ],
+        "precision": "Island-level",
+        "coordinate_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1411520",
+        "entries": [
+          {
+            "target": "voyage-korovin-1762",
+            "label": "Korovin’s boats",
+            "summary": "Korovin’s men made two boats here using sea-cow hides from Bering Island."
+          },
+          {
+            "target": "voyage-bragin-1773",
+            "label": "1774 · Bragin’s arrival",
+            "summary": "After leaving Bering Island, Bragin anchored off Unalaska’s north shore on 7 September."
+          },
+          {
+            "target": "sauer-seacow",
+            "label": "Sauer’s account",
+            "summary": "At Unalaska, Sauer recorded a secondhand report of the last kill on Bering Island."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "A drawing on a 1744 expedition chart, J. F. Brandt’s 1846 reconstruction, and photographs of skeletal remains.",
+    "items": [
+      {
+        "src": "./assets/seacow-gallery/khitrovo-waxell-1744.webp",
+        "alt": "Map detail with a sea cow drawn in outline above a fur seal and a sea lion, with the coast of Kamchatka and Bering Island below.",
+        "href": "https://commons.wikimedia.org/wiki/File:Chitrow_-_Seekuh,_Seebaer_und_Seeloewe_(Ausschnitt_aus_einer_Karte).jpg",
+        "title": "Chart of the voyage of the St Peter (detail)",
+        "caption": "1744 · Sofron Khitrovo after Sven Waxell · manuscript chart · Russian State Naval Archive · public domain"
+      },
+      {
+        "src": "./assets/dossier-figures/brandt-seacow.webp",
+        "alt": "Side view of a sea cow with a broad, forked tail, its small head turned down.",
+        "href": "https://commons.wikimedia.org/wiki/File:Extanstellersseacowea.jpg",
+        "title": "Symbolae sirenologicae",
+        "caption": "1846 reconstruction · J. F. Brandt · public domain"
+      },
+      {
+        "src": "./assets/seacow-gallery/lucas-1891-skeleton.webp",
+        "alt": "Photograph of a sea cow skeleton suspended on wires in a museum hall.",
+        "href": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Board_of_Regents_of_the_Smithsonian_Institution_(1889)_(18437348401).jpg",
+        "title": "Animals recently extinct or threatened with extermination",
+        "caption": "1891 · F. A. Lucas · Report of the U.S. National Museum for 1889, pl. XCIX · bones collected on Bering Island by L. Stejneger · public domain"
+      },
+      {
+        "src": "./assets/seacow-gallery/nhm-london-skull.webp",
+        "alt": "Side view of a large sea cow skull with a downturned snout and deep lower jaw.",
+        "href": "https://commons.wikimedia.org/wiki/File:Steller%27s_sea_cow_skull.jpg",
+        "title": "Skull, Natural History Museum, London",
+        "caption": "Skull · Natural History Museum, London · photograph by Maharishi yogi, 2007 · CC BY-SA 3.0"
+      },
+      {
+        "src": "./assets/seacow-gallery/helsinki-skeleton.webp",
+        "alt": "Mounted sea cow skeleton on stands, seen from the front left, with long rib cage and tail vertebrae.",
+        "href": "https://commons.wikimedia.org/wiki/File:Hydrodamalis_gigas_skeleton_-_Finnish_Museum_of_Natural_History_-_DSC04529.JPG",
+        "title": "Mounted skeleton, Finnish Museum of Natural History",
+        "caption": "Mounted skeleton · Finnish Museum of Natural History, Helsinki · photograph by Daderot, 2012 · CC0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "file": "gesner-1602-p141.webp",
+    "caption": "Conrad Gessner, Historiae animalium liber primus (Frankfurt, 1602), p. 141: “De thuro seu thurone Masovitico”, with Anton Schneeberger’s letter.",
+    "edition_url": "https://archive.org/details/ConradiGesnerimIGessA/page/n186/mode/1up",
+    "download_url": "https://archive.org/download/ConradiGesnerimIGessA/page/n186.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "a8ee652a236f7fc167d1cb92c9f9cfb20375c59e0b9c9f037c9a12b71735a684"
+  },
+  {
+    "file": "graziani-1669-p159.webp",
+    "caption": "Antonio Maria Graziani, De vita Joannis Francisci Commendoni cardinalis (Paris, 1669), p. 159.",
+    "edition_url": "https://archive.org/details/bub_gb_r4Y82L8dvkQC/page/n194/mode/1up",
+    "download_url": "https://archive.org/download/bub_gb_r4Y82L8dvkQC/page/n194.jpg",
+    "credit": "Bibliothèque municipale de Lyon / Google Books / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "24eb0d11085af921a9ed7b9108315cfd8f5b0fed73415e50e4fb893c549f8d1d"
+  },
+  {
+    "file": "balinski-1843-p585.webp",
+    "caption": "Michał Baliński and Tymoteusz Lipiński, Starożytna Polska, vol. I (Warsaw, 1843), p. 585: Jaktorów, with the judgment of 1597 and the lustrations of 1599 and 1620.",
+    "edition_url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n585/mode/1up",
+    "download_url": "https://archive.org/download/bub_gb_8dYPAQAAIAAJ/page/n585.jpg",
+    "credit": "University of California / Google Books / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "91605fe25c06dfa1d9691dd50e757419dfeab2bb4a2b3bd707eb34a6bc37747d"
+  }
+]

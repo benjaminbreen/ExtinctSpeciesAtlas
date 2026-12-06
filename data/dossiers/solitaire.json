@@ -1,0 +1,79 @@
+{
+  "folio": [
+    "Bird",
+    "Indian Ocean"
+  ],
+  "meta_description": "Rodrigues solitaire: accounts by François Leguat (1708) and the Relation de l’île Rodrigue (c. 1726), with page scans.",
+  "aside": "scan",
+  "status": {
+    "label": "Rodrigues, Mascarene Islands · last reported 1761, at second hand",
+    "href": "#pingre-1761-solitaires"
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "The engraving in Leguat’s 1708 account and nineteenth-century plates of bones from Rodrigues.",
+    "items": [
+      {
+        "src": "./assets/solitaire-gallery/leguat-1708-solitary-bird.webp",
+        "alt": "Engraving of a long-necked, heavy-bodied flightless bird standing beside a fruiting tree, under a banderole reading The Solitary-Bird.",
+        "href": "https://archive.org/details/bim_eighteenth-century_a-new-voyage-to-the-east_le-guat-franois_1708/page/n141/mode/1up",
+        "title": "A new voyage to the East-Indies",
+        "caption": "1708 · François Leguat · plate at p. 71 · Internet Archive · public domain"
+      },
+      {
+        "src": "./assets/solitaire-gallery/strickland-melville-1848-pl13.webp",
+        "alt": "Lithograph of a bird cranium from four angles and two views of a breastbone, all crusted with mineral deposits.",
+        "href": "https://archive.org/details/dodoitskindredor00stri/page/n194/mode/1up",
+        "title": "The Dodo and its Kindred",
+        "caption": "1848 · H. E. Strickland and A. G. Melville · pl. XIII · Smithsonian Libraries · public domain"
+      },
+      {
+        "src": "./assets/solitaire-gallery/newton-1869-pl19.webp",
+        "alt": "Lithograph of numbered bird limb bones, including wing bones with rounded knobs at one end.",
+        "href": "https://archive.org/details/philtrans02008558/page/n47/mode/1up",
+        "title": "On the osteology of the solitaire",
+        "caption": "1869 · A. and E. Newton · Philosophical Transactions 159, pl. XIX · lithograph by G. H. Ford · public domain"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/solitaire-gallery/leguat-1708-solitary-bird.webp",
+    "alt": "Engraving of a long-necked, heavy-bodied flightless bird standing beside a fruiting tree, under a banderole reading The Solitary-Bird.",
+    "caption": "François Leguat, 1708",
+    "url": "#images"
+  },
+  "source_labels": {
+    "herbert-1634-dygarroys": {
+      "author": "Thomas Herbert",
+      "work": "A relation of some yeares travaile"
+    },
+    "leguat-1708-solitaire-stone": {
+      "author": "François Leguat",
+      "work": "A New Voyage to the East-Indies"
+    },
+    "heguerty-1751-solitaires": {
+      "author": "Pierre-André d’Héguerty",
+      "work": "Discours, Mémoires de Nancy"
+    },
+    "pingre-1761-solitaires": {
+      "author": "Alexandre-Guy Pingré",
+      "work": "Voyage à l’île de Rodrigue"
+    },
+    "eudes-1833-cave-bones": {
+      "author": "Charles Telfair and M. Eudes",
+      "work": "Proceedings of the Zoological Society"
+    },
+    "strickland-1848-allied-to-didus": {
+      "author": "Strickland and Melville",
+      "work": "The Dodo and Its Kindred"
+    },
+    "newton-1864-cave-bones": {
+      "author": "Alfred and Edward Newton",
+      "work": "Osteology of the Solitaire"
+    },
+    "newton-1869-wing-knob": {
+      "author": "Alfred and Edward Newton",
+      "work": "Osteology of the Solitaire"
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "title": "Voyages to Bering Island",
+  "scope_note": "Six visits, dated by the crews’ time on Bering Island. Four are described in the German compilation of 1776 that William Coxe translated and abridged in 1780.",
+  "table": {
+    "rows": "voyages",
+    "id_prefix": "voyage-",
+    "line_title_field": "leader",
+    "columns": [
+      {"label": "Voyage", "fields": ["date_label", "leader", "vessel"]},
+      {"label": "Historical account", "fields": ["evidence_type", "evidence"]},
+      {"label": "Quantity recorded", "fields": ["quantity"]}
+    ],
+    "note": {"label": "Hunting estimates", "field": "model_context"}
+  },
+  "voyages": [
+    {
+      "id": "bering-1741",
+      "date_label": "1741–42",
+      "start_year": 1741,
+      "end_year": 1742,
+      "vessel": "St. Peter",
+      "leader": "Vitus Bering’s expedition",
+      "evidence_type": "Eyewitness account",
+      "evidence": "Georg Wilhelm Steller describes the stranded crew approaching a herd by boat and hauling an animal to shore. He also records taking sea-cow meat aboard for the return voyage.",
+      "quantity": "No total given.",
+      "sources": [
+        {
+          "label": "Steller, trans. Miller & Miller, p. 198",
+          "url": "https://archive.org/details/fursealsfurseali03unit/page/198/mode/1up"
+        },
+        {
+          "label": "Steller, trans. Stejneger, p. 235",
+          "url": "https://archive.org/details/beringsvoyagesac02gold/page/235/mode/1up"
+        }
+      ],
+      "line": {
+        "quote": "Their capture used to be effected with a large iron hook whose point resembled an anchor’s fluke.",
+        "lang": "en",
+        "pages": [
+          {
+            "src": "./assets/seacow-facsimiles/steller-198.webp",
+            "label": "G. W. Steller, trans. W. Miller and J. E. Miller (1899), p. 198. Smithsonian Libraries.",
+            "shortLabel": "p. 198",
+            "url": "https://archive.org/details/fursealsfurseali03unit/page/198/mode/1up",
+            "regions": [
+              [0.21592, 0.70833, 0.72376, 0.02083],
+              [0.17612, 0.7275, 0.13752, 0.0175]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "krasilnikov-1754",
+      "date_label": "October 1754 – August 1755",
+      "start_year": 1754,
+      "end_year": 1755,
+      "vessel": null,
+      "leader": "Ivan Krasilnikov’s vessel",
+      "evidence_type": "Winter stop and customary provisioning",
+      "evidence": "The account places the vessel at Bering Island on 8 October 1754. It explains that crews wintered there to lay in sea-cow meat. Krasilnikov’s own crew repaired and supplied the vessel before sailing on 1 August 1755.",
+      "quantity": "No catch specified for this crew.",
+      "sources": [
+        {
+          "label": "J. L. S., pp. 37–38",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/37/mode/1up"
+        },
+        {
+          "label": "Coxe, p. 52",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/52/mode/1up"
+        }
+      ],
+      "line": {
+        "quote": "mit hinlänglichem Vorrath von dem Fleisch der Seekühe (Manati) zu versorgen.",
+        "lang": "de",
+        "translation_credit": "Atlas working translation from German.",
+        "translation": "to lay in a sufficient supply of sea-cow meat.",
+        "pages": [
+          {
+            "src": "./assets/seacow-voyage-table/jls-38.webp",
+            "label": "J. L. S., Neue Nachrichten (1776), p. 38. John Carter Brown Library.",
+            "shortLabel": "p. 38",
+            "url": "https://archive.org/details/neuenachrichtenv00schu/page/38/mode/1up",
+            "regions": [
+              [0.36498, 0.28583, 0.61036, 0.02917],
+              [0.36375, 0.31, 0.52898, 0.025]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tolstyk-1756",
+      "date_label": "Autumn 1756 – June 1757",
+      "start_year": 1756,
+      "end_year": 1757,
+      "vessel": "Andrean and Natalia",
+      "leader": "Andrean Tolstyk’s expedition",
+      "evidence_type": "Winter catch",
+      "evidence": "The crew obtained sea cows, sea lions and seals. The account describes the animals’ meat as food and their hides as coverings for boats.",
+      "quantity": "No count by species.",
+      "sources": [
+        {
+          "label": "J. L. S., pp. 40–41",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/40/mode/1up"
+        },
+        {
+          "label": "Coxe, p. 54",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/54/mode/1up"
+        }
+      ],
+      "line": {
+        "quote": "außer Seekühen, Seelöwen und großen Nerpen (Seehunden)",
+        "lang": "de",
+        "translation_credit": "Atlas working translation from German.",
+        "translation": "apart from sea cows, sea lions and large seals",
+        "pages": [
+          {
+            "src": "./assets/seacow-voyage-table/jls-41.webp",
+            "label": "J. L. S., Neue Nachrichten (1776), p. 41. John Carter Brown Library.",
+            "shortLabel": "p. 41",
+            "url": "https://archive.org/details/neuenachrichtenv00schu/page/41/mode/1up",
+            "regions": [
+              [0.04963, 0.19417, 0.61663, 0.0275],
+              [0.04839, 0.21917, 0.22953, 0.0275]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "studenzow-1758",
+      "date_label": "1758, before the August departure",
+      "start_year": 1758,
+      "end_year": 1758,
+      "vessel": "Kapiton",
+      "leader": "Ignati Studenzow’s account",
+      "evidence_type": "Stated purpose of a landing",
+      "evidence": "Studenzow sailed aboard the Kapiton. The German account says the crew landed to kill sea cows for provisions. Coxe records the stop and the two shipwrecked men picked up there, and omits the purpose of the landing.",
+      "quantity": "No catch reported.",
+      "sources": [
+        {
+          "label": "J. L. S., p. 45",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/45/mode/1up"
+        },
+        {
+          "label": "Coxe, p. 58",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/58/mode/1up"
+        }
+      ],
+      "line": {
+        "quote": "um Seekühe in Vorrath zu tödten",
+        "lang": "de",
+        "translation_credit": "Atlas working translation from German.",
+        "translation": "to kill sea cows for provisions",
+        "pages": [
+          {
+            "src": "./assets/seacow-voyage-table/jls-45.webp",
+            "label": "J. L. S., Neue Nachrichten (1776), p. 45. John Carter Brown Library.",
+            "shortLabel": "p. 45",
+            "url": "https://archive.org/details/neuenachrichtenv00schu/page/45/mode/1up",
+            "regions": [
+              [0.3139, 0.70667, 0.33995, 0.0275],
+              [0.04218, 0.73167, 0.13648, 0.02583]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "korovin-1762",
+      "date_label": "October 1762 – August 1763",
+      "start_year": 1762,
+      "end_year": 1763,
+      "vessel": "Trinity",
+      "leader": "Ivan Korovin",
+      "evidence_type": "Hides made into boats",
+      "evidence": "The crew left with meat stores and sea-cow hides. The account later specifies that the men made two boats at Unalaska from the hides of sea cows killed on Bering Island.",
+      "quantity": "Two boats. The number of sea cows is unspecified.",
+      "sources": [
+        {
+          "label": "J. L. S., p. 82",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/82/mode/1up"
+        },
+        {
+          "label": "J. L. S., pp. 84–85",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/84/mode/1up"
+        },
+        {
+          "label": "Coxe, p. 90",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/90/mode/1up"
+        }
+      ],
+      "line": {
+        "quote": "Zwey Baidaren wurden aus Häuten der auf Beringseiland geschlagnen Seekühe gemacht",
+        "lang": "de",
+        "translation_credit": "Atlas working translation from German.",
+        "translation": "Two skin boats were made from the hides of sea cows killed on Bering Island.",
+        "pages": [
+          {
+            "src": "./assets/seacow-voyage-table/jls-84.webp",
+            "label": "J. L. S., Neue Nachrichten (1776), p. 84. John Carter Brown Library.",
+            "shortLabel": "p. 84",
+            "url": "https://archive.org/details/neuenachrichtenv00schu/page/84/mode/1up",
+            "regions": [
+              [0.80025, 0.81667, 0.17509, 0.02917],
+              [0.36375, 0.83917, 0.61406, 0.03083]
+            ]
+          },
+          {
+            "src": "./assets/seacow-voyage-table/jls-85.webp",
+            "label": "J. L. S., Neue Nachrichten (1776), p. 85. John Carter Brown Library.",
+            "shortLabel": "p. 85",
+            "url": "https://archive.org/details/neuenachrichtenv00schu/page/85/mode/1up",
+            "regions": [
+              [0.02978, 0.15667, 0.45906, 0.02917]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bragin-1773",
+      "date_label": "July 1773 – July 1774",
+      "start_year": 1773,
+      "end_year": 1774,
+      "vessel": "St. Michael",
+      "leader": "Dmitri Bragin",
+      "evidence_type": "Journal inventory",
+      "evidence": "The expedition wintered in Kamchatka in 1772–73. Bragin dates its arrival on Bering Island to 27 July 1773 and departure to 17 July 1774. He lists sea otters, sea lions and seals among the island’s marine mammals. His list omits sea cows. Nordenskiöld later dated this island visit to 1772.",
+      "quantity": "No sea-cow count or explicit report of absence.",
+      "sources": [
+        {
+          "label": "Bragin in Pallas, pp. 309–310",
+          "url": "https://archive.org/download/cihm_38272/cihm_38272.pdf#page=327"
+        },
+        {
+          "label": "Departure, p. 311",
+          "url": "https://archive.org/download/cihm_38272/cihm_38272.pdf#page=329"
+        },
+        {
+          "label": "Nordenskiöld’s dating, II, p. 275",
+          "url": "https://archive.org/details/voyageofvegaroun21881nord/page/275/mode/1up"
+        }
+      ],
+      "line": {
+        "quote": "Seeottern, Robben und Seelöwen",
+        "lang": "de",
+        "translation_credit": "Atlas working translation from German.",
+        "translation": "sea otters, seals and sea lions",
+        "pages": [
+          {
+            "src": "./assets/seacow-voyage-table/bragin-310.webp",
+            "label": "Dmitri Bragin, journal in P. S. Pallas, Neue nordische Beyträge, II (1781), p. 310. Library of the Public Archives of Canada, CIHM 38272.",
+            "shortLabel": "p. 310",
+            "url": "https://archive.org/download/cihm_38272/cihm_38272.pdf#page=328",
+            "regions": [
+              [0.29305, 0.79103, 0.40282, 0.02207]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "model_context": {
+    "text": "Turvey and Risley’s Table 1 lists 19 expeditions from 1743 to 1762. Their estimates of animals hunted draw on crew size, length of stay, provisioning for onward voyages and losses during hunting. The table gives two entries for 1762 without naming either vessel.",
+    "sources": [
+      {
+        "label": "Turvey & Risley (2006), Table 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/#tbl1"
+      }
+    ]
+  }
+}

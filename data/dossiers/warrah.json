@@ -1,0 +1,251 @@
+{
+  "folio": [
+    "Mammal",
+    "South Atlantic"
+  ],
+  "description": "The warrah was a fox-like canid, the only land mammal native to the Falkland Islands. Early French and English visitors called it “loup-renard”, “chien sauvage” or wolf; nineteenth-century naturalists named it Canis antarcticus.",
+  "meta_description": "Falkland Islands wolf or warrah: passages from Pernety, Byron, Bougainville, Darwin, Waterhouse and the Zoological Society of London, 1764–1894, with page scans.",
+  "place": "Falkland Islands",
+  "status": {
+    "label": "“Almost extinct in the Falklands” in 1870",
+    "href": "#sclater-1870-byng-almost-extinct"
+  },
+  "source_labels": {
+    "pernety-1764-chien-sauvage": {
+      "author": "Pernety",
+      "work": "Journal historique"
+    },
+    "byron-1765-port-egmont": {
+      "author": "Byron",
+      "work": "Voyage, in Hawkesworth"
+    },
+    "bougainville-1771-loup-renard": {
+      "author": "Bougainville",
+      "work": "Voyage autour du monde"
+    },
+    "waterhouse-1838-canis-antarcticus": {
+      "author": "Waterhouse",
+      "work": "Zoology of the Beagle, Mammalia"
+    },
+    "darwin-1838-zoology-prediction": {
+      "author": "Darwin",
+      "work": "Zoology of the Beagle, Mammalia"
+    },
+    "darwin-1839-tameness": {
+      "author": "Darwin",
+      "work": "Journal of Researches"
+    },
+    "tyssen-warrah": {
+      "author": "Tyssen",
+      "work": "Falkland Islands correspondence"
+    },
+    "sclater-1868-lecomte-wolf": {
+      "author": "Sclater",
+      "work": "Proceedings of the Zoological Society"
+    },
+    "sclater-1870-byng-almost-extinct": {
+      "author": "Sclater",
+      "work": "Proceedings of the Zoological Society"
+    },
+    "fim-warrah-query": {
+      "author": "Falkland Islands Magazine",
+      "work": "Editor’s query"
+    },
+    "fim-warrah-letters": {
+      "author": "Smith, Butler and “A Witness”",
+      "work": "Falkland Islands Magazine"
+    }
+  },
+  "map": {
+    "region": "falkland-islands",
+    "title": "Falkland Islands",
+    "places": [
+      {
+        "id": "port-egmont",
+        "name": "Port Egmont, Saunders Island",
+        "coordinates": [
+          -60.07,
+          -51.356
+        ],
+        "precision": "Harbour-level. Byron named the harbour Port Egmont; the “south shore” where the boat was approached is not located more closely.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.356&mlon=-60.07#map=10/-51.356/-60.07",
+        "entries": [
+          {
+            "target": "byron-1765-port-egmont",
+            "label": "1765 · Byron at Port Egmont",
+            "summary": "The ship’s master reported animals running into the water at his boat on the south shore of the harbour."
+          }
+        ]
+      },
+      {
+        "id": "berkeley-sound",
+        "name": "Berkeley Sound (Baie de l’Est) and Port Louis, East Falkland",
+        "coordinates": [
+          -58.135,
+          -51.535
+        ],
+        "precision": "Bay-level. Representative point at Port Louis, site of the French settlement of Port Saint-Louis; identification of Pernety’s anchorage with Berkeley Sound follows the voyage’s settlement history.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.535&mlon=-58.135#map=10/-51.535/-58.135",
+        "entries": [
+          {
+            "target": "pernety-1764-chien-sauvage",
+            "label": "1764 · Pernety’s “chien sauvage”",
+            "summary": "The encounter took place during excursions from the expedition’s anchorage; Pernety does not give the spot."
+          },
+          {
+            "target": "bougainville-1771-loup-renard",
+            "label": "1764–67 · Bougainville’s “loup-renard”",
+            "summary": "Bougainville describes the animal in his general account of the islands where the French settlement stood; he names no particular place."
+          }
+        ]
+      },
+      {
+        "id": "east-falkland-isthmus",
+        "name": "Isthmus between Port Salvador and Berkeley Sound, East Falkland",
+        "coordinates": [
+          -58.33,
+          -51.55
+        ],
+        "precision": "Approximate. Darwin names the neck of land between St. Salvador Bay and Berkeley Sound as the western limit of the area from which the animals had gone.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.55&mlon=-58.33#map=10/-51.55/-58.33",
+        "entries": [
+          {
+            "target": "darwin-1838-zoology-prediction",
+            "label": "1834 · Darwin on the animal’s retreat",
+            "summary": "Darwin says the animals were already absent from the part of East Falkland east of this neck of land."
+          },
+          {
+            "target": "darwin-1839-tameness",
+            "label": "1834 · Darwin’s East Falkland excursion",
+            "summary": "Darwin heard the reports of tameness during his ride round East Falkland in March 1834."
+          }
+        ]
+      },
+      {
+        "id": "west-falkland",
+        "name": "West Falkland",
+        "coordinates": [
+          -60.25,
+          -51.75
+        ],
+        "precision": "Island-level. Representative point.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.75&mlon=-60.25#map=10/-51.75/-60.25",
+        "entries": [
+          {
+            "target": "tyssen-warrah",
+            "label": "1840–42 · Castaways on West Falkland",
+            "summary": "Two sailors said they killed twelve warrahs while living ashore on West Falkland."
+          }
+        ]
+      },
+      {
+        "id": "fox-bay",
+        "name": "Fox Bay, West Falkland",
+        "coordinates": [
+          -60.07,
+          -51.94
+        ],
+        "precision": "Settlement-level.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.94&mlon=-60.07#map=10/-51.94/-60.07",
+        "entries": [
+          {
+            "target": "fim-warrah-letters",
+            "label": "1873 or 1874 · Killing at Fox Bay",
+            "summary": "Letters written in 1894 recall the last animal known to the writers being killed at Fox Bay."
+          }
+        ]
+      },
+      {
+        "id": "stanley",
+        "name": "Port Stanley, East Falkland",
+        "coordinates": [
+          -57.857,
+          -51.694
+        ],
+        "precision": "Settlement-level. A port of shipment and seat of the colonial government, not a place where the animals are reported.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.694&mlon=-57.857#map=10/-51.694/-57.857",
+        "entries": [
+          {
+            "target": "sclater-1868-lecomte-wolf",
+            "label": "1868 · Live animals shipped",
+            "summary": "Lecomte sailed from Port Stanley with two live animals; where they were caught is not stated."
+          },
+          {
+            "target": "sclater-1870-byng-almost-extinct",
+            "label": "1870 · Byng’s pair",
+            "summary": "The acting colonial secretary sent a pair of live animals to London and reported the species almost extinct."
+          }
+        ]
+      },
+      {
+        "id": "falkland-islands",
+        "name": "Falkland Islands",
+        "coordinates": [
+          -59.5,
+          -51.75
+        ],
+        "precision": "Archipelago-level. Representative point.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-51.75&mlon=-59.5#map=10/-51.75/-59.5",
+        "entries": [
+          {
+            "target": "waterhouse-1838-canis-antarcticus",
+            "label": "1838 · Canis antarcticus described",
+            "summary": "Waterhouse gives the habitat as the Falkland Islands; the specimens were brought home on the Beagle."
+          },
+          {
+            "target": "fim-warrah-query",
+            "label": "1894 · The editor’s query",
+            "summary": "The magazine asked when the last animals were killed on East and West Falkland."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "A watercolour of about 1837, the 1838 Beagle plate, an 1873 engraving of animals at the London Zoological Gardens, and photographs of a skull and a mounted skin.",
+    "items": [
+      {
+        "src": "./assets/warrah-gallery/smith-ca1837-watercolour.webp",
+        "alt": "Watercolour of a tawny fox-like canid standing in profile, head turned back, with a dark tail ending in a white tip.",
+        "href": "https://collections.britishart.yale.edu/catalog/tms:35117",
+        "title": "Falkland Islands Wolf",
+        "caption": "ca. 1837 · Charles Hamilton Smith · watercolour · Yale Center for British Art, Paul Mellon Collection · public domain"
+      },
+      {
+        "src": "./assets/warrah-gallery/waterhouse-1838-pl4.webp",
+        "alt": "Hand-coloured plate of a brown canid standing in profile with its head turned, titled Canis antarcticus.",
+        "href": "https://www.biodiversitylibrary.org/pageimage/40299851",
+        "title": "The Zoology of the Voyage of H.M.S. Beagle, Mammalia, pl. IV",
+        "caption": "1838 · Waterhouse, Mammalia, pl. IV, drawn from a Beagle specimen · University of Chicago Library / Biodiversity Heritage Library · public domain"
+      },
+      {
+        "src": "./assets/warrah-gallery/graphic-1873-zoo-wolves.webp",
+        "alt": "Engraving of four wolves in an enclosure; a smaller fox-like animal with a white-tipped tail stands on a wooden platform.",
+        "href": "https://commons.wikimedia.org/wiki/File:The_Graphic_An_Illustrated_Weekly_Newspaper_January_18_1873_Page_61_-_NOTES_AT_THE_ZOOLOGICAL_GARDENS%E2%80%94WOLVES.jpg",
+        "title": "Notes at the Zoological Gardens—Wolves",
+        "caption": "18 January 1873 · The Graphic, p. 61 · engraved by Pearson · public domain"
+      },
+      {
+        "src": "./assets/warrah-gallery/liverpool-skull-d557.webp",
+        "alt": "A canid skull and separate lower jaw on a white surface, with a handwritten museum tag.",
+        "href": "https://commons.wikimedia.org/wiki/File:Falklands_Island_Wolf_Skull_(NML-VZ_D.557)_01.jpg",
+        "title": "Skull, NML-VZ D.557",
+        "caption": "Skull bequeathed 1851 · World Museum, National Museums Liverpool · photograph 2024 · CC0"
+      },
+      {
+        "src": "./assets/warrah-gallery/otago-vt2369.webp",
+        "alt": "Mounted brown canid skin on a wooden base lettered Canis antarcticus, Falkland Island.",
+        "href": "https://commons.wikimedia.org/wiki/File:Falkland_Island_wolf,_Dusicyon_australis_OMNZVT2369_!1pub.jpg",
+        "title": "Mounted specimen, Otago Museum VT2369",
+        "caption": "Mounted skin · Otago Museum · photograph by Kane Fleury, 2019 · CC BY 4.0"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/warrah-gallery/smith-ca1837-watercolour.webp",
+    "alt": "Watercolour of a tawny fox-like canid standing in profile, head turned back, with a dark tail ending in a white tip.",
+    "caption": "Charles Hamilton Smith, c. 1837",
+    "url": "#images"
+  }
+}

@@ -38,13 +38,19 @@
     "cluster": "mascarene",
     "citation": "Pierre Sonnerat, Voyage aux Indes orientales et à la Chine (1782)",
     "url": "https://catalogue.bnf.fr/ark:/12148/cb44555801p",
-    "status": "plate_catalog_lead_only",
-    "next_action": "Verify edition/volume labels in these IA catalog leads, acquire OCR, then locate pigeon passage. Catalog labels alone do not establish the correct edition.",
+    "status": "passage_and_plate_checked",
     "additional_catalog_leads": [
       "https://archive.org/details/india.history.resource.71904",
       "https://archive.org/details/india.history.resource.71903",
       "https://archive.org/details/india.history.resource.71902"
-    ]
+    ],
+    "locators": [
+      "vol. II, pp. 175–176",
+      "pl. 101"
+    ],
+    "passage_url": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/241",
+    "plate_url": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/242",
+    "review_file": "data/curated/atlas-passages/bluepigeon.json"
   },
   {
     "lead_id": "pretorius-1669",

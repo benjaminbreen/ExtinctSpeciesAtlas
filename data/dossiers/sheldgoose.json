@@ -1,0 +1,88 @@
+{
+  "folio": [
+    "Bird",
+    "Indian Ocean"
+  ],
+  "description": "A goose described from subfossil bones in 1893. Dutch records of Mauritius name wild “gansen” without describing them.",
+  "meta_description": "Mauritius sheldgoose: passages from a 1615 ship’s journal and Dutch East India Company records of 1677–1698, with page scans.",
+  "place": "Mauritius",
+  "status": {
+    "label": "Reported no longer seen in 1698",
+    "href": "#diodati-1698-geese"
+  },
+  "source_labels": {
+    "wapen-1615-21-april": {
+      "author": "’t Wapen van Amsterdam",
+      "work": "Ship’s journal"
+    },
+    "lamotius-1677-18-october": {
+      "author": "Lamotius",
+      "work": "Day register"
+    },
+    "lamotius-1677-4-november": {
+      "author": "Lamotius",
+      "work": "Day register"
+    },
+    "diodati-1698-geese": {
+      "author": "Diodati and council",
+      "work": "Letter to the Cape"
+    }
+  },
+  "map": {
+    "region": "mauritius",
+    "title": "Mauritius",
+    "places": [
+      {
+        "id": "mauritius-island",
+        "name": "Mauritius",
+        "coordinates": [
+          57.55,
+          -20.2833
+        ],
+        "precision": "Island-level. The records give no closer locality than the west of the island.",
+        "coordinate_source": "https://vocab.getty.edu/page/tgn/7000714",
+        "entries": [
+          {
+            "target": "wapen-1615-21-april",
+            "label": "1615 · Geese caught",
+            "summary": "The ship lay at an anchorage the journal calls the “Moluckse Ree”."
+          },
+          {
+            "target": "lamotius-1677-18-october",
+            "label": "1677 · Fifteen geese",
+            "summary": "The sloop had been sent “nad' west”, to the west of the island."
+          },
+          {
+            "target": "lamotius-1677-4-november",
+            "label": "1677 · Sixteen geese",
+            "summary": "Shot during a visit to the west side of the island."
+          },
+          {
+            "target": "diodati-1698-geese",
+            "label": "1698 · “Geen meer te sien”",
+            "summary": "The council writes of the whole island."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "The plate of the wing bone on which the species was described in 1893.",
+    "items": [
+      {
+        "src": "./assets/sheldgoose-gallery/newton-gadow-1893-pl34-figs9-10.webp",
+        "alt": "Engraving of a goose's wing bone (carpometacarpus) shown from two sides, with letter keys to its features.",
+        "href": "https://archive.org/details/transactionsofzo13zool/page/n402/mode/1up",
+        "title": "On additional bones of the Dodo and other extinct birds of Mauritius",
+        "caption": "1893 · Edward Newton and Hans Gadow · Trans. Zool. Soc. London 13, pl. XXXIV, figs. 9–10 (as Sarcidiornis mauritianus) · public domain"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/sheldgoose-gallery/newton-gadow-1893-pl34-figs9-10.webp",
+    "alt": "Engraving of a goose's wing bone (carpometacarpus) shown from two sides, with letter keys to its features.",
+    "caption": "Newton and Gadow, 1893, pl. XXXIV",
+    "url": "#images"
+  }
+}

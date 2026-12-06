@@ -222,5 +222,365 @@
     "file": "assets/authorities/herberstein.webp",
     "display_credit": "Atlas of Historically Lost Species · original asset",
     "depiction": "Typographic initials; no portrait used"
+  },
+  {
+    "authority": "jls",
+    "source": "./assets/authorities/jls.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/jls.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "coxe",
+    "source": "./assets/authorities/coxe.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/coxe.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "sonnerat",
+    "source": "./assets/authorities/sonnerat.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/sonnerat.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "oustalet",
+    "source": "./assets/authorities/oustalet.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/oustalet.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "wapen-van-amsterdam-journal",
+    "source": "./assets/authorities/wapen-van-amsterdam-journal.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/wapen-van-amsterdam-journal.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "de-jongh",
+    "source": "./assets/authorities/de-jongh.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/de-jongh.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "van-laar",
+    "source": "./assets/authorities/van-laar.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/van-laar.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "wreede",
+    "source": "./assets/authorities/wreede.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/wreede.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "hugo",
+    "source": "./assets/authorities/hugo.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/hugo.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "lamotius",
+    "source": "./assets/authorities/lamotius.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/lamotius.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "urbanus",
+    "source": "./assets/authorities/urbanus.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/urbanus.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "diodati",
+    "source": "./assets/authorities/diodati.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/diodati.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "pernety",
+    "source": "./assets/authorities/pernety.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/pernety.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "byron",
+    "source": "./assets/authorities/byron.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/byron.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "bougainville",
+    "source": "./assets/authorities/bougainville.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/bougainville.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "waterhouse",
+    "source": "./assets/authorities/waterhouse.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/waterhouse.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "darwin",
+    "source": "./assets/authorities/darwin.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/darwin.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "sclater",
+    "source": "./assets/authorities/sclater.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/sclater.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "levaillant",
+    "source": "./assets/authorities/levaillant.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/levaillant.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "dorbigny",
+    "source": "./assets/authorities/dorbigny.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/dorbigny.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "gundlach",
+    "source": "./assets/authorities/gundlach.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/gundlach.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "perpina",
+    "source": "./assets/authorities/perpina.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/perpina.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "cory",
+    "source": "./assets/authorities/cory.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/cory.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "bangs-zappey",
+    "source": "./assets/authorities/bangs-zappey.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/bangs-zappey.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "desforges-boucher",
+    "source": "./assets/authorities/desforges-boucher.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/desforges-boucher.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "grant-de-vaux",
+    "source": "./assets/authorities/grant-de-vaux.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/grant-de-vaux.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "schoepff",
+    "source": "./assets/authorities/schoepff.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/schoepff.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "dumeril-bibron",
+    "source": "./assets/authorities/dumeril-bibron.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/dumeril-bibron.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "heguerty",
+    "source": "./assets/authorities/heguerty.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/heguerty.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "pingre",
+    "source": "./assets/authorities/pingre.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/pingre.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "telfair",
+    "source": "./assets/authorities/telfair.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/telfair.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "strickland",
+    "source": "./assets/authorities/strickland.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/strickland.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "schneeberger",
+    "source": "./assets/authorities/schneeberger.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/schneeberger.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "graziani",
+    "source": "./assets/authorities/graziani.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/graziani.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "sigismund-iii",
+    "source": "./assets/authorities/sigismund-iii.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/sigismund-iii.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "masovian-lustrators",
+    "source": "./assets/authorities/masovian-lustrators.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/masovian-lustrators.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "kolb",
+    "source": "./assets/authorities/kolb.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/kolb.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "pallas",
+    "source": "./assets/authorities/pallas.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/pallas.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "thunberg",
+    "source": "./assets/authorities/thunberg.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/thunberg.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "sparrman",
+    "source": "./assets/authorities/sparrman.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/sparrman.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "lichtenstein",
+    "source": "./assets/authorities/lichtenstein.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/lichtenstein.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "bernardin-saint-pierre",
+    "source": "./assets/authorities/bernardin-saint-pierre.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/bernardin-saint-pierre.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "scopoli",
+    "source": "./assets/authorities/scopoli.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/scopoli.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "milbert",
+    "source": "./assets/authorities/milbert.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/milbert.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
+  },
+  {
+    "authority": "desjardins",
+    "source": "./assets/authorities/desjardins.webp",
+    "license": "Original site asset",
+    "file": "assets/authorities/desjardins.webp",
+    "display_credit": "Atlas of Historically Lost Species · original asset",
+    "depiction": "Typographic initials"
   }
 ]

@@ -1,0 +1,74 @@
+[
+  {
+    "file": "pernety-1769-ii-p463.webp",
+    "caption": "Pernety, Journal historique d’un voyage fait aux îles Malouïnes, vol. II, p. 463 (Berlin, 1769).",
+    "edition_url": "https://archive.org/details/journalhistoriqu02pern/page/463/mode/1up",
+    "download_url": "https://archive.org/download/journalhistoriqu02pern/page/463_w2000.jpg",
+    "credit": "John Carter Brown Library / Internet Archive · public domain",
+    "description": "Complete page. Dark background outside the page cropped.",
+    "sha256": "0e0465502a5c1887bd459ade1c2e220f1edc16222cb428542a348a15d51c0780"
+  },
+  {
+    "file": "byron-1773-p49.webp",
+    "caption": "Hawkesworth, ed., An Account of the Voyages … for making Discoveries in the Southern Hemisphere, vol. I, p. 49 (London, 1773).",
+    "edition_url": "https://archive.org/details/b30413801_0001/page/49/mode/1up",
+    "download_url": "https://archive.org/download/b30413801_0001/page/49_w2000.jpg",
+    "credit": "Wellcome Collection / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "68e44e824d83865bdb1398715d848475854549cd0cf4e3769109309acd9afbce"
+  },
+  {
+    "file": "bougainville-1771-p65.webp",
+    "caption": "Bougainville, Voyage autour du monde, p. 65 (Paris, 1771).",
+    "edition_url": "https://archive.org/details/voyageautourdumo00boug/page/65/mode/1up",
+    "download_url": "https://archive.org/download/voyageautourdumo00boug/page/65_w2000.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "5b1c7469bde939925061acd43448f033af1ce887898627ac70ed9168d8f7103e"
+  },
+  {
+    "file": "waterhouse-1838-p7.webp",
+    "caption": "Waterhouse, Mammalia, The Zoology of the Voyage of H.M.S. Beagle, part II, p. 7 (no. 1, 1838).",
+    "edition_url": "https://archive.org/details/zoologyofvoyageo21838fitz/page/7/mode/1up",
+    "download_url": "https://archive.org/download/zoologyofvoyageo21838fitz/page/7_w2000.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "0cca34d4b2e6e1c331979339fff14abddefb80c1bccc797929ec96866700ab4e"
+  },
+  {
+    "file": "waterhouse-1838-p10.webp",
+    "caption": "Waterhouse, Mammalia, The Zoology of the Voyage of H.M.S. Beagle, part II, p. 10 (no. 2, 1838).",
+    "edition_url": "https://archive.org/details/zoologyofvoyageo21838fitz/page/10/mode/1up",
+    "download_url": "https://archive.org/download/zoologyofvoyageo21838fitz/page/10_w2000.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "312ccc033d7fde26aa6a1fb5539804ed55ca491d5ec88e234e29876940e1137c"
+  },
+  {
+    "file": "darwin-1839-p250.webp",
+    "caption": "Darwin, Journal of Researches, p. 250 (London: Colburn, 1839).",
+    "edition_url": "https://archive.org/details/b29298167/page/250/mode/1up",
+    "download_url": "https://archive.org/download/b29298167/page/250_w2000.jpg",
+    "credit": "Wellcome Collection / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "6996f237855ee7eef14f3ae85c4b02a57fe60661ee07b1d1a3e31e321a7f7176"
+  },
+  {
+    "file": "pzs-1868-p529.webp",
+    "caption": "Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1868, p. 529.",
+    "edition_url": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/529/mode/1up",
+    "download_url": "https://archive.org/download/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/529_w2000.jpg",
+    "credit": "Internet Archive · public domain",
+    "description": "Complete page. Dark background outside the page cropped.",
+    "sha256": "28361b14fd027453cc4ce6a494ff5b68b92bb96a9bfc4e52fa06418ce1159108"
+  },
+  {
+    "file": "pzs-1870-p797.webp",
+    "caption": "Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1870, p. 797.",
+    "edition_url": "https://archive.org/details/dli.ernet.229588/page/797/mode/1up",
+    "download_url": "https://archive.org/download/dli.ernet.229588/page/797_w2000.jpg",
+    "credit": "Digital Library of India / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "b3f8cf850779e400490ec43234f81bda1943c5b3b4467a4d572ddf4b7e945a90"
+  }
+]

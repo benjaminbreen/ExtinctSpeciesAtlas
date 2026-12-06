@@ -2,10 +2,6 @@
 .site-seal-disc{
   position:fixed;
   z-index:20;
-  top:27vh;
-  right:6.7vw;
-  width:140px;
-  height:140px;
   border-radius:50%;
   background-color:var(--accent);
   background-image:url("./assets/ink-wear.png");
@@ -17,10 +13,7 @@
 .home-seal-rule{
   position:absolute;
   z-index:22;
-  top:150px;
-  right:calc(6.7vw + 70px);
   width:1px;
-  height:410px;
   background:var(--ink);
   opacity:.62;
   pointer-events:none;
@@ -28,27 +21,57 @@
 .home-seal-label{
   position:absolute;
   z-index:22;
-  top:calc(27vh + 190px);
-  right:calc(6.7vw - 41px);
-  width:95px;
   font:400 1rem/1.25 var(--font-text);
   pointer-events:none;
 }
 .home-seal-label span{display:block;margin-top:4px}
 body[data-page="home"] .site-seal{z-index:23;background:none;box-shadow:none}
 body[data-page="home"] .site-seal::before{display:none}
-.has-scrolled .site-seal-disc{top:95px;right:4.8vw;width:80px;height:80px}
-.home-hero{min-height:590px;padding:34px 0 30px}
+@media (min-width: 761px) {
+  body[data-page="home"] {
+    --seal-size: clamp(4rem, 7vw, 5.5rem);
+    --seal-top: 9rem;
+  }
+  body[data-page="home"] .site-seal, .site-seal-disc {
+    width: var(--seal-size);
+    height: var(--seal-size);
+    top: var(--seal-top);
+    right: var(--page-inset);
+  }
+  .home-seal-rule {
+    top: 5.75rem;
+    right: calc(var(--page-inset) + var(--seal-size) / 2);
+    height: calc(var(--seal-size) + 4.5rem);
+  }
+  .home-seal-label {
+    top: calc(var(--seal-top) + var(--seal-size) + 2rem);
+    right: var(--page-inset);
+    width: var(--seal-size);
+    text-align: center;
+    font-size: .82rem;
+  }
+  body[data-page="home"].has-scrolled .site-seal, .has-scrolled .site-seal-disc {
+    right: max(.5rem, calc(var(--page-inset) - 3.5rem));
+    width: 2.75rem;
+    height: 2.75rem;
+    top: 4.75rem;
+  }
+}
+.home-hero {
+  grid-template-columns: minmax(0, 1.27fr) minmax(0, .9fr) minmax(5rem, .25fr);
+  min-height: 0;
+  padding: 2rem 0 1.75rem;
+}
 .hero-copy{padding-bottom:8px}
-.hero-copy h1{font-size:clamp(4.95rem,8.35vw,9.2rem);line-height:.79;margin-bottom:30px}
-.hero-copy p{font-size:clamp(1.4rem,1.95vw,1.8rem);margin-top:24px}
-.hero-figure{height:510px}
-.figure-plate{height:465px}
+.hero-copy h1{font-size:clamp(3.7rem,6.75vw,5.5rem);line-height:.86;margin-bottom:1.2rem}
+.hero-copy p{font-size:clamp(1.05rem,1.65vw,1.28rem);line-height:1.4;max-width:36ch;margin-top:1rem}
+.hero-figure{height:clamp(17rem,23vw,21rem);padding-right:.75rem}
+.figure-plate{height:auto;flex:1;min-height:0}
 .species-entry{
-  min-height:148px;
+  min-height:7rem;
   grid-template-columns:6.5% 10% minmax(0,1fr) 19% 18%;
   gap:0;
-  padding:14px 0;
+  padding:.7rem 0;
 }
 .species-entry[data-species="aurochs"]{--entry:#8b6743}
 .species-entry[data-species="solitaire"]{--entry:#9a634f}
@@ -58,10 +81,13 @@ body[data-page="home"] .site-seal::before{display:none}
 .species-entry[data-species="bluepigeon"]{--entry:#75638a}
 .species-entry[data-species="macaw"]{--entry:#a35e4b}
 .species-entry[data-species="warrah"]{--entry:#727b56}
-.entry-number{font-size:clamp(2.7rem,4.3vw,4.7rem);align-self:center}
+.species-entry[data-species="mtortoises"]{--entry:#7a6658}
+.species-entry[data-species="sheldgoose"]{--entry:#8c7a3e}
+.species-entry[data-species="mduck"]{--entry:#4f7f7a}
+.entry-number{font-size:clamp(1.9rem,3.3vw,2.85rem);align-self:center}
 .entry-icon{
   display:block;
-  width:min(100%,126px);
+  width:min(100%,5.25rem);
   aspect-ratio:1;
   background-size:200% 200%;
   background-repeat:no-repeat;
@@ -76,38 +102,44 @@ body[data-page="home"] .site-seal::before{display:none}
 .icon-dodo,.icon-domed,.icon-macaw{background-position:0 100%}
 .icon-solitaire,.icon-bluebuck,.icon-warrah{background-position:100% 100%}
 .entry-main{padding:0 22px 0 16px}
-.entry-main strong{font-size:clamp(2.25rem,3.1vw,3.55rem);line-height:.98;letter-spacing:-.055em}
+.entry-main strong{font-size:clamp(1.75rem,2.75vw,2.4rem);line-height:.98;letter-spacing:-.055em}
 .entry-main small{font-size:.94rem;margin-top:6px}
 .entry-main::after{width:58px;margin-top:12px}
 .species-entry[data-species="saddle"] .entry-main strong,
 .species-entry[data-species="domed"] .entry-main strong,
 .species-entry[data-species="bluepigeon"] .entry-main strong,
-.species-entry[data-species="warrah"] .entry-main strong{font-size:clamp(1.85rem,2.55vw,2.9rem)}
-.entry-place,.entry-status{height:68px;padding-left:17px;line-height:1.12}
-.entry-place{font-size:clamp(1.18rem,1.55vw,1.7rem)}
+.species-entry[data-species="mtortoises"] .entry-main strong,
+.species-entry[data-species="sheldgoose"] .entry-main strong,
+.species-entry[data-species="mduck"] .entry-main strong,
+.species-entry[data-species="warrah"] .entry-main strong{font-size:clamp(1.6rem,2.5vw,2.05rem)}
+.entry-place,.entry-status{height:3.25rem;padding-left:1rem;line-height:1.12}
+.entry-place{font-size:clamp(1rem,1.35vw,1.22rem)}
 .entry-status{font-size:clamp(1rem,1.22vw,1.35rem);color:var(--muted);padding-right:4px}
 .species-entry[data-species="silphium"] .entry-status{color:var(--ink)}
 .entry-status span{font-size:1.6rem}
 .index-section{padding-bottom:22px}
 .index-image-note{font-size:.79rem;line-height:1.35;color:var(--muted);margin:15px 0 0;text-align:right}
 @media(max-width:1100px){
-  .species-entry{grid-template-columns:7.5% 12% minmax(0,1fr) 18% 19%;min-height:136px}
-  .entry-icon{width:min(100%,106px)}
-  .entry-main strong{font-size:clamp(2rem,3.4vw,3rem)}
+  .species-entry{grid-template-columns:7.5% 12% minmax(0,1fr) 18% 19%;min-height:6.5rem}
+  .entry-icon{width:min(100%,5.25rem)}
+  .entry-main strong{font-size:clamp(1.7rem,3vw,2.2rem)}
   .species-entry[data-species="saddle"] .entry-main strong,
   .species-entry[data-species="domed"] .entry-main strong,
   .species-entry[data-species="bluepigeon"] .entry-main strong,
-  .species-entry[data-species="warrah"] .entry-main strong{font-size:clamp(1.8rem,2.6vw,2.5rem)}
+  .species-entry[data-species="mtortoises"] .entry-main strong,
+  .species-entry[data-species="sheldgoose"] .entry-main strong,
+  .species-entry[data-species="mduck"] .entry-main strong,
+  .species-entry[data-species="warrah"] .entry-main strong{font-size:clamp(1.5rem,2.6vw,1.85rem)}
 }
 @media(max-width:760px){
   .site-seal-disc,.has-scrolled .site-seal-disc{top:82px;right:18px;width:55px;height:55px}
   .home-seal-rule,.home-seal-label{display:none}
-  .home-hero{min-height:0;padding:74px 0 45px}
+  .home-hero{min-height:0;padding:2rem 0 1.5rem}
   .hero-copy{padding:0}
-  .hero-copy h1{font-size:clamp(3.8rem,12vw,6.2rem);margin:0 0 28px -3px}
-  .hero-copy p{font-size:1.38rem;margin-top:22px}
-  .hero-figure{height:auto}
-  .figure-plate{height:335px}
+  .hero-copy h1{font-size:clamp(3.2rem,10vw,4.75rem);margin:0 0 1rem -2px}
+  .hero-copy p{font-size:1.125rem;margin-top:1rem}
+  .hero-figure{height:auto;padding:0}
+  .figure-plate{height:16rem;flex:none}
   .species-entry{grid-template-columns:50px 83px minmax(0,1fr);grid-template-rows:auto auto auto;min-height:126px;padding:15px 0}
   .entry-number{grid-column:1;grid-row:1/4;align-self:start;font-size:2.8rem}
   .entry-icon{grid-column:2;grid-row:1/4;width:77px;margin:0 7px 0 0;align-self:start}
@@ -118,6 +150,9 @@ body[data-page="home"] .site-seal::before{display:none}
   .species-entry[data-species="saddle"] .entry-main strong,
   .species-entry[data-species="domed"] .entry-main strong,
   .species-entry[data-species="bluepigeon"] .entry-main strong,
+  .species-entry[data-species="mtortoises"] .entry-main strong,
+  .species-entry[data-species="sheldgoose"] .entry-main strong,
+  .species-entry[data-species="mduck"] .entry-main strong,
   .species-entry[data-species="warrah"] .entry-main strong{font-size:clamp(1.7rem,4.7vw,2.25rem)}
   .entry-place,.entry-status{grid-column:3;display:block;border:0;height:auto;padding:0 0 0 2px}
   .entry-place{grid-row:2;margin-top:2px;font-size:1.03rem}
@@ -133,5 +168,8 @@ body[data-page="home"] .site-seal::before{display:none}
   .species-entry[data-species="saddle"] .entry-main strong,
   .species-entry[data-species="domed"] .entry-main strong,
   .species-entry[data-species="bluepigeon"] .entry-main strong,
+  .species-entry[data-species="mtortoises"] .entry-main strong,
+  .species-entry[data-species="sheldgoose"] .entry-main strong,
+  .species-entry[data-species="mduck"] .entry-main strong,
   .species-entry[data-species="warrah"] .entry-main strong{font-size:1.65rem}
 }

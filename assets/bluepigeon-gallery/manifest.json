@@ -1,0 +1,67 @@
+[
+  {
+    "file": "gelderland-pigeon-1.webp",
+    "title": "Sketch of a pigeon, journal of the Gelderland",
+    "creator": "Artist on the VOC ship Gelderland (attributed to Joris Joostensz. Laerle; Commons names 'Joris Carolus')",
+    "date": "1601–1603",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Gelderland1601-1603_Alectroenas_nitidissima1.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gelderland1601-1603_Alectroenas_nitidissima1.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Nationaal Archief, The Hague, 1.04.01 (Archieven van de Compagnieën op Oost-Indië), inv. 136 · public domain",
+    "description": "Complete page as reproduced on Commons. The drawing carries no inscription; its identification as the Mauritius blue pigeon is modern.",
+    "sha256": "02faff52ce0a1f933ba5f240bfb941e4cbac0a3a6856ab6d82750a88c38f9aa2"
+  },
+  {
+    "file": "gelderland-pigeon-2.webp",
+    "title": "Second sketch of a pigeon, journal of the Gelderland",
+    "creator": "Artist on the VOC ship Gelderland (attributed to Joris Joostensz. Laerle; Commons names 'Joris Carolus')",
+    "date": "1601–1603",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Gelderland1601-1603_Alectroenas_nitidissima2.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Gelderland1601-1603_Alectroenas_nitidissima2.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Nationaal Archief, The Hague, 1.04.01 (Archieven van de Compagnieën op Oost-Indië), inv. 136 · public domain",
+    "description": "Complete page as reproduced on Commons. No inscription; identification as the Mauritius blue pigeon is modern.",
+    "sha256": "197e0676a36773831a52d594ecfcdceed2803aad239c5eb94ae2b49baf740c18"
+  },
+  {
+    "file": "levaillant-1808-pl267.webp",
+    "title": "Le Ramier hérissé, mâle (pl. 267)",
+    "creator": "Unsigned colour plate printed by Langlois, for François Le Vaillant",
+    "date": "1808",
+    "source_page": "https://archive.org/details/histoirenaturell06leva/page/n116/mode/1up",
+    "original_url": "https://archive.org/download/histoirenaturell06leva/page/n116.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "François Le Vaillant, Histoire naturelle des oiseaux d'Afrique, vol. 6 (Paris: Delachaussée, 1808), pl. 267 · Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete plate, gutter trimmed. Le Vaillant's text (pp. 74–75) says he shot the bird among the Great Namaqua in southern Africa.",
+    "sha256": "9e4ab3b349884c285cc45fdb5fb83b95fa2fdbc9592723766cbb5d7190373ca5"
+  },
+  {
+    "file": "mnhn-syntype.webp",
+    "title": "Columba nitidissima Scopoli, 1786, syntype MNHN-ZO-MO-2000-727",
+    "creator": "Muséum national d'histoire naturelle (photograph)",
+    "date": "Specimen collected 1769–1781 (catalogue); photograph 2016",
+    "source_page": "https://commons.wikimedia.org/wiki/File:MNHN-ZO-MO-2000-727_Columba_nitidissima_Scopoli,_1786_Syntype_1.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/MNHN-ZO-MO-2000-727_Columba_nitidissima_Scopoli%2C_1786_Syntype_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Muséum national d'histoire naturelle, Paris · CC BY-SA 4.0 (catalogue record: http://coldb.mnhn.fr/catalognumber/mnhn/ZO/MO-2000-727)",
+    "description": "Mounted skin, Mauritius, catalogued as a syntype of Columba nitidissima Scopoli, 1786.",
+    "sha256": "24c2a3e3847804b742aa663630743f7b43507aa1ce56b651bc18470139751a09"
+  },
+  {
+    "file": "nms-edinburgh.webp",
+    "title": "Mounted Mauritius blue pigeon, National Museum of Scotland",
+    "creator": "Photograph by Geni (Wikimedia Commons user)",
+    "date": "Photograph June 2013",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mauritius_Blue_Pigeon_national_museum_of_scotland.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Mauritius_Blue_Pigeon_national_museum_of_scotland.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "National Museum of Scotland, Edinburgh · photograph by Geni · CC BY-SA 4.0",
+    "description": "Complete photograph (Commons 1920 px derivative). Collection date and catalogue number of the specimen not given on Commons.",
+    "sha256": "e8d7ac9d360a70929adb976b51f2ccba94bd69deb09d6f6a658eb56b6f4bc7f1"
+  }
+]

@@ -1,0 +1,510 @@
+[
+  {
+    "record_id": "leguat-1708-three-kinds",
+    "taxon_ids": [
+      "rodrigues-saddleback",
+      "rodrigues-domed"
+    ],
+    "source_id": "leguat-1708-fr",
+    "authority_id": "leguat",
+    "author": "François Leguat",
+    "title": "Voyage et avantures de François Leguat & de ses compagnons",
+    "edition": "François Leguat, Voyage et avantures de François Leguat & de ses compagnons, en deux isles desertes des Indes orientales, vol. I (London: David Mortier, 1708), p. 89.",
+    "credit": "Zentralbibliothek Zürich, NR 1953 · e-rara · public domain",
+    "publication_date": 1708,
+    "observation_date": "On Rodrigues, 1691–1693",
+    "printed_page": "89",
+    "scan_url": "https://www.e-rara.ch/zuz/content/zoom/11340135",
+    "original_passage": "Il ne s’y trouve aucun animal à quatre pieds, que des rats, des Lezards, & des tortues de terre, desquelles y a trois différentes espéces. J’en ai vû qui pésent autour de cent Livres",
+    "translation": "There is no four-footed animal there except rats, lizards and land tortoises, of which there are three different kinds. I have seen some that weigh about a hundred pounds",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "rodrigues",
+    "place_verbatim": "Rodrigue (the island, named in the chapter)",
+    "record_label": "Three kinds of land tortoise",
+    "summary": "Leguat, who lived on Rodrigues from 1691 to 1693, writes that its only four-footed animals were rats, lizards and land tortoises of three kinds, some weighing about a hundred pounds.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Land tortoises on Rodrigues belong to one or both of the island’s two extinct species, Cylindraspis vosmaeri and C. peltastes, the only land tortoises known from the island. Leguat’s “three kinds” cannot be matched to these two species: he gives no shell shapes, and modern authors describe strong size and sexual differences within the Rodrigues tortoises (Bour 1980). Vaillant (1898) searched for a third species on the strength of such accounts. A weight of about a hundred pounds says nothing about which species is meant. The record is filed under both species.",
+    "note": "Leguat’s party lived on Rodrigues from 1691 to 1693; the book was published in London in 1708.",
+    "scholarship_check": "Quoted (with “deux à trois mille” for the following passage) in Milne-Edwards 1875, Ann. Sci. Nat. Zool. (6) 2, art. 4, p. 18 n. 1; English 1708 text reprinted in Oliver ed. 1891, vol. I, pp. 70–71, with the French in footnotes. Bour 1980, Bull. Mus. natn. Hist. nat. (4) 2 A: 897, on Vaillant’s search for a third species. Edition: Zürich ZB copy (e-rara doi:10.3931/e-rara-37251), London, David Mortier imprint. The Google copy on Internet Archive (bub_gb_nVpMVQnz5kgC) lacks pp. 90–91. Long s normalised; line-end “diffé-rentes” joined.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/leguat-1708-p89.webp",
+    "regions": [
+      [
+        0.122,
+        0.229,
+        0.643,
+        0.0245
+      ],
+      [
+        0.087,
+        0.254,
+        0.678,
+        0.0245
+      ],
+      [
+        0.087,
+        0.279,
+        0.678,
+        0.0245
+      ],
+      [
+        0.087,
+        0.304,
+        0.678,
+        0.0245
+      ],
+      [
+        0.087,
+        0.329,
+        0.235,
+        0.0245
+      ]
+    ],
+    "scan_sha256": "9862501cb81479d6ecf4df4c498d1760e16a24617b95aba97f2223700709c102",
+    "sort_year": 1708
+  },
+  {
+    "record_id": "leguat-1708-flocks",
+    "taxon_ids": [
+      "rodrigues-saddleback",
+      "rodrigues-domed"
+    ],
+    "source_id": "leguat-1708-fr",
+    "authority_id": "leguat",
+    "author": "François Leguat",
+    "title": "Voyage et avantures de François Leguat & de ses compagnons",
+    "edition": "François Leguat, Voyage et avantures de François Leguat & de ses compagnons, en deux isles desertes des Indes orientales, vol. I (London: David Mortier, 1708), p. 90.",
+    "credit": "Zentralbibliothek Zürich, NR 1953 · e-rara · public domain",
+    "publication_date": 1708,
+    "observation_date": "On Rodrigues, 1691–1693",
+    "printed_page": "90",
+    "scan_url": "https://www.e-rara.ch/zuz/content/zoom/11340136",
+    "original_passage": "Il y a dans cette Isle une si grande abondance de ces tortues, que l’on en voit quelquefois des troupes de deux ou trois mille; de sorte que l’on peut faire plus de cent pas sur leur dos",
+    "translation": "There is such an abundance of these tortoises on this island that one sometimes sees flocks of two or three thousand, so that one can walk more than a hundred paces on their backs",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "rodrigues",
+    "place_verbatim": "cette Isle",
+    "record_label": "Flocks of two or three thousand",
+    "summary": "Leguat reports that the land tortoises of Rodrigues sometimes gathered in flocks of two or three thousand, so close that one could walk more than a hundred paces on their shells.",
+    "evidence_type": "Travel account",
+    "identification_argument": "“Ces tortues” refers back to the land tortoises of the same section (pp. 89–90). The passage concerns the island’s land tortoises as a whole and does not separate the two species, C. vosmaeri and C. peltastes. Filed under both species.",
+    "note": "The figures are Leguat’s estimates; he does not say how they were counted.",
+    "scholarship_check": "Quoted in Milne-Edwards 1875, art. 4, p. 18 n. 1, which prints “deux à trois mille” where the 1708 page reads “deux ou trois mille”. Quoted in English from the 1708 London translation by Günther 1877, Gigantic Land-Tortoises, p. 2. Oliver ed. 1891, vol. II, p. 373. Long s normalised; line-end “abondan-ce” and “quel-quefois” joined; the space before the semicolon is not reproduced.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/leguat-1708-p90.webp",
+    "regions": [
+      [
+        0.222,
+        0.358,
+        0.688,
+        0.025
+      ],
+      [
+        0.222,
+        0.383,
+        0.688,
+        0.025
+      ],
+      [
+        0.222,
+        0.408,
+        0.688,
+        0.025
+      ],
+      [
+        0.222,
+        0.433,
+        0.688,
+        0.025
+      ],
+      [
+        0.222,
+        0.458,
+        0.215,
+        0.025
+      ]
+    ],
+    "scan_sha256": "54ea5c723320e5ca0c10689f2e20390e4483267e71f709eaab430ccd6e1dc547",
+    "sort_year": 1708.1
+  },
+  {
+    "record_id": "leguat-1708-sentinels",
+    "taxon_ids": [
+      "rodrigues-saddleback",
+      "rodrigues-domed"
+    ],
+    "source_id": "leguat-1708-fr",
+    "authority_id": "leguat",
+    "author": "François Leguat",
+    "title": "Voyage et avantures de François Leguat & de ses compagnons",
+    "edition": "François Leguat, Voyage et avantures de François Leguat & de ses compagnons, en deux isles desertes des Indes orientales, vol. I (London: David Mortier, 1708), p. 90.",
+    "credit": "Zentralbibliothek Zürich, NR 1953 · e-rara · public domain",
+    "publication_date": 1708,
+    "observation_date": "On Rodrigues, 1691–1693",
+    "printed_page": "90",
+    "scan_url": "https://www.e-rara.ch/zuz/content/zoom/11340136",
+    "original_passage": "Elles font une autre chose qui est singuliere, c’est qu’elles posent toûjours de quatre côtez, à quelques pas de leur troupe, des sentinelles qui tournent le dos au Camp, & qui semblent avoir l’œil au guet",
+    "translation": "They do another thing that is singular: on four sides, a few paces from their troop, they always post sentinels that turn their backs to the camp and seem to keep watch",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "rodrigues",
+    "place_verbatim": "cette Isle",
+    "record_label": "“Sentinels” around resting tortoises",
+    "summary": "Leguat writes that tortoises gathering in the evening always had individuals posted on four sides a few paces away, facing outward, which he calls sentinels.",
+    "evidence_type": "Travel account",
+    "identification_argument": "The passage continues the description of the land tortoises’ evening gatherings. Leguat gives no size or shell shape for the outlying animals, so they cannot be assigned to either species. Oliver (1891, vol. II, pp. 376–377), following Günther, linked the tortoises’ capacity to see around them to a neck that could be raised vertically; that is a later inference, not part of Leguat’s report. Filed under both species.",
+    "note": "“Sentinelles” is Leguat’s interpretation of the animals’ positions; he says he could not explain the behaviour.",
+    "scholarship_check": "Quoted in Milne-Edwards 1875, art. 4, p. 18 n. 1. Oliver ed. 1891, vol. I, p. 71 (English 1708 text); vol. II, pp. 376–377 (Günther on vertical neck posture). Long s normalised; the space before the semicolon is not reproduced.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/leguat-1708-p90.webp",
+    "regions": [
+      [
+        0.368,
+        0.5845,
+        0.543,
+        0.025
+      ],
+      [
+        0.222,
+        0.6095,
+        0.689,
+        0.025
+      ],
+      [
+        0.222,
+        0.6345,
+        0.689,
+        0.025
+      ],
+      [
+        0.222,
+        0.6595,
+        0.689,
+        0.025
+      ],
+      [
+        0.222,
+        0.6845,
+        0.595,
+        0.025
+      ]
+    ],
+    "scan_sha256": "54ea5c723320e5ca0c10689f2e20390e4483267e71f709eaab430ccd6e1dc547",
+    "sort_year": 1708.2
+  },
+  {
+    "record_id": "tafforet-1726-tortoises",
+    "taxon_ids": [
+      "rodrigues-saddleback",
+      "rodrigues-domed"
+    ],
+    "source_id": "milne-edwards-1875-relation",
+    "authority_id": "tafforet",
+    "author": "Julien Tafforet (attributed)",
+    "title": "Relation de l’île Rodrigue",
+    "edition": "[Julien Tafforet, attributed], “Relation de l’île Rodrigue”, printed in Alphonse Milne-Edwards, “Nouveaux documents sur l’époque de la disparition de la faune ancienne de l’île Rodrigue”, Annales des sciences naturelles, Zoologie, 6th ser., 2 (Paris: G. Masson, 1875), art. 4, p. 10.",
+    "credit": "Internet Archive (Digital Library of India copy) · public domain",
+    "publication_date": 1875,
+    "date_label": "c. 1726",
+    "observation_date": "On Rodrigues, 1725–1726 (manuscript undated)",
+    "printed_page": "10",
+    "scan_url": "https://archive.org/details/india.history.resource.90504/page/n255/mode/1up",
+    "original_passage": "Il y a de la Tortue de trois espèces, et les plus grandes que j’aie vues sont de trois pieds à trois pieds huit pouces de longueur d’écaille.",
+    "translation": "There are tortoises of three kinds, and the largest I have seen are from three feet to three feet eight inches in length of shell.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "rodrigues",
+    "place_verbatim": "l’île",
+    "record_label": "Three kinds; shells up to 3 ft 8 in",
+    "summary": "The anonymous report on Rodrigues, written about thirty years after Leguat, says the land tortoise was very abundant, of three kinds, with the largest shells three feet to three feet eight inches long.",
+    "evidence_type": "Official report",
+    "identification_argument": "The report concerns land tortoises on Rodrigues and its islets, which belonged to C. vosmaeri and C. peltastes. Shells of three feet to three feet eight inches (about 97–119 cm in French measure) exceed the reported maximum for C. peltastes (about 46 cm) and fall within the size reported for C. vosmaeri (up to about 110 cm; Kehlmaier et al. 2019), so the largest animals the writer saw were probably saddle-backed tortoises. That inference rests on modern size data, not on the text. Like Leguat, the writer counts three kinds, which does not match the two species now recognised. Filed under both species.",
+    "note": "The manuscript is undated and unsigned; Milne-Edwards dated its transmission to after 1730, while Bour (1980) ties it to Tafforet’s stay with the corvette La Ressource in 1725–1726.",
+    "scholarship_check": "Milne-Edwards 1875, art. 4, pp. 1–3 (discovery of the MS by Rouillard in the Ministère de la Marine, Correspondance de l’île de France, t. XII; inventory dating) and p. 10; p. 18 n. 1 (“en 1730 les Tortues terrestres étaient extrêmement communes”). English translation in Oliver ed. 1891, vol. II, Appendix, p. 330. Bour 1980: 897 n. 3 (Tafforet, La Ressource, Sept. 1725–June 1726; islets with tortoises). Kehlmaier et al. 2019, Sci. Rep. 9: 17487, p. 1 (shell lengths). Printed continuation marks (») at line starts omitted. The e in “aie” and “de” is worn in this impression and resembles c. Measurement conversion uses the pied du roi (32.48 cm). Existing atlas record tafforet-solitaire uses Oliver’s English translation of the same report.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/milne-edwards-1875-p10.webp",
+    "regions": [
+      [
+        0.508,
+        0.5225,
+        0.402,
+        0.0215
+      ],
+      [
+        0.118,
+        0.5455,
+        0.792,
+        0.0225
+      ],
+      [
+        0.118,
+        0.5685,
+        0.607,
+        0.0215
+      ]
+    ],
+    "scan_sha256": "a2a9a1fe25e6be1c158d9d2b6c664e6559f1b33797bc66129c363e0a2389c897",
+    "sort_year": 1726
+  },
+  {
+    "record_id": "desforges-boucher-1759-squadron",
+    "taxon_ids": [
+      "rodrigues-saddleback",
+      "rodrigues-domed"
+    ],
+    "source_id": "milne-edwards-1875-desforges",
+    "authority_id": "desforges-boucher",
+    "author": "Antoine-Marie Desforges-Boucher",
+    "title": "Report to the Compagnie des Indes, 5 December 1759",
+    "edition": "Antoine-Marie Desforges-Boucher, report of 5 December 1759, extract printed in Alphonse Milne-Edwards, “Nouveaux documents sur l’époque de la disparition de la faune ancienne de l’île Rodrigue”, Annales des sciences naturelles, Zoologie, 6th ser., 2 (Paris: G. Masson, 1875), art. 4, p. 19 n. 2.",
+    "credit": "Internet Archive (Digital Library of India copy) · public domain",
+    "publication_date": 1875,
+    "date_label": "5 December 1759",
+    "observation_date": "Report dated 5 December 1759, Île de France",
+    "printed_page": "19",
+    "page_label": "p. 19 n. 2",
+    "scan_url": "https://archive.org/details/india.history.resource.90504/page/n264/mode/1up",
+    "original_passage": "le bateau l’Oiseau, que M. Magon avait expédié pour Rodrigue quelque temps avant son départ, était prêt à faire son retour sur ce port avec six mille Tortues, lorsque les vaisseaux de l’escadre de M. le comte d’Aché ont successivement passé à ladite île, d’où ils ont enlevé trois mille cinq cent vingt-cinq Tortues de terre et quarante-trois de mer",
+    "translation": "the boat l’Oiseau, which M. Magon had sent to Rodrigue some time before his departure, was ready to return to this port with six thousand tortoises when the ships of the comte d’Aché’s squadron called at that island one after another and took away three thousand five hundred and twenty-five land tortoises and forty-three sea turtles",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "rodrigues",
+    "place_verbatim": "Rodrigue",
+    "record_label": "Squadron takes 3,525 land tortoises",
+    "summary": "The governor of Île de France reports in December 1759 that warships of d’Aché’s squadron had taken 3,525 land tortoises from Rodrigues, leaving the Company boat that had gathered six thousand to collect a new cargo.",
+    "evidence_type": "Official report",
+    "identification_argument": "“Tortues de terre” taken on Rodrigues were C. vosmaeri, C. peltastes or both; the report counts animals without describing them. Filed under both species.",
+    "note": "The same series of extracts records the Pénélope reaching Port Louis on 16 December 1759 with 1,035 of a cargo of five thousand land tortoises, the rest having died in eight days at sea.",
+    "scholarship_check": "Milne-Edwards 1875, art. 4, pp. 19–20 and nn. (source given as Archives de la Marine, Colonies: île de France, correspondance générale 1760, t. XII); he calculates more than 30,000 tortoises taken from Rodrigues in under eighteen months. English summary in Oliver ed. 1891, vol. II, pp. 339–340. These are extracts selected and printed by Milne-Edwards; the manuscript was not seen. An ink blot covers the comma after “Tortues” and part of the r in “terre”; both readings are clear from context and agree with Oliver’s translation. Rhodin et al. 2015: 000e.43 (tortoises shipped to supply garrison and hospital; at least c. 300,000 exported).",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/milne-edwards-1875-p19.webp",
+    "regions": [
+      [
+        0.548,
+        0.7315,
+        0.352,
+        0.0165
+      ],
+      [
+        0.083,
+        0.7485,
+        0.817,
+        0.0175
+      ],
+      [
+        0.082,
+        0.7655,
+        0.818,
+        0.0165
+      ],
+      [
+        0.082,
+        0.7825,
+        0.819,
+        0.0165
+      ],
+      [
+        0.081,
+        0.7995,
+        0.778,
+        0.0165
+      ]
+    ],
+    "scan_sha256": "89acf4bf4473fe0a0ea458179bd8473db975789f7eccddbc40eee4558ec9323c",
+    "sort_year": 1759
+  },
+  {
+    "record_id": "kempenfelt-1761-hospital",
+    "taxon_ids": [
+      "rodrigues-saddleback",
+      "rodrigues-domed"
+    ],
+    "source_id": "grant-1801",
+    "authority_id": "grant-de-vaux",
+    "author": "Charles Grant, vicomte de Vaux",
+    "title": "The History of Mauritius, or the Isle of France, and the Neighbouring Islands",
+    "edition": "Charles Grant, vicomte de Vaux, The History of Mauritius, or the Isle of France, and the Neighbouring Islands (London: W. Bulmer and Co. for the author, 1801), p. 100.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1801,
+    "date_label": "1761",
+    "observation_date": "1761, from a survey made for Admiral Cornish by Richard Kempenfelt",
+    "printed_page": "100",
+    "scan_url": "https://archive.org/details/historyofmaurit00vaux/page/n135/mode/1up",
+    "original_passage": "but the best production of the island is the land turtle, which is in great abundance. Small vessels are continually employed in transporting them by thousands to the Isle of Mauritius, for the service of the hospital.",
+    "language": "en",
+    "place_key": "rodrigues",
+    "place_verbatim": "Rodriguez, or Diego Ruys",
+    "record_label": "Shipped by thousands for the hospital",
+    "summary": "Grant’s History, drawing on Kempenfelt’s 1761 survey, describes the land tortoise as the island’s best product and says small vessels carried them by thousands to Mauritius for the hospital.",
+    "evidence_type": "Travel account",
+    "identification_argument": "“Land turtle” here means land tortoise, distinguished in the next sentence from sea turtles. The animals shipped from Rodrigues were C. vosmaeri, C. peltastes or both; the text does not describe them. Filed under both species.",
+    "note": "The chapter attributes its description of the island to Admiral Kempenfelt; a footnote on p. 101 says it follows a plan of the port made in 1761 for Admiral Cornish, and p. 101 also mentions a “park of land turtles” on the shore.",
+    "scholarship_check": "Günther 1877, p. 2, cites Grant p. 100 for Kempenfelt’s 1761 visit, and in the Aldabra memorial (pp. 20–21 n.) quotes this passage with “constantly” for the printed “continually”. Grant’s History was compiled from his father’s papers; its authorship was later claimed by William Combe (library record, Smithsonian copy). The wording is Grant’s report of Kempenfelt’s information, not a quotation of Kempenfelt.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/grant-1801-p100.webp",
+    "regions": [
+      [
+        0.695,
+        0.6145,
+        0.222,
+        0.0175
+      ],
+      [
+        0.174,
+        0.6365,
+        0.743,
+        0.0175
+      ],
+      [
+        0.174,
+        0.6585,
+        0.743,
+        0.0175
+      ],
+      [
+        0.174,
+        0.6805,
+        0.25,
+        0.0175
+      ]
+    ],
+    "scan_sha256": "93b3c66206419bf762ef1882d3d4f8ab3e207a4b96ee7ca3e6adf43398533b78",
+    "sort_year": 1761
+  },
+  {
+    "record_id": "schoepff-1792-vosmaer-carapace",
+    "taxon_ids": [
+      "rodrigues-saddleback"
+    ],
+    "source_id": "schoepff-1792",
+    "authority_id": "schoepff",
+    "author": "Johann David Schoepff",
+    "title": "Historia testudinum iconibus illustrata",
+    "edition": "Johann David Schoepff, Historia testudinum iconibus illustrata (Erlangen: J. J. Palm, 1792), p. 103, pl. XXII.",
+    "credit": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library / Internet Archive · public domain",
+    "publication_date": 1792,
+    "observation_date": "Carapace in the cabinet of the Prince of Orange, The Hague, described by Arnout Vosmaer",
+    "printed_page": "103",
+    "scan_url": "https://archive.org/details/joannisdavidissc00sch/page/n120/mode/1up",
+    "original_passage": "Spectabilis testa, cujus figuram exhibemus, in Museo Principis Arausionensis Hagae Comitum servatur; ejusdem nitidam et accuratam iconem, una cum sequente descriptione, benigniter communicavit Ill. Vosmaerus. „Ex Promontorio Bonae Spei testa haec, absque ulla ulteriori notitia, ad nos pervenit.",
+    "translation": "This remarkable shell, whose figure we show, is kept in the museum of the Prince of Orange at The Hague; the illustrious Vosmaer kindly sent a neat and accurate drawing of it, together with the following description. “This shell came to us from the Cape of Good Hope, without any further information.”",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "la",
+    "place_key": "rodrigues",
+    "place_verbatim": "Promontorio Bonae Spei (Cape of Good Hope, given as the shell’s origin)",
+    "record_label": "Vosmaer’s carapace at The Hague",
+    "summary": "Schoepff publishes a drawing and description, supplied by Vosmaer, of a large tortoise shell in the Prince of Orange’s cabinet at The Hague, said to have come from the Cape of Good Hope.",
+    "evidence_type": "Specimen record",
+    "identification_argument": "Günther (1877, p. 53) identified this shell, about 2 ft 8 in long with an upturned front margin, with the male of the Rodrigues tortoise. Bour (1980) treats it as the type of Testudo vosmaeri, with the stated Cape origin an error, and Rhodin et al. (2015) list the name Testudo indica vosmaeri under C. vosmaeri. The identification rests on the shape of the shell in the plate and on later comparison with Rodrigues material; the specimen came to the Netherlands without a locality. Filed under the saddle-backed tortoise only.",
+    "note": "The shell reached Europe while the species was still alive; how it reached The Hague is not recorded.",
+    "scholarship_check": "Günther 1877, p. 53 (OCR of the IA text reads “22 feet”; Schoepff’s quoted description gives “ped. 2. poll. 8”). Bour 1980: 900 (synonymy: Testudo indica, Schoepff 1792 partim, p. 103, pl. 22, middle and lower figures; type now in Leiden). Rhodin et al. 2015: 000e.43 (Testudo indica vosmaeri Suckow 1798: 57 as the available name). Duméril & Bibron 1835, vol. II, p. 140, cite this plate as p. 105. Suckow 1798 not seen. Schoepff’s Historia was issued in parts; the fascicle date of p. 103 was not checked. Long s normalised; the printed continuation mark („) at the start of the last line is omitted.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/schoepff-1792-p103.webp",
+    "regions": [
+      [
+        0.047,
+        0.291,
+        0.689,
+        0.019
+      ],
+      [
+        0.047,
+        0.3095,
+        0.689,
+        0.0185
+      ],
+      [
+        0.047,
+        0.328,
+        0.66,
+        0.0185
+      ],
+      [
+        0.085,
+        0.3645,
+        0.65,
+        0.0185
+      ],
+      [
+        0.047,
+        0.383,
+        0.17,
+        0.0185
+      ]
+    ],
+    "scan_sha256": "bc3f35b5bbc701e787ee08d72735ae53d9e2a62df4268d97c22d599abc478f9b"
+  },
+  {
+    "record_id": "dumeril-bibron-1835-peltastes",
+    "taxon_ids": [
+      "rodrigues-domed"
+    ],
+    "source_id": "dumeril-bibron-1835",
+    "authority_id": "dumeril-bibron",
+    "author": "André Marie Constant Duméril and Gabriel Bibron",
+    "title": "Erpétologie générale ou Histoire naturelle complète des reptiles",
+    "edition": "André Marie Constant Duméril and Gabriel Bibron, Erpétologie générale ou Histoire naturelle complète des reptiles, vol. II (Paris: Roret, 1835), p. 138.",
+    "credit": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library / Internet Archive · public domain",
+    "publication_date": 1835,
+    "observation_date": "Specimen in the Muséum d’histoire naturelle, Paris, of unknown origin",
+    "printed_page": "138",
+    "scan_url": "https://archive.org/details/erptologiegn21835dum/page/n149/mode/1up",
+    "original_passage": "Carapace fauve, ovale-oblongue, entière, à bord terminal antérieur et postérieur incliné obliquement; point de plaque nuchale; la suscaudale simple; celles du disque légèrement concaves; queue très longue; sternum court, non échancré, garni de onze plaques.",
+    "translation": "Carapace fawn, oval-oblong, entire, with the front and rear edges sloping obliquely; no nuchal scute; the supracaudal single; the scutes of the disc slightly concave; tail very long; plastron short, not notched, with eleven scutes.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "rodrigues",
+    "place_verbatim": "none given (“Nous ignorons la patrie de cette espèce”)",
+    "record_label": "Testudo peltastes named",
+    "summary": "Duméril and Bibron name Testudo peltastes from a tortoise skeleton with its shell in the Paris museum, whose origin they did not know.",
+    "evidence_type": "Species description",
+    "identification_argument": "This is the original description of the name now applied to the Rodrigues domed tortoise. The authors did not know where the specimen came from (p. 140). Günther (1877, p. 53) matched the description to young carapaces from Rodrigues and treated it as part of one Rodrigues species; Bour (1980) recognised C. peltastes as a distinct species sympatric with C. vosmaeri, and Austin and Arnold (2001) and Kehlmaier et al. (2019) support two Rodrigues species. The Rodrigues locality is a later designation. Filed under the domed tortoise only.",
+    "note": "On p. 140 the authors say the measurements were taken from a skeleton in the Muséum of unknown origin, lacking the head and part of the tail.",
+    "scholarship_check": "Duméril & Bibron 1835, vol. II, pp. 138–140 (Observations, p. 140: “squelette du Muséum dont on ne connaît pas l’origine”; “Nous ignorons la patrie de cette espèce de tortue”). Günther 1877, p. 53. Bour 1980: 897, 900–901 (type: carapace, MNHN 7831; terra typica designated by Günther 1877). Vaillant 1893, pl. III, figures the type. Rhodin et al. 2015: 000e.43. Spaces before semicolons in the print are not reproduced.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/rodrigues-tortoises-pages/dumeril-bibron-1835-p138.webp",
+    "regions": [
+      [
+        0.305,
+        0.4675,
+        0.592,
+        0.0195
+      ],
+      [
+        0.135,
+        0.4875,
+        0.762,
+        0.0195
+      ],
+      [
+        0.135,
+        0.5075,
+        0.762,
+        0.0195
+      ],
+      [
+        0.135,
+        0.5275,
+        0.762,
+        0.0195
+      ],
+      [
+        0.135,
+        0.5475,
+        0.265,
+        0.0195
+      ]
+    ],
+    "scan_sha256": "e10e73b20c80fd1e015b4ad8fdd0d21af3b6546742bcd85c295ee14c3efd9b39"
+  }
+]

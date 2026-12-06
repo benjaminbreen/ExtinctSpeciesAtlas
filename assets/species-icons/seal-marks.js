@@ -88,5 +88,24 @@ export const sealMarks = {
     <g stroke="var(--accent)" fill="none"><path d="M24 75c6-12 14-19 24-23m-17 27c6-10 12-16 21-20m-13 22c5-7 10-13 15-16M45 27l5 12m26-9-9 13M70 52c3 4 5 9 6 13" stroke-width="1.8"/>
       <circle cx="77" cy="54" r="2.5" fill="var(--accent)" stroke="none"/></g>
     <circle cx="77" cy="54" r=".9" fill="currentColor" stroke="none"/>
+  `,
+  mtortoises: `
+    <path d="M50 10c20 0 33 18 33 40S70 90 50 90 17 72 17 50 30 10 50 10Z" fill="currentColor" stroke-width="1.2"/>
+    <g stroke="var(--accent)" fill="none"><path d="M40 24h20l8 12-8 12H40l-8-12 8-12Zm0 24h20l8 12-8 12H40l-8-12 8-12Z" stroke-width="1.8"/>
+      <path d="m40 24-6-9m26 9 6-9M32 36l-13 2m49-2 13 2M32 60l-14 3m50-3 14 3M40 72l-6 10m26-10 6 10M24 49h8m36 0h8" stroke-width="1.3"/></g>
+  `,
+  sheldgoose: `
+    <path d="M30 92C28 70 30 52 38 38c5-10 13-17 24-17 9 0 15 5 17 11l14 6-13 5c-4 5-10 7-17 7-6 4-9 12-9 22l1 20Z" fill="currentColor" stroke-width="1.2"/>
+    <path d="M79 37l11 2" stroke-width="1.4"/>
+    <g stroke="var(--accent)" fill="none"><path d="M36 87c0-17 2-31 9-42m-2 44c0-13 1-24 5-33M46 33c5-5 11-7 17-6" stroke-width="1.8"/>
+      <circle cx="65" cy="32" r="2.6" fill="var(--accent)" stroke="none"/></g>
+    <circle cx="65" cy="32" r="1" fill="currentColor" stroke="none"/>
+  `,
+  mduck: `
+    <path d="M12 62c2-10 14-16 30-16 8 0 14 1 19 3 0-9 2-17 9-21 7-3 14 0 16 6l8 4-8 4c-1 5-4 9-8 11 1 5 1 9-2 13-5 8-16 12-31 12-18 0-31-6-33-16Z" fill="currentColor" stroke-width="1.2"/>
+    <g stroke="var(--accent)" fill="none"><path d="M26 58c10-5 23-5 34 1m-31 8c8-3 18-3 27 1" stroke-width="1.8"/>
+      <path d="M8 87c6-3 10-3 16 0s10 3 16 0 10-3 16 0 10 3 16 0 10-3 16 0" stroke-width="1.3"/>
+      <circle cx="75" cy="34" r="2.5" fill="var(--accent)" stroke="none"/></g>
+    <circle cx="75" cy="34" r=".9" fill="currentColor" stroke="none"/>
   `
 };

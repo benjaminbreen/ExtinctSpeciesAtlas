@@ -1,0 +1,41 @@
+[
+  {
+    "file": "van-neck-mauritius-tortoises.webp",
+    "title": "Kamp van de Nederlanders op Mauritius, 1598 (detail)",
+    "creator": "Anonymous etcher and engraver, Northern Netherlands",
+    "date": "Plate first published [1600] in the Journael ofte Dagh-register of the voyage of Jacob van Neck and Wybrant van Warwijck (Cornelis Claesz, Amsterdam), as plate no. 2; this impression is the later state numbered 3, used in Michiel Colijn's Oost-Indische ende West-Indische voyagien (1619) and later editions",
+    "source_page": "https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-75.379",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kamp_van_de_Nederlanders_op_Mauritius%2C_1598%2C_RP-P-OB-75.379.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Rijksmuseum, Amsterdam, RP-P-OB-75.379 · CC0",
+    "description": "Detail of the upper left of the print: two tortoises keyed '1' and a dodo keyed '2'. The scene is an engraver's composition after the voyage journal, not a drawing made on the island. The print does not show anyone riding or sitting in a tortoise shell.",
+    "sha256": "9c0c9342bf577a3274c61abddc8a1bc7cc29d97b59794fca118cc03fb369e422"
+  },
+  {
+    "file": "gunther-1877-pl20.webp",
+    "title": "Plate XX: carapaces of Testudo inepta (A–C) and Testudo triserrata (D–E), Mauritius",
+    "creator": "R. Mintern (drawn and lithographed); Mintern Bros. (printed); for Albert Günther",
+    "date": "1877",
+    "source_page": "https://archive.org/details/giganticlandtort00brit/page/n156/mode/1up",
+    "original_url": "https://archive.org/download/giganticlandtort00brit/page/n156.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Albert Günther, The gigantic land-tortoises (living and extinct) in the collection of the British Museum (London, 1877), pl. XX · Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete plate, rotated 90° to read the legend horizontally. Günther (pp. 45–46) refers the carapaces only provisionally ('possibly belonging') to T. triserrata and T. inepta, because no skulls were found with them. Fig. A–C: carapace found in the Mare aux Songes in 1865 and sent by Bouton; D: side view restored from three fragments in Edward Newton's collection; E: plastron.",
+    "sha256": "f6ebfc90524aa5fea1847ce9dcb8ecb45b02b4cd3a576bcfa7ea64f6a103e32a"
+  },
+  {
+    "file": "gunther-1877-pl23-skulls-a-b.webp",
+    "title": "Plate XXIII, figs. A–B: skulls of Testudo triserrata and Testudo inepta, Mauritius",
+    "creator": "R. Mintern (drawn and lithographed); Mintern Bros. (printed); for Albert Günther",
+    "date": "1877",
+    "source_page": "https://archive.org/details/giganticlandtort00brit/page/n164/mode/1up",
+    "original_url": "https://archive.org/download/giganticlandtort00brit/page/n164.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Albert Günther, The gigantic land-tortoises (living and extinct) in the collection of the British Museum (London, 1877), pl. XXIII · Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Crop of the right two columns of pl. XXIII: dorsal and ventral views of skull A (Testudo triserrata) and skull B (Testudo inepta, Newton collection), natural size. Günther distinguished the two species by the serrated ridges of the jaws (pp. 44–45). Omitted: lateral views and jaws on the left, and skull C (Testudo vosmaeri, Rodrigues).",
+    "sha256": "b348c746f5020433843f7850dc1d77d6ca0b2d40f90e5b8e7f5e40398198570b"
+  }
+]

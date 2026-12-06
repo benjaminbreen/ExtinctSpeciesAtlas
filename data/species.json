@@ -50,6 +50,7 @@
     "ui_key": "seacow",
     "name": "Steller’s sea cow",
     "page": "seacow.html",
+    "dossier": true,
     "tags": [
       "early-modern",
       "north-pacific",
@@ -64,7 +65,8 @@
     "subtitle_html": "<i>Hydrodamalis gigas</i>",
     "place_label": "Bering Sea",
     "status_label": null,
-    "aria_label": "Steller’s sea cow, historical sources"
+    "aria_label": "Steller’s sea cow, historical sources",
+    "status_count_unit": "passage"
   },
   {
     "id": "dodo",
@@ -87,7 +89,8 @@
     "subtitle_html": "<i>Raphus cucullatus</i>",
     "place_label": "Mauritius",
     "status_label": "Dossier in preparation",
-    "aria_label": "Dodo: historical sources and images"
+    "aria_label": "Dodo: historical sources and images",
+    "dossier": true
   },
   {
     "id": "aurochs",
@@ -109,7 +112,8 @@
     "subtitle_html": "<i>Bos primigenius</i>",
     "place_label": "Europe",
     "status_label": null,
-    "aria_label": "Aurochs, historical sources"
+    "aria_label": "Aurochs, historical sources",
+    "dossier": true
   },
   {
     "id": "solitaire",
@@ -130,13 +134,14 @@
     "subtitle_html": "<i>Pezophaps solitaria</i>",
     "place_label": "Rodrigues",
     "status_label": null,
-    "aria_label": "Rodrigues solitaire, historical sources"
+    "aria_label": "Rodrigues solitaire, historical sources",
+    "dossier": true
   },
   {
     "id": "saddle",
     "ui_key": "saddle",
     "name": "Rodrigues saddle-backed tortoise",
-    "page": null,
+    "page": "rodrigues-tortoises.html",
     "tags": [
       "early-modern",
       "indian-ocean",
@@ -145,13 +150,15 @@
     "places": [
       "rodrigues"
     ],
-    "status_mode": "literal",
+    "status_mode": "source_count",
     "number": "07",
     "icon_class": "icon-saddle",
     "subtitle_html": "<i>Cylindraspis vosmaeri</i>",
     "place_label": "Rodrigues",
-    "status_label": "Dossier in preparation",
-    "aria_label": null
+    "status_label": null,
+    "aria_label": "Read the Rodrigues giant tortoises dossier",
+    "dossier": true,
+    "status_count_unit": "passage"
   },
   {
     "id": "domed",
@@ -166,13 +173,15 @@
     "places": [
       "rodrigues"
     ],
-    "status_mode": "literal",
+    "status_mode": "source_count",
     "number": "08",
     "icon_class": "icon-domed",
     "subtitle_html": "<i>Cylindraspis peltastes</i>",
     "place_label": "Rodrigues",
-    "status_label": "Dossier in preparation",
-    "aria_label": null
+    "status_label": null,
+    "aria_label": "Read the Rodrigues giant tortoises dossier",
+    "shared_page": "rodrigues-tortoises.html",
+    "status_count_unit": "passage"
   },
   {
     "id": "bluebuck",
@@ -194,13 +203,14 @@
     "place_label": "Cape, South Africa",
     "status_label": null,
     "aria_label": "Bluebuck, historical sources",
-    "notes_page": "research-notes-bluebuck.html"
+    "notes_page": "research-notes-bluebuck.html",
+    "dossier": true
   },
   {
     "id": "bluepigeon",
     "ui_key": "bluepigeon",
     "name": "Mauritius blue pigeon",
-    "page": null,
+    "page": "bluepigeon.html",
     "tags": [
       "early-modern",
       "indian-ocean",
@@ -209,19 +219,21 @@
     "places": [
       "mauritius"
     ],
-    "status_mode": "literal",
+    "status_mode": "source_count",
     "number": "10",
     "icon_class": "icon-bluepigeon",
     "subtitle_html": "<i>Alectroenas nitidissimus</i>",
     "place_label": "Mauritius",
-    "status_label": "Dossier in preparation",
-    "aria_label": null
+    "status_label": null,
+    "aria_label": "Read the Mauritius blue pigeon dossier",
+    "dossier": true,
+    "status_count_unit": "passage"
   },
   {
     "id": "macaw",
     "ui_key": "macaw",
     "name": "Cuban macaw",
-    "page": null,
+    "page": "macaw.html",
     "tags": [
       "early-modern",
       "caribbean",
@@ -230,19 +242,21 @@
     "places": [
       "cuba"
     ],
-    "status_mode": "literal",
+    "status_mode": "source_count",
     "number": "11",
     "icon_class": "icon-macaw",
     "subtitle_html": "<i>Ara tricolor</i>",
     "place_label": "Cuba",
-    "status_label": "Dossier in preparation",
-    "aria_label": null
+    "status_label": null,
+    "aria_label": "Read the Cuban macaw dossier",
+    "dossier": true,
+    "status_count_unit": "passage"
   },
   {
     "id": "warrah",
     "ui_key": "warrah",
     "name": "Falkland Islands wolf",
-    "page": null,
+    "page": "warrah.html",
     "tags": [
       "early-modern",
       "south-atlantic",
@@ -251,13 +265,84 @@
     "places": [
       "falkland-islands"
     ],
-    "status_mode": "literal",
+    "status_mode": "source_count",
     "number": "12",
     "icon_class": "icon-warrah",
     "subtitle_html": "<i>Dusicyon australis</i> · warrah",
     "place_label": "Falkland Islands",
-    "status_label": "Dossier in preparation",
-    "aria_label": null,
-    "notes_page": "research-notes-warrah.html"
+    "status_label": null,
+    "aria_label": "Read the Falkland Islands wolf dossier",
+    "notes_page": "research-notes-warrah.html",
+    "dossier": true,
+    "status_count_unit": "passage"
+  },
+  {
+    "id": "mauritius-tortoises",
+    "ui_key": "mtortoises",
+    "name": "Mauritius giant tortoises",
+    "page": "mauritius-tortoises.html",
+    "tags": [
+      "early-modern",
+      "indian-ocean",
+      "reptile"
+    ],
+    "places": [
+      "mauritius"
+    ],
+    "status_mode": "source_count",
+    "number": "13",
+    "icon_class": "icon-pending",
+    "subtitle_html": "<i>Cylindraspis inepta</i> · <i>C. triserrata</i>",
+    "place_label": "Mauritius",
+    "status_label": null,
+    "aria_label": "Read the Mauritius giant tortoises dossier",
+    "dossier": true,
+    "status_count_unit": "passage"
+  },
+  {
+    "id": "sheldgoose",
+    "ui_key": "sheldgoose",
+    "name": "Mauritius sheldgoose",
+    "page": "sheldgoose.html",
+    "tags": [
+      "early-modern",
+      "indian-ocean",
+      "bird"
+    ],
+    "places": [
+      "mauritius"
+    ],
+    "status_mode": "source_count",
+    "number": "14",
+    "icon_class": "icon-pending",
+    "subtitle_html": "<i>Alopochen mauritiana</i>",
+    "place_label": "Mauritius",
+    "status_label": null,
+    "aria_label": "Read the Mauritius sheldgoose dossier",
+    "dossier": true,
+    "status_count_unit": "passage"
+  },
+  {
+    "id": "mauritius-duck",
+    "ui_key": "mduck",
+    "name": "Mauritius duck",
+    "page": "mauritius-duck.html",
+    "tags": [
+      "early-modern",
+      "indian-ocean",
+      "bird"
+    ],
+    "places": [
+      "mauritius"
+    ],
+    "status_mode": "source_count",
+    "number": "15",
+    "icon_class": "icon-pending",
+    "subtitle_html": "<i>Anas theodori</i>",
+    "place_label": "Mauritius",
+    "status_label": null,
+    "aria_label": "Read the Mauritius duck dossier",
+    "dossier": true,
+    "status_count_unit": "passage"
   }
 ]

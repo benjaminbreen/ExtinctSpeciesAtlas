@@ -1,0 +1,213 @@
+{
+  "folio": [
+    "Reptile",
+    "Indian Ocean"
+  ],
+  "description": "Two giant tortoises lived on Mauritius and its islets. The Dutch records call them “schiltpadden” or “lantschiltpadden” and do not tell the two species apart.",
+  "meta_description": "Mauritius giant tortoises: passages from Dutch East India Company letters and day registers, 1615–1698, with page scans.",
+  "place": "Mauritius",
+  "status": {
+    "label": "Reported scarce on the main island in 1673",
+    "href": "#hugo-1673-few-remaining"
+  },
+  "source_labels": {
+    "de-jongh-1654-tortoises": {
+      "author": "De Jongh",
+      "work": "Letter to Batavia"
+    },
+    "van-laar-1667-daily-counts": {
+      "author": "Van Laar",
+      "work": "Day register"
+    },
+    "van-laar-1667-fat": {
+      "author": "Van Laar",
+      "work": "Day register"
+    },
+    "wreede-1669-fat": {
+      "author": "Wreede",
+      "work": "Day register"
+    },
+    "wreede-1670-islet": {
+      "author": "Wreede",
+      "work": "Day register"
+    },
+    "wreede-1671-proposal": {
+      "author": "Wreede",
+      "work": "Letter to Batavia"
+    },
+    "hugo-1673-fat-seekers": {
+      "author": "Hugo",
+      "work": "Journal extract"
+    },
+    "hugo-1673-few-remaining": {
+      "author": "Hugo",
+      "work": "Journal extract"
+    },
+    "hugo-1674-islet-tortoises": {
+      "author": "Hugo",
+      "work": "Journal extract"
+    },
+    "lamotius-1681-inspection": {
+      "author": "Baldin and Hermansz",
+      "work": "Inspection report"
+    },
+    "urbanus-1683-st-helena": {
+      "author": "Urbanus",
+      "work": "Letter to Lamotius"
+    },
+    "wapen-1615-30-april": {
+      "author": "’t Wapen van Amsterdam",
+      "work": "Ship’s journal"
+    },
+    "diodati-1698-tortoises": {
+      "author": "Diodati and council",
+      "work": "Letter to the Cape"
+    }
+  },
+  "map": {
+    "region": "mauritius",
+    "title": "Mauritius",
+    "places": [
+      {
+        "id": "mauritius-island",
+        "name": "Mauritius",
+        "coordinates": [
+          57.55,
+          -20.2833
+        ],
+        "precision": "Island-level. The offshore islets named in the registers lie north of the mapped area or are not identified.",
+        "coordinate_source": "https://vocab.getty.edu/page/tgn/7000714",
+        "entries": [
+          {
+            "target": "wapen-1615-30-april",
+            "label": "1615 · “Landt ende water schiltpadden”",
+            "summary": "The ship lay at an anchorage the journal calls the “Moluckse Ree”."
+          },
+          {
+            "target": "de-jongh-1654-tortoises",
+            "label": "1654 · De Jongh’s letter",
+            "summary": "De Jongh writes of “t' geheele landt”, the whole island."
+          },
+          {
+            "target": "wreede-1670-islet",
+            "label": "1670 · An islet near the “Hoy-berghs”",
+            "summary": "The register names five islets and does not say which one the party landed on."
+          },
+          {
+            "target": "wreede-1671-proposal",
+            "label": "1671 · “De buijten gelegene vijff eijlanden”",
+            "summary": "Wreede’s letter does not name the five offshore islands."
+          },
+          {
+            "target": "hugo-1673-fat-seekers",
+            "label": "1673 · The fat-seekers",
+            "summary": "Hugo names no place."
+          },
+          {
+            "target": "hugo-1673-few-remaining",
+            "label": "1673 · “Dun gesaeijt”",
+            "summary": "Hugo names no place."
+          },
+          {
+            "target": "lamotius-1681-inspection",
+            "label": "1681 · “Anckergats rivier”",
+            "summary": "The river named in the report has not been identified."
+          },
+          {
+            "target": "urbanus-1683-st-helena",
+            "label": "1683 · Tortoises taken aboard the President",
+            "summary": "Urbanus does not say where on the island the tortoises were taken."
+          },
+          {
+            "target": "diodati-1698-tortoises",
+            "label": "1698 · “Bij naar geen meer”",
+            "summary": "The council writes of the whole island."
+          }
+        ]
+      },
+      {
+        "id": "poste-de-flacq",
+        "name": "Poste de Flacq",
+        "coordinates": [
+          57.745,
+          -20.163
+        ],
+        "precision": "Bay-level. Pitot (1905) and Pretorius (1988) identify the “Vuyle Boght” of the registers with Poste de Flacq.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-20.163&mlon=57.745#map=12/-20.163/57.745",
+        "entries": [
+          {
+            "target": "van-laar-1667-daily-counts",
+            "label": "1667 · Tortoises counted",
+            "summary": "Van Laar’s party searched inland from the fat-rendering works at the Vuyle Boght."
+          },
+          {
+            "target": "van-laar-1667-fat",
+            "label": "1667 · Two half aams",
+            "summary": "The fat was rendered at the works at the Vuyle Boght."
+          },
+          {
+            "target": "wreede-1669-fat",
+            "label": "1669 · Four half aams",
+            "summary": "The sloop brought the fat-seekers back from the Vuyle Boght."
+          }
+        ]
+      },
+      {
+        "id": "grand-port",
+        "name": "Vieux Grand Port",
+        "coordinates": [
+          57.722,
+          -20.374
+        ],
+        "precision": "Site-level. The Company lodge stood at the south-east harbour.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-20.374&mlon=57.722#map=12/-20.374/57.722",
+        "entries": [
+          {
+            "target": "hugo-1674-islet-tortoises",
+            "label": "1674 · 320 tortoises landed",
+            "summary": "The sloop brought the tortoises to the lodge from an islet that Pitot (1905) identifies as Île Plate."
+          }
+        ]
+      }
+    ]
+  },
+  "tables": [
+    {
+      "id": "tortoise-fat",
+      "dataset": "mauritius-tortoise-fat"
+    }
+  ],
+  "gallery": {
+    "title": "Images",
+    "intro": "A print from the account of the 1598 Dutch voyage and plates of subfossil shells and skulls from Günther's 1877 monograph.",
+    "items": [
+      {
+        "src": "./assets/mauritius-tortoises-gallery/van-neck-mauritius-tortoises.webp",
+        "alt": "Detail of an engraving with two large tortoises, each marked 1, beside a dodo marked 2 and sailors with a net.",
+        "href": "https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-75.379",
+        "title": "Kamp van de Nederlanders op Mauritius, 1598",
+        "caption": "Plate 1600 · anonymous · account of the Van Neck–Van Warwijck voyage, later state no. 3 (detail) · Rijksmuseum · CC0"
+      },
+      {
+        "src": "./assets/mauritius-tortoises-gallery/gunther-1877-pl20.webp",
+        "alt": "Lithograph of subfossil tortoise shells from side, top and rear, with a separate fragmentary plastron.",
+        "href": "https://archive.org/details/giganticlandtort00brit/page/n156/mode/1up",
+        "title": "The gigantic land-tortoises (living and extinct) in the collection of the British Museum",
+        "caption": "1877 · Albert Günther; R. Mintern lith. · pl. XX (A–C T. inepta, D–E T. triserrata, assignments provisional) · public domain"
+      },
+      {
+        "src": "./assets/mauritius-tortoises-gallery/gunther-1877-pl23-skulls-a-b.webp",
+        "alt": "Lithograph of two tortoise skulls, each shown from above and below, labelled B and A.",
+        "href": "https://archive.org/details/giganticlandtort00brit/page/n164/mode/1up",
+        "title": "The gigantic land-tortoises (living and extinct) in the collection of the British Museum",
+        "caption": "1877 · Albert Günther; R. Mintern lith. · pl. XXIII, figs. A (T. triserrata) and B (T. inepta), detail · public domain"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/mauritius-tortoises-gallery/van-neck-mauritius-tortoises.webp",
+    "alt": "Detail of an engraving with two large tortoises, each marked 1, beside a dodo marked 2 and sailors with a net.",
+    "caption": "Engraving of the Dutch camp on Mauritius, 1600 (detail)",
+    "url": "#images"
+  }
+}

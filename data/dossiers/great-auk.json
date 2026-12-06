@@ -1,0 +1,9 @@
+{
+  "folio": ["Bird", "North Atlantic"],
+  "figure": {
+    "src": "./assets/great-auk-gallery/worm-1655-ink.webp",
+    "alt": "Seventeenth-century engraving of a standing great auk from Ole Worm's museum catalogue",
+    "caption": "Ole Worm, 1655",
+    "url": "#images"
+  }
+}

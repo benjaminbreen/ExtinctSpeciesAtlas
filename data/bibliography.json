@@ -63,12 +63,22 @@
       "Hugh Edwin Strickland and Alexander Gordon Melville, The Dodo and Its Kindred (1848), pp. 21–22, 125–126.",
       "London: Reeve, Benham, and Reeve.",
       "https://archive.org/details/dodoitskindredor00stri"
+    ],
+    "cheke-parish-2020": [
+      "Anthony S. Cheke and Jolyon C. Parish, “The Dodo and the Red Hen, A Saga of Extinction, Misunderstanding, and Name Transfer: A Review” (2020), Quaternary 3(1): 4.",
+      "Chronology of seventeenth-century reports of the dodo and the red hen on Mauritius and of the names used for them. DOI: 10.3390/quat3010004.",
+      "https://doi.org/10.3390/quat3010004"
+    ],
+    "parish-2013": [
+      "Jolyon C. Parish, The Dodo and the Solitaire: A Natural History (2013).",
+      "Bloomington: Indiana University Press. Contemporary accounts and illustrations of the dodo, with chapters on its anatomy and natural history.",
+      "https://iupress.org/9780253001030/the-dodo-and-the-solitaire/"
     ]
   },
   "bluebuck": {
     "husson-holthuis": [
       "A. M. Husson and L. B. Holthuis, “The earliest figures of the Blaauwbok, Hippotragus leucophaeus (Pallas, 1766) and of the Greater Kudu, Tragelaphus strepsiceros (Pallas, 1766)” (1975), Zoologische Mededelingen 49(5): 57–63.",
-      "Early descriptions and illustrations, including Pennant’s 1771 account.",
+      "The earliest published figures of the bluebuck, studied from the 1719 German and 1727 Dutch editions of Kolb’s account of the Cape.",
       "https://repository.naturalis.nl/pub/318339"
     ],
     "rookmaaker": [
@@ -80,6 +90,31 @@
       "Elisabeth Hempel et al., “Identifying the true number of specimens of the extinct blue antelope (Hippotragus leucophaeus)” (2021), Scientific Reports 11: 2100.",
       "Historical distribution, extinction, and identification of museum specimens. DOI: 10.1038/s41598-020-80142-2.",
       "https://doi.org/10.1038/s41598-020-80142-2"
+    ],
+    "husson-holthuis-1969": [
+      "A. M. Husson and L. B. Holthuis, “On the type of Antilope leucophaea Pallas, 1766, preserved in the collection of the Rijksmuseum van Natuurlijke Historie, Leiden,” Zoologische Mededelingen 44(11) (1969): 147–157.",
+      "History of the mounted Leiden skin from Amsterdam and Haarlem to Leiden, and its designation as lectotype of Pallas's species.",
+      "https://repository.naturalis.nl/pub/318078"
+    ],
+    "rookmaaker-1992": [
+      "L. C. Rookmaaker, “Additions and revisions to the list of specimens of the extinct blue antelope (Hippotragus leucophaeus),” Annals of the South African Museum 102 (1992): 131–141.",
+      "Revised list of museum specimens attributed to the bluebuck, with their histories.",
+      "https://www.biodiversitylibrary.org/part/75096"
+    ],
+    "glenn-2020": [
+      "Ian Glenn, “The Paris Bloubok (Hippotragus leucophaeus (Pallas, 1766) [Bovidae]) and its provenance,” Zoosystema 42(5) (2020): 77–84. DOI: 10.5252/zoosystema2020v42a5.",
+      "Argues for the provenance of the mounted skin in the Muséum national d’histoire naturelle, including the possible link to Levaillant.",
+      "https://doi.org/10.5252/zoosystema2020v42a5"
+    ],
+    "hempel-2022": [
+      "Elisabeth Hempel et al., “Blue turns to gray: paleogenomic insights into the evolutionary history and extinction of the blue antelope (Hippotragus leucophaeus),” Molecular Biology and Evolution 39(12) (2022): msac241. DOI: 10.1093/molbev/msac241.",
+      "Nuclear genome from the Stockholm skin and an early Holocene tooth, with a discussion of the extinction around 1800.",
+      "https://doi.org/10.1093/molbev/msac241"
+    ],
+    "hempel-2024": [
+      "Elisabeth Hempel et al., “Colonial-driven extinction of the blue antelope despite genomic adaptation to low population size,” Current Biology 34(9) (2024): 2020–2029.e6. DOI: 10.1016/j.cub.2024.03.051.",
+      "High-coverage genome of the Stockholm specimen, used to assess population size and the role of colonial-era hunting and land use.",
+      "https://doi.org/10.1016/j.cub.2024.03.051"
     ]
   },
   "warrah": {
@@ -92,9 +127,34 @@
       "James J. A. Blair, Salvaging Empire: Sovereignty, Natural Resources, and Environmental Science in the South Atlantic (Ithaca: Cornell University Press, 2023).",
       "Cites the October 1894 Falkland Islands Magazine.",
       "https://academic.oup.com/cornell-scholarship-online/book/55459"
+    ],
+    "austin-2013-warrah-origins": [
+      "Jeremy J. Austin, Julien Soubrier, Francisco J. Prevosti, Luciano Prates, Valentina Trejo, Francisco Mena and Alan Cooper, “The origins of the enigmatic Falkland Islands wolf,” Nature Communications 4 (2013): 1552.",
+      "Ancient DNA study dating the split of the warrah from its closest mainland relative and discussing how it reached the islands.",
+      "https://doi.org/10.1038/ncomms2570"
+    ],
+    "slater-2009-falklands-wolf": [
+      "Graham J. Slater, Olaf Thalmann, Jennifer A. Leonard, Rena M. Schweizer, Klaus-Peter Koepfli, John P. Pollinger, Nicolas J. Rawlence, Jeremy J. Austin, Alan Cooper and Robert K. Wayne, “Evolutionary history of the Falklands wolf,” Current Biology 19, no. 20 (2009): R937–R938.",
+      "DNA from museum specimens, placing the warrah among South American canids.",
+      "https://doi.org/10.1016/j.cub.2009.09.018"
+    ],
+    "sillero-zubiri-2015-iucn": [
+      "Claudio Sillero-Zubiri, “Dusicyon australis,” The IUCN Red List of Threatened Species 2015: e.T6923A82310440.",
+      "Conservation assessment recording the species as extinct and summarizing the history of its persecution.",
+      "https://doi.org/10.2305/IUCN.UK.2015-4.RLTS.T6923A82310440.en"
+    ],
+    "mivart-1890-canidae": [
+      "St. George Mivart, Dogs, Jackals, Wolves, and Foxes: A Monograph of the Canidæ (London: R. H. Porter and Dulau, 1890), pp. 26–28 and pl. VIII.",
+      "Synonymy and account of Canis antarcticus quoting Pernety, Byron and Darwin, with a coloured plate by J. G. Keulemans from a specimen brought from East Falkland.",
+      "https://archive.org/details/dogsjackalswolve00mivauoft/page/26/mode/2up"
     ]
   },
   "seacow": {
+    "sharko-2021": [
+      "F. S. Sharko et al., “Steller’s sea cow genome suggests this species began going extinct before the arrival of Paleolithic humans” (2021), Nature Communications 12, article 2215.",
+      "Includes an account of the sea cow’s diet, coastal habitat and historical range.",
+      "https://www.nature.com/articles/s41467-021-22567-5"
+    ],
     "royster": [
       "Georg Wilhelm Steller, De Bestiis Marinis, or, The Beasts of the Sea (1751), trans. Walter Miller and Jennie Emerson Miller, ed. Paul Royster (2011).",
       "Lincoln: University of Nebraska–Lincoln Libraries. Edited online text of the 1899 translation.",
@@ -136,6 +196,26 @@
       "Julian P. Hume and Lorna Steel, “Fight club: a unique weapon in the wing of the solitaire, Pezophaps solitaria” (2013), Biological Journal of the Linnean Society 110: 32–44.",
       "The carpal knob described by Leguat. DOI: 10.1111/bij.12087.",
       "https://doi.org/10.1111/bij.12087"
+    ],
+    "milne-edwards-1875": [
+      "Milne-Edwards, Alphonse. “Nouveaux documents sur l’époque de la disparition de la faune ancienne de l’île Rodrigue.” Annales des sciences naturelles, Zoologie, 6th ser., 2 (1875), art. 4, pp. 1–20.",
+      "Prints the French text of the Relation de l’île Rodrigue (c. 1726) with its solitaire description, and notes that Pingré in 1761 knew the bird only by hearsay.",
+      "https://archive.org/details/india.history.resource.90504/page/n246/mode/1up"
+    ],
+    "strickland-1849": [
+      "Strickland, H. E. “Supplementary Notices regarding the Dodo and its Kindred.” Annals and Magazine of Natural History, 2nd ser., 3 (1849): 136–139.",
+      "Reports and quotes d’Héguerty’s 1751 notice of solitaires on Rodrigues from the Nancy Mémoires.",
+      "https://archive.org/details/annalsmagazineof23lond"
+    ],
+    "cheke-hume-2008": [
+      "Cheke, Anthony, and Julian P. Hume. Lost Land of the Dodo: An Ecological History of Mauritius, Réunion and Rodrigues. London: T. & A. D. Poyser, 2008.",
+      "Ecological history of Rodrigues that sets the solitaire’s decline against settlement, the tortoise trade and introduced animals, with the historical sources.",
+      "https://books.google.com/books?vid=ISBN9780713665444"
+    ],
+    "young-2024": [
+      "Young, Mark T., Julian P. Hume, Michael O. Day, Robert P. Douglas, Zoë M. Simmons, Judith White, Markus O. Heller, and Neil J. Gostling. “The systematics and nomenclature of the Dodo and the Solitaire (Aves: Columbidae), and an overview of columbid family-group nomina.” Zoological Journal of the Linnean Society 201, no. 4 (2024): zlae086. doi:10.1093/zoolinnean/zlae086.",
+      "Reviews the naming history of Pezophaps solitaria and its classification among the pigeons.",
+      "https://doi.org/10.1093/zoolinnean/zlae086"
     ]
   },
   "aurochs": {
@@ -148,6 +228,183 @@
       "R. H. Major, ed. and trans., Notes upon Russia: Being a Translation of the Earliest Account of that Country, by Sigismund von Herberstein (1851–1852), 2 vols.",
       "London: Hakluyt Society. Introduction and notes to the translation.",
       "https://archive.org/details/notesuponrussiab01herbuoft"
+    ],
+    "vanvuure2002": [
+      "Cis van Vuure, “History, morphology and ecology of the aurochs (Bos primigenius)”, Lutra 45, no. 1 (2002): 3–17.",
+      "Summary of the documentary and osteological evidence, including Schneeberger’s letter and the Jaktorów inspection reports, with a graph of the herd’s decline.",
+      "https://www.zodion.nl/sites/default/files/2023-06/lutra_45-1.pdf"
+    ],
+    "vanvuure2005": [
+      "Cis van Vuure, Retracing the Aurochs: History, Morphology and Ecology of an Extinct Wild Ox (Sofia and Moscow: Pensoft, 2005).",
+      "Book-length study of the written sources, images and remains, including the Polish royal records.",
+      "https://search.worldcat.org/oclc/940879282"
+    ],
+    "wrzesniowski1878": [
+      "August Wrześniowski, “Studien zur Geschichte des polnischen Tur (Ur, Urus, Bos primigenius Bojanus)”, Zeitschrift für wissenschaftliche Zoologie 30, Supplement (1878): 493–555.",
+      "Collects the Polish, Latin and Italian testimony for the tur, including Schneeberger’s letter, Mucante’s diary and the Jaktorów lustrations, and argues for its distinction from the żubr.",
+      "https://archive.org/details/zeitschriftfurw3018unse_1"
+    ],
+    "gessner1602": [
+      "Conrad Gessner, Historiae animalium liber primus, De quadrupedibus viviparis (Frankfurt: Cambier, 1602).",
+      "Posthumous edition that prints, on pp. 141–142, the letters of Anton Schneeberger and Baron Bonarus on the thur of Masovia.",
+      "https://archive.org/details/ConradiGesnerimIGessA"
+    ]
+  },
+  "bluepigeon": {
+    "hume-2011": [
+      "Julian P. Hume, “Systematics, morphology, and ecology of pigeons and doves (Aves: Columbidae) of the Mascarene Islands, with three new species” (2011), Zootaxa 3124, 1–62.",
+      "Specimens, historical descriptions and illustrations of the Mauritius blue pigeon.",
+      "https://doi.org/10.11646/zootaxa.3124.1.1"
+    ],
+    "milne-edwards-oustalet-1893": [
+      "Alphonse Milne-Edwards and Émile Oustalet, “Notice sur quelques espèces d’oiseaux actuellement éteintes qui se trouvent représentées dans les collections du Muséum d’histoire naturelle”, in Centenaire de la fondation du Muséum d’histoire naturelle, 10 juin 1793 – 10 juin 1893: volume commémoratif (Paris: Imprimerie nationale, 1893); blue pigeon at pp. 224–235.",
+      "The account of the blue pigeon covers its names, the three known skins and their histories, and earlier travellers’ references, with extracts from Desjardins’s manuscript notes.",
+      "https://archive.org/details/centenairedelafo00musu/page/n239/mode/1up"
+    ],
+    "tuijn-1969": [
+      "P. Tuijn, “Notes on the extinct pigeon from Mauritius, Alectroenas nitidissima (Scopoli, 1786)”, Beaufortia 16, no. 218 (1969): 163–170.",
+      "Publishes eighteenth-century drawings of the bird in the Artis library, Amsterdam, with a note on its voice, and pen drawings from the Gelderland journal of 1601–1603 thought to show it.",
+      "https://repository.naturalis.nl/pub/504777/"
+    ],
+    "hume-winters-2016": [
+      "Julian P. Hume and Ria Winters, “Captive birds on Dutch Mauritius: bad-tempered parrots, warty pigeons and notes on other native animals”, Historical Biology 28, no. 6 (2016): 812–822.",
+      "Translates the report of Johannes Pretorius, on Mauritius from 1666 to 1669, who kept native birds in captivity, including pigeons.",
+      "https://doi.org/10.1080/08912963.2015.1036750"
+    ],
+    "cheke-hume-2008": [
+      "Anthony Cheke and Julian Hume, Lost Land of the Dodo: An Ecological History of Mauritius, Réunion and Rodrigues (London: T & AD Poyser, 2008).",
+      "Ecological history of the Mascarene Islands that discusses the decline and extinction of the native birds, including this pigeon.",
+      "https://doi.org/10.5040/9781472597656"
+    ]
+  },
+  "mauritius-tortoises": {
+    "pitot-1905": [
+      "Albert Pitot, T’Eylandt Mauritius: esquisses historiques (1598–1710) (1905).",
+      "Port Louis. History of the Dutch settlement drawn from VOC papers, with French paraphrases of reports on land tortoises from 1654 to the 1690s.",
+      "https://archive.org/details/teylandtmauriti00pitogoog"
+    ],
+    "kehlmaier-2019": [
+      "Christian Kehlmaier et al., “Ancient mitogenomics clarifies radiation of extinct Mascarene giant tortoises (Cylindraspis spp.)” (2019), Scientific Reports 9, article 17487.",
+      "Mitochondrial genomes from historical and subfossil material of all five Mascarene species, including the two Mauritius species, C. inepta and C. triserrata. DOI: 10.1038/s41598-019-54019-y.",
+      "https://doi.org/10.1038/s41598-019-54019-y"
+    ],
+    "austin-arnold-2001": [
+      "Jeremy J. Austin and E. Nicholas Arnold, “Ancient mitochondrial DNA and morphology elucidate an extinct island radiation of Indian Ocean giant tortoises (Cylindraspis)” (2001), Proceedings of the Royal Society of London B 268: 2515–2523.",
+      "Ancient mitochondrial DNA and morphology of the five Cylindraspis species, with the relationships of the two Mauritius species, C. triserrata and C. inepta. DOI: 10.1098/rspb.2001.1825.",
+      "https://doi.org/10.1098/rspb.2001.1825"
+    ],
+    "cheke-hume-2008": [
+      "Anthony Cheke and Julian Hume, Lost Land of the Dodo: An Ecological History of Mauritius, Réunion & Rodrigues (2008).",
+      "London: T & AD Poyser; New Haven: Yale University Press. Ecological history of the Mascarenes, with a chronology of historical reports of tortoises on Mauritius and its islets.",
+      "https://openlibrary.org/books/OL24561152M"
+    ],
+    "leibbrandt-1901": [
+      "H. C. V. Leibbrandt, Precis of the Archives of the Cape of Good Hope: Journal, 1662–1670 (1901), pp. 254–255.",
+      "Cape Town: W. A. Richards & Sons. English précis of Jan van Laar’s 1668 report on Mauritius, which places land tortoises near the Vuile Bocht.",
+      "https://archive.org/details/precisofarchives00cape_6"
+    ]
+  },
+  "sheldgoose": {
+    "cheke-hume-2008": [
+      "Anthony Cheke and Julian Hume, Lost Land of the Dodo: An Ecological History of Mauritius, Réunion & Rodrigues (2008).",
+      "London: T & AD Poyser; New Haven: Yale University Press. Ecological history of the Mascarenes, including the historical reports of geese on Mauritius.",
+      "https://openlibrary.org/books/OL24561152M"
+    ],
+    "hume-walters-2012": [
+      "Julian P. Hume and Michael Walters, Extinct Birds (2012).",
+      "London: T & AD Poyser. Includes a species account of the Mauritius sheldgoose.",
+      "https://openlibrary.org/books/OL28141226M"
+    ],
+    "pitot-1905": [
+      "Albert Pitot, T’Eylandt Mauritius: esquisses historiques (1598–1710) (1905).",
+      "Port Louis. French paraphrases of VOC papers, including the letter of Deodati and his council of 10 February 1698 stating that the wild geese had been exterminated under Lamotius.",
+      "https://archive.org/details/teylandtmauriti00pitogoog"
+    ],
+    "newton-gadow-1893": [
+      "Edward Newton and Hans Gadow, “On additional bones of the Dodo and other extinct birds of Mauritius obtained by Mr. Théodore Sauzier” (1893), Transactions of the Zoological Society of London 13: 281–302.",
+      "Original description of Sarcidiornis mauritianus, now Alopochen mauritiana, from a carpometacarpus and part of a pelvis (pp. 290–291). DOI: 10.1111/j.1469-7998.1893.tb00001.x.",
+      "https://archive.org/details/transactionsofzo13zool"
+    ]
+  },
+  "mauritius-duck": {
+    "newton-gadow-1893": [
+      "Edward Newton and Hans Gadow, “On additional bones of the Dodo and other extinct birds of Mauritius obtained by Mr. Théodore Sauzier” (1893), Transactions of the Zoological Society of London 13: 281–302.",
+      "Original description of Anas theodori from bones found on Mauritius (pp. 291–292). DOI: 10.1111/j.1469-7998.1893.tb00001.x.",
+      "https://archive.org/details/transactionsofzo13zool"
+    ],
+    "cheke-hume-2008": [
+      "Anthony Cheke and Julian Hume, Lost Land of the Dodo: An Ecological History of Mauritius, Réunion & Rodrigues (2008).",
+      "London: T & AD Poyser; New Haven: Yale University Press. Ecological history of the Mascarenes, including the historical reports of teal on Mauritius.",
+      "https://openlibrary.org/books/OL24561152M"
+    ],
+    "mourer-chauvire-1999": [
+      "Cécile Mourer-Chauviré, Roger Bour, Sonia Ribes and François Moutou, “The Avifauna of Réunion Island (Mascarene Islands) at the Time of the Arrival of the First Europeans” (1999), in Storrs L. Olson, ed., Avian Paleontology at the Close of the 20th Century, Smithsonian Contributions to Paleobiology 89: 1–38.",
+      "Bones from the Marais de l’Ermitage on Réunion referred to Anas theodori and compared with the Mauritius material (pp. 16–17).",
+      "https://archive.org/details/avianpaleontolo89soci"
+    ]
+  },
+  "macaw": {
+    "wiley-kirwan-2013": [
+      "Wiley, James W., and Guy M. Kirwan. “The extinct macaws of the West Indies, with special reference to Cuban Macaw Ara tricolor.” Bulletin of the British Ornithologists’ Club 133, no. 2 (2013): 125–156.",
+      "Reviews the historical evidence for West Indian macaws, Gundlach’s records, Perpiñá’s sightings, the Isle of Pines report and the 19 known skins of the Cuban macaw.",
+      "https://boc-online.org/bulletins/downloads/BBOC1332-PDFa.pdf"
+    ],
+    "olson-suarez-2008": [
+      "Olson, Storrs L., and William Suárez. “A fossil cranium of the Cuban Macaw Ara tricolor (Aves: Psittacidae) from Villa Clara Province, Cuba.” Caribbean Journal of Science 44, no. 3 (2008): 287–290. doi:10.18475/cjos.v44i3.a3.",
+      "Describes a skull from a Quaternary deposit in Villa Clara and discusses the bird’s probable diet of hard palm seeds.",
+      "https://doi.org/10.18475/cjos.v44i3.a3"
+    ],
+    "johansson-2018": [
+      "Johansson, Ulf S., Per G. P. Ericson, Mozes P. K. Blom, and Martin Irestedt. “The phylogenetic position of the extinct Cuban Macaw Ara tricolor based on complete mitochondrial genome sequences.” Ibis 160, no. 3 (2018): 666–672. doi:10.1111/ibi.12591.",
+      "Uses complete mitochondrial genomes to place the Cuban macaw as sister to a group of four large mainland Ara macaws (two red, two green), rather than to the Scarlet Macaw alone.",
+      "https://doi.org/10.1111/ibi.12591"
+    ],
+    "gundlach-1876": [
+      "Gundlach, Juan. Contribucion á la ornitologia cubana. Havana: Imprenta “La Antilla” de N. Cacho-Negrete, 1876.",
+      "Gundlach’s Spanish catalogue of Cuban birds; p. 126 gives his account of the macaw in the Ciénaga de Zapata.",
+      "https://archive.org/details/contribucionlaor00gund"
+    ],
+    "cory-1889": [
+      "Cory, Charles B. The Birds of the West Indies. Boston: Estes & Lauriat, 1889.",
+      "Reprints the Auk series; pp. 177–178 give the synonymy and description of Ara tricolor and Gundlach’s report that it might survive in the Cuban swamps.",
+      "https://archive.org/details/birdsofwestindie00cory"
+    ]
+  },
+  "saddle": {
+    "milne-edwards-1875": [
+      "Milne-Edwards, Alphonse. “Nouveaux documents sur l’époque de la disparition de la faune ancienne de l’île Rodrigue.” Annales des sciences naturelles, Zoologie, 6th ser., 2 (1875), art. 4, pp. 1–20.",
+      "Prints the anonymous Relation de l’île Rodrigue (c. 1726), Lenoir’s complaint of 1726 or 1727 about ships taking land tortoises, and extracts from Desforges-Boucher’s reports of 1759–1761 counting tortoise cargoes from Rodrigues.",
+      "https://archive.org/details/india.history.resource.90504/page/n246/mode/1up"
+    ],
+    "gunther-1877": [
+      "Günther, Albert. The Gigantic Land-Tortoises (Living and Extinct) in the Collection of the British Museum. London: British Museum, 1877.",
+      "Describes the subfossil Rodrigues tortoise bones and carapaces collected in 1874, identifies the Vosmaer and Duméril–Bibron specimens with them, and treats the Rodrigues tortoises as a single species.",
+      "https://archive.org/details/giganticlandtort00brit"
+    ],
+    "vaillant-1893": [
+      "Vaillant, Léon. “Les tortues éteintes de l’île Rodriguez, d’après les pièces conservées dans les galeries du Muséum.” In Centenaire de la fondation du Muséum d’histoire naturelle, 10 juin 1793–10 juin 1893: volume commémoratif, pp. 255–288, pl. I–III. Paris: Imprimerie nationale, 1893.",
+      "Describes and figures the Paris specimens, including the mounted male of Testudo vosmaeri and the type of T. peltastes, and reviews the historical accounts.",
+      "https://archive.org/details/centenairedelafo00musu"
+    ],
+    "bour-1980": [
+      "Bour, Roger. “Systématique des tortues terrestres des îles Mascareignes: genre Cylindraspis Fitzinger, 1835 (Reptilia, Chelonii).” Bulletin du Muséum national d’histoire naturelle, Paris, 4th ser., 2, section A, no. 3 (1980): 895–904.",
+      "Separates Cylindraspis peltastes from C. vosmaeri, gives the synonymies and type specimens, and lists the islets where Tafforet reported land tortoises.",
+      "https://archive.org/details/biostor-253277"
+    ],
+    "austin-arnold-2001": [
+      "Austin, Jeremy J., and E. Nicholas Arnold. “Ancient mitochondrial DNA and morphology elucidate an extinct island radiation of Indian Ocean giant tortoises (Cylindraspis).” Proceedings of the Royal Society of London B 268 (2001): 2515–2523. doi:10.1098/rspb.2001.1825.",
+      "Uses ancient DNA and morphology to show that the Mascarene tortoises, including the two Rodrigues species, form one island radiation.",
+      "https://doi.org/10.1098/rspb.2001.1825"
+    ],
+    "kehlmaier-2019": [
+      "Kehlmaier, Christian, et al. “Ancient mitogenomics clarifies radiation of extinct Mascarene giant tortoises (Cylindraspis spp.).” Scientific Reports 9 (2019): 17487. doi:10.1038/s41598-019-54019-y.",
+      "Mitochondrial genomes from museum and subfossil material, including both Rodrigues species, which are recovered as sister taxa; summarises their shell forms and sizes.",
+      "https://doi.org/10.1038/s41598-019-54019-y"
+    ],
+    "rhodin-2015": [
+      "Turtle Extinctions Working Group [Rhodin, Anders G. J., et al.]. “Turtles and tortoises of the world during the rise and global spread of humanity: first checklist and review of extinct Pleistocene and Holocene chelonians.” Chelonian Research Monographs 5, no. 8 (2015): 000e.1–66. doi:10.3854/crm.5.000e.fossil.checklist.v1.2015.",
+      "Checklist entries for Cylindraspis peltastes and C. vosmaeri with synonymies, sizes, and a summary of the eighteenth-century tortoise trade from Rodrigues.",
+      "https://doi.org/10.3854/crm.5.000e.fossil.checklist.v1.2015"
     ]
   }
 }

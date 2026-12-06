@@ -3,25 +3,45 @@
   "decisions": {
     "NL-HaNA_1.04.02_1059_0277": {
       "scope": "page",
-      "review_status": "needs_literature_check",
+      "review_status": "reviewed",
       "novelty_status": "possible_new",
-      "note": "17 and 21 April 1615, official Wapen van Amsterdam journal. Existing findings report an image check of these two entries. Remaining checks: Akveld/Houterman 1971, Parish pp. 99 and 164, Cheke/Hume 1615 references, Hume 2017 and Winters/Hume/Leenstra 2017. Novelty remains provisional.",
-      "reviewer": "Codex, transfer of existing pilot findings",
+      "note": "Literature check 5 Dec 2026 (findings/verification/literature-1615-1625-dodo.md). The dated prose-journal entries of 17 and 21 April 1615 were not found in Parish 2013 (searched in full), Cheke & Parish 2020 Table A1 and supplement, Parish 2012 sourcebook, Strickland 1848 or Oudemans 1917. Not read: Akveld & Houterman 1971, Winters, Hume & Leenstra 2017, Moree 1998 (snippets only), Cheke & Hume 2008 (snippets only). Verdict: not found in the literature read; novelty stays provisional until those are checked.",
+      "reviewer": "Claude (Fable 5.2) with Opus subagents; machine check, not read by a historian",
       "text_sha256": "ab65d8a20c226744caee1df9a4341a2a1e9edce4d01b80446e0cf0142adcbb72",
-      "updated_at": "2026-10-03",
-      "history": [],
-      "research_note": "research/extinction-pilot/findings/2026-09-30-mauritius-embedding-run.md"
+      "updated_at": "2026-12-05T19:06:28.544320+00:00",
+      "history": [
+        {
+          "scope": "page",
+          "review_status": "needs_literature_check",
+          "novelty_status": "possible_new",
+          "note": "17 and 21 April 1615, official Wapen van Amsterdam journal. Existing findings report an image check of these two entries. Remaining checks: Akveld/Houterman 1971, Parish pp. 99 and 164, Cheke/Hume 1615 references, Hume 2017 and Winters/Hume/Leenstra 2017. Novelty remains provisional.",
+          "reviewer": "Codex, transfer of existing pilot findings",
+          "text_sha256": "ab65d8a20c226744caee1df9a4341a2a1e9edce4d01b80446e0cf0142adcbb72",
+          "updated_at": "2026-10-03",
+          "research_note": "research/extinction-pilot/findings/2026-09-30-mauritius-embedding-run.md"
+        }
+      ]
     },
     "NL-HaNA_1.04.02_1059_0278": {
       "scope": "page",
-      "review_status": "needs_scan_check",
+      "review_status": "reviewed",
       "novelty_status": "possible_new",
-      "note": "30 April 1615 departure summary in the official journal. Existing findings state that this scan still needs checking. Literature checks are shared with the 17 and 21 April entries; do not count these pages as separate independent witnesses.",
-      "reviewer": "Codex, transfer of existing pilot findings",
+      "note": "Scan check 5 Dec 2026: the 30 April 1615 departure summary reads \"een goede verversinge gecregen / soe van dodersen - / landt ende water schiltpadden met meenichte\" (findings/verification/wapen-van-amsterdam-1615-dodo-entries.md). Same journal as scan 0277; not a separate witness. Literature verdict as for 0277: not found in the literature read; Akveld & Houterman 1971 and Winters, Hume & Leenstra 2017 unread. The opening entry (scan 0237) is in the first person of the under-merchant Willem van [Griens?]uen, so the attribution to Van Petten is doubtful.",
+      "reviewer": "Claude (Fable 5.2) with Opus subagents; machine check, not read by a historian",
       "text_sha256": "a0c3d782dfcadb4115f1f0ddf165cab30f4d6b1aa9fb4ca0da7d1788d7278d4d",
-      "updated_at": "2026-10-03",
-      "history": [],
-      "research_note": "research/extinction-pilot/findings/2026-09-30-mauritius-embedding-run.md"
+      "updated_at": "2026-12-05T19:23:33.646718+00:00",
+      "history": [
+        {
+          "scope": "page",
+          "review_status": "needs_scan_check",
+          "novelty_status": "possible_new",
+          "note": "30 April 1615 departure summary in the official journal. Existing findings state that this scan still needs checking. Literature checks are shared with the 17 and 21 April entries; do not count these pages as separate independent witnesses.",
+          "reviewer": "Codex, transfer of existing pilot findings",
+          "text_sha256": "a0c3d782dfcadb4115f1f0ddf165cab30f4d6b1aa9fb4ca0da7d1788d7278d4d",
+          "updated_at": "2026-10-03",
+          "research_note": "research/extinction-pilot/findings/2026-09-30-mauritius-embedding-run.md"
+        }
+      ]
     },
     "NL-HaNA_1.04.02_1059_0051": {
       "scope": "page",

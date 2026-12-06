@@ -1,0 +1,107 @@
+[
+  {
+    "record_id": "sonnerat-bluepigeon",
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "source_id": "sonnerat-1782",
+    "authority_id": "sonnerat",
+    "author": "Pierre Sonnerat",
+    "title": "Voyage aux Indes orientales et à la Chine",
+    "publication_date": 1782,
+    "printed_page": "176",
+    "scan_url": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/241",
+    "original_passage": "le dos, les ailes & le ventre sont d’un bleu foncé ; le croupion & la queue d’un rouge de carmin très-vif",
+    "translation": "the back, the wings and the belly are a deep blue; the rump and the tail a very vivid carmine red",
+    "place_verbatim": "l’île de France",
+    "record_label": "Plumage of the pigeon hollandais",
+    "summary": "Sonnerat describes the bird’s colours and the long, pointed feathers on its neck.",
+    "edition": "Sonnerat, Voyage aux Indes orientales et à la Chine, vol. II (Paris, 1782), p. 176.",
+    "credit": "Bibliothèque nationale de France · public domain",
+    "scan": "./assets/bluepigeon/sonnerat-p176.webp",
+    "regions": [
+      [
+        0.638,
+        0.442,
+        0.267,
+        0.021
+      ],
+      [
+        0.28,
+        0.466,
+        0.626,
+        0.022
+      ],
+      [
+        0.28,
+        0.49,
+        0.195,
+        0.022
+      ]
+    ],
+    "evidence_type": "Species description",
+    "identification_argument": "The section “Le Pigeon Hollandais” begins on p. 175. Page 176 names the île de France (Mauritius), describes the plumage, and refers to pl. CI. Hume (2011) identifies this description and plate with Alectroenas nitidissima.",
+    "discovery_page_ids": [
+      "rothschild-1907:00198"
+    ],
+    "scholarship_check": "Hume 2011, Zootaxa 3124, doi:10.11646/zootaxa.3124.1.1. The printed page uses a semicolon between the two colour clauses; the Wikisource OCR renders a comma. Long s is normalized and the line-end split ventre is joined.",
+    "language": "fr",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "place_key": "mauritius",
+    "scan_sha256": "59b8e639c38e9db9e51e5807c2a88e8dcbaf56bcd3b9a32536e23b8c7b9f68e0",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "oustalet-bluepigeon",
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "source_id": "oustalet-1896",
+    "authority_id": "oustalet",
+    "author": "Émile Oustalet",
+    "title": "Notice sur la faune ornithologique ancienne et moderne des îles Mascareignes",
+    "publication_date": 1896,
+    "observation_date": "1826 (collection reported retrospectively)",
+    "printed_page": "70",
+    "scan_url": "https://archive.org/details/annalesdessci831896miln/page/70/mode/1up",
+    "original_passage": "au moins jusqu’en 1826, époque à laquelle fut tué dans les forêts de la Savane, par M. E. Geoffroy, un individu",
+    "translation": "at least until 1826, the date at which an individual was killed in the forests of the Savane by M. E. Geoffroy",
+    "place_verbatim": "les forêts de la Savane",
+    "record_label": "The specimen from Savanne",
+    "summary": "Oustalet records the collection of a pigeon in the Savanne forests in 1826.",
+    "edition": "Oustalet, Annales des sciences naturelles, zoologie, 8th series, vol. III (1896), p. 70.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "scan": "./assets/bluepigeon/oustalet-p70.webp",
+    "regions": [
+      [
+        0.631,
+        0.117,
+        0.261,
+        0.021
+      ],
+      [
+        0.101,
+        0.138,
+        0.792,
+        0.021
+      ],
+      [
+        0.101,
+        0.159,
+        0.525,
+        0.022
+      ]
+    ],
+    "evidence_type": "Specimen history",
+    "identification_argument": "The account of Alectroenas nitidissima begins on p. 69. On p. 70 Oustalet names the collector, year, locality and later repository. He is recounting the specimen history decades after collection. His date is a lower bound on survival. GBIF lists Alectroenas nitidissimus (Scopoli, 1786) as accepted and A. nitidissima as a synonym (https://www.gbif.org/taxon/BM4V).",
+    "scholarship_check": "Hume 2011, Zootaxa 3124, doi:10.11646/zootaxa.3124.1.1, identifies the 1826 skin as the most recent known. The printed year of the volume is 1896.",
+    "language": "fr",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "place_key": "mauritius",
+    "scan_sha256": "958839853321d2e229ec0a0d453aa4041d76418278868ec073b7615d125b5952",
+    "novelty_status": "known",
+    "relationships": [],
+    "note": "Julien Desjardins kept the skin in his collection before it went to the museum in Port-Louis."
+  }
+]

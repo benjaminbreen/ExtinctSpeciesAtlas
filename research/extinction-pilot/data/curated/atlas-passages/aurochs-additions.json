@@ -1,0 +1,506 @@
+[
+ {
+  "record_id": "schneeberger-c1560-thur-names",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "gessner-1602-historia-animalium-i",
+  "authority_id": "schneeberger",
+  "author": "Anton Schneeberger",
+  "title": "De thuro seu thurone Masovitico",
+  "edition": "Conrad Gessner, Historiae animalium liber primus, De quadrupedibus viviparis (Frankfurt: Cambier, 1602), p. 141.",
+  "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+  "publication_date": 1602,
+  "sort_year": 1560,
+  "date_label": "c. 1559–1565",
+  "observation_date": "Letter to Conrad Gessner, written after the winter of 1557 and before Gessner’s death in December 1565",
+  "printed_page": "141",
+  "scan_url": "https://archive.org/details/ConradiGesnerimIGessA/page/n186/mode/1up",
+  "original_passage": "Thuros incolæ venatores bisontes & bubalos manifesto errore nominant: quidam tamen boues syluestres simpliciter ac melius appellant. Quidam Pyrrhicas boues nominandos censent quoad verior appellatio proferatur. Bobus domesticis admodum similes sunt, multò verò maiores, pilisque elegantioribus vestiti, cornua bina, in anteriorem partem incuruata, graciliaque habent.",
+  "translation": "The local hunters, by an obvious error, call the thuri bisons and buffaloes; some, however, call them simply, and better, wild oxen. Some think they should be named Pyrrhic oxen until a truer name is brought forward. They are very like domestic oxen, but much larger, and clothed in finer hair; they have two slender horns, curved forward.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "la",
+  "place_key": "europe",
+  "place_verbatim": "Thuri seu Thuronis Sarmatici seu Masouitici",
+  "record_label": "Thur distinguished from bison, c. 1560",
+  "summary": "Anton Schneeberger, writing to Conrad Gessner from Poland around 1560, says the hunters wrongly call the Masovian thuri bisons and describes them as large wild oxen with forward-curving horns.",
+  "evidence_type": "Letter",
+  "identification_argument": "The letter names the animal thur and places it in the Masovian forest near Sochaczew, where the royal aurochs herd at Jaktorów was kept. Schneeberger himself separates it from the bison: he calls the local hunters' use of “bisontes” and “bubalos” an error and prefers “wild oxen”, and he describes cattle-like animals with forward-curving horns, black bulls and differently coloured cows, which fits the aurochs and not the wisent. The identification is secure; how much Schneeberger saw himself and how much he took from the keepers (“ferunt”, “coniiciunt”) is not always clear.",
+  "note": "Gessner printed the letter in the posthumous second edition of 1602; it is not in the first edition of 1551.",
+  "scholarship_check": "Wrześniowski, “Studien zur Geschichte des polnischen Tur”, Z. wiss. Zool. 30 Suppl. (1878), pp. 504–505, quotes the letter from Gessner 1602 (he cites p. 145) and notes that it is not in the first edition; van Vuure, Lutra 45 (2002), pp. 7–9, cites “Schneeberger in Gesner 1602, pp. 141–142” for coat colour, sexual dimorphism, winter hay and the keepers, and draws the herd count in fig. 2 (p. 6) partly from it. The letter is absent from the 1551 Zurich edition (searched in the Internet Archive text of bub_gb_7z8ZzHJ_WRMC). Page image read 5 Dec 2026.",
+  "novelty_status": "known",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/gesner-1602-p141.webp",
+  "scan_sha256": "a8ee652a236f7fc167d1cb92c9f9cfb20375c59e0b9c9f037c9a12b71735a684",
+  "regions": [
+   [
+    0.6951,
+    0.6282,
+    0.1849,
+    0.0118
+   ],
+   [
+    0.0407,
+    0.64,
+    0.8393,
+    0.012
+   ],
+   [
+    0.0407,
+    0.6525,
+    0.8393,
+    0.0114
+   ],
+   [
+    0.0407,
+    0.6643,
+    0.8393,
+    0.0116
+   ],
+   [
+    0.0407,
+    0.6766,
+    0.4523,
+    0.0112
+   ]
+  ]
+ },
+ {
+  "record_id": "schneeberger-c1560-coat-and-range",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "gessner-1602-historia-animalium-i",
+  "authority_id": "schneeberger",
+  "author": "Anton Schneeberger",
+  "title": "De thuro seu thurone Masovitico",
+  "edition": "Conrad Gessner, Historiae animalium liber primus, De quadrupedibus viviparis (Frankfurt: Cambier, 1602), p. 141.",
+  "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+  "publication_date": 1602,
+  "sort_year": 1560,
+  "date_label": "c. 1559–1565",
+  "observation_date": "Letter to Conrad Gessner, c. 1559–1565",
+  "printed_page": "141",
+  "scan_url": "https://archive.org/details/ConradiGesnerimIGessA/page/n186/mode/1up",
+  "original_passage": "Mas dum nascitur pilos habet castanei coloris (schuuartz braun, dunckelbraun oder schuuartz-aschenfarb: plouuy Poloni nominant:) intra semestre verò tempus omnino nigrescunt, spinæ dorsi linea latitudine duorum digitorum subnigra permanente. Fœminæ supradictum colorem semper retinent, rarissimeq[ue] nigræ reperiuntur. Agunt in syluæ Herciniæ parte à Warschaula principatus Massouiæ primaria ciuitate quinque miliaribus distante, prope Sochaczouam & Koszkami pagos.",
+  "translation": "The male at birth has hair of a chestnut colour (in German “schwarzbraun, dunkelbraun oder schwarz-aschenfarb”; the Poles call it płowy), but within six months they turn wholly black, a line along the spine two fingers wide remaining blackish. The females always keep the colour mentioned above and are very rarely found black. They live in a part of the Hercynian forest five miles from Warsaw, the chief city of the duchy of Masovia, near the villages of Sochaczew and Koszkami.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "la",
+  "place_key": "europe",
+  "place_verbatim": "prope Sochaczouam & Koszkami pagos",
+  "record_label": "Coat colour of bulls and cows; the Masovian forest, c. 1560",
+  "summary": "Schneeberger reports that thur calves are born chestnut, that bulls turn black within six months while cows keep the lighter colour, and that the animals live in the forest near Sochaczew, five miles from Warsaw.",
+  "evidence_type": "Letter",
+  "identification_argument": "The letter names the animal thur and places it in the Masovian forest near Sochaczew, where the royal aurochs herd at Jaktorów was kept. Schneeberger himself separates it from the bison: he calls the local hunters' use of “bisontes” and “bubalos” an error and prefers “wild oxen”, and he describes cattle-like animals with forward-curving horns, black bulls and differently coloured cows, which fits the aurochs and not the wisent. The identification is secure; how much Schneeberger saw himself and how much he took from the keepers (“ferunt”, “coniiciunt”) is not always clear.",
+  "note": "The printed text calls the dorsal stripe “subnigra” (blackish); van Vuure (2002, p. 8) describes the bull’s stripe as light-coloured and warns that Gessner’s 1602 printing obscures the original sense of the sources. The miles are Polish miles; Koszkami has not been identified here.",
+  "scholarship_check": "Wrześniowski, “Studien zur Geschichte des polnischen Tur”, Z. wiss. Zool. 30 Suppl. (1878), pp. 504–505, quotes the letter from Gessner 1602 (he cites p. 145) and notes that it is not in the first edition; van Vuure, Lutra 45 (2002), pp. 7–9, cites “Schneeberger in Gesner 1602, pp. 141–142” for coat colour, sexual dimorphism, winter hay and the keepers, and draws the herd count in fig. 2 (p. 6) partly from it. The letter is absent from the 1551 Zurich edition (searched in the Internet Archive text of bub_gb_7z8ZzHJ_WRMC). Page image read 5 Dec 2026.",
+  "novelty_status": "known",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/gesner-1602-p141.webp",
+  "scan_sha256": "a8ee652a236f7fc167d1cb92c9f9cfb20375c59e0b9c9f037c9a12b71735a684",
+  "regions": [
+   [
+    0.2037,
+    0.7,
+    0.6764,
+    0.012
+   ],
+   [
+    0.0407,
+    0.7116,
+    0.8393,
+    0.0121
+   ],
+   [
+    0.0407,
+    0.7245,
+    0.8393,
+    0.0112
+   ],
+   [
+    0.0407,
+    0.7361,
+    0.8393,
+    0.0116
+   ],
+   [
+    0.0407,
+    0.7478,
+    0.4491,
+    0.0127
+   ]
+  ]
+ },
+ {
+  "record_id": "schneeberger-c1560-hay-and-numbers",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "gessner-1602-historia-animalium-i",
+  "authority_id": "schneeberger",
+  "author": "Anton Schneeberger",
+  "title": "De thuro seu thurone Masovitico",
+  "edition": "Conrad Gessner, Historiae animalium liber primus, De quadrupedibus viviparis (Frankfurt: Cambier, 1602), p. 141.",
+  "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+  "publication_date": 1602,
+  "sort_year": 1560,
+  "date_label": "c. 1559–1565",
+  "observation_date": "Letter to Conrad Gessner, c. 1559–1565; refers to losses in the winter of 1557",
+  "printed_page": "141",
+  "scan_url": "https://archive.org/details/ConradiGesnerimIGessA/page/n186/mode/1up",
+  "original_passage": "datur verò etiam fœnum quod æstatis tempore rustici prædictorum pagorum pro thuris comparauerunt, in æstate in agros syluis relictis exeunt, frumentaque demessa deuorant, saturique reliquum cornubus disijciunt; nisi canibus depellantur. Ferunt quinquagesimo septimo anno plures ob frigoris vehementiam obijsse, nunc verò vltrà quinquaginta esse conijciunt, certus enim eorum numerus celatus, nescio qua superstitione moti id factitant.",
+  "translation": "They are also given hay, which the peasants of the said villages have gathered in summer for the thuri. In summer they leave the woods for the fields, devour the reaped grain, and when sated scatter the rest with their horns, unless they are driven off with dogs. It is said that in the year [15]57 many died because of the severity of the cold; now they reckon there are more than fifty, for the exact number is kept secret: they do this moved by some superstition, I do not know what.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "la",
+  "place_key": "europe",
+  "place_verbatim": "prædictorum pagorum",
+  "record_label": "Winter hay; losses in 1557; more than fifty animals, c. 1560",
+  "summary": "Schneeberger reports that peasants made hay for the thuri, that many died in the hard winter of 1557, and that the keepers reckoned more than fifty remained but kept the exact number secret.",
+  "evidence_type": "Letter",
+  "identification_argument": "The letter names the animal thur and places it in the Masovian forest near Sochaczew, where the royal aurochs herd at Jaktorów was kept. Schneeberger himself separates it from the bison: he calls the local hunters' use of “bisontes” and “bubalos” an error and prefers “wild oxen”, and he describes cattle-like animals with forward-curving horns, black bulls and differently coloured cows, which fits the aurochs and not the wisent. The identification is secure; how much Schneeberger saw himself and how much he took from the keepers (“ferunt”, “coniiciunt”) is not always clear.",
+  "note": "The count is the keepers’ estimate as reported to Schneeberger, not his own tally.",
+  "scholarship_check": "Wrześniowski, “Studien zur Geschichte des polnischen Tur”, Z. wiss. Zool. 30 Suppl. (1878), pp. 504–505, quotes the letter from Gessner 1602 (he cites p. 145) and notes that it is not in the first edition; van Vuure, Lutra 45 (2002), pp. 7–9, cites “Schneeberger in Gesner 1602, pp. 141–142” for coat colour, sexual dimorphism, winter hay and the keepers, and draws the herd count in fig. 2 (p. 6) partly from it. The letter is absent from the 1551 Zurich edition (searched in the Internet Archive text of bub_gb_7z8ZzHJ_WRMC). Page image read 5 Dec 2026.",
+  "novelty_status": "known",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/gesner-1602-p141.webp",
+  "scan_sha256": "a8ee652a236f7fc167d1cb92c9f9cfb20375c59e0b9c9f037c9a12b71735a684",
+  "regions": [
+   [
+    0.0769,
+    0.7964,
+    0.8031,
+    0.011
+   ],
+   [
+    0.0407,
+    0.8078,
+    0.8393,
+    0.0116
+   ],
+   [
+    0.0407,
+    0.8196,
+    0.8393,
+    0.0121
+   ],
+   [
+    0.0407,
+    0.8318,
+    0.8393,
+    0.0116
+   ],
+   [
+    0.0407,
+    0.8435,
+    0.0795,
+    0.0118
+   ]
+  ]
+ },
+ {
+  "record_id": "graziani-c1564-uri-and-bisons",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "graziani-1669-de-vita-commendoni",
+  "authority_id": "graziani",
+  "author": "Antonio Maria Graziani",
+  "title": "De vita Joannis Francisci Commendoni cardinalis",
+  "edition": "Antonio Maria Graziani, De vita Joannis Francisci Commendoni cardinalis libri quatuor, ed. Roger Akakia (Paris: Sébastien Mabre-Cramoisy, 1669), p. 159.",
+  "credit": "Bibliothèque municipale de Lyon / Google Books / Internet Archive · public domain",
+  "publication_date": 1669,
+  "sort_year": 1564,
+  "date_label": "1563–1565 · pr. 1669",
+  "observation_date": "During Commendone’s legation to Poland, October 1563 – December 1565; written before Graziani’s death in 1611",
+  "printed_page": "159",
+  "scan_url": "https://archive.org/details/bub_gb_r4Y82L8dvkQC/page/n194/mode/1up",
+  "original_passage": "Ex omnibus maximè differunt à nostris Uri, ac Bissontes, sylvester vterque bos, vtrique natura ferè eadem, sed species diversa, etsi plerique auctores nullo discrimine eos tradidêre.",
+  "translation": "Of all of them, the ones that differ most from ours are the uri and the bisons: each a wild ox, both of nearly the same nature, but different in kind, although most authors have reported them without distinction.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "la",
+  "place_key": "europe",
+  "place_verbatim": "Mazoviæ sylvis circa Ravam",
+  "record_label": "Uri and bisons as distinct wild oxen, 1560s",
+  "summary": "Antonio Maria Graziani, secretary to the papal legate Commendone in Poland in 1563–1565, states that the urus and the bison are distinct kinds of wild ox, though most authors had not separated them.",
+  "evidence_type": "Biography",
+  "identification_argument": "Graziani names both animals, “Uri” and “Bissontes”, and states that they are different species although many authors had not distinguished them; he then describes the bison separately on p. 160 (mane, beard, larger twisted horns). His urus is like a domestic ox apart from its rougher, blackish coat and larger size, which fits the aurochs. The identification of the urus with the aurochs is secure; the account of the uri in Masovia is hearsay (“feruntur”).",
+  "note": "The same page reports that herds of uri were said to live in the Masovian forests around Rawa and that killing them without the king’s authority was a capital offence.",
+  "scholarship_check": "A Polish translation of this chapter is printed in J. U. Niemcewicz, Zbiór pamiętników historycznych o dawnej Polszcze, vol. I (Warsaw, 1822), pp. 76–78 (read in the Internet Archive text of zbirpamitnikwhi03niemgoog, not checked on the page image). Not cited in Wrześniowski 1878 (text search) or van Vuure 2002 (text search); van Vuure 2005 and Rokosz 1995 not read. Page image read 5 Dec 2026.",
+  "novelty_status": "not_assessed",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/graziani-1669-p159.webp",
+  "scan_sha256": "24eb0d11085af921a9ed7b9108315cfd8f5b0fed73415e50e4fb893c549f8d1d",
+  "regions": [
+   [
+    0.5484,
+    0.1668,
+    0.1237,
+    0.024
+   ],
+   [
+    0.0787,
+    0.1912,
+    0.5934,
+    0.024
+   ],
+   [
+    0.0787,
+    0.216,
+    0.5934,
+    0.024
+   ],
+   [
+    0.0787,
+    0.2388,
+    0.5934,
+    0.024
+   ],
+   [
+    0.0787,
+    0.262,
+    0.4078,
+    0.024
+   ]
+  ]
+ },
+ {
+  "record_id": "graziani-c1564-calves-in-prussia",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "graziani-1669-de-vita-commendoni",
+  "authority_id": "graziani",
+  "author": "Antonio Maria Graziani",
+  "title": "De vita Joannis Francisci Commendoni cardinalis",
+  "edition": "Antonio Maria Graziani, De vita Joannis Francisci Commendoni cardinalis libri quatuor, ed. Roger Akakia (Paris: Sébastien Mabre-Cramoisy, 1669), p. 159.",
+  "credit": "Bibliothèque municipale de Lyon / Google Books / Internet Archive · public domain",
+  "publication_date": 1669,
+  "sort_year": 1564,
+  "date_label": "1563–1565 · pr. 1669",
+  "observation_date": "During a visit to Ducal Prussia while Commendone was with Cardinal Hosius at Heilsberg, 1563–1565",
+  "printed_page": "159",
+  "scan_url": "https://archive.org/details/bub_gb_r4Y82L8dvkQC/page/n194/mode/1up",
+  "original_passage": "In Prussia vitulos vidi, quos stabulo emissos celeri sanè motu concursantes, & lascivientes spectavi.",
+  "translation": "In Prussia I saw calves, which I watched, let out of the stall, running about together with quick movements and frisking.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "la",
+  "place_key": "europe",
+  "place_verbatim": "In Prussia",
+  "record_label": "Urus calves seen in Prussia, 1560s",
+  "summary": "Graziani says that in Prussia he saw calves, let out of a stall, running and playing; the passage belongs to his account of the urus.",
+  "evidence_type": "Biography",
+  "identification_argument": "Graziani names both animals, “Uri” and “Bissontes”, and states that they are different species although many authors had not distinguished them; he then describes the bison separately on p. 160 (mane, beard, larger twisted horns). His urus is like a domestic ox apart from its rougher, blackish coat and larger size, which fits the aurochs. The identification of the urus with the aurochs is secure; the account of the uri in Masovia is hearsay (“feruntur”). The calves are not named in the sentence; they are taken to be urus calves because the sentence stands within the account of the uri, between their Masovian range and the eating of their flesh, before the separate account of the bison.",
+  "note": "The calves were kept animals, let out of a stall; the text does not say where in Prussia, though the chapter describes Graziani’s visit to Duke Albert of Prussia and his game enclosure.",
+  "scholarship_check": "A Polish translation of this chapter is printed in J. U. Niemcewicz, Zbiór pamiętników historycznych o dawnej Polszcze, vol. I (Warsaw, 1822), pp. 76–78 (read in the Internet Archive text of zbirpamitnikwhi03niemgoog, not checked on the page image). Not cited in Wrześniowski 1878 (text search) or van Vuure 2002 (text search); van Vuure 2005 and Rokosz 1995 not read. Page image read 5 Dec 2026.",
+  "novelty_status": "not_assessed",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/graziani-1669-p159.webp",
+  "scan_sha256": "24eb0d11085af921a9ed7b9108315cfd8f5b0fed73415e50e4fb893c549f8d1d",
+  "regions": [
+   [
+    0.0787,
+    0.546,
+    0.5934,
+    0.024
+   ],
+   [
+    0.0787,
+    0.5692,
+    0.5934,
+    0.024
+   ],
+   [
+    0.0787,
+    0.5936,
+    0.0844,
+    0.024
+   ]
+  ]
+ },
+ {
+  "record_id": "royal-judgment-1597-jaktorow",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "balinski-lipinski-1843-starozytna-polska-i",
+  "authority_id": "sigismund-iii",
+  "author": "Sigismund III Vasa",
+  "title": "Judgment concerning the village of Jaktorów, 1597",
+  "edition": "Michał Baliński and Tymoteusz Lipiński, Starożytna Polska pod względem historycznym, jeograficznym i statystycznym opisana, vol. I (Warsaw: S. Orgelbrand, 1843), p. 585. Judgment of 1597 as quoted there; the manuscript was not seen.",
+  "credit": "University of California / Google Books / Internet Archive · public domain",
+  "publication_date": 1843,
+  "sort_year": 1597,
+  "date_label": "1597 · pr. 1843",
+  "observation_date": "1597",
+  "printed_page": "585",
+  "scan_url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n585/mode/1up",
+  "original_passage": "Starosta Sochacz. ma tego przestrzegacz iakoby puscza Nasza gdzie Tur przebywa od poddanich przerzeczonych pustoszona niebyła, zeby Turowie zwierz Nasz mieli swe dawne stanowiska",
+  "translation": "The starosta of Sochaczew is to see to it that Our forest, where the tur lives, is not laid waste by the aforesaid subjects, so that the tury, Our beasts, may keep their old haunts.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "pl",
+  "place_key": "europe",
+  "place_verbatim": "puscza Nasza gdzie Tur przebywa",
+  "record_label": "Royal judgment protecting the tur’s forest, 1597",
+  "summary": "A royal judgment of 1597, quoted by Baliński and Lipiński in 1843, forbids the peasants of Jaktorów to graze or cut hay where the tury live and orders the starosta of Sochaczew to keep the forest from being laid waste.",
+  "evidence_type": "Royal judgment",
+  "identification_argument": "Polish “tur” is the aurochs and “żubr” the wisent in sixteenth- and seventeenth-century usage; the judgment concerns the Jaktorów forest, where Schneeberger and the royal inspectors place the herd of tury. Herberstein and Schneeberger name the Masovian animal thur, and Herberstein and Graziani distinguish it from the bison. The identification rests on this usage and the place, not on any description in the judgment.",
+  "note": "Known here only from the 1843 quotation, which gives no archival reference; issued in the king’s name (“Nasz”), presumably by a royal court.",
+  "scholarship_check": "Wrześniowski 1878, p. 546, paraphrases the 1597 judgment and the 1599, 1602 and 1620 lustrations, citing Baliński and Lipiński I, pp. 584–585, 588, and F. P. Jarocki, Pisma rozmaite (Warsaw, 1830), p. 280 note, for the 1564, 1602 and 1630 lustrations; van Vuure 2002, p. 6 (fig. 2) and p. 9, uses the inspection reports through Łukaszewicz 1952 and Kądzierska 1959 (not read). Baliński and Lipiński quote without an archival reference. Page image read 5 Dec 2026.",
+  "novelty_status": "known",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/balinski-1843-p585.webp",
+  "scan_sha256": "91605fe25c06dfa1d9691dd50e757419dfeab2bb4a2b3bd707eb34a6bc37747d",
+  "regions": [
+   [
+    0.0952,
+    0.1641,
+    0.792,
+    0.0271
+   ],
+   [
+    0.0952,
+    0.1907,
+    0.792,
+    0.0273
+   ],
+   [
+    0.0952,
+    0.218,
+    0.792,
+    0.0226
+   ],
+   [
+    0.0952,
+    0.245,
+    0.388,
+    0.0223
+   ]
+  ]
+ },
+ {
+  "record_id": "lustration-1599-jaktorow",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "balinski-lipinski-1843-starozytna-polska-i",
+  "authority_id": "masovian-lustrators",
+  "author": "Royal lustrators of Masovia",
+  "title": "Lustration of the royal estates, 1599",
+  "edition": "Michał Baliński and Tymoteusz Lipiński, Starożytna Polska pod względem historycznym, jeograficznym i statystycznym opisana, vol. I (Warsaw: S. Orgelbrand, 1843), p. 585. Lustration of 1599 as quoted there; the manuscript was not seen.",
+  "credit": "University of California / Google Books / Internet Archive · public domain",
+  "publication_date": 1843,
+  "sort_year": 1599,
+  "date_label": "1599 · pr. 1843",
+  "observation_date": "1599",
+  "printed_page": "585",
+  "scan_url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n585/mode/1up",
+  "original_passage": "Tych Turow teraz nimasz więcey wszitkich tylko 24 z młodemi. Kiedysmy pytali łowcow Kozłowskich, czoby za przycina tego ze ich mało, powiedzieli ze częsczią zabiaią sie sami, częsczią ich niemało pozdychało przesłey zimy",
+  "translation": "Of these tury there are now no more than 24 in all, with the young. When we asked the Kozłowski huntsmen what was the reason that there were so few of them, they said that partly they kill one another, and partly a good many of them died last winter.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "pl",
+  "place_key": "europe",
+  "place_verbatim": "Puscza Jaktorowska",
+  "record_label": "24 tury with the young, 1599",
+  "summary": "The royal inspectors of 1599 count 24 tury, young included, in the Jaktorów forest and record the huntsmen’s explanation: fighting among the animals and deaths in the previous winter.",
+  "evidence_type": "Official report",
+  "identification_argument": "The inspectors write of “Thurowie” in the Jaktorów forest and distinguish a “thurzica” (tur cow). Polish “tur” is the aurochs and “żubr” the wisent in this period, and the Jaktorów herd is the one described by Schneeberger. The identification rests on the name and the place; the report gives no description of the animals.",
+  "note": "Quoted by Baliński and Lipiński (1843) without an archival reference. The same lustration gives the forest as two and a half miles long and two miles wide.",
+  "scholarship_check": "Wrześniowski 1878, p. 546, paraphrases the 1597 judgment and the 1599, 1602 and 1620 lustrations, citing Baliński and Lipiński I, pp. 584–585, 588, and F. P. Jarocki, Pisma rozmaite (Warsaw, 1830), p. 280 note, for the 1564, 1602 and 1630 lustrations; van Vuure 2002, p. 6 (fig. 2) and p. 9, uses the inspection reports through Łukaszewicz 1952 and Kądzierska 1959 (not read). Baliński and Lipiński quote without an archival reference. Page image read 5 Dec 2026.",
+  "novelty_status": "known",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/balinski-1843-p585.webp",
+  "scan_sha256": "91605fe25c06dfa1d9691dd50e757419dfeab2bb4a2b3bd707eb34a6bc37747d",
+  "regions": [
+   [
+    0.314,
+    0.3265,
+    0.5732,
+    0.0218
+   ],
+   [
+    0.0952,
+    0.353,
+    0.792,
+    0.0223
+   ],
+   [
+    0.0952,
+    0.3801,
+    0.792,
+    0.0271
+   ],
+   [
+    0.0952,
+    0.4074,
+    0.792,
+    0.0218
+   ],
+   [
+    0.0952,
+    0.434,
+    0.3868,
+    0.0271
+   ]
+  ]
+ },
+ {
+  "record_id": "lustration-1620-jaktorow",
+  "taxon_ids": [
+   "aurochs"
+  ],
+  "source_id": "balinski-lipinski-1843-starozytna-polska-i",
+  "authority_id": "masovian-lustrators",
+  "author": "Royal lustrators of Masovia",
+  "title": "Lustration of the royal estates, 1620",
+  "edition": "Michał Baliński and Tymoteusz Lipiński, Starożytna Polska pod względem historycznym, jeograficznym i statystycznym opisana, vol. I (Warsaw: S. Orgelbrand, 1843), p. 585. Lustration of 1620 as quoted there; the manuscript was not seen.",
+  "credit": "University of California / Google Books / Internet Archive · public domain",
+  "publication_date": 1843,
+  "sort_year": 1620,
+  "date_label": "1620 · pr. 1843",
+  "observation_date": "1620",
+  "printed_page": "585",
+  "scan_url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n585/mode/1up",
+  "original_passage": "napisano w lustratiei 1601 r., ze miało bydz w puszczy Jakturowskiei thurow 4, thurzica 1. Teras niemasz ieno iedna thurzica.",
+  "translation": "It was written in the lustration of 1601 that there were to be 4 tury and 1 tur cow in the Jaktorów forest. Now there is only one tur cow.",
+  "translation_credit": "English translation by Claude for the Atlas.",
+  "language": "pl",
+  "place_key": "europe",
+  "place_verbatim": "puszczy Jakturowskiei",
+  "record_label": "One tur cow left, 1620",
+  "summary": "The royal inspectors of 1620 note that the previous lustration had recorded four tury and one tur cow in the Jaktorów forest, and that only one cow now remained.",
+  "evidence_type": "Official report",
+  "identification_argument": "The inspectors write of “Thurowie” in the Jaktorów forest and distinguish a “thurzica” (tur cow). Polish “tur” is the aurochs and “żubr” the wisent in this period, and the Jaktorów herd is the one described by Schneeberger. The identification rests on the name and the place; the report gives no description of the animals.",
+  "note": "Baliński and Lipiński print “1601” for the earlier lustration, which Wrześniowski (1878) dates 1602. The report that this last cow died in 1627 comes from the lustration of 1630, not seen here.",
+  "scholarship_check": "Wrześniowski 1878, p. 546, paraphrases the 1597 judgment and the 1599, 1602 and 1620 lustrations, citing Baliński and Lipiński I, pp. 584–585, 588, and F. P. Jarocki, Pisma rozmaite (Warsaw, 1830), p. 280 note, for the 1564, 1602 and 1630 lustrations; van Vuure 2002, p. 6 (fig. 2) and p. 9, uses the inspection reports through Łukaszewicz 1952 and Kądzierska 1959 (not read). Baliński and Lipiński quote without an archival reference. Page image read 5 Dec 2026.",
+  "novelty_status": "known",
+  "relationships": [],
+  "scan": "./assets/aurochs-pages/balinski-1843-p585.webp",
+  "scan_sha256": "91605fe25c06dfa1d9691dd50e757419dfeab2bb4a2b3bd707eb34a6bc37747d",
+  "regions": [
+   [
+    0.81,
+    0.5154,
+    0.0772,
+    0.0271
+   ],
+   [
+    0.0952,
+    0.5422,
+    0.792,
+    0.0223
+   ],
+   [
+    0.0952,
+    0.569,
+    0.792,
+    0.0221
+   ],
+   [
+    0.0952,
+    0.5961,
+    0.1848,
+    0.0223
+   ]
+  ]
+ }
+]

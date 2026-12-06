@@ -1,0 +1,181 @@
+{
+  "folio": [
+    "Bird",
+    "Indian Ocean"
+  ],
+  "description": "A forest pigeon with long neck feathers, dark blue wings and a carmine tail.",
+  "place": "Mauritius",
+  "source_labels": {
+    "sonnerat-bluepigeon": {
+      "author": "Sonnerat",
+      "work": "Voyage aux Indes orientales"
+    },
+    "oustalet-bluepigeon": {
+      "author": "Oustalet",
+      "work": "Notice sur la faune ornithologique"
+    },
+    "cauche-1651-bluepigeon": {
+      "author": "Cauche",
+      "work": "Relation du voyage"
+    },
+    "bernardin-1773-bluepigeon": {
+      "author": "Bernardin de Saint-Pierre",
+      "work": "Voyage à l’Isle de France"
+    },
+    "scopoli-1786-bluepigeon": {
+      "author": "Scopoli",
+      "work": "Deliciae florae et faunae insubricae"
+    },
+    "levaillant-1808-bluepigeon": {
+      "author": "Levaillant",
+      "work": "Oiseaux d’Afrique"
+    },
+    "milbert-1812-bluepigeon": {
+      "author": "Milbert",
+      "work": "Voyage pittoresque à l’Île-de-France"
+    },
+    "desjardins-1829-bluepigeon": {
+      "author": "Desjardins",
+      "work": "Catalogue of his collection"
+    },
+    "newton-1879-bluepigeon": {
+      "author": "Newton",
+      "work": "Proceedings of the Zoological Society"
+    }
+  },
+  "status": {
+    "label": "Specimen collected in 1826",
+    "href": "#oustalet-bluepigeon"
+  },
+  "figure": {
+    "src": "./assets/bluepigeon/sonnerat-pl101.webp",
+    "alt": "Sonnerat’s engraving shows the pigeon perched on a branch, its long neck feathers hanging over its breast.",
+    "caption": "Fessard after Sonnerat, 1782, pl. 101 · BnF",
+    "url": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/242"
+  },
+  "map": {
+    "region": "mauritius",
+    "title": "Mauritius",
+    "places": [
+      {
+        "id": "mauritius-island",
+        "name": "Mauritius",
+        "coordinates": [
+          57.55,
+          -20.2833
+        ],
+        "precision": "Island-level",
+        "coordinate_source": "https://vocab.getty.edu/page/tgn/7000714",
+        "entries": [
+          {
+            "target": "sonnerat-bluepigeon",
+            "label": "1782 · Sonnerat’s description",
+            "summary": "Sonnerat places the blue pigeon on the Île de France, the name then used for Mauritius."
+          },
+          {
+            "target": "cauche-1651-bluepigeon",
+            "label": "1638 · Cauche’s “ramiers”",
+            "summary": "Cauche’s sentence covers Mauritius and Madagascar together."
+          },
+          {
+            "target": "bernardin-1773-bluepigeon",
+            "label": "1769 · The “pigeon Hollandois”",
+            "summary": "Bernardin de Saint-Pierre lists the bird among those of the Île de France."
+          },
+          {
+            "target": "milbert-1812-bluepigeon",
+            "label": "1812 · Seen in the river valleys",
+            "summary": "Milbert names no river or district."
+          }
+        ]
+      },
+      {
+        "id": "savanne",
+        "name": "Savanne",
+        "coordinates": [
+          57.5,
+          -20.4667
+        ],
+        "precision": "District-level",
+        "coordinate_source": "https://assets.publishing.service.gov.uk/media/68aee3232f18566482155890/Mauritius_Toponymic_Factfile.pdf#page=3",
+        "entries": [
+          {
+            "target": "oustalet-bluepigeon",
+            "label": "1826 · A bird collected in Savanne",
+            "summary": "Oustalet records that E. Geoffroy shot the pigeon in the forests of Savanne."
+          },
+          {
+            "target": "desjardins-1829-bluepigeon",
+            "label": "1826 · Desjardins’s catalogue entry",
+            "summary": "The catalogue records the bird as killed in the forests of the Savane."
+          }
+        ]
+      },
+      {
+        "id": "port-louis",
+        "name": "Port Louis",
+        "coordinates": [
+          57.5061,
+          -20.139
+        ],
+        "precision": "City-level",
+        "coordinate_source": "https://ungegn.un.org/dashboard/cities/details?id=36",
+        "entries": [
+          {
+            "target": "oustalet-bluepigeon",
+            "label": "The museum specimen",
+            "summary": "Oustalet traced the Savanne skin from Julien Desjardins’s collection to the museum in Port Louis."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "Sketches from the journal of the Gelderland (1601–1603), engravings published in 1782 and 1808, and two surviving mounted skins.",
+    "items": [
+      {
+        "src": "./assets/bluepigeon-gallery/gelderland-pigeon-1.webp",
+        "alt": "Pen sketch of a pigeon drawn upright, with long bristling feathers on the head and neck.",
+        "href": "https://commons.wikimedia.org/wiki/File:Gelderland1601-1603_Alectroenas_nitidissima1.jpg",
+        "title": "Journal of the Gelderland",
+        "caption": "1601–1603 · artist on the Gelderland (attributed to Joris Laerle) · unlabelled; identified as this pigeon by later authors · Nationaal Archief · public domain"
+      },
+      {
+        "src": "./assets/bluepigeon-gallery/gelderland-pigeon-2.webp",
+        "alt": "Pen sketch of a pigeon seen from behind, its head turned, with a ruff of long neck feathers.",
+        "href": "https://commons.wikimedia.org/wiki/File:Gelderland1601-1603_Alectroenas_nitidissima2.jpg",
+        "title": "Journal of the Gelderland",
+        "caption": "1601–1603 · artist on the Gelderland (attributed to Joris Laerle) · unlabelled; identified as this pigeon by later authors · Nationaal Archief · public domain"
+      },
+      {
+        "src": "./assets/bluepigeon/sonnerat-pl101.webp",
+        "alt": "Engraving of a pigeon perched on a branch, its long neck feathers hanging over its breast.",
+        "href": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/242",
+        "title": "Voyage aux Indes orientales et à la Chine",
+        "caption": "1782 · Pierre Sonnerat; engraved by Claude Fessard · vol. II, pl. 101 · BnF · public domain"
+      },
+      {
+        "src": "./assets/bluepigeon-gallery/levaillant-1808-pl267.webp",
+        "alt": "Colour plate of a pigeon on a branch with white, bristling head and neck feathers, dark blue body and red tail.",
+        "href": "https://archive.org/details/histoirenaturell06leva/page/n116/mode/1up",
+        "title": "Histoire naturelle des oiseaux d'Afrique",
+        "caption": "1808 · François Le Vaillant · vol. 6, pl. 267, as from southern Africa · public domain"
+      },
+      {
+        "src": "./assets/bluepigeon-gallery/mnhn-syntype.webp",
+        "alt": "Mounted pigeon skin on a white stand, with pale, ragged neck feathers, dark body and red tail.",
+        "href": "https://commons.wikimedia.org/wiki/File:MNHN-ZO-MO-2000-727_Columba_nitidissima_Scopoli,_1786_Syntype_1.jpg",
+        "title": "Columba nitidissima, syntype",
+        "caption": "Skin collected 1769–1781 · Muséum national d'histoire naturelle, Paris, MNHN-ZO-MO-2000-727 · photograph MNHN · CC BY-SA 4.0"
+      },
+      {
+        "src": "./assets/bluepigeon-gallery/nms-edinburgh.webp",
+        "alt": "Mounted pigeon skin in a display case, with white neck feathers, dark blue body and red tail.",
+        "href": "https://commons.wikimedia.org/wiki/File:Mauritius_Blue_Pigeon_national_museum_of_scotland.JPG",
+        "title": "Mauritius blue pigeon, mounted skin",
+        "caption": "Skin · National Museum of Scotland, Edinburgh · photograph by Geni, 2013 · CC BY-SA 4.0"
+      }
+    ]
+  }
+}

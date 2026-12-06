@@ -1,0 +1,93 @@
+{
+  "folio": [
+    "Mammal",
+    "Southern Africa"
+  ],
+  "meta_description": "Bluebuck: historical accounts by Thomas Pennant and John Barrow, with original page scans.",
+  "aside": "scan",
+  "status": {
+    "label": "Cape, South Africa · extinct c. 1800",
+    "href": "https://doi.org/10.1038/s41598-020-80142-2"
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "Two eighteenth-century depictions, a later lithograph, and photographs of two of the four surviving mounted skins.",
+    "items": [
+      {
+        "src": "./assets/bluebuck-gallery/allamand-1778.webp",
+        "alt": "Coloured engraving of a grey antelope with long ringed horns curving backward, standing in a landscape.",
+        "href": "https://commons.wikimedia.org/wiki/File:Bluebuck_by_Allamand,_1778.jpg",
+        "title": "Histoire naturelle, Amsterdam edition (Allamand)",
+        "caption": "1778 · J. N. S. Allamand (ed.) · engraved by de Bakker · tome XV pl. LV · University of Amsterdam · public domain"
+      },
+      {
+        "src": "./assets/bluebuck-gallery/gordon-atlas.webp",
+        "alt": "Watercolour of a grey antelope with long ringed horns in a Cape landscape, with a measuring scale at right and a handwritten Dutch caption below.",
+        "href": "https://www.rijksmuseum.nl/en/collection/RP-T-1914-17-159",
+        "title": "Gordon Atlas",
+        "caption": "1777–1786 · Robert Jacob Gordon · Gordon Atlas · Rijksmuseum RP-T-1914-17-159 · public domain"
+      },
+      {
+        "src": "./assets/bluebuck-gallery/sclater-thomas-1899-pl76.webp",
+        "alt": "Coloured lithograph of a grey-brown antelope bull with backward-curving horns, a female behind it, and heads in the grass.",
+        "href": "https://commons.wikimedia.org/wiki/File:The_book_of_antelopes_(1894)_Hippotragus_leucophaeus.png",
+        "title": "The Book of Antelopes",
+        "caption": "1899 reconstruction · Joseph Wolf and Joseph Smit · Sclater and Thomas, The Book of Antelopes, vol. 4, pl. LXXVI · public domain"
+      },
+      {
+        "src": "./assets/bluebuck-gallery/vienna-mounted-skin.webp",
+        "alt": "Mounted antelope with long ringed horns in a museum case lit with blue light.",
+        "href": "https://commons.wikimedia.org/wiki/File:Hippotragus_leucophaeus,_Naturhistorisches_Museum_Wien.jpg",
+        "title": "Mounted skin, Naturhistorisches Museum Wien",
+        "caption": "Mounted skin · Naturhistorisches Museum Wien · photograph by Sandstein, 2009 · CC BY 3.0"
+      },
+      {
+        "src": "./assets/bluebuck-gallery/paris-mounted-skin.webp",
+        "alt": "Head and neck of a mounted pale antelope with ringed horns, seen through glass in a dim gallery.",
+        "href": "https://commons.wikimedia.org/wiki/File:Paris_bluebuck.jpg",
+        "title": "Mounted skin, Muséum national d’histoire naturelle",
+        "caption": "Mounted skin · Muséum national d’histoire naturelle, Paris · photograph by Shagshag, 2015 · CC BY 2.0"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/bluebuck-gallery/allamand-1778.webp",
+    "alt": "Coloured engraving of a grey antelope with long ringed horns curving backward, standing in a landscape.",
+    "caption": "Allamand’s edition of Buffon, 1778",
+    "url": "#images"
+  },
+  "source_labels": {
+    "kolb-1719-troop-1708": {
+      "author": "Kolb",
+      "work": "Caput Bonae Spei hodiernum"
+    },
+    "kolb-1719-range": {
+      "author": "Kolb",
+      "work": "Caput Bonae Spei hodiernum"
+    },
+    "pallas-1766-skins": {
+      "author": "Pallas",
+      "work": "Miscellanea zoologica"
+    },
+    "thunberg-1774-tigerhoek": {
+      "author": "Thunberg",
+      "work": "Resa uti Europa, Africa, Asia"
+    },
+    "sparrman-1776-krakeel-skin": {
+      "author": "Sparrman",
+      "work": "Resa till Goda Hopps-udden"
+    },
+    "levaillant-1781-soetemelk": {
+      "author": "Levaillant",
+      "work": "Voyage dans l’intérieur de l’Afrique"
+    },
+    "lichtenstein-1803-leiden-skin": {
+      "author": "Lichtenstein",
+      "work": "Reisen im südlichen Africa, I"
+    },
+    "lichtenstein-1804-inner-valleys": {
+      "author": "Lichtenstein",
+      "work": "Reisen im südlichen Africa, II"
+    }
+  }
+}

@@ -1,0 +1,504 @@
+[
+  {
+    "record_id": "kolb-1719-troop-1708",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "kolb-1719-caput-bonae-spei",
+    "authority_id": "kolb",
+    "author": "Peter Kolb",
+    "title": "Caput Bonae Spei hodiernum",
+    "edition": "Peter Kolb, Caput Bonae Spei hodiernum, das ist: vollständige Beschreibung des africanischen Vorgebürges der Guten Hofnung (Nürnberg: Peter Conrad Monath, 1719), Erster Theil, XI. Brief, p. 142.",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "publication_date": 1719,
+    "observation_date": "1708",
+    "printed_page": "142",
+    "scan_url": "https://archive.org/details/11448543bsb/page/n179/mode/1up",
+    "original_passage": "Anno 1708. habe ich auf der Reise nach den warmen Bade, einen Troup von zehen Stücken bey einander gesehen, wovon hernach einer ist erschossen",
+    "translation": "In the year 1708, on the journey to the warm bath, I saw a troop of ten of them together, of which one was afterwards shot",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "de",
+    "place_key": "cape",
+    "place_verbatim": "auf der Reise nach den warmen Bade",
+    "record_label": "Troop of ten seen, one shot, 1708",
+    "summary": "Kolb, at the Cape from 1705 to 1713, reports seeing a group of ten blue bucks in 1708 on the way to the warm bath, one of which was then shot and eaten.",
+    "evidence_type": "Travel account",
+    "identification_argument": "The sentence belongs to Kolb's section on the “blaue Böcke” (pp. 141–142), named for their blue-sheened hair. Pallas (1766) based the name Antilope leucophaea partly on Kolb's “Capra coerulea”, and later authors accept Kolb as the first published account of the species. Kolb's description also gives the animal a long beard and horns “not so large”, details that do not fit the surviving skins, so the identification rests mainly on the name and colour.",
+    "note": "The warm bath is probably the hot spring at present-day Caledon; Kolb does not name it here.",
+    "scholarship_check": "Rookmaaker 1989, species account 49 (archive.org text), cites Kolb 1719:141 for the species. Husson & Holthuis 1975 (Naturalis abstract read) say Mohr 1967: 9–11 printed Kolb's 1719 description in full and treated Kolb as the first published source. Read on the BSB scan (archive.org 11448543bsb, image n179 = printed p. 142, left column). Long s normalized; superscript-e umlauts rendered ü. Caledon identification of the 'warme Bad' is not taken from a source read here. Dutch edition 1727, I, p. 169 (cited by Pallas) not checked on the image.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/kolb-1719-p142.webp",
+    "scan_sha256": "11f17a584b9d57ae5476d8967f2a79ecc02f1c101a3de57b35e792a107160093",
+    "regions": [
+      [
+        0.196,
+        0.4425,
+        0.3138,
+        0.0144
+      ],
+      [
+        0.1605,
+        0.4567,
+        0.3487,
+        0.0147
+      ],
+      [
+        0.1605,
+        0.4715,
+        0.3487,
+        0.0144
+      ],
+      [
+        0.1605,
+        0.4858,
+        0.3077,
+        0.0144
+      ]
+    ]
+  },
+  {
+    "record_id": "kolb-1719-range",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "kolb-1719-caput-bonae-spei",
+    "authority_id": "kolb",
+    "author": "Peter Kolb",
+    "title": "Caput Bonae Spei hodiernum",
+    "edition": "Peter Kolb, Caput Bonae Spei hodiernum, das ist: vollständige Beschreibung des africanischen Vorgebürges der Guten Hofnung (Nürnberg: Peter Conrad Monath, 1719), Erster Theil, XI. Brief, p. 142.",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "publication_date": 1719,
+    "printed_page": "142",
+    "scan_url": "https://archive.org/details/11448543bsb/page/n179/mode/1up",
+    "original_passage": "Es ist sehr merckwürdig, daß sich kein einiger jemalen an dieser Seite der Hottentotts-Holländischen Gebürge, und also nahe an dem Vorgebürge sehen lässet;",
+    "translation": "It is very remarkable that not a single one is ever seen on this side of the Hottentots-Holland mountains, and so near the Cape;",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "de",
+    "place_key": "cape",
+    "place_verbatim": "an dieser Seite der Hottentotts-Holländischen Gebürge",
+    "record_label": "Never seen west of the Hottentots-Holland mountains",
+    "summary": "Kolb states that blue bucks were never seen on the Cape side of the Hottentots-Holland mountains, and that Khoikhoi informants and the oldest colonists said none had been seen there in more than fifty years.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Same section on the “blaue Böcke” as Kolb's 1708 sighting; the identification rests on the name and colour, as for that record.",
+    "note": "Kolb considers and rejects the idea that shooting had driven them away, because they were hunted as much beyond the mountains; he cites the Khoikhoi and colonists who had lived there more than fifty years.",
+    "scholarship_check": "Rookmaaker 1989, species account 49, gives the historical range as Caledon to Swellendam, consistent with this statement. Read on the BSB scan (n179, p. 142, left column, lines beside the marginal note “An dem Capo läßt sich keiner sehen”). The rest of the sentence (pp. 142, lines below) gives the fifty-year statement summarized in the note.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/kolb-1719-p142.webp",
+    "scan_sha256": "11f17a584b9d57ae5476d8967f2a79ecc02f1c101a3de57b35e792a107160093",
+    "regions": [
+      [
+        0.3507,
+        0.6285,
+        0.1609,
+        0.015
+      ],
+      [
+        0.1611,
+        0.6435,
+        0.3505,
+        0.0151
+      ],
+      [
+        0.1611,
+        0.6586,
+        0.3505,
+        0.0133
+      ],
+      [
+        0.1624,
+        0.6718,
+        0.3487,
+        0.0147
+      ],
+      [
+        0.1624,
+        0.6866,
+        0.2147,
+        0.0147
+      ]
+    ]
+  },
+  {
+    "record_id": "pallas-1766-skins",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "pallas-1766-miscellanea-zoologica",
+    "authority_id": "pallas",
+    "author": "Peter Simon Pallas",
+    "title": "Miscellanea zoologica",
+    "edition": "Peter Simon Pallas, Miscellanea zoologica, quibus novae imprimis atque obscurae animalium species describuntur et observationibus iconibusque illustrantur (Hagae Comitum: Petrus van Cleef, 1766), p. 4.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1766,
+    "printed_page": "4",
+    "scan_url": "https://archive.org/details/pspallasmedicina00pall/page/n21/mode/1up",
+    "original_passage": "1. Antilope leucophæa. Capra cœrulea Kolb. afr. ed. belg. I. p. 169. Hujus plurimas vidi pelles Promontoriæ bonæ Spei missas, ubi vulgo sub belgico Kolbii nomine Capræ cœruleæ. (Blaauwe Bok) nota est.",
+    "translation": "1. Antilope leucophaea. Capra coerulea of Kolb, Africa, Dutch edition, I, p. 169. I have seen very many skins of this species sent from the Cape of Good Hope, where it is commonly known under the Dutch name that Kolb uses, blue goat (Blaauwe Bok).",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "la",
+    "place_key": "cape",
+    "place_verbatim": "Promontoriæ bonæ Spei",
+    "record_label": "Species named from skins sent from the Cape",
+    "summary": "Pallas names Antilope leucophaea in 1766 from many skins sent from the Cape of Good Hope, which he saw in the Netherlands, and links it to Kolb's blue goat.",
+    "evidence_type": "Species description",
+    "identification_argument": "This is the original description of Antilope leucophaea, the name now applied to the bluebuck. Pallas describes skins, not living animals; his statement about the living colour is credited to Kolb. Husson & Holthuis (1969) designated the mounted skin in Leiden as lectotype, noting that it may have been among the skins Pallas saw.",
+    "note": "Pallas worked from skins in Dutch collections; the colour of the living animal is reported from Kolb.",
+    "scholarship_check": "Rookmaaker 1989, species account 49, pp. 300–301: Husson & Holthuis 1969 selected the Leiden specimen as lectotype and noted that none of the evidence contradicts its being among Pallas's 'plurimas ... pelles'. Read on the BHL/Smithsonian scan (n21 = printed p. 4). Small capitals rendered in normal case; æ and œ kept as printed. The Spicilegia zoologica fasc. 1 (1767) repeats the description; not used.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/pallas-1766-p4.webp",
+    "scan_sha256": "93df62c47f75f9acd885fa1e1851454e962ae2a5959d32a28937a70a0afa9873",
+    "regions": [
+      [
+        0.2441,
+        0.392,
+        0.6667,
+        0.022
+      ],
+      [
+        0.2156,
+        0.4102,
+        0.6964,
+        0.025
+      ],
+      [
+        0.2156,
+        0.43,
+        0.6956,
+        0.0232
+      ],
+      [
+        0.2163,
+        0.4509,
+        0.2675,
+        0.0239
+      ]
+    ]
+  },
+  {
+    "record_id": "thunberg-1774-tigerhoek",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "thunberg-1789-resa-2",
+    "authority_id": "thunberg",
+    "author": "Carl Peter Thunberg",
+    "title": "Resa uti Europa, Africa, Asia, förrättad åren 1770–1779",
+    "edition": "Carl Peter Thunberg, Resa uti Europa, Africa, Asia, förrättad åren 1770–1779, vol. II (Upsala: Joh. Edman, 1789), p. 127.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1789,
+    "sort_year": 1774,
+    "date_label": "Jan 1774",
+    "observation_date": "20 January 1774",
+    "printed_page": "127",
+    "scan_url": "https://archive.org/details/resautieuropaafr21789thun/page/n162/mode/1up",
+    "original_passage": "På denna trakten uppehölt sig den så kallade Blå-Båcken (Blauwe Bock, Tjeiran, Capra leucophæa), som år en af de sålsyntare i landet, hvit med iblandade svarta hår.",
+    "translation": "In this district lived the so-called blue buck (Blauwe Bock, Tjeiran, Capra leucophaea), which is one of the rarer animals in the country, white with black hairs mixed in.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "sv",
+    "place_key": "cape",
+    "place_verbatim": "denna trakten",
+    "record_label": "One of the rarer animals near Tigerhoek, 1774",
+    "summary": "Thunberg, returning to Cape Town in January 1774, records that the blue buck lived in the district of the Company post at Tigerhoek on the Riviersonderend and was one of the rarer animals of the colony.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Thunberg gives the Dutch name Blauwe Bock, the name Tjeiran and Capra leucophaea, which together point to the bluebuck. His colour phrase (white with black hairs mixed in) is not the usual description and he does not say he saw the animal. The identification rests on the names.",
+    "note": "The following sentences, introduced with “sades” (it was said), attribute the animal's scarcity to the mothers neglecting their newborn young, which predators then ate.",
+    "scholarship_check": "Rookmaaker 1989 lists this as Thunberg locality [36], 20 January 1774, Tigerhoek 34°9'S 19°54'E, citing 1789:127 and the 1986 English edition p. 258 (archive.org text). The day comes from the entry “Den 20” on p. 126 (image n161), the month from January entries on pp. 121–122. In this typeface the ring-accented a stands where modern Swedish has ä (“år”, “sålsyntare”); transcribed as printed, long s normalized.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/thunberg-1789-p127.webp",
+    "scan_sha256": "ada0d9c10fb6a26c302abe82bbe41bba56be3876bcf8831be438ac3d744dec6a",
+    "regions": [
+      [
+        0.1358,
+        0.2817,
+        0.6919,
+        0.0264
+      ],
+      [
+        0.0745,
+        0.3043,
+        0.7547,
+        0.028
+      ],
+      [
+        0.0737,
+        0.3287,
+        0.7555,
+        0.0247
+      ],
+      [
+        0.0729,
+        0.3517,
+        0.7571,
+        0.0247
+      ],
+      [
+        0.0737,
+        0.375,
+        0.2525,
+        0.026
+      ]
+    ]
+  },
+  {
+    "record_id": "sparrman-1776-krakeel-skin",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "sparrman-1783-resa-1",
+    "authority_id": "sparrman",
+    "author": "Anders Sparrman",
+    "title": "Resa till Goda Hopps-udden",
+    "edition": "Anders Sparrman, Resa till Goda Hopps-udden, södra pol-kretsen och omkring jordklotet, samt till Hottentott- och Caffer-landen, åren 1772–76, vol. I (Stockholm: Anders J. Nordström, 1783), p. 626.",
+    "credit": "Internet Archive (holding library not stated) · public domain",
+    "publication_date": 1783,
+    "sort_year": 1776,
+    "date_label": "Jan 1776",
+    "observation_date": "January 1776",
+    "printed_page": "626",
+    "scan_url": "https://archive.org/details/nls19a080700/page/n645/mode/1up",
+    "original_passage": "Blauwe Bock år åfven en af de stora gazeller, hvilka endast låra finnas i de districterna som den nyss beskrifna; […] ty vid Krakeel Rivier fann jag, att man bevarade ett skinn deraf.",
+    "translation": "The Blauwe Bock is also one of the large gazelles which are said to be found only in the same districts as the one just described; […] for at the Krakeel River I found that a skin of it was being kept.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "sv",
+    "place_key": "cape",
+    "place_verbatim": "Krakeel Rivier",
+    "record_label": "A preserved skin at the Krakeel River",
+    "summary": "Sparrman, under January 1776, reports a bluebuck skin kept at the Krakeel River, outside what he took to be its usual range, and says he knew the living colour only from report.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Sparrman uses the Cape name Blauwe Bock and refers on the same page to the Tzeiran figure, Pennant's Blue Antilope and (on the next page) Pallas's Antilope leucophaea. He saw only a preserved skin, not a living animal.",
+    "note": "The gazelle “just described” is the gemsbok, which Sparrman places in the north-west of the colony and says he never saw; the omitted words allow for an occasional stray. He adds that the living colour is said to resemble blue velvet and turns lead-grey after death.",
+    "scholarship_check": "Rookmaaker 1989 (archive.org text), Sparrman list item 12: 'blauwe Bock' (1783:626, 1977:168), 'of which Sparrman saw a preserved skin at Krakeel River, but he never observed it alive'. English edition 1785, II, pp. 236–237 checked in the djvu text only. Read on the archive.org scan nls19a080700, image n645 (spread; saved image cropped to p. 626). Ring-accented a printed where modern Swedish has ä; transcribed as printed; long s normalized; 'di-/stricterna' and 'be-/varade' joined.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/sparrman-1783-p626.webp",
+    "scan_sha256": "8283ef6de616e18f68a027f0774c16cb0ed77476a78324de1593511b708586ca",
+    "regions": [
+      [
+        0.36,
+        0.5804,
+        0.6173,
+        0.0215
+      ],
+      [
+        0.2722,
+        0.6004,
+        0.705,
+        0.0215
+      ],
+      [
+        0.2704,
+        0.6195,
+        0.6029,
+        0.022
+      ],
+      [
+        0.2708,
+        0.66,
+        0.7069,
+        0.0216
+      ],
+      [
+        0.2699,
+        0.6795,
+        0.4108,
+        0.0217
+      ]
+    ]
+  },
+  {
+    "record_id": "levaillant-1781-soetemelk",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "levaillant-1790-voyage-1",
+    "authority_id": "levaillant",
+    "author": "François Levaillant",
+    "title": "Voyage dans l’intérieur de l’Afrique",
+    "edition": "François Levaillant, Voyage de M. Le Vaillant dans l’intérieur de l’Afrique, par le Cap de Bonne-Espérance, dans les années 1780, 81, 82, 83, 84 & 85, vol. I (Paris: Leroy, 1790), p. 113.",
+    "credit": "Wellcome Collection / Internet Archive · public domain",
+    "publication_date": 1790,
+    "sort_year": 1781,
+    "date_label": "c. Dec 1781",
+    "observation_date": "late December 1781 or soon after (not dated on the page)",
+    "printed_page": "113",
+    "scan_url": "https://archive.org/details/b28771333_0002/page/n136/mode/1up",
+    "original_passage": "je n’ai vu que deux de ces Gazelles et une autre qui fut apportée au Gouverneur, quelques années après, […] Elles venoient comme la mienne, de la vallée de Soete-Melk",
+    "translation": "[During my residence in Africa] I saw only two of these gazelles, and another which was brought to the Governor some years later, […] They came, like mine, from the Soete-Melk valley",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_key": "cape",
+    "place_verbatim": "la vallée de Soete-Melk",
+    "record_label": "A shot animal and two others from Soetemelk Valley",
+    "summary": "Levaillant describes his Khoikhoi hunter shooting a blue buck near Tigerhoek and says that the only three he saw in Africa, all males, came from the Soetemelk Valley.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Levaillant calls the animal “Blawe-Bock” (p. 112) and identifies it with Pennant's blue antelope and Buffon's Tseiran. He kept the skin of the animal shot. The mounted skin in Paris has been attributed to him, but Rookmaaker (1989) found no evidence for this and Glenn (2020) discusses the alternatives.",
+    "note": "The sentence continues on p. 114: the valley is the only district they inhabit. Levaillant also writes there that he saw no change of colour after death, against Sparrman.",
+    "scholarship_check": "Rookmaaker 1989 (archive.org text), Levaillant locality (6) Soetemelksvlei 34°8'S 19°45'E: 'Levaillant saw only 2 specimens here, and the skin of another from this same locality while in Cape Town. All three were males. He preserved the skin of the specimen which he shot.' Species account 49, p. 301, on the Paris skin. Departure from Cape Town 18 December 1781 is on p. 100 (image n123); the hunt follows a night at Tiger-Hoek (p. 111). Read on the Wellcome copy b28771333_0002 (labelled vol. 2 on archive.org; page footer reads 'Tome I'). Glenn 2020 not read.",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/levaillant-1790-p113.webp",
+    "scan_sha256": "268a228ea15a1f9c8fd35a056fbd6c46ac7b3a2a861352e146327578c082b30f",
+    "regions": [
+      [
+        0.2043,
+        0.7164,
+        0.5763,
+        0.0255
+      ],
+      [
+        0.0398,
+        0.7477,
+        0.742,
+        0.025
+      ],
+      [
+        0.043,
+        0.7758,
+        0.467,
+        0.0303
+      ],
+      [
+        0.3954,
+        0.8054,
+        0.3877,
+        0.0261
+      ],
+      [
+        0.043,
+        0.8354,
+        0.5369,
+        0.0259
+      ]
+    ]
+  },
+  {
+    "record_id": "lichtenstein-1803-leiden-skin",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "lichtenstein-1811-reisen-1",
+    "authority_id": "lichtenstein",
+    "author": "Hinrich Lichtenstein",
+    "title": "Reisen im südlichen Africa",
+    "edition": "Hinrich Lichtenstein, Reisen im südlichen Africa in den Jahren 1803, 1804, 1805 und 1806, Erster Theil (Berlin: C. Salfeld, 1811), p. 265.",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "publication_date": 1811,
+    "sort_year": 1803,
+    "date_label": "Dec 1803",
+    "observation_date": "13 December 1803",
+    "printed_page": "265",
+    "scan_url": "https://archive.org/details/10467331bsb/page/n296/mode/1up",
+    "original_passage": "[…] fast ganz vertilgt. Jm Jahre 1800 war noch einer geschossen, dessen Fell jetzt in Leyden aufbewahrt wird, seitdem aber hat man keine mehr gesehen.",
+    "translation": "[the beautiful bluebuck (Antilope leucophaea) is, as Barrow rightly maintains,] almost entirely exterminated. In the year 1800 one more was shot, whose skin is now kept in Leiden; since then, however, none has been seen.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "de",
+    "place_key": "cape",
+    "place_verbatim": "Büffelsjagtsrivier",
+    "record_label": "One shot in 1800, none seen since",
+    "summary": "Lichtenstein, travelling east from Swellendam on 13 December 1803, writes that the bluebuck is almost exterminated, that one was shot in 1800 and its skin is in Leiden, and that none has been seen since.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Lichtenstein names the Blaubock as Antilope leucophaea. The statement about 1800 is second-hand: he names no shooter, place or informant, and cites Barrow for the near-extermination.",
+    "note": "No surviving Leiden specimen is known to match this skin; the mounted skin now in Leiden was in Haarlem until 1842. The English translation of 1812 renders “einer” as “some”.",
+    "scholarship_check": "Read on the BSB scan 10467331bsb, image n296 = p. 265; date from p. 264 (image n295: 'Am Morgen des 13ten Dec. verließen wir Zwellendam'); year 1803 from the journey (left Roodezand 1 Dec., p. 235). Rookmaaker 1989, p. 300: Leiden lectotype bought in Amsterdam before 1776, in Haarlem until auctioned 15 April 1842 (citing Husson & Holthuis 1969). Plumptre transl. 1812, I, pp. 165–166 ('Some were shot so lately as the year 1800') checked by the earlier pilot record (leads-bluebuck-specimens.md), not re-read here. Hempel et al. 2022 cite Lichtenstein 1811 for extinction c. 1800 (per the pilot record).",
+    "novelty_status": "known",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/lichtenstein-1811-p265.webp",
+    "scan_sha256": "3e64a633e034314ce24f022e93c28ba0c3f9fee0ed246d9711f38ea37fa5a18d",
+    "regions": [
+      [
+        0.235,
+        0.6542,
+        0.625,
+        0.0235
+      ],
+      [
+        0.075,
+        0.6782,
+        0.78,
+        0.0244
+      ],
+      [
+        0.075,
+        0.7026,
+        0.78,
+        0.0249
+      ],
+      [
+        0.075,
+        0.7275,
+        0.21,
+        0.0257
+      ]
+    ]
+  },
+  {
+    "record_id": "lichtenstein-1804-inner-valleys",
+    "taxon_ids": [
+      "bluebuck"
+    ],
+    "source_id": "lichtenstein-1812-reisen-2",
+    "authority_id": "lichtenstein",
+    "author": "Hinrich Lichtenstein",
+    "title": "Reisen im südlichen Africa",
+    "edition": "Hinrich Lichtenstein, Reisen im südlichen Africa in den Jahren 1803, 1804, 1805 und 1806, Zweiter Theil (Berlin: C. Salfeld, 1812), p. 121.",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "publication_date": 1812,
+    "sort_year": 1804.1,
+    "date_label": "c. Mar 1804",
+    "observation_date": "c. 1 March 1804 (report received)",
+    "printed_page": "121",
+    "scan_url": "https://archive.org/details/10467332bsb/page/n132/mode/1up",
+    "original_passage": "Hier hält sich noch das sonst selten gewordene Zebra, der Bontebok und Reebok in ansehnlicher Menge auf, ja selbst der übrigens fast ganz vertilgte Blaauwbok (Antilope leucophaea) soll hier noch einzeln vorkommen.",
+    "translation": "Here the zebra, which has otherwise become rare, the bontebok and the reebok still live in considerable numbers; indeed even the blaauwbok (Antilope leucophaea), otherwise almost entirely exterminated, is said still to occur here singly.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "de",
+    "place_key": "cape",
+    "place_verbatim": "Die innern Thäler",
+    "record_label": "Said still to occur singly, 1804",
+    "summary": "Camped on the Dwyka River in early 1804, Lichtenstein reports hearsay that single bluebucks still occurred in the inner valleys of the mountains on the direct route to Swellendam.",
+    "evidence_type": "Travel account",
+    "identification_argument": "Lichtenstein names the Blaauwbok as Antilope leucophaea. The report is hearsay (“soll”), with no informant, date or locality closer than the inner valleys of the mountains.",
+    "note": "This later report sits uneasily with Lichtenstein's own statement that none had been seen since 1800; neither names a source.",
+    "scholarship_check": "Read on the BSB scan 10467332bsb, image n132 = p. 121; context p. 120 (image n131): the camp on the Dweika near its junction with the Gamka, and the mountain route to Zwellendam whose 'innern Thäler' are 'reich an Wild'. Date: left the Kweek-Valley 29 February (p. 117, image n128); camp on the Dweika the next day. The general location is approximate and not identified by Lichtenstein beyond the mountains between the Dwyka–Gamka area and Swellendam. Not found cited in Rookmaaker 1989 (covers to 1790) or the other works read; first noted in the pilot record leads-bluebuck-specimens.md.",
+    "novelty_status": "not_assessed",
+    "relationships": [],
+    "scan": "./assets/bluebuck-pages/lichtenstein-1812-p121.webp",
+    "scan_sha256": "d04f70632d8df837583823310ca048ed58f860647777d8176ca238cbb147f7c7",
+    "regions": [
+      [
+        0.33,
+        0.0875,
+        0.52,
+        0.0255
+      ],
+      [
+        0.065,
+        0.113,
+        0.785,
+        0.0251
+      ],
+      [
+        0.065,
+        0.1381,
+        0.785,
+        0.0246
+      ],
+      [
+        0.065,
+        0.1627,
+        0.785,
+        0.0246
+      ],
+      [
+        0.065,
+        0.1873,
+        0.785,
+        0.0242
+      ]
+    ]
+  }
+]

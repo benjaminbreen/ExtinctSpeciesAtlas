@@ -1,0 +1,351 @@
+[
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "cauche-1651-bluepigeon",
+    "source_id": "cauche-1651",
+    "authority_id": "cauche",
+    "author": "François Cauche",
+    "title": "Relation du voyage que François Cauche de Rouen a fait à Madagascar, isles adjacentes, & coste d’Afrique",
+    "edition": "François Cauche, Relation du voyage, in Relations veritables et curieuses de l’isle de Madagascar, et du Bresil (Paris: Augustin Courbé, 1651), p. 132.",
+    "credit": "John Carter Brown Library / Internet Archive · public domain",
+    "publication_date": 1651,
+    "observation_date": "1638 (Cauche left Dieppe in January 1638 and called at Mauritius on the outward voyage)",
+    "printed_page": "132",
+    "scan_url": "https://archive.org/details/relationsveritab00unkn/page/n151/mode/1up",
+    "original_passage": "Il y a en l’isle Maurice & Madagascar des tourterelles blanches, d’autres noires, & aussi des rouges, Des ramiers, & bizais.",
+    "translation": "On the island of Mauritius and on Madagascar there are white turtle doves, others black, and also red ones; wood pigeons, and rock doves.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "l’isle Maurice & Madagascar",
+    "record_label": "Doves and wood pigeons, 1638",
+    "summary": "Cauche, who called at Mauritius in 1638, lists white, black and red turtle doves, wood pigeons and rock doves on Mauritius and Madagascar together.",
+    "evidence_type": "Travel account",
+    "identification_argument": "The sentence covers Mauritius and Madagascar together and names no single bird. Milne-Edwards and Oustalet (1893, p. 232) and Oustalet (1896, p. 69) assign Cauche’s “ramiers” to Alectroenas nitidissima; Oustalet cites the passage as p. 152 and Milne-Edwards and Oustalet date it 1628, both apparently in error. More recent accounts instead read the white, black and red “tourterelles” as the blue pigeon, whose plumage combined those colours. Either reading is an inference from a general list; the identification is uncertain.",
+    "note": "The sentence describes Mauritius and Madagascar together.",
+    "scholarship_check": "Read: Milne-Edwards & Oustalet 1893, Centenaire du Muséum, p. 232 (Cauche’s Ramiers at Mauritius ‘en 1628’); Oustalet 1896, Ann. Sci. Nat. Zool. (8) 3, p. 69 and n. 2 (cites ‘p. 152’). The reading of the ‘tourterelles’ as this pigeon is reported by the English Wikipedia article (uncited sentence); I could not see Hume 2011 or Cheke & Hume 2008 to confirm who makes it. Printed page shows ‘noires,&’ without a space and long s throughout; normalised. Image: IA leaf 154 (BookReader n151); the IA page/132 image endpoint returns a different section (Voyage de Perse p. 132).",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/cauche-1651-p132.webp",
+    "regions": [
+      [
+        0.5029,
+        0.2442,
+        0.4444,
+        0.0255
+      ],
+      [
+        0.4725,
+        0.2651,
+        0.4758,
+        0.0245
+      ],
+      [
+        0.4728,
+        0.2874,
+        0.367,
+        0.0262
+      ]
+    ],
+    "scan_sha256": "8d0f6a6c9b55e038cb8258b0539e7488e703d4b4e85f848b3625e305fa0e73a4"
+  },
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "bernardin-1773-bluepigeon",
+    "source_id": "bernardin-saint-pierre-1773",
+    "authority_id": "bernardin-saint-pierre",
+    "author": "Jacques-Henri Bernardin de Saint-Pierre",
+    "title": "Voyage à l’Isle de France, à l’Isle de Bourbon, au Cap de Bonne-Espérance",
+    "edition": "[Bernardin de Saint-Pierre], Voyage à l’Isle de France, à l’Isle de Bourbon, au Cap de Bonne-Espérance, vol. I (Neuchâtel: Société typographique, 1773), letter IX, p. 90.",
+    "credit": "Bibliothèque cantonale et universitaire de Lausanne / Google Books · public domain",
+    "publication_date": 1773,
+    "observation_date": "1768–1769 (letter IX is dated Port-Louis, 12 January 1769)",
+    "printed_page": "90",
+    "scan_url": "https://archive.org/details/voyagelisledefr00goog/page/n101/mode/1up",
+    "original_passage": "Il y a un ramier appellé pigeon Hollandois, dont les couleurs sont magnifiques",
+    "translation": "There is a wood pigeon called the Dutch pigeon, whose colours are magnificent",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "l’Isle de France",
+    "record_label": "The pigeon hollandois, 1769",
+    "summary": "Bernardin de Saint-Pierre, writing from Port-Louis in January 1769, names a wood pigeon called the pigeon hollandois with magnificent colours, and a second pigeon said to cause convulsions when eaten.",
+    "evidence_type": "Travel account",
+    "identification_argument": "The name pigeon hollandois is the one Sonnerat (1782) attached to this species, and Bernardin distinguishes it from a second pigeon whose flesh was thought poisonous, which Milne-Edwards and Oustalet (1893, pp. 232–234) identify as Nesoenas mayeri. They cite this passage for the blue pigeon. The passage gives no description beyond the colours.",
+    "note": "The sentence comes from letter IX, “Des animaux naturels à l’Isle de France”; the book was published anonymously.",
+    "scholarship_check": "Read: Milne-Edwards & Oustalet 1893, p. 232 (quote the sentence, citing Amsterdam 1773, t. II [sic], p. 129); Oustalet 1896, pp. 69, 71 (citing t. I, p. 123). The first (Amsterdam/Paris, Merlin) edition of vol. I was not found in open scan (Gallica blocked to automated access); this is the Neuchâtel edition of the same year. Letter IX date checked on the page image of p. 114.",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/bernardin-1773-p90.webp",
+    "regions": [
+      [
+        0.2406,
+        0.12,
+        0.596,
+        0.0265
+      ],
+      [
+        0.2062,
+        0.1417,
+        0.4757,
+        0.027
+      ]
+    ],
+    "scan_sha256": "6cc3ac5e5e047152a1120dfbb2f68c59999846a5eee3c690b8c18b2e2d341985"
+  },
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "scopoli-1786-bluepigeon",
+    "source_id": "scopoli-1786",
+    "authority_id": "scopoli",
+    "author": "Giovanni Antonio Scopoli",
+    "title": "Deliciae florae et faunae insubricae",
+    "edition": "Giovanni Antonio Scopoli, Deliciae florae et faunae insubricae, part II (Pavia [Ticinum], 1786), “Specimen zoologicum”, p. 93, no. 89.",
+    "credit": "Naturalis Biodiversity Center / Biodiversity Heritage Library · public domain",
+    "publication_date": 1786,
+    "printed_page": "93",
+    "scan_url": "https://archive.org/details/deliciaefloraeeiscop/page/n250/mode/1up",
+    "original_passage": "Columba (nitidissima) remigibus caeruleis; rectricibus coccineis.",
+    "translation": "Columba (nitidissima), with blue flight feathers and scarlet tail feathers.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "la",
+    "record_label": "Named Columba nitidissima",
+    "summary": "Scopoli gives the Latin name Columba nitidissima to Sonnerat’s bird, with a short diagnosis taken from Sonnerat’s text and plate.",
+    "evidence_type": "Species description",
+    "identification_argument": "Scopoli’s “Specimen zoologicum” (from p. 84) gives Latin names to the new animals “quae Clarissimus Sonnerat in China, & in Indiis orientalibus nuper detexit”. Entry 89 continues on p. 94 with the neck feathers and the reference “Ibid. p. 175. Tab. 101.”, Sonnerat’s description and plate of the pigeon hollandais. The name is the basis of the current name Alectroenas nitidissimus. Scopoli worked from Sonnerat’s book, not from a specimen.",
+    "note": "The diagnosis continues on p. 94 with the reference to Sonnerat, p. 175, pl. 101.",
+    "scholarship_check": "Read: Milne-Edwards & Oustalet 1893, p. 224 n. 6 (Scopoli, p. 93, no. 89); Oustalet 1896, p. 69 n. 7; Newton 1879, p. 4 (both names ‘conferred by writers who had never set eyes on a specimen’). GBIF accepts Alectroenas nitidissimus (Scopoli, 1786). Section heading and p. 94 checked on the page images. Small capitals and ct ligature normalised; spaces inside the parentheses removed.",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/scopoli-1786-p93.webp",
+    "regions": [
+      [
+        0.1157,
+        0.8445,
+        0.5041,
+        0.0217
+      ]
+    ],
+    "scan_sha256": "89ca817cb3a6ff54e1a36c85495572fc1b27e0bed3909bb190bd64e21afb7518"
+  },
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "levaillant-1808-bluepigeon",
+    "source_id": "levaillant-1808",
+    "authority_id": "levaillant",
+    "author": "François Levaillant",
+    "title": "Histoire naturelle des oiseaux d’Afrique",
+    "edition": "François Levaillant, Histoire naturelle des oiseaux d’Afrique, vol. VI (Paris: Delachaussée, 1808), p. 74.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1808,
+    "printed_page": "74",
+    "scan_url": "https://archive.org/details/histoirenaturell06leva/page/n115/mode/1up",
+    "original_passage": "Ce beau ramier appartient encore à l’Afrique méridionale ; mais il n’est que de passage dans les parages dans lesquels je l’ai rencontré",
+    "translation": "This handsome wood pigeon also belongs to southern Africa; but it is only a passing visitor in the parts where I came across it",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "l’Afrique méridionale",
+    "record_label": "Le Ramier hérissé, claimed for Africa",
+    "summary": "Levaillant describes the Ramier hérissé (pl. 267) as a migrant in Great Namaqualand and says he shot five birds there; the claim is not accepted.",
+    "evidence_type": "Species description",
+    "identification_argument": "The plumage description and plate 267 match the Mauritius blue pigeon, and Milne-Edwards and Oustalet (1893, p. 224) and Newton (1879, p. 3) identify the Ramier hérissé with it. Levaillant’s claim to have met and shot the bird among the Great Namaquas is rejected by both: Newton calls the account an instance of Levaillant’s ‘mendacity’; Milne-Edwards and Oustalet suggest confusion with another species. The passage is evidence of a skin or image available in Europe, not of the bird in Africa.",
+    "note": "No blue pigeon of this kind is known from southern Africa; later authors reject Levaillant’s locality.",
+    "scholarship_check": "Read: Newton 1879, PZS, p. 3 (cites Sundevall, Krit. Framställn. p. 53: ‘quae omnia inter fabulas numeranda sunt’); Milne-Edwards & Oustalet 1893, p. 224. The passage continues with the claim of five birds shot. Title page year M.DCCC.VIII read from the IA OCR of this volume.",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/levaillant-1808-p74.webp",
+    "regions": [
+      [
+        0.25,
+        0.3264,
+        0.6863,
+        0.0295
+      ],
+      [
+        0.2508,
+        0.3549,
+        0.684,
+        0.0269
+      ],
+      [
+        0.25,
+        0.3777,
+        0.1529,
+        0.0215
+      ]
+    ],
+    "scan_sha256": "3e0cc5a4f102ff25a55f20c14ee311d174dc968aeb39c873e43d32e1b4fd0d54"
+  },
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "milbert-1812-bluepigeon",
+    "source_id": "milbert-1812",
+    "authority_id": "milbert",
+    "author": "Jacques-Gérard Milbert",
+    "title": "Voyage pittoresque à l’Île-de-France, au Cap de Bonne-Espérance et à l’île de Ténériffe",
+    "edition": "J. Milbert, Voyage pittoresque à l’Île-de-France, au Cap de Bonne-Espérance et à l’île de Ténériffe, vol. II (Paris: A. Nepveu, 1812), p. 260.",
+    "credit": "Biblioteca Nazionale di Napoli / Google Books · public domain",
+    "publication_date": 1812,
+    "observation_date": "c. 1801–1803 (Milbert’s stay on the island)",
+    "printed_page": "260",
+    "scan_url": "https://archive.org/details/bub_gb_uZfyysMQbnAC/page/n267/mode/1up",
+    "original_passage": "Le deuxième de ces oiseaux vit solitaire dans l’enfoncement des rivières, où j’ai souvent eu l’occasion de le voir, sans avoir pu m’en procurer un individu.",
+    "translation": "The second of these birds lives alone in the deep river valleys, where I often had the chance to see it, without being able to obtain a specimen.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "l’enfoncement des rivières",
+    "record_label": "Seen in the river valleys",
+    "summary": "Milbert describes the pigeon à crinière, called pigeon hollandais on the island, and says he often saw it alone in the river valleys but could not obtain one.",
+    "evidence_type": "Travel account",
+    "identification_argument": "The bird is named as the “pigeon à crinière”, which the inhabitants call pigeon hollandais, with long white pointed feathers on head, neck and breast, dark violet body and wings, and purple-red tail; Milne-Edwards and Oustalet (1893, p. 231) identify it as A. nitidissima. The paragraph ends by saying that M. Mathieu brought the three species to France and that Dufresne, ‘qui m’a communiqué cette note’, owned them; how much of the paragraph rests on Dufresne’s note rather than Milbert’s own observation is not stated.",
+    "note": "The same paragraph says that M. Mathieu brought the bird to France and that Dufresne owned it.",
+    "scholarship_check": "Read: Milne-Edwards & Oustalet 1893, p. 231 (quote this passage from Desjardins’s manuscript notes, citing Milbert t. II pp. 259–260, and link Mathieu’s bird to the Edinburgh skin); Oustalet 1896, p. 70. Milbert’s statement that the bird ate river shells was disputed by Milne-Edwards & Oustalet. The same volume, p. 155, also mentions the pigeon hollandais as good to eat.",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/milbert-1812-p260.webp",
+    "regions": [
+      [
+        0.6692,
+        0.4754,
+        0.1704,
+        0.0204
+      ],
+      [
+        0.2282,
+        0.4986,
+        0.6107,
+        0.0208
+      ],
+      [
+        0.2282,
+        0.5226,
+        0.6101,
+        0.024
+      ],
+      [
+        0.2282,
+        0.5466,
+        0.6107,
+        0.0252
+      ]
+    ],
+    "scan_sha256": "3e24ec38a848fef500bfd08767a45d81dc60fde848ba790ed3a43a5b058644bd"
+  },
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "desjardins-1829-bluepigeon",
+    "source_id": "milne-edwards-oustalet-1893",
+    "authority_id": "desjardins",
+    "author": "Julien Desjardins",
+    "title": "Catalogue manuscrit de sa collection",
+    "edition": "Julien Desjardins, manuscript catalogue of his collection, as quoted in Alphonse Milne-Edwards and Émile Oustalet, “Notice sur quelques espèces d’oiseaux actuellement éteintes qui se trouvent représentées dans les collections du Muséum d’histoire naturelle”, in Centenaire de la fondation du Muséum d’histoire naturelle (Paris, 1893), p. 229.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1893,
+    "sort_year": 1829,
+    "date_label": "c. 1829",
+    "observation_date": "1826 (bird shot); 22 May 1829 (skin given to Desjardins)",
+    "printed_page": "229",
+    "scan_url": "https://archive.org/details/centenairedelafo00musu/page/n244/mode/1up",
+    "original_passage": "Individu tué dans les forêts de la Savane, en 1826, par E. Geoffroy. Il m’a été donné par sa veuve le 22 mai 1829.",
+    "translation": "Bird killed in the forests of Savanne in 1826 by E. Geoffroy. It was given to me by his widow on 22 May 1829.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "les forêts de la Savane",
+    "record_label": "Catalogue entry for the 1826 skin",
+    "summary": "Desjardins’s catalogue records that E. Geoffroy shot the bird in the Savanne forests in 1826 and that his widow gave the skin to Desjardins on 22 May 1829.",
+    "evidence_type": "Specimen record",
+    "identification_argument": "The entry stands under the heading Columba Franciae Sonner. and goes on to describe white head and neck feathers of a different structure, blackish-blue body and a large red patch on the tail, total length 13 pouces. Milne-Edwards and Oustalet, who owned the manuscript, take it to document the skin later in the Port-Louis museum. The manuscript itself is known only from this printing.",
+    "note": "Milne-Edwards and Oustalet quote the entry from Desjardins’s manuscript catalogue, which one of them owned.",
+    "scholarship_check": "Read: Milne-Edwards & Oustalet 1893, pp. 229 and 232 (1826 as possibly the last bird obtained); Oustalet 1896, p. 70 (paraphrase used by the existing record oustalet-bluepigeon). Desjardins’s death in Paris on 18 April 1840 is from p. 229. Wikipedia (from Hume 2011) states Desjardins’s notes are now lost; not checked in Hume.",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/desjardins-1829-p229.webp",
+    "regions": [
+      [
+        0.1266,
+        0.4543,
+        0.7401,
+        0.0238
+      ],
+      [
+        0.1134,
+        0.478,
+        0.4574,
+        0.0238
+      ]
+    ],
+    "scan_sha256": "65eb1cccbced0781a4c4b82ab9495f1ff89a911cde377d8c194e452aac3e6851"
+  },
+  {
+    "taxon_ids": [
+      "mauritius-blue-pigeon"
+    ],
+    "place_key": "mauritius",
+    "relationships": [],
+    "record_id": "newton-1879-bluepigeon",
+    "source_id": "newton-1879-pzs",
+    "authority_id": "newton",
+    "author": "Alfred Newton",
+    "title": "Remarks upon the specimen of Alectorœnas nitidissima",
+    "edition": "Alfred Newton, remarks on Alectorœnas nitidissima, Proceedings of the Scientific Meetings of the Zoological Society of London for the Year 1879 (London, 1879), pp. 2–4, at p. 3.",
+    "credit": "Internet Archive (microfilm) · public domain",
+    "publication_date": 1879,
+    "observation_date": "Meeting of 14 January 1879",
+    "printed_page": "3",
+    "scan_url": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1879_19/page/n22/mode/1up",
+    "original_passage": "But Sundevall did not seem to have suspected that the species was extinct; nor perhaps had any one else, until Mr. Edward Newton, during his residence in Mauritius between 1859 and 1878, became convinced that such was the case.",
+    "language": "en",
+    "place_verbatim": "Mauritius",
+    "record_label": "Declared extinct, 1879",
+    "summary": "Alfred Newton, showing the Edinburgh skin in London in 1879, says his brother Edward became convinced during his years on Mauritius (1859–1878) that the species was extinct.",
+    "evidence_type": "Society proceedings",
+    "identification_argument": "Newton is speaking of the skin of Alectorœnas nitidissima exhibited by Ramsay Traquair from the Edinburgh Museum of Science and Art, which he had recognised there in September 1878. He concludes (p. 4) that the species is ‘now wholly extinct’ and that only three skins are known. His statement records when the extinction was recognised, not when the last bird died.",
+    "note": "Newton adds that Edward Newton once thought he had heard of a living bird (Ibis, 1861, p. 277), but the bird meant proved to be the pink pigeon.",
+    "scholarship_check": "P. 3 read on the page image; pp. 2 and 4 read in the IA OCR text. Newton says Sonnerat brought two examples to Paris; Milne-Edwards & Oustalet 1893, p. 228 n., say Sonnerat’s manuscript catalogue lists only one. Newton quotes Bonnaterre 1790 (Encycl. Méth. p. 233): ‘On le trouve fréquemment à l’île de France’, and accepts it as probably true; Bonnaterre was not seen in scan. The only open copy found is a microfilm scan; BHL blocked automated access.",
+    "novelty_status": "known",
+    "scan": "./assets/bluepigeon-pages/newton-1879-p3.webp",
+    "regions": [
+      [
+        0.186,
+        0.6775,
+        0.6363,
+        0.0135
+      ],
+      [
+        0.1846,
+        0.6915,
+        0.6378,
+        0.0135
+      ],
+      [
+        0.1855,
+        0.7055,
+        0.6375,
+        0.0135
+      ],
+      [
+        0.1828,
+        0.7195,
+        0.3056,
+        0.0135
+      ]
+    ],
+    "scan_sha256": "ff5d76a803e3273ae1b98df5ecc4c0b9e627e4034710319ad7e35f8e21710c12"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "file": "kolb-1719-p142.webp",
+    "caption": "Kolb, Caput Bonae Spei hodiernum, Erster Theil, p. 142 (1719).",
+    "edition_url": "https://archive.org/details/11448543bsb/page/n179/mode/1up",
+    "download_url": "https://archive.org/download/11448543bsb/page/n179_w1800.jpg",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "11f17a584b9d57ae5476d8967f2a79ecc02f1c101a3de57b35e792a107160093"
+  },
+  {
+    "file": "pallas-1766-p4.webp",
+    "caption": "Pallas, Miscellanea zoologica, p. 4 (1766).",
+    "edition_url": "https://archive.org/details/pspallasmedicina00pall/page/n21/mode/1up",
+    "download_url": "https://archive.org/download/pspallasmedicina00pall/page/n21_w1800.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "93df62c47f75f9acd885fa1e1851454e962ae2a5959d32a28937a70a0afa9873"
+  },
+  {
+    "file": "thunberg-1789-p127.webp",
+    "caption": "Thunberg, Resa uti Europa, Africa, Asia, vol. II, p. 127 (1789).",
+    "edition_url": "https://archive.org/details/resautieuropaafr21789thun/page/n162/mode/1up",
+    "download_url": "https://archive.org/download/resautieuropaafr21789thun/page/n162_w1800.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "ada0d9c10fb6a26c302abe82bbe41bba56be3876bcf8831be438ac3d744dec6a"
+  },
+  {
+    "file": "sparrman-1783-p626.webp",
+    "caption": "Sparrman, Resa till Goda Hopps-udden, vol. I, p. 626 (1783).",
+    "edition_url": "https://archive.org/details/nls19a080700/page/n645/mode/1up",
+    "download_url": "https://archive.org/download/nls19a080700/page/n645_w1800.jpg",
+    "credit": "Internet Archive (holding library not stated) · public domain",
+    "description": "Complete page; cropped from a two-page opening, with the book edge at left.",
+    "sha256": "8283ef6de616e18f68a027f0774c16cb0ed77476a78324de1593511b708586ca"
+  },
+  {
+    "file": "levaillant-1790-p113.webp",
+    "caption": "Levaillant, Voyage dans l’intérieur de l’Afrique, vol. I, p. 113 (1790).",
+    "edition_url": "https://archive.org/details/b28771333_0002/page/n136/mode/1up",
+    "download_url": "https://archive.org/download/b28771333_0002/page/n136_w1800.jpg",
+    "credit": "Wellcome Collection / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "268a228ea15a1f9c8fd35a056fbd6c46ac7b3a2a861352e146327578c082b30f"
+  },
+  {
+    "file": "lichtenstein-1811-p265.webp",
+    "caption": "Lichtenstein, Reisen im südlichen Africa, Erster Theil, p. 265 (1811).",
+    "edition_url": "https://archive.org/details/10467331bsb/page/n296/mode/1up",
+    "download_url": "https://archive.org/download/10467331bsb/page/n296_w1800.jpg",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "3e64a633e034314ce24f022e93c28ba0c3f9fee0ed246d9711f38ea37fa5a18d"
+  },
+  {
+    "file": "lichtenstein-1812-p121.webp",
+    "caption": "Lichtenstein, Reisen im südlichen Africa, Zweiter Theil, p. 121 (1812).",
+    "edition_url": "https://archive.org/details/10467332bsb/page/n132/mode/1up",
+    "download_url": "https://archive.org/download/10467332bsb/page/n132_w1800.jpg",
+    "credit": "Bayerische Staatsbibliothek / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "d04f70632d8df837583823310ca048ed58f860647777d8176ca238cbb147f7c7"
+  }
+]

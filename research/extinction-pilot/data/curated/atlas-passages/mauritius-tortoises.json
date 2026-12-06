@@ -1,0 +1,658 @@
+[
+  {
+    "record_id": "de-jongh-1654-tortoises",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-1203-de-jongh-1654",
+    "authority_id": "de-jongh",
+    "author": "Maximiliaan de Jongh",
+    "title": "Letter to the Governor-General and Council of the Indies, Mauritius, 22 May 1654",
+    "publication_date": 1654,
+    "observation_date": "22 May 1654",
+    "date_label": "22 May 1654",
+    "printed_page": "scan 1192",
+    "page_label": "scan 1192",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1192",
+    "original_passage": "ook sijn de schilpadden op t' geheele landt all vernielt, en[de] geen smeer meer te bekoomen",
+    "translation": "The tortoises over the whole island are also already destroyed, and no more fat is to be had.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "t' geheele landt",
+    "record_label": "Tortoises destroyed and no fat to be had, 1654",
+    "summary": "Maximiliaan de Jongh, in charge of the Mauritius post, writes to Batavia on 22 May 1654 that the tortoises on the whole island have been destroyed and no more fat can be had.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 1203, scan 1192.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-1203-1192.webp",
+    "scan_sha256": "9ae378ec0fd1591c8e29b90142501807cb4d161592fdf3cc23afe3c483531726",
+    "regions": [
+      [
+        0.6875,
+        0.671,
+        0.2525,
+        0.024
+      ],
+      [
+        0.398,
+        0.709,
+        0.545,
+        0.027
+      ],
+      [
+        0.398,
+        0.747,
+        0.23,
+        0.026
+      ]
+    ],
+    "evidence_type": "Letter",
+    "identification_argument": "The letter says only “schilpadden”, without “lant”. Land tortoises are taken to be meant because the statement concerns “t' geheele landt” (the whole island) and the fat obtained from them. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The sentence comes in a letter arguing that freemen and households should no longer be sent to Mauritius.",
+    "scholarship_check": "Write-up: mauritius-candidates-5-9.md, candidate 9. Known: Pitot, T'Eylandt Mauritius (1905), p. 114, paraphrases the state of the post in 1654 (“les tortues avaient à peu près disparu”), citing Heeringa rather than the letter; Pitot softens “all vernielt”. Letter begins scan 1187 (fol. 908), ends scan 1201 (fol. 915) with De Jongh's signature, which looks autograph; whether original or signed duplicate is not settled. No folio number is visible on scan 1192, so the scan number is used. Re-checked on the image 5 Dec 2026: reading agrees with the write-up. Not read: Cheke & Hume 2008, Moree 1998, Barnwell 1948.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "van-laar-1667-daily-counts",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4003-van-laar-register-1667",
+    "authority_id": "van-laar",
+    "author": "Jan van Laar",
+    "title": "Journael off dagh-register gehouden bij den adsistent Jan van Laar",
+    "publication_date": 1667,
+    "observation_date": "13 December 1667",
+    "date_label": "13 Dec 1667",
+    "printed_page": "734",
+    "page_label": "fol. 734",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619",
+    "original_passage": "gingh met sonnen-opganck om schiltpadden te soecken weder boswaert in, en quamen 's avonts naer dat 26 stux schiltpadden gevonden weder aen d' smeer-smelterij",
+    "translation": "went into the forest again at sunrise to look for tortoises, and in the evening, after 26 tortoises had been found, came back to the fat-rendering works",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "smeer-smelterij",
+    "record_label": "Twenty-six tortoises found, 13 December 1667",
+    "summary": "Jan van Laar records that on 13 December 1667 his party searched the forest for tortoises and found 26 before returning to the fat-rendering works.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4003, fol. 734 (scan 1619).",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4003-1619.webp",
+    "scan_sha256": "6e256a4e2b52435307272ca167a03d93b0ef0315a77d21430aa1282d62d550ff",
+    "regions": [
+      [
+        0.497,
+        0.2405,
+        0.165,
+        0.0135
+      ],
+      [
+        0.178,
+        0.2555,
+        0.485,
+        0.0165
+      ],
+      [
+        0.178,
+        0.2725,
+        0.485,
+        0.017
+      ],
+      [
+        0.178,
+        0.2898,
+        0.47,
+        0.0165
+      ]
+    ],
+    "evidence_type": "Day register",
+    "identification_argument": "The register writes “schiltpadden”, without “lant”. The write-up takes them as land tortoises because the party searched for them in the forest (“boswaert in”) and rendered their fat at a station inland of the Vuyle Boght. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The register counts tortoises “gevonden” (found) and does not say how many were killed.",
+    "scholarship_check": "Literature: not found in the literature read (literature-van-laar-hugo.md). F. J. Pretorius, Historia 32–33 (1987–88) quotes other entries of this register (VOC 4003, fol. 730–762) but not the tortoise or fat entries. Leibbrandt, Precis: Journal 1662–1670 (1901), pp. 253–255 prints Van Laar's separate report of Oct 1668, which mentions land tortoises at the 'vuile bocht' but no harvest. Pitot 1905 does not mention Van Laar's command. Cheke & Hume 2008 (Google Books search only): no hit for Van Laar. Not read: Barnwell 1948, Moree 1998, Papiers Doyen 2013, Cheke 1987, Hume & Winters 2016. Write-up: van-laar-1667-tortoise-register.md. Count 26 agrees with the machine text. Re-checked on the image 5 Dec 2026: the hand writes “schiltpadden” as one word on the second line and “schilt-/padden” across the line break (write-up: “schilt padden” twice). 13 December chosen over 15 December because its four lines are cleaner on the image.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  },
+  {
+    "record_id": "van-laar-1667-fat",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4003-van-laar-register-1667",
+    "authority_id": "van-laar",
+    "author": "Jan van Laar",
+    "title": "Journael off dagh-register gehouden bij den adsistent Jan van Laar",
+    "publication_date": 1667,
+    "observation_date": "16 December 1667",
+    "date_label": "16 Dec 1667",
+    "printed_page": "734",
+    "page_label": "fol. 734",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619",
+    "original_passage": "Liet 't schiltpad smeer dat van dese weeck gevonden, uytsmelten, en wierden met de selven [?] bij het voorgaende 2 halff amen vol",
+    "translation": "Had the tortoise fat found this week rendered, and with it and the earlier fat 2 half aams were filled.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "Vuyle Boght",
+    "record_label": "Tortoise fat rendered, December 1667",
+    "summary": "Jan van Laar records on 16 December 1667 that the week’s tortoise fat, with the earlier fat, filled two half aams; between 11 November and 15 December his register counts the tortoises found on eleven days.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4003, fol. 734 (scan 1619).",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4003-1619.webp",
+    "scan_sha256": "6e256a4e2b52435307272ca167a03d93b0ef0315a77d21430aa1282d62d550ff",
+    "regions": [
+      [
+        0.556,
+        0.5066,
+        0.106,
+        0.0152
+      ],
+      [
+        0.178,
+        0.5232,
+        0.45,
+        0.0167
+      ],
+      [
+        0.178,
+        0.5399,
+        0.474,
+        0.0157
+      ],
+      [
+        0.178,
+        0.5558,
+        0.22,
+        0.0165
+      ]
+    ],
+    "evidence_type": "Day register",
+    "identification_argument": "The register writes “schiltpadden” and “schiltpad smeer”, without “lant”. The write-up takes them as land tortoises because the parties searched for them inland (“boswaert in”, at the foot of the mountains, on a stony plain). The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The register does not say which renderings went into the two half aams or how many tortoises they came from.",
+    "scholarship_check": "Literature: not found in the literature read (literature-van-laar-hugo.md). F. J. Pretorius, Historia 32–33 (1987–88) quotes other entries of this register (VOC 4003, fol. 730–762) but not the tortoise or fat entries. Leibbrandt, Precis: Journal 1662–1670 (1901), pp. 253–255 prints Van Laar's separate report of Oct 1668, which mentions land tortoises at the 'vuile bocht' but no harvest. Pitot 1905 does not mention Van Laar's command. Cheke & Hume 2008 (Google Books search only): no hit for Van Laar. Not read: Barnwell 1948, Moree 1998, Papiers Doyen 2013, Cheke 1987, Hume & Winters 2016. Write-up: van-laar-1667-tortoise-register.md. Register title on scan 1611 (fol. 730); one hand, autograph or copy not established. Re-checked on the image 5 Dec 2026: the image has “schilt-” at the line end and “pad smeer” on the next line, joined here as “schiltpad smeer” (write-up: “schilt pad smeer”); “met de selven [?]” kept uncertain. The aam is not defined in the register.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  },
+  {
+    "record_id": "wreede-1669-fat",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4006-wreede-register-1669",
+    "authority_id": "wreede",
+    "author": "George Frederik Wreede",
+    "title": "Day register of Mauritius, 1669–70",
+    "publication_date": 1669,
+    "observation_date": "30 December 1669",
+    "date_label": "30 Dec 1669",
+    "printed_page": "876v",
+    "page_label": "fol. 876v",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_1045",
+    "original_passage": "in den avont quam de Chialoup met de smeer souckers hier wederom arriveeren mede brengende 4. halve amen schilt padt smeer synde seeker een goede vangst",
+    "translation": "In the evening the sloop arrived back here with the fat-seekers, bringing 4 half aams of tortoise fat, certainly a good catch.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "smeer smelterie inde vuile boght",
+    "record_label": "Four half aams of tortoise fat, December 1669",
+    "summary": "Wreede’s day register records that on 30 December 1669 the sloop brought the fat-seekers back from the Vuyle Boght with four half aams of tortoise fat.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4006, fol. 876v (scan 1045).",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4006-1045.webp",
+    "scan_sha256": "b0f9c94c247c245ae9e1232cb05aaaf2f26c9a3b355234911d6b3910bc90fd55",
+    "regions": [
+      [
+        0.25,
+        0.624,
+        0.252,
+        0.02
+      ],
+      [
+        0.142,
+        0.646,
+        0.356,
+        0.021
+      ],
+      [
+        0.142,
+        0.668,
+        0.29,
+        0.02
+      ]
+    ],
+    "evidence_type": "Day register",
+    "identification_argument": "The register writes “schilt padt smeer”, without “lant”. The write-up takes the fat as land-tortoise fat because the parties sought it from a rendering place in the Vuyle Boght, as Van Laar’s parties had done in 1667. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The register does not say how many tortoises the fat came from.",
+    "scholarship_check": "Write-up: wreede-1669-70-day-register.md. Catalogue title “Journael off daghregister gehouden bij den ondercoopman Georgh Fredrick Wreede op Mauritius”, fol. 874–899; title page scan 1042 partly covered. Unsigned, one clerk's hand. Left page of scan 1045 carries no folio number; fol. 876v inferred from fol. 877 on the right. Not found in Pitot 1905 (pp. 124–131), Leibbrandt, Pretorius, Cheke & Parish 2020, Bour 1985. Parish 2013 p. 51 shows Cheke has used VOC 4006. Not read: Cheke & Hume 2008 full text, Moree 1998, Barnwell 1948, Papiers Doyen 2013. Re-checked on the image 5 Dec 2026: the image reads “smeer [line end] souckers” (write-up “smeer soeckers”); “4. halve amen” agrees.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  },
+  {
+    "record_id": "wreede-1670-islet",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4006-wreede-register-1669",
+    "authority_id": "wreede",
+    "author": "George Frederik Wreede",
+    "title": "Day register of Mauritius, 1669–70",
+    "publication_date": 1670,
+    "observation_date": "17 February 1670",
+    "date_label": "17 Feb 1670",
+    "printed_page": "883v",
+    "page_label": "fol. 883v",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_1054",
+    "original_passage": "niet alleen honderden maar duysenden van Jongen en oude schiltpadden, dogh mager uyt oorsaeck dat voor jegenwoordigh te veel vars water hebben",
+    "translation": "not only hundreds but thousands of young and old tortoises, but lean, because at present they have too much fresh water",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "Hoy-berghs",
+    "record_label": "Tortoises on an islet near the “Hoy-berghs”, February 1670",
+    "summary": "Wreede’s day register records that on 17 February 1670 his party landed on one of five islets near the Hoy-berghs and found thousands of young and old tortoises there.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4006, fol. 883v (scan 1054).",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4006-1054.webp",
+    "scan_sha256": "bf3fef475d9ecdf32467a8d0097817d6814326aa25121f8330c8ad0bd3b31d9f",
+    "regions": [
+      [
+        0.474,
+        0.516,
+        0.032,
+        0.016
+      ],
+      [
+        0.142,
+        0.533,
+        0.364,
+        0.017
+      ],
+      [
+        0.14,
+        0.551,
+        0.366,
+        0.017
+      ],
+      [
+        0.135,
+        0.569,
+        0.168,
+        0.017
+      ]
+    ],
+    "evidence_type": "Day register",
+    "identification_argument": "The register writes “schiltpadden”, without “lant”. The write-up takes them as land tortoises because the party found them while walking round and across the islet, young and old, and explains their leanness by fresh water. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata. The register does not say which of the five islets was landed on.",
+    "note": "The register writes “schiltpadden”, not “lantschiltpadden”; the identification as land tortoises rests on the context.",
+    "scholarship_check": "Write-ups: mauritius-candidates-5-9.md, candidate 7; wreede-1669-70-day-register.md. Not found in the literature read: Pitot 1905 (pp. 123–131) does not mention the trip; Bour 1985 does not have it. Cheke & Hume 2008 p. 205 (snippet): Flat Island “called Snake Island by the Dutch in 1672”. The numbers are an impression, not a count. Re-checked on the image 5 Dec 2026: the image reads “Jongen.” (write-up “Jonge[n]”, the earlier report “jonge”); the final n has the same form as in “honderden”. The same entry goes on to tortoises killed not long before, “off dit nu door fransen ofte Engelse gedaan sy, Cunnen niet weten”; that part is not quoted here.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  },
+  {
+    "record_id": "wreede-1671-proposal",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4008-wreede-letter-1671",
+    "authority_id": "wreede",
+    "author": "George Frederik Wreede",
+    "title": "Letter to the Governor-General and Council of the Indies, Mauritius, 14 December 1671",
+    "publication_date": 1671,
+    "observation_date": "14 December 1671",
+    "date_label": "14 Dec 1671",
+    "printed_page": "720v",
+    "page_label": "fol. 720v",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4008/file/NL-HaNA_1.04.02_4008_0845",
+    "original_passage": "en de buijten gelegene vijff eijlanden te besoecken om d' overvloedige Lantschilpadden die hun daer onthouden van daer te haalen ende op de vaste wal te setten: alsoo de Lantschilpadden op de vaste walle haer eijers leggende niet en connen voortteelen",
+    "translation": "and to visit the five islands lying offshore, in order to fetch from there the abundant land tortoises that live there and put them on the mainland, since the land tortoises that lay their eggs on the mainland cannot breed",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "de buijten gelegene vijff eijlanden",
+    "record_label": "Proposal to move tortoises from the offshore islands, 1671",
+    "summary": "Wreede proposes to Batavia in December 1671 to fetch the abundant land tortoises from five offshore islands to the main island, where, he writes, pigs eat the eggs and prevent breeding.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4008, fol. 720v (scan 0845). Copy collated at the Cape of Good Hope, 1673.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4008-0845.webp",
+    "scan_sha256": "fa2cefaa2ba2df26e412f878f28860c164acfeaf439249a277ec177a4796c670",
+    "regions": [
+      [
+        0.3,
+        0.31,
+        0.255,
+        0.018
+      ],
+      [
+        0.3,
+        0.33,
+        0.255,
+        0.018
+      ],
+      [
+        0.3,
+        0.35,
+        0.255,
+        0.018
+      ],
+      [
+        0.3,
+        0.371,
+        0.255,
+        0.018
+      ]
+    ],
+    "evidence_type": "Letter",
+    "identification_argument": "The letter names “Lantschilpadden” (land tortoises) on Mauritius and its offshore islands. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "A copy collated at the Cape; the letter does not name the five islands.",
+    "scholarship_check": "Write-up: mauritius-candidates-5-9.md, candidate 5a. Known and cited: Pitot 1905, p. 126, paraphrases this passage from “Correspondance de Wreeden, 14 Décembre 1671”; Pitot's note 4 identifies the five islands as the Iles aux Cerfs (his identification, not the letter's). Letter fol. 718–726 (scans 0841–0850), signed “Wreeden”; collation “In 't fort d' goede Hoop 15 april 1673” (date and secretary's name read with some doubt). The pigs clause (“gemerckt d' overvloedicheijt der verckens: die deselve geleijt zijnde opslurpen”) follows on the next two lines and is not quoted. Re-checked on the image 5 Dec 2026: agrees with the write-up.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "hugo-1673-fat-seekers",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4011-hugo-extract-1673",
+    "authority_id": "hugo",
+    "author": "Hubert Hugo",
+    "title": "Cort Extract uijt den E: Commandeurs dagelijcx gehouden verhael opt Eijlant Mauritius",
+    "publication_date": 1673,
+    "observation_date": "December 1673 (entry for 1–31 December; describes the practice of earlier settlers)",
+    "date_label": "Dec 1673",
+    "printed_page": "350",
+    "page_label": "fol. 350",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0409",
+    "original_passage": "dat d' smeersouckers. soo vand' besettelingen in voorige tijt genoemt, uijtgaende. wanneer hunne provisie daer van geconsumeert was. altemets wel 4 a 500 stx doode, eer een halff aem vol kregen",
+    "translation": "that the smeersouckers [fat-seekers], as the settlers called them in former times, going out when their supply of it was used up, sometimes killed a good 400 to 500 before they had half an aam full",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "record_label": "The fat-seekers, as described in 1673",
+    "summary": "Hubert Hugo’s journal for December 1673 describes how earlier settlers called “smeersouckers” sometimes killed 400 to 500 land tortoises to fill half an aam with fat.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4011, fol. 350 (scan 0409). Clerk’s copy of an extract.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4011-0409.webp",
+    "scan_sha256": "1ec37ae7b1ab443fd8ed2d67fe14ebc2f713fdc80feef5f4be7cede7c56fd61c",
+    "regions": [
+      [
+        0.585,
+        0.548,
+        0.277,
+        0.015
+      ],
+      [
+        0.59,
+        0.565,
+        0.272,
+        0.016
+      ],
+      [
+        0.59,
+        0.583,
+        0.272,
+        0.016
+      ],
+      [
+        0.59,
+        0.601,
+        0.085,
+        0.016
+      ]
+    ],
+    "evidence_type": "Journal extract",
+    "identification_argument": "The passage continues a paragraph about the “lantschiltpadden” (land tortoises) on the same page, introduced with “even soo alst met d' zee, soo gaet het met de lantschiltpadden”. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "This is Hugo’s retrospective account of what earlier settlers did, not something he says he saw.",
+    "scholarship_check": "Write-up: hugo-1673-74-tortoises.md, passage C; literature-van-laar-hugo.md. Known and cited: Pitot 1905, p. 163, quotes it in French (“Il faut abattre de 4 à 500 tortues pour obtenir une demi barrique de graisse”), with “souvent” for the manuscript's “altemets” (sometimes); Cheke & Hume 2008, p. 81, follow Pitot's units (“400–500 tortoises killed for a barrel of grease”). Inv. 4011 scans 0408–0416 are an unsigned clerk's copy of an extract from Hugo's journal, 1 Nov 1673 – May 1674, sent from the Cape in 1675. Re-checked on the image 5 Dec 2026: agrees with the write-up; the numbers agree with the machine text.",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "hugo-1673-few-remaining",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4011-hugo-extract-1673",
+    "authority_id": "hugo",
+    "author": "Hubert Hugo",
+    "title": "Cort Extract uijt den E: Commandeurs dagelijcx gehouden verhael opt Eijlant Mauritius",
+    "publication_date": 1673,
+    "observation_date": "December 1673",
+    "date_label": "Dec 1673",
+    "printed_page": "350",
+    "page_label": "fol. 350",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0409",
+    "original_passage": "in dese tijt sijn best. en men can als dan uijt d' selve aen klaere reusel gesmolten te weten van een. 3 a 4 mengelen vet krijgen. dogh sijnder dun gesaeijt. en weijnigh resterende.",
+    "translation": "At this time they are best, and one can then get from them, that is from one, 3 to 4 mengelen of fat melted to clear lard; but they are thinly spread and few remain.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "record_label": "Land tortoises “thinly spread”, 1673",
+    "summary": "Hubert Hugo’s journal for December 1673 states that the land tortoises yield 3 to 4 mengelen of fat each in their laying season, but are thinly spread and few remain.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4011, fol. 350 (scan 0409). Clerk’s copy of an extract.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4011-0409.webp",
+    "scan_sha256": "1ec37ae7b1ab443fd8ed2d67fe14ebc2f713fdc80feef5f4be7cede7c56fd61c",
+    "regions": [
+      [
+        0.779,
+        0.367,
+        0.126,
+        0.017
+      ],
+      [
+        0.593,
+        0.385,
+        0.31,
+        0.017
+      ],
+      [
+        0.592,
+        0.403,
+        0.31,
+        0.017
+      ],
+      [
+        0.593,
+        0.421,
+        0.142,
+        0.017
+      ]
+    ],
+    "evidence_type": "Journal extract",
+    "identification_argument": "The subject of the sentence is the “lantschiltpadden” (land tortoises) named four lines above, which lay in the woods in September and October. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "scholarship_check": "Write-up: hugo-1673-74-tortoises.md, passage C. Pitot 1905, p. 163, paraphrases the surrounding passage and says in his own words that the tortoises had nearly disappeared from the main island, but does not translate “dun gesaeijt en weijnigh resterende” directly. Cheke & Hume 2008, p. 81, say tortoises remained “reasonably common on the mainland into the early 1680s”, which differs from this statement. Novelty status reflects that the statement itself was not found in print. “mengel” is not defined in the text. Re-checked on the image 5 Dec 2026: agrees with the write-up.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  },
+  {
+    "record_id": "hugo-1674-islet-tortoises",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4011-hugo-extract-1673",
+    "authority_id": "hugo",
+    "author": "Hubert Hugo",
+    "title": "Cort Extract uijt den E: Commandeurs dagelijcx gehouden verhael opt Eijlant Mauritius",
+    "publication_date": 1674,
+    "observation_date": "19 May 1674",
+    "date_label": "19 May 1674",
+    "printed_page": "355v",
+    "page_label": "fol. 355v",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0415",
+    "original_passage": "ontrent den middagh quam S:t Hubert weder voor d' logie, brengende 320 stx levendige lantschiltpadden. mede die in d' eerste baij, ooch halver wegh [?], aen lant deden setten.",
+    "translation": "About midday the St Hubert came back before the lodge, bringing 320 live land tortoises, besides those they had put ashore in the first bay, also halfway [?].",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "schilpats oft slangen Eijlandt",
+    "record_label": "320 live tortoises brought from an islet, May 1674",
+    "summary": "Hubert Hugo’s journal records that on 19 May 1674 the sloop St Hubert returned to the lodge with 320 live land tortoises from the island it calls “schilpats oft slangen Eijlandt”.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4011, fol. 355v (scan 0415). Clerk’s copy of an extract.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4011-0415.webp",
+    "scan_sha256": "49a3167c2777a207a59800e38c9962415216868f5c7f0b10fa176c1d44d4109f",
+    "regions": [
+      [
+        0.434,
+        0.814,
+        0.066,
+        0.017
+      ],
+      [
+        0.222,
+        0.835,
+        0.308,
+        0.018
+      ],
+      [
+        0.222,
+        0.854,
+        0.296,
+        0.018
+      ],
+      [
+        0.222,
+        0.873,
+        0.162,
+        0.017
+      ]
+    ],
+    "evidence_type": "Journal extract",
+    "identification_argument": "The journal names “lantschiltpadden” (land tortoises), taken alive from an islet off northern Mauritius. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The report is the sloop crew’s, relayed in the journal; the island is called “schilpats oft slangen Eijlandt”.",
+    "scholarship_check": "Write-up: hugo-1673-74-tortoises.md, passage A; literature-van-laar-hugo.md. Known and cited: Pitot 1905, pp. 164–165 (“On en prit un bon nombre (320)”), identifying the island as Ile Plate with Ilot Gabriel; Cheke & Hume 2008, pp. 81, 205 (Flat Island, “removing 320”); Stoddart & Peake 1979, p. 148 (snippet). St Hubert is the sloop (named on scan 0409). The resolution of 13 May says the tortoises were to be brought to the main island. It is not clear whether those put ashore on the way are included in the 320. Re-checked on the image 5 Dec 2026: agrees with the write-up; “halver wegh” kept with [?].",
+    "novelty_status": "known",
+    "relationships": []
+  },
+  {
+    "record_id": "lamotius-1681-inspection",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4018-baldin-hermansz-1681",
+    "authority_id": "lamotius",
+    "author": "Council of Mauritius under Lamotius",
+    "title": "Inspection report by Jacob Baldin and Abraham Hermansz, 20–27 October 1681",
+    "publication_date": 1681,
+    "observation_date": "25 October 1681 (report dated 10 November 1681)",
+    "date_label": "25 Oct 1681",
+    "printed_page": "122",
+    "page_label": "fol. 122",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0141",
+    "original_passage": "en staacken doort bosch onderweegen vonden wij 20. lant schiltpadden op geslaagen inde distantie van een uur gaans",
+    "translation": "and went through the forest; on the way, over the distance of an hour’s walk, we found 20 land tortoises “op geslaagen” (probably struck or broken open)",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "place_verbatim": "anckergats rivier",
+    "record_label": "Twenty land tortoises found struck open, October 1681",
+    "summary": "Jacob Baldin and Abraham Hermansz, inspecting damage left by English ships for the council under Lamotius, report finding 20 land tortoises “op geslaagen” near the Anckergat river on 25 October 1681.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4018, fol. 122 (scan 0141). Copy collated at the Cape, 27 May 1683.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4018-0141.webp",
+    "scan_sha256": "92abc788c37b62e11cc05c0c50bd95048d9c68c9c0655ae72382e1f312014841",
+    "regions": [
+      [
+        0.725,
+        0.576,
+        0.057,
+        0.016
+      ],
+      [
+        0.53,
+        0.592,
+        0.25,
+        0.016
+      ],
+      [
+        0.53,
+        0.609,
+        0.25,
+        0.016
+      ],
+      [
+        0.53,
+        0.626,
+        0.085,
+        0.016
+      ]
+    ],
+    "evidence_type": "Inspection report",
+    "identification_argument": "The report names “lant schiltpadden” (land tortoises), found in the forest. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The sense of “op geslaagen” is uncertain; it probably means struck or broken open, and the report does not say who did it, though it is a survey of damage by English crews.",
+    "scholarship_check": "Write-up: mauritius-candidates-5-9.md, candidate 8. Partly known: Pitot 1905, pp. 219–221, has the English ships of 1681 and damage to palms, but not the Baldin–Hermansz counts, the resolution of 19 Oct 1681 or the placard of 15 Nov 1681. Report on scans 0140–0142 (fol. 121–123), dated 10 Nov 1681, signed by Baldin and Hermansz, witnessed by Lamotius and Abraham Jacobsz; confirmed before the council in Dec 1682. Ordered by the council on 19 Oct 1681 (scan 0109). The 22 Oct entry on the left page of the same scan has “10. lantschiltpadden opgeslaagen”; 25 Oct chosen because the right page is clearer. Re-checked on the image 5 Dec 2026: agrees with the write-up. The lead's “on their backs in groups of 10–20” is not supported.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  },
+  {
+    "record_id": "urbanus-1683-st-helena",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4019-urbanus-1683",
+    "authority_id": "urbanus",
+    "author": "Jacob Urbanus",
+    "title": "Letter to Isaac Johannes Lamotius, 26 August 1683",
+    "publication_date": 1683,
+    "observation_date": "26 August 1683",
+    "date_label": "26 Aug 1683",
+    "printed_page": "115v",
+    "page_label": "fol. 115v",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4019/file/NL-HaNA_1.04.02_4019_0157",
+    "original_passage": "De Captn heeft mede omtrent 20 stucx Lande schiltpadden op de reijs genoomen, onder voorgeven dat van sints was, die op St Helena aen Landt te setten, om soo doende de aenteelt [?] der voorsz schiltpadden, aldaer te doen voort coomen",
+    "translation": "The captain also took about 20 land tortoises on the voyage, alleging that he intended to put them ashore on St Helena, so as to bring about the breeding of the said tortoises there.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "record_label": "Tortoises taken for St Helena, 1683",
+    "summary": "Jacob Urbanus reports to Lamotius on 26 August 1683 that the captain of the English East India Company ship President took about 20 land tortoises from Mauritius, saying he meant to land them on St Helena to breed.",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4019, fol. 115v (scan 0157). Copy collated at the Cape, 1683.",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "scan": "./assets/voc-mauritius-tortoises/voc-4019-0157.webp",
+    "scan_sha256": "9d6299e5d0a52e30935841db58ba6995d8ffff2073b1c8a1c394c3b4f9651e17",
+    "regions": [
+      [
+        0.3,
+        0.293,
+        0.25,
+        0.026
+      ],
+      [
+        0.312,
+        0.32,
+        0.24,
+        0.025
+      ],
+      [
+        0.312,
+        0.348,
+        0.24,
+        0.024
+      ],
+      [
+        0.312,
+        0.374,
+        0.24,
+        0.025
+      ],
+      [
+        0.312,
+        0.401,
+        0.24,
+        0.025
+      ],
+      [
+        0.312,
+        0.428,
+        0.11,
+        0.021
+      ]
+    ],
+    "evidence_type": "Letter",
+    "identification_argument": "The letter names “Lande schiltpadden” (land tortoises) taken on Mauritius. The text does not distinguish the two extinct Mauritius tortoises, Cylindraspis inepta and C. triserrata.",
+    "note": "The purpose is reported as the captain’s own claim; the letter was written the day before the ships sailed, and no record of the tortoises reaching St Helena has been found.",
+    "scholarship_check": "Write-ups: urbanus-1683-st-helena-tortoises.md; literature-urbanus-1683.md. Partly known: the 1683 stay of the President, Persia Merchant and Surat Merchant is known from Smith & Harshfield, A full account of the late ship-wreck of the ship called the President (1684), and Gibbins 2021, neither mentioning animals. The tortoises and the St Helena plan were not found in Pitot 1905, Janisch, Extracts from the St. Helena Records (1885), Brooke, Leibbrandt, Bour 1984, Austin et al. 2003 or Kehlmaier et al. 2019. Captain written “Jonatan Hidde[?]” / “hiede”; the letter does not name the East India Company, the ship identification rests on the names. Collated at the Castle of Good Hope by Joannes Blesius, 30 Sept or Dec 1683. “onder voorge-/ven” is faint and was revised after the machine text. Re-checked on the image 5 Dec 2026: the image appears to read “stucx” (write-up “stux”, machine “stucx”); “aenteelt” kept with [?]. The quotation runs to six manuscript lines, as specified.",
+    "novelty_status": "possible_new",
+    "relationships": []
+  }
+]

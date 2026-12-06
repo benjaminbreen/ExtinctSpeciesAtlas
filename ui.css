@@ -10,7 +10,7 @@
 .reference-card-heading,.reference-card-heading a,
 .catalog-fields,.footer-credit,.footer-nav,.footer-vignette,.footer-context,
 #copy-citation,#copy-status,#close-scan{font-family:var(--font-ui)}
-body .masthead nav{font-size:.85rem;letter-spacing:.005em}
+body .masthead nav{font-size:.83rem;letter-spacing:.005em}
 body .entry-status{font-family:var(--font-ui);font-size:.82rem;line-height:1.4}
 body .folio-label{font-size:.65rem;letter-spacing:.13em}
 body .index-image-note{font-family:var(--font-ui);font-size:.7rem;line-height:1.5}

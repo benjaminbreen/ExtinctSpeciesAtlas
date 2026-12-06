@@ -1,0 +1,242 @@
+{
+  "coastlines": {
+    "dataset": "Natural Earth 1:10m land, version 5.1.1",
+    "source": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/",
+    "rights": "Public domain",
+    "download": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.1/geojson/ne_10m_land.geojson",
+    "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416"
+  },
+  "relief": {
+    "dataset": "NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model, surface elevation (2022).",
+    "source": "https://doi.org/10.25921/fd45-gt74",
+    "access": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.html"
+  },
+  "projection": "Local equirectangular projection with the standard parallel at the centre of each map; longitudes wrap around the centre meridian.",
+  "rendering": "Land mask from Natural Earth. Shading uses ETOPO surface heights and seafloor depths. Pigment variation and paper grain are decorative. The plates depict modern physical geography.",
+  "regions": {
+    "commander-islands": {
+      "center": [
+        166.65,
+        54.92
+      ],
+      "latitude_span": 1.18,
+      "grid_interval": 0.5,
+      "scale_km": 25,
+      "labels": [
+        {
+          "name": "Bering Sea",
+          "coordinates": [
+            167.65,
+            55.27
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "North Pacific Ocean",
+          "coordinates": [
+            165.65,
+            54.59
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "Medny Island",
+          "coordinates": [
+            167.66,
+            54.51
+          ],
+          "kind": "land"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%2854.300000%29%3A1%3A%2855.540000%29%5D%5B%28164.635793%29%3A1%3A%28168.664207%29%5D",
+      "relief_grid_sha256": "a1b523e6f347be94fdd430db2bba4c9b30ba041dedf24eae11c175d65b1ae0d5",
+      "file": "commander-islands.webp",
+      "sha256": "debeac67d97fdcac3d81d1a0b9b9799e198abd7c748fc50d63d87fdcd68fc5d3"
+    },
+    "mauritius": {
+      "center": [
+        57.55,
+        -20.29
+      ],
+      "latitude_span": 0.76,
+      "grid_interval": 0.25,
+      "scale_km": 10,
+      "labels": [
+        {
+          "name": "Indian Ocean",
+          "coordinates": [
+            57.03,
+            -20.32
+          ],
+          "kind": "water"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%28-20.700000%29%3A1%3A%28-19.880000%29%5D%5B%2856.730886%29%3A1%3A%2858.369114%29%5D",
+      "relief_grid_sha256": "641a8f3c3e66683ff6a95c0e651895496b7b207cf67cb76971b29b826bc9977d",
+      "file": "mauritius.webp",
+      "sha256": "eb04231be88e2b4c99a47bad4fe6172b9154a40a3e9e311e653d9c22003e4cf1"
+    },
+    "north-pacific": {
+      "center": [
+        177.7,
+        55.9
+      ],
+      "latitude_span": 16,
+      "grid_interval": 5,
+      "scale_km": 500,
+      "labels": [
+        {
+          "name": "Bering Sea",
+          "coordinates": [
+            180.8,
+            58.8
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "North Pacific Ocean",
+          "coordinates": [
+            177.2,
+            49.6
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "Kamchatka",
+          "coordinates": [
+            159.9,
+            57.3
+          ],
+          "kind": "land"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%2847.870000%29%3A10%3A%2863.930000%29%5D%5B%28150.218785%29%3A10%3A%28205.181215%29%5D",
+      "relief_grid_sha256": "560f88ac3d95deb1b113a076eb106f128e4994c4ec99238e80851fcf78f6e8cc",
+      "file": "north-pacific.webp",
+      "sha256": "c069375d40a232cf5a4ad4b666a3f60a45d4f92dd66f1450b4680e1f79e7d128"
+    },
+    "mediterranean": {
+      "center": [
+        35,
+        36.2
+      ],
+      "latitude_span": 23.3,
+      "grid_interval": 5,
+      "scale_km": 500,
+      "labels": [
+        {
+          "name": "Mediterranean Sea",
+          "coordinates": [
+            18.6,
+            34.7
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "Black Sea",
+          "coordinates": [
+            34.3,
+            43.1
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "Caspian Sea",
+          "coordinates": [
+            50.6,
+            42.2
+          ],
+          "kind": "water"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%2824.520000%29%3A12%3A%2847.880000%29%5D%5B%287.196743%29%3A12%3A%2862.803257%29%5D",
+      "relief_grid_sha256": "27a373fe4034a206a3c2f111763c10e1e61ecf3cf7aae1a01df7df1a3918e1d1",
+      "file": "mediterranean.webp",
+      "sha256": "4d37357edc69f3b1a1cb6265ac560ab06a85a69053261b6dafa40e658c1bf545"
+    },
+    "rodrigues": {
+      "center": [
+        63.42,
+        -19.72
+      ],
+      "latitude_span": 0.2,
+      "grid_interval": 0.05,
+      "scale_km": 5,
+      "labels": [
+        {
+          "name": "Indian Ocean",
+          "coordinates": [
+            63.27,
+            -19.795
+          ],
+          "kind": "water"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%28-19.900000%29%3A1%3A%28-19.540000%29%5D%5B%2863.083567%29%3A1%3A%2863.756433%29%5D",
+      "relief_grid_sha256": "13ca859e165b8a57ef0f646d464e1b2a5fbc09ccb94151ae3bf6ebb1a9b7f139",
+      "file": "rodrigues.webp",
+      "sha256": "1a0e816f89e16153b61fd738c910a909c7ffe4c5c36de0deb7ff20c07abe4a3e",
+      "coast_file": "rodrigues-coast.geojson",
+      "coast_source": {
+        "dataset": "OpenStreetMap, island outline of Rodrigues (relation 9675871), retrieved 5 December 2026",
+        "source": "https://www.openstreetmap.org/relation/9675871",
+        "rights": "© OpenStreetMap contributors, ODbL 1.0",
+        "note": "The Natural Earth outline is too coarse at this scale."
+      }
+    },
+    "cuba": {
+      "center": [
+        -79.5,
+        21.6
+      ],
+      "latitude_span": 5.6,
+      "grid_interval": 2,
+      "scale_km": 200,
+      "labels": [
+        {
+          "name": "Caribbean Sea",
+          "coordinates": [
+            -80.6,
+            19.7
+          ],
+          "kind": "water"
+        },
+        {
+          "name": "Straits of Florida",
+          "coordinates": [
+            -80.6,
+            23.75
+          ],
+          "kind": "water"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%2818.770000%29%3A2%3A%2824.430000%29%5D%5B%28274.678699%29%3A2%3A%28286.321301%29%5D",
+      "relief_grid_sha256": "bbe58cf3618cc887fadf5e45d4802c594375b9dbde5211dff866bc0e6457d7e9",
+      "file": "cuba.webp",
+      "sha256": "367cb78861bd90e1c09b7f63bc43fb255f504499091783d998876f8f871ddb0b"
+    },
+    "falkland-islands": {
+      "center": [
+        -59.5,
+        -51.75
+      ],
+      "latitude_span": 1.9,
+      "grid_interval": 1,
+      "scale_km": 50,
+      "labels": [
+        {
+          "name": "South Atlantic Ocean",
+          "coordinates": [
+            -57.7,
+            -52.5
+          ],
+          "kind": "water"
+        }
+      ],
+      "relief_download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B%28-52.730000%29%3A1%3A%28-50.770000%29%5D%5B%28297.519037%29%3A1%3A%28303.480963%29%5D",
+      "relief_grid_sha256": "c8939dd4e3bde81d9a854bef44161776919bb9906c2dc16c01133c5114e0e40b",
+      "file": "falkland-islands.webp",
+      "sha256": "db886489eb4cd71b28916408d459de6332056da1fa851aa31c0ba2ad6ff50ddb"
+    }
+  }
+}

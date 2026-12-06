@@ -1,0 +1,79 @@
+{
+  "folio": [
+    "Mammal",
+    "Europe"
+  ],
+  "meta_description": "Aurochs: accounts by Julius Caesar, Pliny the Elder and Sigismund von Herberstein, with page scans.",
+  "aside": "scan",
+  "status": {
+    "label": "Masovia, Poland · one cow left at Jaktorów in 1620",
+    "href": "#lustration-1620-jaktorow"
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "Herberstein’s 1556 woodcut, the plate from the 1827 description of Bos primigenius, and a mounted Mesolithic skeleton.",
+    "items": [
+      {
+        "src": "./assets/aurochs-gallery/herberstein-1556-urus.webp",
+        "alt": "Woodcut of a horned wild ox standing in profile beneath a Latin banderole naming it urus, tur and aurox.",
+        "href": "https://archive.org/details/bub_gb_10FoAaIRYl0C/page/n140/mode/1up",
+        "title": "Rerum Moscoviticarum commentarii",
+        "caption": "1556 · Sigismund von Herberstein · Basel: Oporinus · p. 111 · Biblioteca Nazionale Centrale di Roma · public domain"
+      },
+      {
+        "src": "./assets/aurochs-gallery/bojanus-1827-skeleton.webp",
+        "alt": "Engraved side view of a wild ox skeleton with long curved horns.",
+        "href": "https://archive.org/details/novaactaphysicom13218kais/page/n96/mode/1up",
+        "title": "De uro nostrate eiusque sceleto commentatio",
+        "caption": "1827 · L. H. Bojanus · Nova acta physico-medica 13.2, pl. XXIV · skeleton in the Jena museum · public domain"
+      },
+      {
+        "src": "./assets/aurochs-gallery/prejlerup-skeleton.webp",
+        "alt": "Mounted skeleton of a large horned bull in a glass case.",
+        "href": "https://commons.wikimedia.org/wiki/File:Copenhagen_Zoological_Museum_Aurochs_bull.jpg",
+        "title": "Prejlerup aurochs, Zoological Museum, Copenhagen",
+        "caption": "Skeleton found at Prejlerup, Denmark, c. 7400 BC · Zoological Museum, Copenhagen · photograph by FunkMonk, 2010 · CC BY-SA 3.0"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/aurochs-gallery/herberstein-1556-urus.webp",
+    "alt": "Woodcut of a horned wild ox standing in profile beneath a Latin banderole naming it urus, tur and aurox.",
+    "caption": "Sigismund von Herberstein, 1556",
+    "url": "#images"
+  },
+  "source_labels": {
+    "schneeberger-c1560-thur-names": {
+      "author": "Schneeberger",
+      "work": "Letter to Gessner"
+    },
+    "schneeberger-c1560-coat-and-range": {
+      "author": "Schneeberger",
+      "work": "Letter to Gessner"
+    },
+    "schneeberger-c1560-hay-and-numbers": {
+      "author": "Schneeberger",
+      "work": "Letter to Gessner"
+    },
+    "graziani-c1564-uri-and-bisons": {
+      "author": "Graziani",
+      "work": "De vita Commendoni"
+    },
+    "graziani-c1564-calves-in-prussia": {
+      "author": "Graziani",
+      "work": "De vita Commendoni"
+    },
+    "royal-judgment-1597-jaktorow": {
+      "author": "Sigismund III",
+      "work": "Judgment on Jaktorów"
+    },
+    "lustration-1599-jaktorow": {
+      "author": "Royal lustrators",
+      "work": "Lustration of 1599"
+    },
+    "lustration-1620-jaktorow": {
+      "author": "Royal lustrators",
+      "work": "Lustration of 1620"
+    }
+  }
+}

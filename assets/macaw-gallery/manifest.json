@@ -1,0 +1,54 @@
+[
+  {
+    "file": "martinet-petit-ara-pl641.webp",
+    "title": "Le petit Ara",
+    "creator": "Planches enluminées d’histoire naturelle, engraved and coloured under the direction of François-Nicolas Martinet; edited by Edme-Louis Daubenton",
+    "date": "c. 1765–1783 (pl. 641; the series appeared 1765–1783)",
+    "source_page": "https://archive.org/details/planchesenlumin07mart/page/n88/mode/1up",
+    "original_url": "https://archive.org/download/planchesenlumin07mart/page/n88.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Smithsonian Libraries / Internet Archive · public domain",
+    "description": "Hand-coloured engraving of a red macaw with yellow hind neck and blue wings, captioned “Le petit Ara”, pl. 641. Levaillant (1801, p. 13) identifies this plate with his Ara tricolor. The plate gives no origin for the bird.",
+    "sha256": "927faf23ed7fbe84f9e0e244f96e1047f89c15286306a3ca969fbb2e039aa632"
+  },
+  {
+    "file": "barraband-ara-tricolor-pl5.webp",
+    "title": "L’Ara tricolor",
+    "creator": "Jacques Barraband (plates), printed in colour under the direction of Bouquet, for François Levaillant",
+    "date": "1801",
+    "source_page": "https://archive.org/details/mobot31753003742951/page/n33/mode/1up",
+    "original_url": "https://archive.org/download/mobot31753003742951/page/n33.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Ernst Mayr Library, Museum of Comparative Zoology, Harvard University / Biodiversity Heritage Library · public domain",
+    "description": "Colour-printed plate “L’Ara Tricolor. Pl. 5.” from Levaillant, Histoire naturelle des perroquets, vol. I (Paris, an IX [1801]). Levaillant described the species from a skin in the Paris Muséum (p. 14). Maker attribution from the holding library’s catalogue record.",
+    "sha256": "4a12da8c8f06e35a0c93f95730ca8cc7a1220f5fe96e600ff876a758d455b214"
+  },
+  {
+    "file": "keulemans-1907-pl10.webp",
+    "title": "Ara tricolor",
+    "creator": "John Gerrard Keulemans, for Walter Rothschild, Extinct Birds",
+    "date": "1907",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Extinctbirds1907_P10_Ara_tricolor0301.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Extinctbirds1907_P10_Ara_tricolor0301.png",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Wikimedia Commons · public domain",
+    "description": "Chromolithograph, Extinct Birds (London, 1907), pl. 10. The legend reads “from specimen in Liverpool Museum”; Wiley and Kirwan (2013) identify the Liverpool skin as WML D645, a bird that died in Lord Derby’s aviaries in 1846. Made after the species had disappeared.",
+    "sha256": "fa90ccd6e668ff9dfd25bc9317a7de83002958fb23a06fe1ee4fc0a0a2bd2df1"
+  },
+  {
+    "file": "naturalis-rmnh-110095.webp",
+    "title": "Ara tricolor, RMNH.AVES.110095",
+    "creator": "Naturalis Biodiversity Center (photograph)",
+    "date": "Specimen undated; photograph undated",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ara_tricolor_Bechstein,_1811_2433873096.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ara_tricolor_Bechstein%2C_1811_2433873096.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Naturalis Biodiversity Center, Leiden · CC0",
+    "description": "Mounted specimen on a stand with a label reading “Ara tricolor … Cuba”. Wiley and Kirwan (2013, p. 147) record no date, collector or acquisition information; the locality “Cuba” comes from the label. GBIF occurrence 2433873096.",
+    "sha256": "240e9e045350f08e92303b924e6e245485b9066b83a4ca447c0b8c7f889fb62d"
+  }
+]

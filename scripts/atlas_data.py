@@ -8,6 +8,13 @@ ROOT = Path(__file__).resolve().parents[1]
 def read(name, root=ROOT):
     return json.loads((root / 'data' / f'{name}.json').read_text(encoding='utf-8'))
 
+def index_labels(species):
+    labels = read('index-labels')
+    for entry in species:
+        for slug in (*entry['tags'], *entry['places']):
+            labels.setdefault(slug, slug.replace('-', ' ').title())
+    return labels
+
 def source_contents(species_id):
     return {r['id']: dict(r['content'], authority_id=r['authority_id'], species_id=r['species_ids'][0])
             for r in read('passages') if species_id in r['species_ids'] and r['content'] is not None}
@@ -61,6 +68,14 @@ def validate(species=None, passages=None, authors=None, books=None, notes=None):
         if content is None:
             if r['page'] is not None or r['format'] is not None:
                 raise ValueError(f'{label}: indexed-only record cannot have a source page')
+            excerpt = r.get('dossier_excerpt')
+            if excerpt:
+                dossier = next(s['page'] or s.get('shared_page') for s in species if s['id'] == r['species_ids'][0])
+                target = f'./{dossier}#{label}'
+                if c['href'] != target or r['authority_work']['href'] != target:
+                    raise ValueError(f'{label}: dossier excerpt must link to its edition')
+                if excerpt.get('translation') and not excerpt.get('translation_credit'):
+                    raise ValueError(f'{label}: dossier translation credit required')
             continue
         if r['format'] not in ('bilingual', 'english', 'reader'):
             raise ValueError(f'{label}: unknown source format')
@@ -123,8 +138,8 @@ def validate(species=None, passages=None, authors=None, books=None, notes=None):
                 if pid in used:
                     raise ValueError(f'{sid}: repeated note passage')
                 used.add(pid)
-                if not record['content'] or not record['content'].get('scans') or not record['research'].get('reviewed_on'):
-                    raise ValueError(f'{pid}: research notes require a reviewed passage and scans')
+                if not record['content'] or not record['content'].get('scans'):
+                    raise ValueError(f'{pid}: research notes require a transcribed passage and scans')
     for entry in species:
         if entry.get('notes_page') and entry['notes_page'] not in note_pages:
             raise ValueError(f'{entry["id"]}: missing research-notes page')

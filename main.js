@@ -13,7 +13,10 @@ const species = {
   bluebuck: '#527d91',
   bluepigeon: '#75638a',
   macaw: '#a35e4b',
-  warrah: '#727b56'
+  warrah: '#727b56',
+  mtortoises: '#7a6658',
+  sheldgoose: '#8c7a3e',
+  mduck: '#4f7f7a'
 };
 
 function setSpecies(name) {
@@ -33,18 +36,12 @@ if (document.body.dataset.page === 'home') {
   const params = new URLSearchParams(location.search);
   const tag = params.get('tag');
   const place = params.get('place');
-  const filters = {
-    'classical-era': 'Classical era', mediterranean: 'Mediterranean', medicinal: 'Medicinal',
-    'early-modern': 'Early modern', 'north-atlantic': 'North Atlantic',
-    'north-pacific': 'North Pacific', 'indian-ocean': 'Indian Ocean',
-    'south-atlantic': 'South Atlantic', 'southern-africa': 'Southern Africa',
-    europe: 'Europe', caribbean: 'Caribbean', mammal: 'Mammals', bird: 'Birds', reptile: 'Reptiles',
-    cyrenaica: 'Cyrenaica', rome: 'Rome', 'bering-sea': 'Bering Sea', mauritius: 'Mauritius', leiden: 'Leiden', london: 'London',
-    'st-kilda': 'St Kilda', 'funk-island': 'Funk Island', 'eldey': 'Eldey',
-    rodrigues: 'Rodrigues', cape: 'Cape, South Africa', cuba: 'Cuba', 'falkland-islands': 'Falkland Islands'
-  };
-  const selected = tag && filters[tag] ? { type: 'tags', key: tag, label: filters[tag] }
-    : place && filters[place] ? { type: 'places', key: place, label: filters[place] } : null;
+  const labels = JSON.parse(document.getElementById('index-labels')?.textContent || '{}');
+  function indexFilter(type, key) {
+    if (!key || !entries.some(entry => entry.dataset[type].split(' ').includes(key))) return null;
+    return { type, key, label: Object.hasOwn(labels, key) ? labels[key] : key.replaceAll('-', ' ') };
+  }
+  const selected = indexFilter('tags', tag) || indexFilter('places', place);
   if (selected) {
     const visible = entries.filter(entry => {
       const matches = (entry.dataset[selected.type] || '').split(' ').includes(selected.key);
@@ -66,7 +63,7 @@ if (document.body.dataset.page === 'home') {
         : Math.min(Math.abs(rect.top - referenceY), Math.abs(rect.bottom - referenceY));
       return distance < best.distance ? { element, distance } : best;
     }, { element: items[0], distance: Infinity }).element;
-    setSpecies(current.dataset.species);
+    if (current) setSpecies(current.dataset.species);
     document.body.classList.toggle('has-scrolled', window.scrollY > 150);
   };
   window.addEventListener('scroll', update, { passive: true });
@@ -80,9 +77,13 @@ if (['detail', 'source', 'authorities', 'about', 'notes'].includes(document.body
   updateSeal();
 }
 
-if (document.body.dataset.page === 'detail') {
-  const buttons = [...document.querySelectorAll('[data-source-tab]')];
-  const panels = [...document.querySelectorAll('[data-source-panel]')];
+function mountSourceTabs(tablist) {
+  const buttons = [...tablist.querySelectorAll('[data-source-tab]')];
+  const panels = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+  if (!buttons.length || panels.some(panel => !panel)) return;
+  const initial = Number(document.body.dataset.defaultSource ?? 0);
+  const defaultIndex = panels[initial] ? initial : 0;
+
   function selectSource(index, focus = false) {
     buttons.forEach((button, i) => {
       const selected = i === index;
@@ -91,17 +92,49 @@ if (document.body.dataset.page === 'detail') {
     });
     panels.forEach((panel, i) => { panel.hidden = i !== index; });
     if (focus) buttons[index].focus();
-    document.dispatchEvent(new CustomEvent('atlas:source', { detail: { index } }));
+    if (tablist.scrollWidth > tablist.clientWidth) {
+      const bounds = tablist.getBoundingClientRect();
+      const tab = buttons[index].getBoundingClientRect();
+      if (tab.left < bounds.left) tablist.scrollLeft += tab.left - bounds.left;
+      else if (tab.right > bounds.right) tablist.scrollLeft += tab.right - bounds.right;
+    }
+    document.dispatchEvent(new CustomEvent('atlas:source', { detail: { index, panel: panels[index] } }));
+  }
+
+  function navigate(index, focus = false) {
+    const hash = buttons[index].hash;
+    if (hash && location.hash !== hash) history.pushState(null, '', hash);
+    selectSource(index, focus);
+  }
+
+  function showTarget(event) {
+    const target = event.detail.target;
+    const index = target ? panels.indexOf(target.closest('[data-source-panel]')) : defaultIndex;
+    if (index >= 0 && panels[index].hidden) selectSource(index);
   }
   buttons.forEach((button, index) => {
-    button.addEventListener('click', () => selectSource(index));
+    button.addEventListener('click', event => {
+      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      if (button.hash) event.preventDefault();
+      navigate(index);
+    });
     button.addEventListener('keydown', event => {
+      if (event.key === ' ' && button.hash) {
+        event.preventDefault();
+        navigate(index);
+        return;
+      }
       if (!['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
       event.preventDefault();
       const next = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1
         : (index + (['ArrowDown', 'ArrowRight'].includes(event.key) ? 1 : -1) + buttons.length) % buttons.length;
-      selectSource(next, true);
+      navigate(next, true);
     });
   });
-  selectSource(Number(document.body.dataset.defaultSource ?? 1));
+  document.addEventListener('atlas:show-source', showTarget);
+  document.addEventListener('atlas:map-target', showTarget);
+  tablist.setAttribute('data-tabs-ready', '');
+  selectSource(defaultIndex);
 }
+
+document.querySelectorAll('[role="tablist"]').forEach(mountSourceTabs);

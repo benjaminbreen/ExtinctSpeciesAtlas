@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="$description">
+  <title>$name — Atlas of Historically Lost Species</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/gfs-didot.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=layout-1">
+  <link rel="stylesheet" href="./detail.css?v=layout-1">
+  <link rel="stylesheet" href="./ui.css?v=layout-1">
+  <link rel="stylesheet" href="./dossier.css?v=record-2">
+  <link rel="stylesheet" href="./dossier-evidence.css">
+  <link rel="stylesheet" href="./atlas-locator.css?v=layout-1">
+  <script type="module" src="./main.js?v=record-2"></script>
+  <script type="module" src="./dossier.js?v=record-2"></script>
+  <script type="module" src="./atlas-locator.js?v=record-2"></script>
+$reader_head
+</head>
+<body data-page="detail" data-species="$ui_key" class="species-dossier" data-default-source="$default_source">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-shell">
+    <header class="masthead"><a class="wordmark" href="./index.html" aria-label="Atlas of Historically Lost Species, home"><span class="wordmark-short" aria-hidden="true">AHLo<span class="wordmark-accent">S</span></span><span class="wordmark-long" aria-hidden="true">Atlas of Historically Lost Species</span></a><nav aria-label="Main navigation"><a href="./index.html#index">Index</a><a href="./authorities.html">Authorities</a><a href="./about.html">About</a></nav></header>
+    <main id="main">
+$species_overview
+      <section id="record" class="record-section" aria-labelledby="record-title">
+        <div id="sources" class="record-left">
+          <div class="record-title-row"><h2 id="record-title"><span id="catalog-title">The record</span></h2>$map_jump</div>
+          <p class="record-instruction">$record_span</p>
+          <div id="source-catalog" class="source-tabs" role="tablist" aria-label="Sources for $name">
+            $source_tabs
+          </div>
+        </div>
+        <div class="record-right">$source_panels</div>
+$atlas_map
+      </section>
+$tables
+$gallery
+$reading
+$notes
+    </main>
+    <footer class="site-footer"><span>Atlas of Historically Lost Species</span><a href="./index.html#index">Return to index ↗</a></footer>
+  </div>
+$reader_dialog
+</body>
+</html>

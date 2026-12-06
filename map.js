@@ -102,3 +102,26 @@ if (mount) {
   svg.addEventListener('pointercancel', endDrag);
   render();
 }
+
+// Select a passage before the browser follows a link into a hidden tab.
+function showSourceTarget(target) {
+  const panel = target?.closest('[data-source-panel]');
+  if (!panel) return false;
+  if (panel.hidden) document.getElementById(panel.getAttribute('aria-labelledby')).click();
+  const inset = target.closest('details');
+  if (inset) inset.open = true;
+  return true;
+}
+
+function revealSourceFragment() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (showSourceTarget(target)) target.scrollIntoView({ block: 'start', behavior: 'instant' });
+}
+
+document.addEventListener('atlas:map-target', event => showSourceTarget(event.detail.target));
+window.addEventListener('hashchange', revealSourceFragment);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && link.hash === location.hash) revealSourceFragment();
+});
+revealSourceFragment();

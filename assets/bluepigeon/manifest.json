@@ -1,0 +1,29 @@
+[
+  {
+    "file": "sonnerat-p176.webp",
+    "caption": "Sonnerat, Voyage aux Indes orientales et à la Chine, vol. II, p. 176 (1782).",
+    "edition_url": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/241",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine%2C_tome_2.djvu/page241-1280px-Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine%2C_tome_2.djvu.jpg",
+    "credit": "Bibliothèque nationale de France · public domain",
+    "description": "Complete page.",
+    "sha256": "59b8e639c38e9db9e51e5807c2a88e8dcbaf56bcd3b9a32536e23b8c7b9f68e0"
+  },
+  {
+    "file": "oustalet-p70.webp",
+    "caption": "Oustalet, Annales des sciences naturelles, zoologie, 8th series, vol. III, p. 70 (1896).",
+    "edition_url": "https://archive.org/details/annalesdessci831896miln/page/70/mode/1up",
+    "download_url": "https://archive.org/download/annalesdessci831896miln/page/70.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "958839853321d2e229ec0a0d453aa4041d76418278868ec073b7615d125b5952"
+  },
+  {
+    "file": "sonnerat-pl101.webp",
+    "caption": "Pigeon hollandais. Engraved by Claude Fessard after Pierre Sonnerat, vol. II, pl. 101 (1782).",
+    "edition_url": "https://fr.wikisource.org/wiki/Page:Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine,_tome_2.djvu/242",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine%2C_tome_2.djvu/page242-1280px-Sonnerat_-_Voyage_aux_Indes_orientales_et_%C3%A0_la_Chine%2C_tome_2.djvu.jpg",
+    "credit": "Bibliothèque nationale de France · public domain",
+    "description": "Outer page margins cropped. The engraving and engraved signatures are preserved.",
+    "sha256": "af4597cae9e96e0f2e8406211544136296e07177466f7ca5fd77ca317b6cbc81"
+  }
+]

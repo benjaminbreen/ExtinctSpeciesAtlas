@@ -1,0 +1,453 @@
+[
+  {
+    "record_id": "wapen-1615-17-april",
+    "taxon_ids": [
+      "dodo"
+    ],
+    "source_id": "voc-1059-wapen-van-amsterdam-journal",
+    "authority_id": "wapen-van-amsterdam-journal",
+    "author": "Journal of ’t Wapen van Amsterdam",
+    "title": "Journael van ’t wapen van Amsterdam",
+    "publication_date": 1615,
+    "date_label": "17 Apr 1615",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Ship’s journal",
+    "novelty_status": "possible_new",
+    "relationships": [],
+    "note": "The hand does not distinguish “dodersen” from “dodeersen”.",
+    "observation_date": "17 April 1615",
+    "printed_page": "141r",
+    "page_label": "fol. 141r",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 1059, fol. 141r (scan 0277). Copy, marked “Copije” on fol. 121.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1059/file/NL-HaNA_1.04.02_1059_0277",
+    "original_passage": "ende sonden meede Jagers vuyt die sommighe schiltpadden & dodersen aen boort brochten",
+    "translation": "and also sent out hunters, who brought some tortoises and dodersen on board",
+    "place_verbatim": "onder Mauritius",
+    "place_interpretation": "The ship lay at anchor on the “moluckse Ree” (15–30 April).",
+    "record_label": "Tortoises and dodersen brought aboard, 17 April 1615",
+    "summary": "The journal of ’t Wapen van Amsterdam records that hunters sent out from the ship at Mauritius on 17 April 1615 brought tortoises and dodersen on board.",
+    "identification_argument": "“Dodersen” is a Dutch name for the dodo used on Mauritius from the first Dutch voyages. The birds are named without description, so the identification rests on the name and the place.",
+    "scholarship_check": "Transcription re-checked on full-resolution IIIF crops on 5 Dec 2026 against research/extinction-pilot/findings/verification/wapen-van-amsterdam-1615-dodo-entries.md; no difference in the quoted words. The scribe’s line-filling dashes are omitted and his virgule is given as a comma. The journal is marked “Copije” on fol. 121 (scan 0237); the opening entry is in the first person of the under-merchant Willem van [Griens?]uen, surname not securely read; the endorsement on scan 0300 is in another hand. Literature: not found in Parish 2013, Parish’s Dodologist’s Miscellany, Cheke & Parish 2020 (Table A1 goes from 1611 to 1616), Strickland & Melville 1848, Oudemans 1917; snippet searches of Cheke & Hume 2008, Moree 1998, Den Hengst 2003, Fuller 2002 found nothing. Unread: Akveld & Houterman 1971 (edition of the rhymed journal of Johan Both Volkertsz), Winters, Hume & Leenstra 2017. See research/extinction-pilot/findings/verification/literature-1615-1625-dodo.md.",
+    "scan": "./assets/voc-mauritius-birds/voc-1059-0277.webp",
+    "scan_sha256": "1d92dd46335d8c5ae82c9b771da5d8fbf42b7504af0fb600ecca599b9b0f920e",
+    "regions": [
+      [
+        0.607,
+        0.259,
+        0.205,
+        0.019
+      ],
+      [
+        0.226,
+        0.276,
+        0.566,
+        0.019
+      ],
+      [
+        0.22,
+        0.294,
+        0.158,
+        0.019
+      ]
+    ]
+  },
+  {
+    "record_id": "wapen-1615-21-april",
+    "taxon_ids": [
+      "dodo",
+      "mauritius-sheldgoose"
+    ],
+    "source_id": "voc-1059-wapen-van-amsterdam-journal",
+    "authority_id": "wapen-van-amsterdam-journal",
+    "author": "Journal of ’t Wapen van Amsterdam",
+    "title": "Journael van ’t wapen van Amsterdam",
+    "publication_date": 1615,
+    "date_label": "21 Apr 1615",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Ship’s journal",
+    "novelty_status": "possible_new",
+    "relationships": [],
+    "note": "The hand does not distinguish “dodersen” from “dodeersen”.",
+    "observation_date": "21 April 1615",
+    "printed_page": "141r",
+    "page_label": "fol. 141r",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 1059, fol. 141r (scan 0277). Copy, marked “Copije” on fol. 121.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1059/file/NL-HaNA_1.04.02_1059_0277",
+    "original_passage": "Den 21 dito wederom water gehaelt ende veel schilt padden dodersen ende sommighe gansen & papegayen geuangen",
+    "translation": "On the 21st, again fetched water, and caught many tortoises, dodersen and some geese and parrots",
+    "place_verbatim": "onder Mauritius",
+    "place_interpretation": "The ship lay at anchor on the “moluckse Ree” (15–30 April).",
+    "record_label": "Dodersen, geese and parrots caught, 21 April 1615",
+    "summary": "The journal of ’t Wapen van Amsterdam records that on 21 April 1615, at anchor off Mauritius, the crew fetched water and caught tortoises, dodersen, geese and parrots.",
+    "identification_argument": "“Dodersen” is a Dutch name for the dodo used on Mauritius from the first Dutch voyages. The birds are named without description, so the identification rests on the name and the place. “Gansen” (geese) caught on Mauritius are taken as the Mauritius sheldgoose, the only wild goose known from the island; they too are named without description. There is no “ende” between “schilt padden” and “dodersen”, so it is open whether “veel” (many) applies to the birds.",
+    "scholarship_check": "Transcription re-checked on full-resolution IIIF crops on 5 Dec 2026 against research/extinction-pilot/findings/verification/wapen-van-amsterdam-1615-dodo-entries.md; no difference in the quoted words. The scribe’s line-filling dashes are omitted and his virgule is given as a comma. The journal is marked “Copije” on fol. 121 (scan 0237); the opening entry is in the first person of the under-merchant Willem van [Griens?]uen, surname not securely read; the endorsement on scan 0300 is in another hand. Literature: not found in Parish 2013, Parish’s Dodologist’s Miscellany, Cheke & Parish 2020 (Table A1 goes from 1611 to 1616), Strickland & Melville 1848, Oudemans 1917; snippet searches of Cheke & Hume 2008, Moree 1998, Den Hengst 2003, Fuller 2002 found nothing. Unread: Akveld & Houterman 1971 (edition of the rhymed journal of Johan Both Volkertsz), Winters, Hume & Leenstra 2017. See research/extinction-pilot/findings/verification/literature-1615-1625-dodo.md.",
+    "scan": "./assets/voc-mauritius-birds/voc-1059-0277.webp",
+    "scan_sha256": "1d92dd46335d8c5ae82c9b771da5d8fbf42b7504af0fb600ecca599b9b0f920e",
+    "regions": [
+      [
+        0.212,
+        0.607,
+        0.6,
+        0.02
+      ],
+      [
+        0.225,
+        0.625,
+        0.525,
+        0.02
+      ]
+    ]
+  },
+  {
+    "record_id": "wapen-1615-30-april",
+    "taxon_ids": [
+      "dodo",
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-1059-wapen-van-amsterdam-journal",
+    "authority_id": "wapen-van-amsterdam-journal",
+    "author": "Journal of ’t Wapen van Amsterdam",
+    "title": "Journael van ’t wapen van Amsterdam",
+    "publication_date": 1615,
+    "date_label": "30 Apr 1615",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Ship’s journal",
+    "novelty_status": "possible_new",
+    "relationships": [],
+    "note": "The hand does not distinguish “dodersen” from “dodeersen”.",
+    "observation_date": "30 April 1615 (summary of the stay from 15 April)",
+    "printed_page": "141v",
+    "page_label": "fol. 141v",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 1059, fol. 141v (scan 0278). Copy, marked “Copije” on fol. 121.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1059/file/NL-HaNA_1.04.02_1059_0278",
+    "original_passage": "Wy hebben al hier opde Moluckse Ree leggende een goede verversinge gecregen, soe van dodersen landt ende water schiltpadden met meenichte",
+    "translation": "While lying here on the Moluccan Roads we obtained good refreshment: dodersen, land and water tortoises in great numbers",
+    "place_verbatim": "opde Moluckse Ree",
+    "record_label": "Refreshment at the Moluccan Roads, April 1615",
+    "summary": "On leaving the anchorage on 30 April 1615, the journal of ’t Wapen van Amsterdam lists the provisions obtained at Mauritius: dodersen, land and water tortoises, pigs, goats and fish.",
+    "identification_argument": "“Dodersen” is a Dutch name for the dodo used on Mauritius from the first Dutch voyages. The birds are named without description, so the identification rests on the name and the place. “Landt … schiltpadden” are land tortoises, taken as the Mauritius giant tortoises; the text does not distinguish Cylindraspis inepta from C. triserrata, and “water schiltpadden” (presumably sea turtles) are not filed here. “Met meenichte” (in great numbers) follows the tortoises; whether it also applies to the birds is open.",
+    "scholarship_check": "Transcription re-checked on full-resolution IIIF crops on 5 Dec 2026 against research/extinction-pilot/findings/verification/wapen-van-amsterdam-1615-dodo-entries.md; no difference in the quoted words. The scribe’s line-filling dashes are omitted and his virgule is given as a comma. The journal is marked “Copije” on fol. 121 (scan 0237); the opening entry is in the first person of the under-merchant Willem van [Griens?]uen, surname not securely read; the endorsement on scan 0300 is in another hand. Literature: not found in Parish 2013, Parish’s Dodologist’s Miscellany, Cheke & Parish 2020 (Table A1 goes from 1611 to 1616), Strickland & Melville 1848, Oudemans 1917; snippet searches of Cheke & Hume 2008, Moree 1998, Den Hengst 2003, Fuller 2002 found nothing. Unread: Akveld & Houterman 1971 (edition of the rhymed journal of Johan Both Volkertsz), Winters, Hume & Leenstra 2017. See research/extinction-pilot/findings/verification/literature-1615-1625-dodo.md.",
+    "scan": "./assets/voc-mauritius-birds/voc-1059-0278.webp",
+    "scan_sha256": "2c78315fde5eaa1477988759f98d2abc48e7aac548cb6a3735edea53bd95768b",
+    "regions": [
+      [
+        0.45,
+        0.668,
+        0.505,
+        0.02
+      ],
+      [
+        0.375,
+        0.686,
+        0.512,
+        0.02
+      ],
+      [
+        0.375,
+        0.706,
+        0.492,
+        0.02
+      ]
+    ]
+  },
+  {
+    "record_id": "hugo-1674-dodo-report",
+    "taxon_ids": [
+      "dodo"
+    ],
+    "source_id": "voc-4011-hugo-journal-extract",
+    "authority_id": "hugo",
+    "author": "Hubert Hugo",
+    "title": "Cort Extract uijt den E: Commandeurs dagelijcx gehouden verhael opt Eijlant Mauritius",
+    "publication_date": 1674,
+    "date_label": "Jan 1674",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Journal extract",
+    "novelty_status": "known",
+    "relationships": [],
+    "observation_date": "Reported January 1674; the sightings fell within the preceding eleven years",
+    "printed_page": "352r",
+    "page_label": "fol. 352r",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4011, fol. 352r (scan 0411). Copy.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0411",
+    "original_passage": "verhaelden ons oock. dat soo lang op lant was geweest. maer tweemael. dodeersen hat gesien. sijnde vande grootte. als een casuaris. aparentlijck. sullen dit. de walg vogels wesen",
+    "translation": "He also told us that in all the time he had been on land he had seen dodeersen only twice, being the size of a cassowary. Apparently these will be the walghvogels",
+    "place_verbatim": "op lant",
+    "record_label": "A runaway’s report of dodeersen, January 1674",
+    "summary": "Hugo’s journal for January 1674 records that Simon, a runaway who had lived eleven years in the forest of Mauritius, said he had seen “dodeersen” twice in that time.",
+    "identification_argument": "This is a relayed, retrospective report: the runaway told Hugo’s people that he had seen birds written “dodeersen” twice during eleven years in the forest, comparing them in size to a cassowary. The journal keeper takes them to be the walghvogels named at the island’s discovery. The size comparison is the only description.",
+    "note": "The report is the runaway’s; the comparison with the walghvogels is the journal keeper’s.",
+    "scholarship_check": "Scan check: research/extinction-pilot/findings/verification/diodati-1698-and-hugo-1674-scan-checks.md. The extract (scans 0408–0416, fol. 349–356v) is unsigned and undated, in a clerk’s hand, among the Cape papers of 1675; see hugo-1673-74-tortoises.md. Entry “van primo Januarij 1674 tot den laesten”; the runaway is named Simon on scan 0412. Image and GLOBALISE machine text agree on every quoted word; the scribe’s stops are kept as written. Known: Pitot 1905, p. 171 (“Simon assurait avoir vu des dodos, mais deux fois seulement”); reported in Cheke & Parish 2020, Table A1.",
+    "scan": "./assets/voc-mauritius-birds/voc-4011-0411.webp",
+    "scan_sha256": "4cf547c06ab6f1fd2368fa2bda8689de67871a9f058e7bf269254baeb67fc4fe",
+    "regions": [
+      [
+        0.592,
+        0.576,
+        0.272,
+        0.018
+      ],
+      [
+        0.592,
+        0.594,
+        0.266,
+        0.018
+      ],
+      [
+        0.592,
+        0.611,
+        0.258,
+        0.018
+      ]
+    ]
+  },
+  {
+    "record_id": "lamotius-1677-18-october",
+    "taxon_ids": [
+      "mauritius-sheldgoose"
+    ],
+    "source_id": "voc-4014-lamotius-day-register",
+    "authority_id": "lamotius",
+    "author": "Isaac Johannes Lamotius",
+    "title": "Journaal ofte dagregister vant principale gepasseerde opt Eyland Mauritius",
+    "publication_date": 1677,
+    "date_label": "18 Oct 1677",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Day register",
+    "novelty_status": "possible_new",
+    "relationships": [],
+    "note": "A copy collated at the Cape in April 1679.",
+    "observation_date": "18 October 1677",
+    "printed_page": "580v",
+    "page_label": "fol. 580v",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4014, fol. 580v (scan 0621). Copy collated at the Cape, April 1679.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4014/file/NL-HaNA_1.04.02_4014_0621",
+    "original_passage": "tegens den avond quam de oude Schuijt weder van d’ west mede brengende 14 stucx bocken en geijten en 15 gansen",
+    "translation": "towards evening the old sloop came back from the west, bringing 14 he-goats and she-goats and 15 geese",
+    "place_verbatim": "d’ west",
+    "place_interpretation": "The west of the island; the text names no place more precisely.",
+    "record_label": "Fifteen geese from the west, October 1677",
+    "summary": "Lamotius records that the sloop he had sent west on 17 October 1677 with men, dogs and guns to hunt and shoot geese returned on 18 October with 14 goats and 15 geese.",
+    "identification_argument": "“Gansen” shot on Mauritius are taken as the Mauritius sheldgoose, because no other wild goose is known from the island. The register gives no description.",
+    "scholarship_check": "Transcription re-checked on full-resolution IIIF crops on 5 Dec 2026 against research/extinction-pilot/findings/verification/lamotius-1677-78-day-register.md. The register (fol. 578–614v) is unsigned; after the last entry it is certified “naer gedane collatie” (Huybert Jonghmayer [?]) and “Gecollationeert accordeert In ’t Casteel de goede Hoop … april 1679”. Literature: not found as dated entries in Pitot 1905 (who uses this register for the coconut islets on 4 Nov but omits the birds), Parish 2013 p. 50 (geese and teal recorded by Lamotius, undated, citing Cheke 2006), or Cheke & Parish 2020 (their note covers June–Sept 1678 only). Unread: Cheke 2006, Cheke & Hume 2008, Moree 1998, Barnwell 1948, Papiers Doyen 2013. Re-check: the image reads “stucx”; the write-up has “stuck”. The image writes “quamde” and “vand’” without word division; the write-up’s division is kept.",
+    "scan": "./assets/voc-mauritius-birds/voc-4014-0621.webp",
+    "scan_sha256": "9a4272a4238215c0bef18facc39ecc7723570928596f90bec13fb8456fe33014",
+    "regions": [
+      [
+        0.447,
+        0.531,
+        0.054,
+        0.022
+      ],
+      [
+        0.19,
+        0.552,
+        0.327,
+        0.022
+      ],
+      [
+        0.19,
+        0.572,
+        0.298,
+        0.022
+      ]
+    ]
+  },
+  {
+    "record_id": "lamotius-1677-4-november",
+    "taxon_ids": [
+      "mauritius-sheldgoose",
+      "mauritius-duck"
+    ],
+    "source_id": "voc-4014-lamotius-day-register",
+    "authority_id": "lamotius",
+    "author": "Isaac Johannes Lamotius",
+    "title": "Journaal ofte dagregister vant principale gepasseerde opt Eyland Mauritius",
+    "publication_date": 1677,
+    "date_label": "4 Nov 1677",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Day register",
+    "novelty_status": "possible_new",
+    "relationships": [],
+    "note": "A copy collated at the Cape in April 1679.",
+    "observation_date": "3–4 November 1677",
+    "printed_page": "581v",
+    "page_label": "fol. 581v",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4014, fol. 581v (scan 0622). Copy collated at the Cape, April 1679.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4014/file/NL-HaNA_1.04.02_4014_0622",
+    "original_passage": "wy hadden oock terwyl hier lagen 16 gansen en 14 teelingen geschooten",
+    "translation": "while we lay here we had also shot 16 geese and 14 teal",
+    "place_verbatim": "hier",
+    "place_interpretation": "Where the party camped on the west side of the island on 3–4 November 1677, near the “klappus Eylanden”; the text does not name the shore or marsh.",
+    "record_label": "Geese and teal shot, November 1677",
+    "summary": "Lamotius records that during his visit to the west side of Mauritius on 3–4 November 1677 his party shot 16 geese and 14 teal.",
+    "identification_argument": "“Gansen” is taken as the Mauritius sheldgoose because no other wild goose is known from the island. “Teelingen” (teal) is taken as the Mauritius duck on the same reasoning, but the text gives no description of either bird.",
+    "scholarship_check": "Transcription re-checked on full-resolution IIIF crops on 5 Dec 2026 against research/extinction-pilot/findings/verification/lamotius-1677-78-day-register.md. The register (fol. 578–614v) is unsigned; after the last entry it is certified “naer gedane collatie” (Huybert Jonghmayer [?]) and “Gecollationeert accordeert In ’t Casteel de goede Hoop … april 1679”. Literature: not found as dated entries in Pitot 1905 (who uses this register for the coconut islets on 4 Nov but omits the birds), Parish 2013 p. 50 (geese and teal recorded by Lamotius, undated, citing Cheke 2006), or Cheke & Parish 2020 (their note covers June–Sept 1678 only). Unread: Cheke 2006, Cheke & Hume 2008, Moree 1998, Barnwell 1948, Papiers Doyen 2013. Re-check: no difference from the write-up in the quoted words.",
+    "scan": "./assets/voc-mauritius-birds/voc-4014-0622.webp",
+    "scan_sha256": "82e12394c7a1f314481aa5931b62e30d8af5585cb64db026e6e9d54c6b524dd0",
+    "regions": [
+      [
+        0.413,
+        0.389,
+        0.099,
+        0.021
+      ],
+      [
+        0.195,
+        0.409,
+        0.317,
+        0.021
+      ],
+      [
+        0.195,
+        0.429,
+        0.052,
+        0.021
+      ]
+    ]
+  },
+  {
+    "record_id": "diodati-1698-geese",
+    "taxon_ids": [
+      "mauritius-sheldgoose"
+    ],
+    "source_id": "voc-4039-diodati-1698-letter",
+    "authority_id": "diodati",
+    "author": "Roelof Diodati",
+    "title": "Letter from Mauritius to Simon van der Stel and the council at the Cape",
+    "publication_date": 1698,
+    "date_label": "10 Feb 1698",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Letter",
+    "novelty_status": "known",
+    "relationships": [],
+    "note": "Signed by Roelof Deodati with the council members Maurits J. Bockelberg and Harmen Gerritsz; the letter survives in a certified copy.",
+    "observation_date": "Letter dated 10 February 1698",
+    "printed_page": "894v",
+    "page_label": "fol. 894v",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4039, fol. 894v (scan 0032). Copy.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4039/file/NL-HaNA_1.04.02_4039_0032",
+    "original_passage": "De Wilde Gansen die naar hier getuijgt werd voor deesen alhier in sulken overvloet sijn geweest, dat men de selve met de hand conde vangen soo veel als men begeerde, synder teegenwoordig geen eer [?] meer op ’t Eijland te sien",
+    "translation": "The wild geese, which, as is testified here, were formerly so abundant here that one could catch them by hand as many as one wished, are now no longer [?] to be seen on the island",
+    "place_verbatim": "op ’t Eijland",
+    "record_label": "Wild geese no longer seen, 1698",
+    "summary": "The Mauritius council under Roelof Diodati writes to the Cape in February 1698 that the wild geese, once caught by hand, are no longer to be seen, and that men sent to look for land tortoises found none.",
+    "identification_argument": "“Wilde Gansen” on Mauritius are taken as the Mauritius sheldgoose, the only wild goose known from the island; the letter gives no description, and their former abundance is reported from hearsay (“naar hier getuijgt werd”). The record is also filed under the giant tortoises because the same page reports that men sent out to look for land tortoises found none; the letter does not distinguish the two Cylindraspis species.",
+    "scholarship_check": "Scan check: research/extinction-pilot/findings/verification/diodati-1698-and-hugo-1674-scan-checks.md (heading on scan 0022, fol. 885; signatures and date on scan 0049, fol. 911v; copy certified “Accordeert”). Known: Pitot 1905, c. p. 196 (page inferred from OCR), paraphrases the geese and tortoise passages citing “Correspondance de Deodati, 10 Février 1698”. Cheke 1987 is reported to cite Diodati 1698 as the last record of the sheldgoose (not re-checked). Unread: Cheke 1987, Cheke & Hume 2008, Cheke & Bour 2014. Image readings: “Gansen” (the machine text has “mansen”; the capital has the lead-in stroke this hand gives to C, G and O); “werd” at the line end (machine “werde”); “geen eer [?] meer”, where “eer” is written and “een” is meant.",
+    "scan": "./assets/voc-mauritius-birds/voc-4039-0032.webp",
+    "scan_sha256": "00ded527efc3b2c8d2822f1f3753301d20562f769f375f32a5a7fb155c60bd3c",
+    "regions": [
+      [
+        0.198,
+        0.637,
+        0.286,
+        0.024
+      ],
+      [
+        0.212,
+        0.666,
+        0.264,
+        0.022
+      ],
+      [
+        0.212,
+        0.693,
+        0.262,
+        0.022
+      ],
+      [
+        0.208,
+        0.721,
+        0.276,
+        0.022
+      ],
+      [
+        0.208,
+        0.749,
+        0.266,
+        0.022
+      ]
+    ]
+  },
+  {
+    "record_id": "diodati-1698-tortoises",
+    "taxon_ids": [
+      "mauritius-giant-tortoises"
+    ],
+    "source_id": "voc-4039-diodati-1698-letter",
+    "authority_id": "diodati",
+    "author": "Roelof Diodati",
+    "title": "Letter from Mauritius to Simon van der Stel and the council at the Cape",
+    "publication_date": 1698,
+    "date_label": "10 Feb 1698",
+    "credit": "Nationaal Archief, The Hague · public domain",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "nl",
+    "place_key": "mauritius",
+    "evidence_type": "Letter",
+    "novelty_status": "known",
+    "relationships": [],
+    "note": "Signed by Roelof Deodati with the council members Maurits J. Bockelberg and Harmen Gerritsz; the letter survives in a certified copy.",
+    "observation_date": "Letter dated 10 February 1698",
+    "printed_page": "893v",
+    "page_label": "fol. 893v",
+    "edition": "Nationaal Archief, The Hague, VOC 1.04.02, inv. 4039, fol. 893v (scan 0031). Copy.",
+    "scan_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4039/file/NL-HaNA_1.04.02_4039_0031",
+    "original_passage": "de Land-schild-padden sijn in gewesene Opperhoofts tijd meede sodanig uijtgevangen en geruineert, dat bij naar geen meer op deesen Eijlande te vinden sijn",
+    "translation": "the land tortoises were likewise so caught out and ruined in the former opperhoofd’s time that hardly any more are to be found on this island",
+    "place_verbatim": "deesen Eijlande",
+    "record_label": "Land tortoises nearly gone, 1698",
+    "summary": "The Mauritius council under Roelof Diodati writes to the Cape in February 1698 that land tortoises are almost gone from the island, and blames Lamotius for letting the ebony-mill workers hunt them for fat.",
+    "identification_argument": "Land tortoises (“Land-schild-padden”) on Mauritius are the giant tortoises of the genus Cylindraspis; the letter does not distinguish C. inepta from C. triserrata.",
+    "scholarship_check": "Scan check: research/extinction-pilot/findings/verification/diodati-1698-and-hugo-1674-scan-checks.md (heading on scan 0022, fol. 885; signatures and date on scan 0049, fol. 911v; copy certified “Accordeert”). Known: Pitot 1905, c. p. 196 (page inferred from OCR), paraphrases the geese and tortoise passages citing “Correspondance de Deodati, 10 Février 1698”. Cheke 1987 is reported to cite Diodati 1698 as the last record of the sheldgoose (not re-checked). Unread: Cheke 1987, Cheke & Hume 2008, Cheke & Bour 2014. The sentence continues on fol. 894r: Lamotius let the ebony saw-mill workers hunt tortoises by turns, they reported “70. a 80.” a trip, and they brought home only the fat.",
+    "scan": "./assets/voc-mauritius-birds/voc-4039-0031.webp",
+    "scan_sha256": "c3424511875ca681b2fdc14904e32d658cf8e4afc06db3db907b2ac33ad95c09",
+    "regions": [
+      [
+        0.302,
+        0.482,
+        0.184,
+        0.022
+      ],
+      [
+        0.212,
+        0.507,
+        0.274,
+        0.022
+      ],
+      [
+        0.212,
+        0.531,
+        0.274,
+        0.022
+      ],
+      [
+        0.203,
+        0.557,
+        0.218,
+        0.022
+      ]
+    ]
+  }
+]

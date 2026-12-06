@@ -1,0 +1,67 @@
+[
+  {
+    "file": "smith-ca1837-watercolour.webp",
+    "title": "Falkland Islands Wolf",
+    "creator": "Charles Hamilton Smith",
+    "date": "ca. 1837",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Hamilton_Smith_-_Falkland_Islands_Wolf_-_B1981.25.2204_-_Yale_Center_for_British_Art.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Charles_Hamilton_Smith_-_Falkland_Islands_Wolf_-_B1981.25.2204_-_Yale_Center_for_British_Art.jpg",
+    "license": "CC0 1.0 (public domain)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Yale Center for British Art, Paul Mellon Collection, B1981.25.2204",
+    "description": "Watercolour, pen and brown ink and graphite; inscribed “Dusicyon Antarticus / Falkland Island Aguarra dog”. Museum record: https://collections.britishart.yale.edu/catalog/tms:35117. Resized to 1200 px.",
+    "sha256": "d1a2000343774d729bc6b40e71fa63c3ad989d4ce4b691e91ccb962ca315628d"
+  },
+  {
+    "file": "waterhouse-1838-pl4.webp",
+    "title": "Canis antarcticus, Mammalia pl. IV, The Zoology of the Voyage of H.M.S. Beagle",
+    "creator": "Unsigned plate; published by Smith, Elder and Co.",
+    "date": "1838",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_zoology_of_the_voyage_of_H.M.S._Beagle_(Pl._4)_BHL40299851.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/The_zoology_of_the_voyage_of_H.M.S._Beagle_%28Pl._4%29_BHL40299851.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "University of Chicago Library / Biodiversity Heritage Library, page 40299851",
+    "description": "Hand-coloured plate. Darwin’s note on p. 8 says the drawing was made from one of three specimens brought to England by FitzRoy. Issued with Mammalia no. 1 (1838). Resized to 1200 px.",
+    "sha256": "f079168f7d503d2e385cbbf4dd0f81e1fe354958d5aa5d912ecd49c6b67ba2b5"
+  },
+  {
+    "file": "graphic-1873-zoo-wolves.webp",
+    "title": "Notes at the Zoological Gardens—Wolves",
+    "creator": "Wood engraving signed “Pearson Sc.”; draughtsman’s monogram not identified",
+    "date": "18 January 1873",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Graphic_An_Illustrated_Weekly_Newspaper_January_18_1873_Page_61_-_NOTES_AT_THE_ZOOLOGICAL_GARDENS%E2%80%94WOLVES.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_Graphic_An_Illustrated_Weekly_Newspaper_January_18_1873_Page_61_-_NOTES_AT_THE_ZOOLOGICAL_GARDENS%E2%80%94WOLVES.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "The Graphic, 18 January 1873, p. 61",
+    "description": "Four animals labelled, left to right, The Black Wolf of Thibet, The Antarctic Wolf, The Arctic Wolf, The Russian Wolf. Resized to 1200 px.",
+    "sha256": "9a585eb6e0c2b91fcee210b2d6ea648c5c8d0ccfba5be2e3c175b3a78b20557a"
+  },
+  {
+    "file": "liverpool-skull-d557.webp",
+    "title": "Skull of Dusicyon australis, NML-VZ D.557",
+    "creator": "Photograph by the Vertebrate Zoology Curator, World Museum, National Museums Liverpool",
+    "date": "Skull bequeathed 1851; photographed 2024",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Falklands_Island_Wolf_Skull_(NML-VZ_D.557)_01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Falklands_Island_Wolf_Skull_%28NML-VZ_D.557%29_01.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "World Museum, National Museums Liverpool",
+    "description": "Skull and mandible. The tag reads “Bequeathed by 13th Earl of Derby, 1851; after purchase from Whittaker. skull only.” Resized to 1200 px.",
+    "sha256": "7b72f8b33985ec6f91730f05edb9ddfee8e2b6e5ae7d24e83f3d855dbf162305"
+  },
+  {
+    "file": "otago-vt2369.webp",
+    "title": "Mounted specimen of Dusicyon australis, Otago Museum VT2369",
+    "creator": "Photograph by Kane Fleury",
+    "date": "Photographed 2019",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Falkland_Island_wolf,_Dusicyon_australis_OMNZVT2369_!1pub.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Falkland_Island_wolf%2C_Dusicyon_australis_OMNZVT2369_%211pub.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Kane Fleury / © Otago Museum / Wikimedia Commons",
+    "description": "Mounted skin on a base lettered “Canis antarcticus / Falkland Island.” Commons gives the collection date as 1870s; not checked against a museum record. Derived from the 1280 px Commons thumbnail, resized to 1200 px.",
+    "sha256": "be492a05b3217af6737d00bbbbd70fadef42c1e56b36b8d92593dccb3bd8d61a"
+  }
+]

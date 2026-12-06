@@ -1,16 +1,19 @@
 """Build or check committed static pages: python3 scripts/build_site.py [--check]."""
 import argparse
+import json
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from string import Template
 from urllib.parse import unquote, urlsplit
 
-from atlas_data import ROOT, read, validate, source_contents, bibliography
+from atlas_data import ROOT, read, validate, source_contents, bibliography, index_labels
 import build_sources
 import build_auk_sources
 import build_authorities
 import build_research_notes
+import build_dossier
+import build_locator
 
 
 def catalog_row(record):
@@ -24,19 +27,23 @@ def catalog_row(record):
 
 def species_entry(item, passages):
     key = item['ui_key']
-    target = item['page'] or item.get('notes_page')
+    # Two species documented by the same sources share one dossier page.
+    target = item['page'] or item.get('shared_page') or item.get('notes_page')
     tag = 'a' if target else 'article'
     label = item['aria_label'] or item['name'] + ', research notes'
     destination = f' href="./{target}" aria-label="{escape(label, quote=True)}"' if target else f' aria-labelledby="{key}-title"'
     title_id = '' if target else f' id="{key}-title"'
     status = item['status_label']
-    if target and not item['page']:
+    if target and not item['page'] and not item.get('shared_page'):
         status = 'Research notes'
     if item['status_mode'] == 'source_count':
-        records = [r for r in passages if item['id'] in r['species_ids'] and r['page']]
+        records = [r for r in passages if item['id'] in r['species_ids'] and (r['page'] or r.get('dossier_excerpt'))]
         # Count only the named places attached to detailed records, not region tags.
-        places = {r['content']['place_key'] for r in records if r['content'].get('place_key')}
-        source_label = 'source' if len(records) == 1 else 'sources'
+        contents = [r['content'] or r['dossier_excerpt'] for r in records]
+        places = {source['place_key'] for source in contents if source.get('place_key')}
+        source_label = item.get('status_count_unit', 'source')
+        if len(records) != 1:
+            source_label += 's'
         place_label = 'place' if len(places) == 1 else 'places'
         status = f'{len(records)} {source_label} · {len(places)} {place_label}'
     arrow = ' <span aria-hidden="true">↗</span>' if target else ''
@@ -52,16 +59,28 @@ def species_entry(item, passages):
 def outputs():
     validate()
     passages = read('passages')
+    species = read('species')
     result = {}
-    for s in read('species'):
+    for s in species:
         if not s['page']:
             continue
-        records = [r for r in passages if s['id'] in r['species_ids']]
+        members = {s['id']} | {o['id'] for o in species if o.get('shared_page') == s['page']}
+        records = [r for r in passages if members & set(r['species_ids'])]
+        if s.get('dossier'):
+            result[s['page']] = build_dossier.render(s, records)
+            continue
         template = Template((ROOT / 'templates' / s['page']).read_text(encoding='utf-8'))
         notes_link = f'<a class="notes-link" href="./{s["notes_page"]}">Research notes ↗</a>' if s.get('notes_page') else ''
-        result[s['page']] = template.substitute(source_index='\n          '.join(map(catalog_row, records)), source_count=f'{len(records):02d}', research_notes_link=notes_link)
+        map_data = ROOT / 'data' / 'dossiers' / (s['id'] + '-map.json')
+        locator = build_locator.render(read('dossiers/' + map_data.stem)) if map_data.exists() else ''
+        overview = (build_dossier.species_overview(s, read('dossiers/' + s['id']))
+                    if '$species_overview' in template.template else '')
+        result[s['page']] = template.substitute(species_overview=overview, source_index='\n          '.join(map(catalog_row, records)),
+            source_count=f'{len(records):02d}', research_notes_link=notes_link, atlas_map=locator)
     template = Template((ROOT / 'templates/index.html').read_text(encoding='utf-8'))
-    result['index.html'] = template.substitute(species_index='\n          '.join(species_entry(s, passages) for s in read('species')))
+    result['index.html'] = template.substitute(
+        index_labels=json.dumps(index_labels(species), ensure_ascii=False).replace('<', '\\u003c'),
+        species_index='\n          '.join(species_entry(s, passages) for s in species))
     for record in passages:
         if record['content'] is None:
             continue
@@ -79,7 +98,23 @@ def outputs():
     result['authorities.html'] = build_authorities.build(write=False)
     result.update(build_research_notes.outputs())
     check_links(result)
-    return result
+    return {name: add_analytics(html) for name, html in result.items()}
+
+
+# Vercel Web Analytics, served by the host at /_vercel/insights/.
+ANALYTICS = '''<script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+'''
+
+
+def add_analytics(html):
+    if '/_vercel/insights/script.js' in html:
+        return html
+    if html.count('</head>') != 1:
+        raise ValueError('Page needs exactly one </head> for the analytics tag')
+    return html.replace('</head>', ANALYTICS + '</head>')
 
 
 class Links(HTMLParser):

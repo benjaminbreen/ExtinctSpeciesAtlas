@@ -1,0 +1,95 @@
+{
+  "folio": [
+    "Bird",
+    "Indian Ocean"
+  ],
+  "meta_description": "Dodo: historical accounts by Clusius, Herbert, L’Estrange, and Cauche, with original page scans.",
+  "aside": "scan",
+  "default_source": "herbert",
+  "figure": {
+    "src": "./assets/dodo-facsimiles/herbert-212-detail.webp",
+    "alt": "Dodo detail in Herbert’s 1634 engraving",
+    "caption": "Thomas Herbert, 1634",
+    "url": "#images"
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "Drawings and prints made in the 1600s, nineteenth-century plates of the Oxford head and a mounted skeleton, and a photograph of the Copenhagen skull.",
+    "items": [
+      {
+        "src": "./assets/dodo-gallery/van-neck-mauritius-1598.webp",
+        "alt": "Engraving of sailors fishing, building a boat and hearing a sermon on Mauritius, with tortoises and a dodo at the upper left.",
+        "href": "https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-75.379",
+        "title": "Kamp van de Nederlanders op Mauritius, 1598",
+        "caption": "Plate 1600 · anonymous · account of the Van Neck–Van Warwijck voyage, later state no. 3 · Rijksmuseum · CC0"
+      },
+      {
+        "src": "./assets/dodo-gallery/gelderland-dodo.webp",
+        "alt": "Sketchbook page with a faint graphite dodo seen from behind and an ink drawing of a dodo's head and body.",
+        "href": "https://commons.wikimedia.org/wiki/File:Gelderland1601-1603_Raphus_cucullatus1.jpg",
+        "title": "Journal of the Gelderland",
+        "caption": "1601–1603 · artist on the Gelderland (attributed to Joris Laerle) · Nationaal Archief · public domain"
+      },
+      {
+        "src": "./assets/dodo-facsimiles/clusius-100-detail.webp",
+        "alt": "Dodo woodcut in Clusius, 1605",
+        "href": "./source-clusius.html#passage",
+        "title": "Exoticorum libri decem",
+        "caption": "1605 · Carolus Clusius · p. 100 · public domain"
+      },
+      {
+        "src": "./assets/dodo-gallery/mansur-page-of-birds.webp",
+        "alt": "Mughal album page with a grey-brown dodo among a parrot, a tragopan, a goose and sandgrouse, inside a decorated border.",
+        "href": "https://commons.wikimedia.org/wiki/File:A_Page_of_Birds._St._Petersburg_Muraqqa_(Institute_of_Oriental_Manuscripts_of_the_Russian_Academy_of_Sciences_E-14_f.80r).jpg",
+        "title": "St Petersburg Muraqqa, f. 80r",
+        "caption": "Early 17th century · attributed to Ustad Mansur · Institute of Oriental Manuscripts, St Petersburg, E-14, f. 80r · public domain"
+      },
+      {
+        "src": "./assets/dodo-facsimiles/herbert-212.webp",
+        "alt": "Birds illustrated on page 212 of Herbert, 1634",
+        "href": "./source-herbert.html#passage",
+        "title": "A relation of some yeares travaile",
+        "caption": "1634 · Thomas Herbert · p. 212 · Wellcome Library · public domain"
+      },
+      {
+        "src": "./assets/dodo-gallery/blainville-1835-pl4.webp",
+        "alt": "Lithograph of the dried dodo head at Oxford, in profile and from above.",
+        "href": "https://archive.org/details/nouvellesannales04musn/page/n51/mode/1up",
+        "title": "Mémoire sur le Dodo",
+        "caption": "1835 · Henri de Blainville · Nouvelles annales du Muséum 4, pl. IV, after a cast of the Oxford head · public domain"
+      },
+      {
+        "src": "./assets/dodo-gallery/newton-gadow-1893-pl36.webp",
+        "alt": "Engraving of a mounted dodo skeleton in side view, with separate drawings of neck vertebrae and wing bones.",
+        "href": "https://archive.org/details/transactionsofzo13zool/page/n406/mode/1up",
+        "title": "On additional bones of the Dodo and other extinct birds of Mauritius",
+        "caption": "1893 · Edward Newton and Hans Gadow · Trans. Zool. Soc. London 13, pl. XXXVI · skeleton in the Government Museum, Mauritius · public domain"
+      },
+      {
+        "src": "./assets/dodo-gallery/copenhagen-skull.webp",
+        "alt": "Photograph of a dodo skull and separate lower jaw on dark cloth, with a pink label.",
+        "href": "https://commons.wikimedia.org/wiki/File:Copenhagen_dodo_skull_in_storage.jpg",
+        "title": "Dodo skull",
+        "caption": "Skull · Zoological Museum, Copenhagen · photograph by FunkMonk, 2012 · CC BY-SA 3.0"
+      }
+    ]
+  },
+  "source_labels": {
+    "wapen-1615-17-april": {
+      "author": "’t Wapen van Amsterdam",
+      "work": "Ship’s journal"
+    },
+    "wapen-1615-21-april": {
+      "author": "’t Wapen van Amsterdam",
+      "work": "Ship’s journal"
+    },
+    "wapen-1615-30-april": {
+      "author": "’t Wapen van Amsterdam",
+      "work": "Ship’s journal"
+    },
+    "hugo-1674-dodo-report": {
+      "author": "Hugo",
+      "work": "Journal extract"
+    }
+  }
+}

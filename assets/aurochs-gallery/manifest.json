@@ -1,0 +1,41 @@
+[
+  {
+    "file": "herberstein-1556-urus.webp",
+    "title": "Urus woodcut, Rerum Moscoviticarum commentarii (Basel, 1556)",
+    "creator": "Sigismund von Herberstein (author); woodcutter not named",
+    "date": "1556",
+    "source_page": "https://archive.org/details/bub_gb_10FoAaIRYl0C/page/n140/mode/1up",
+    "original_url": "https://archive.org/download/bub_gb_10FoAaIRYl0C/page/n140.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Biblioteca Nazionale Centrale di Roma / Google Books / Internet Archive",
+    "description": "Woodcut with the banderole “Vrus sum, Polonis Tur, Germanis Aurox: ignari Bisontis nomen dederant.” Basel: Oporinus, 1556, p. 111. Scan rotated 90° and cropped to the woodcut.",
+    "sha256": "28cf3e5efed55cc4c5272632cc7159f0567125cbf4f17419e3f6d37d46d17be2"
+  },
+  {
+    "file": "bojanus-1827-skeleton.webp",
+    "title": "Bovis primigenii sceleton, Musei Jenensis",
+    "creator": "Ludwig Heinrich Bojanus",
+    "date": "1827",
+    "source_page": "https://archive.org/details/novaactaphysicom13218kais/page/n96/mode/1up",
+    "original_url": "https://archive.org/download/novaactaphysicom13218kais/page/n96.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Smithsonian Libraries / Internet Archive",
+    "description": "Plate XXIV to L. H. Bojanus, “De uro nostrate eiusque sceleto commentatio,” Nova acta physico-medica Academiae Caesareae Leopoldino-Carolinae 13, pt. 2 (1827), the paper that named Bos primigenius. Skeleton in the Jena museum collection.",
+    "sha256": "639106a151778e8e4ace74381c990f076128b434368e60e7aa49a91a396dc3d7"
+  },
+  {
+    "file": "prejlerup-skeleton.webp",
+    "title": "Aurochs bull skeleton from Prejlerup, Denmark",
+    "creator": "FunkMonk (Wikimedia Commons user)",
+    "date": "2010",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Zoological_Museum_Aurochs_bull.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Copenhagen_Zoological_Museum_Aurochs_bull.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Photograph by FunkMonk, 2010, via Wikimedia Commons",
+    "description": "Mounted skeleton of a bull found at Prejlerup, Denmark, dated in the Commons description to about 7400 BC; Zoological Museum, Copenhagen.",
+    "sha256": "23bf30f89b9fefe549f70912ac78c434457adf8deff44cd547965d253ccc8115"
+  }
+]

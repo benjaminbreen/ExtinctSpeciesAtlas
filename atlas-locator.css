@@ -1,0 +1,83 @@
+.atlas-locator {
+  position: relative;
+  width: min(100%, 19rem);
+  min-width: 0;
+  align-self: start;
+  color: var(--ink);
+  scroll-margin-top: .75rem;
+}
+.atlas-locator.locator-expanded { width: 100%; }
+.locator-head { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; margin: 0 0 .35rem; }
+.locator-head h2 { margin: 0; font: 400 1.05rem/1.25 var(--font-display); letter-spacing: -.015em; }
+.atlas-locator button, .atlas-locator select { color: inherit; }
+.locator-resize {
+  display: inline-flex; align-items: center; gap: .38rem; flex: none; padding: .35rem .1rem;
+  border: 0; background: transparent; cursor: pointer; font: .73rem/1.3 var(--font-ui);
+}
+.locator-resize b { font: 1.05rem/1 var(--font-ui); }
+.locator-resize:hover span, .locator-directory > summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+.locator-sheet { position: relative; isolation: isolate; width: 100%; aspect-ratio: 1000/520; background: #cbd9cb; }
+.locator-sheet::after { content: ""; position: absolute; inset: 0; border: 1px solid #574d3d5c; pointer-events: none; z-index: 2; }
+.locator-ready:not(.locator-expanded) .locator-sheet { cursor: zoom-in; }
+.locator-art { display: block; width: 100%; height: 100%; }
+.locator-leaders { stroke: #494436; fill: #494436; }
+.locator-leaders line { stroke-width: .85px; vector-effect: non-scaling-stroke; }
+.locator-pin {
+  position: absolute; z-index: 1; width: 30px; height: 30px; margin: -15px 0 0 -15px;
+  display: grid; place-items: center; color: #472e24; text-decoration: none; touch-action: manipulation;
+}
+.locator-dot {
+  display: block; width: 10px; height: 10px; background: #9b4933; border: 1.6px solid #fcf3df;
+  border-radius: 100%; box-shadow: 0 0 0 1px #6a3c2a, 0 1px 3px #3334;
+}
+.locator-pin[data-locator-group] .locator-dot { box-shadow: 0 0 0 1px #6a3c2a, 0 0 0 3.5px #f8ead8c9, 0 0 0 4.3px #6a3c2a9c; }
+.locator-pin[data-active] .locator-dot, .locator-pin:focus-visible .locator-dot { background: #532314; outline: 2px solid #fff8ec; outline-offset: 3px; }
+.locator-pin-caption {
+  display: none; position: absolute; left: 50%; top: 50%; pointer-events: none; white-space: nowrap;
+  font: 500 .76rem/1.3 var(--font-ui); color: #312c23;
+  text-shadow: 0 0 2px #faf6e6, 1px 1px 2px #faf6e6, -1px -1px 2px #faf6e6, 0 0 5px #faf6e6;
+}
+.locator-expanded .locator-pin-caption { display: block; }
+.locator-regions { max-width: 100%; padding: .3rem .4rem .3rem 0; border: 0; border-bottom: 1px solid var(--quiet); background: transparent; font: 400 1.35rem var(--font-display); cursor: pointer; }
+.locator-expanded .locator-head:has(.locator-regions) h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.locator-ready:not(.locator-expanded) .locator-directory { display: none; }
+.locator-directory { border-bottom: 1px solid var(--quiet); }
+.locator-directory > summary { width: fit-content; min-height: 2.7rem; display: flex; align-items: center; gap: .5rem; cursor: pointer; font: .8rem/1.4 var(--font-ui); list-style: none; }
+.locator-directory > summary::after { content: "+"; font: 1.15rem var(--font-display); }
+.locator-directory[open] > summary::after { content: "−"; }
+.locator-directory > summary::-webkit-details-marker { display:none; }
+.locator-place-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap: 1rem 2rem; align-items: start; }
+.locator-place { border-top: 1px solid var(--quiet); padding: .75rem 0; scroll-margin-top: 1rem; }
+.locator-place h3, .locator-popover h3 { margin: 0; font: 400 1.15rem/1.18 var(--font-display); }
+.locator-precision, .locator-citation, .locator-imprint { margin: .2rem 0; color: var(--muted); font: .72rem/1.45 var(--font-ui); }
+.locator-imprint { margin: .8rem 0; }
+.locator-citation a, .locator-imprint a { text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: .2em; }
+.locator-place ul, .locator-popover ul { margin: .5rem 0; padding: 0; list-style: none; }
+.locator-place li + li, .locator-popover li + li { border-top: 1px solid var(--quiet); }
+.locator-place li a, .locator-popover li a { display: block; padding: .45rem .1rem; font: .8rem/1.35 var(--font-ui); }
+.locator-entry-label { display: block; color: var(--ink); }
+.locator-entry-label::after { content: " ↘"; color: var(--muted); }
+.locator-entry-summary { display: block; margin-top: .15rem; color: var(--muted); font: .84rem/1.4 var(--font-text); }
+.locator-popover {
+  position: absolute; z-index: 15; width: min(18rem,calc(100vw - 2rem)); max-height: min(19rem,48vh);
+  overflow-y: auto; overscroll-behavior: contain; padding: .8rem 1rem; background: var(--paper);
+  border: 1px solid var(--hair); box-shadow: 0 .3rem .85rem #3b342322;
+}
+.locator-popover > .locator-entry-summary { margin-top: .45rem; color: var(--ink); }
+.locator-popover li .locator-entry-summary { display: none; }
+.locator-popover li a { padding-block: .6rem; }
+@media (pointer: coarse) { .locator-popover li a { min-height: 2.75rem; align-content: center; } }
+.locator-expanded .locator-head h2 { font-size: 1.35rem; }
+.atlas-locator :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+main > .atlas-locator { margin-block: 1.2rem; }
+main > .atlas-locator.locator-expanded { margin-block: 1.5rem; }
+@media (max-width: 640px) {
+  .locator-head { align-items: center; gap: .25rem; }
+  .locator-head h2 { font-size: .98rem; }
+  .locator-ready:not(.locator-expanded) .locator-resize { min-height: 2.75rem; min-width: 2.75rem; justify-content: end; }
+  .locator-ready:not(.locator-expanded) .locator-object { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .locator-ready:not(.locator-expanded) .locator-resize b { display: none; }
+  .locator-pin { width: 32px; height: 32px; margin: -16px 0 0 -16px; }
+  .locator-expanded .locator-resize, .locator-regions { min-height: 2.75rem; }
+  .locator-expanded .locator-pin-caption { font-size: .7rem; }
+}

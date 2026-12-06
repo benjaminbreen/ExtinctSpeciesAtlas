@@ -1,0 +1,334 @@
+{
+  "title": "Tortoises and tortoise fat in the Mauritius registers, 1667–1683",
+  "scope_note": "The rows give quantities as written in the registers and letters, note where the text says “schiltpadden” without “lant”, and give the measures (aam, half aam) as written.",
+  "table": {
+    "rows": "entries",
+    "id_prefix": "tortoise-",
+    "line_title_field": "author",
+    "columns": [
+      {
+        "label": "Date and source",
+        "fields": [
+          "date_label",
+          "author",
+          "document"
+        ]
+      },
+      {
+        "label": "What the register says",
+        "fields": [
+          "statement",
+          "dutch",
+          "term_note"
+        ]
+      },
+      {
+        "label": "Quantity recorded",
+        "fields": [
+          "quantity"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "1667-11-11",
+      "date_label": "11 Nov 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found near the Droge Rivier, at the foot of the mountains; very thin.",
+      "dutch": "alleen 7 stux die seer mager waren",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "7",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1615",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1615"
+        }
+      ]
+    },
+    {
+      "id": "1667-11-30",
+      "date_label": "30 Nov 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises collected in the forest near the Vuyle Boght; fairly fat.",
+      "dutch": "deden dien dagh op 21 stux die redelyck vet waren",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "21",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1617",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1617"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-05",
+      "date_label": "5 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat 25 stux schiltpadden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "25",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1618",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1618"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-06",
+      "date_label": "6 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "gevonden hadden 16 stux schilt padden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "16",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1618",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1618"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-07",
+      "date_label": "7 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat 20 stux schilt padden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "20",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1618",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1618"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-08",
+      "date_label": "8 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat 22 [?] stux schiltpadden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "22 or 20",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1618",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1618"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-09",
+      "date_label": "9 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat van daegh 24 stux schilt padden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "24",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1618",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1618"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-12",
+      "date_label": "12 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat desen dagh 19 stux schilt padden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "19",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1619",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-13",
+      "date_label": "13 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat 26 stux schiltpadden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "26",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1619",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-14",
+      "date_label": "14 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat 18 stux schiltpadden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "18",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1619",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-15",
+      "date_label": "15 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "Tortoises found in the day’s search of the forest.",
+      "dutch": "naer dat 25 stux schiltpadden gevonden",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "25",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1619",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619"
+        }
+      ]
+    },
+    {
+      "id": "1667-12-16",
+      "date_label": "16 Dec 1667",
+      "author": "Jan van Laar",
+      "document": "Day register, Mauritius",
+      "statement": "The week’s tortoise fat rendered; with the earlier fat it filled two half aams.",
+      "dutch": "bij het voorgaende 2 halff amen vol",
+      "term_note": "Written “schiltpadden”, without “lant”.",
+      "quantity": "2 halff amen",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4003, scan 1619",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4003/file/NL-HaNA_1.04.02_4003_1619"
+        }
+      ]
+    },
+    {
+      "id": "1669-12-30",
+      "date_label": "30 Dec 1669",
+      "author": "George Frederik Wreede",
+      "document": "Day register, Mauritius",
+      "statement": "Fat-seekers brought back from the Vuyle Boght with tortoise fat.",
+      "dutch": "4. halve amen schilt padt smeer",
+      "term_note": "Written “schilt padt smeer”, without “lant”.",
+      "quantity": "4 halve amen",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4006, scan 1045",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_1045"
+        }
+      ]
+    },
+    {
+      "id": "1673-02-22",
+      "date_label": "22 Feb 1673",
+      "author": "Hubert Hugo",
+      "document": "Journal (copy), store inventory",
+      "statement": "Tortoise fat listed among the provisions in store.",
+      "dutch": "½ aem schiltpat smeer",
+      "term_note": "Written “schiltpat smeer”, without “lant”.",
+      "quantity": "½ aem",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4010, scan 0926",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0926"
+        }
+      ]
+    },
+    {
+      "id": "1673-12",
+      "date_label": "Dec 1673",
+      "author": "Hubert Hugo",
+      "document": "Journal extract (copy)",
+      "statement": "Earlier settlers, the “smeersouckers”, are said to have sometimes killed this many land tortoises before half an aam was full. A retrospective account.",
+      "dutch": "altemets wel 4 a 500 stx doode, eer een halff aem vol kregen",
+      "quantity": "4 a 500",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4011, scan 0409",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0409"
+        }
+      ]
+    },
+    {
+      "id": "1674-05-19",
+      "date_label": "19 May 1674",
+      "author": "Hubert Hugo",
+      "document": "Journal extract (copy)",
+      "statement": "The sloop St Hubert brought live land tortoises from the “schilpats oft slangen Eijlandt” to the lodge, as reported by the crew.",
+      "dutch": "brengende 320 stx levendige lantschiltpadden",
+      "quantity": "320",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4011, scan 0415",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0415"
+        }
+      ]
+    },
+    {
+      "id": "1681-10-22",
+      "date_label": "22 Oct 1681",
+      "author": "Jacob Baldin and Abraham Hermansz",
+      "document": "Inspection report (copy)",
+      "statement": "Land tortoises found “opgeslaagen” (sense uncertain) between the Sondagh baaij and the north-west harbour.",
+      "dutch": "10. lantschiltpadden opgeslaagen",
+      "quantity": "10",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4018, scan 0141",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0141"
+        }
+      ]
+    },
+    {
+      "id": "1681-10-25",
+      "date_label": "25 Oct 1681",
+      "author": "Jacob Baldin and Abraham Hermansz",
+      "document": "Inspection report (copy)",
+      "statement": "Land tortoises found “op geslaagen” (sense uncertain) in the forest near the Anckergat river.",
+      "dutch": "20. lant schiltpadden op geslaagen",
+      "quantity": "20",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4018, scan 0141",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0141"
+        }
+      ]
+    },
+    {
+      "id": "1683-08-26",
+      "date_label": "26 Aug 1683",
+      "author": "Jacob Urbanus",
+      "document": "Letter to Lamotius (copy)",
+      "statement": "The captain of the English ship President took land tortoises on his voyage, saying he would land them on St Helena to breed.",
+      "dutch": "omtrent 20 stucx Lande schiltpadden",
+      "quantity": "omtrent 20",
+      "sources": [
+        {
+          "label": "VOC 1.04.02, inv. 4019, scan 0157",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4019/file/NL-HaNA_1.04.02_4019_0157"
+        }
+      ]
+    }
+  ]
+}

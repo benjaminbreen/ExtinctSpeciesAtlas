@@ -1,0 +1,54 @@
+[
+  {
+    "file": "khitrovo-waxell-1744.webp",
+    "title": "Sea cow, fur seal and sea lion (detail of a chart of the Bering expedition)",
+    "creator": "Sofron Khitrovo, after Sven Waxell",
+    "date": "1744",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chitrow_-_Seekuh,_Seebaer_und_Seeloewe_(Ausschnitt_aus_einer_Karte).jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Chitrow_-_Seekuh%2C_Seebaer_und_Seeloewe_%28Ausschnitt_aus_einer_Karte%29.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Russian State Naval Archive, St Petersburg, via Wikimedia Commons",
+    "description": "Detail of the manuscript chart of Bering’s 1741–42 voyage drawn for the Admiralty in 1744; pen and watercolour. First published as a lithographed copy by Pekarsky in 1869; the chart itself in 1893.",
+    "sha256": "7bd50002bfb73ad08e85d0f3ab041d9f26ce117c53dead59d99300f389758470"
+  },
+  {
+    "file": "lucas-1891-skeleton.webp",
+    "title": "Steller’s sea cow skeleton, U.S. National Museum",
+    "creator": "Frederic A. Lucas (text); photographer not named",
+    "date": "1891",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Board_of_Regents_of_the_Smithsonian_Institution_(1889)_(18437348401).jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Annual_report_of_the_Board_of_Regents_of_the_Smithsonian_Institution_%281889%29_%2818437348401%29.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Smithsonian Libraries / Internet Archive (annualreportofbo1889smith), via Wikimedia Commons",
+    "description": "Plate XCIX of F. A. Lucas, “Animals recently extinct or threatened with extermination,” Report of the U.S. National Museum for 1889. Skeleton made up from bones collected on Bering Island by Leonhard Stejneger.",
+    "sha256": "37995a6e6aa274e0ecd608743e355df293c016ed15d679522c616dae37b9058e"
+  },
+  {
+    "file": "nhm-london-skull.webp",
+    "title": "Skull of Steller’s sea cow, Natural History Museum, London",
+    "creator": "Maharishi yogi (Wikipedia user)",
+    "date": "2007",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Steller%27s_sea_cow_skull.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Steller%27s_sea_cow_skull.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Photograph by Maharishi yogi, 2007, via Wikimedia Commons",
+    "description": "Skull on display at the Natural History Museum, London.",
+    "sha256": "d85a8767a88f3e666ac313912f4fcad2e842d241e00bbae332a2c1af713b60af"
+  },
+  {
+    "file": "helsinki-skeleton.webp",
+    "title": "Skeleton of Steller’s sea cow, Finnish Museum of Natural History",
+    "creator": "Daderot",
+    "date": "2012",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hydrodamalis_gigas_skeleton_-_Finnish_Museum_of_Natural_History_-_DSC04529.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Hydrodamalis_gigas_skeleton_-_Finnish_Museum_of_Natural_History_-_DSC04529.JPG",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Photograph by Daderot, 2012, via Wikimedia Commons",
+    "description": "Mounted skeleton on display in the Finnish Museum of Natural History, Helsinki.",
+    "sha256": "a6e82b34c991bc30d5db9f9c319221e41675771123afefe47b461b06e3c77a59"
+  }
+]

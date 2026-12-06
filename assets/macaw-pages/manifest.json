@@ -1,0 +1,65 @@
+[
+  {
+    "file": "levaillant-1801-p14.webp",
+    "caption": "Levaillant, Histoire naturelle des perroquets, vol. I, p. 14 (1801).",
+    "edition_url": "https://archive.org/details/mobot31753003742951/page/n35/mode/1up",
+    "download_url": "https://archive.org/download/mobot31753003742951/page/n35.jpg",
+    "credit": "Ernst Mayr Library, Museum of Comparative Zoology, Harvard University / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "c1a85cd6f552fb0d5f278e1432a8f5709c514bd5b5ef4b8cc03c59fd072c0bdf"
+  },
+  {
+    "file": "dorbigny-1839-p162.webp",
+    "caption": "D’Orbigny, Ornithologie, in La Sagra, Histoire physique, politique et naturelle de l’île de Cuba, p. 162 (1839).",
+    "edition_url": "https://archive.org/details/histoirephysiqu321839sagr/page/162/mode/1up",
+    "download_url": "https://archive.org/download/histoirephysiqu321839sagr/page/162.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "4d05ce233e4d08962d1a720e7286dce0a021640ae43ae06f0fcc59f81c064f9f"
+  },
+  {
+    "file": "gundlach-1866-p297.webp",
+    "caption": "Gundlach, “Revista y catálogo de las aves cubanas”, Repertorio físico-natural de la isla de Cuba, vol. I, p. 297 (1865–66).",
+    "edition_url": "https://archive.org/details/repertoriofisico118651866poey/page/297/mode/1up",
+    "download_url": "https://archive.org/download/repertoriofisico118651866poey/page/297.jpg",
+    "credit": "Smithsonian Libraries / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "dd201c2948a8e99cd6efbc5b7ec8ac6208cf7c2cc9894acb6e6a4527d233b462"
+  },
+  {
+    "file": "gundlach-1876-p126.webp",
+    "caption": "Gundlach, Contribucion á la ornitologia cubana, p. 126 (1876).",
+    "edition_url": "https://archive.org/details/contribucionlaor00gund/page/126/mode/1up",
+    "download_url": "https://archive.org/download/contribucionlaor00gund/page/126.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "8b4208767cad672abe3e8e821852620c387c8695bf9216be0e6c3d424afb0ea8"
+  },
+  {
+    "file": "perpina-1889-p33.webp",
+    "caption": "Perpiñá, El Camagüey: viajes pintorescos por el interior de Cuba, p. 33 (1889).",
+    "edition_url": "https://archive.org/details/elcamagueyviajes00perp/page/33/mode/1up",
+    "download_url": "https://archive.org/download/elcamagueyviajes00perp/page/33.jpg",
+    "credit": "University of North Carolina at Chapel Hill Library / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "1ad556de0640a7872b6ffb5f796040a8b798fbb9150d658167637a87b32a0053"
+  },
+  {
+    "file": "cory-1886-p455.webp",
+    "caption": "Cory, “The birds of the West Indies”, The Auk 3, p. 455 (1886).",
+    "edition_url": "https://archive.org/details/biostor-124890/page/455/mode/1up",
+    "download_url": "https://archive.org/download/biostor-124890/page/455.jpg",
+    "credit": "Biodiversity Heritage Library via BioStor / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "fa761fab3e5c5abd173fda4d66bc017f7835533467101a36bdc3f6a70b342f0f"
+  },
+  {
+    "file": "bangs-zappey-1905-p200.webp",
+    "caption": "Bangs and Zappey, “Birds of the Isle of Pines”, The American Naturalist 39, p. 200 (1905).",
+    "edition_url": "https://archive.org/details/jstor-2455378/page/n22/mode/1up",
+    "download_url": "https://archive.org/download/jstor-2455378/page/n22.jpg",
+    "credit": "JSTOR Early Journal Content / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "ba651aee402545cfdd96323340036fcdeea4c25cb266b9315e0678204da79b03"
+  }
+]

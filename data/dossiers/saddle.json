@@ -1,0 +1,163 @@
+{
+  "folio": [
+    "Reptile",
+    "Indian Ocean"
+  ],
+  "description": "Two giant tortoises lived on Rodrigues: a large saddle-backed species, Cylindraspis vosmaeri, and a smaller domed species, C. peltastes. Most sources call them “tortues de terre” or “land turtles” and do not tell the species apart.",
+  "meta_description": "Rodrigues giant tortoises: passages from Leguat (1708), the Relation de l’île Rodrigue, French colonial reports and early species descriptions, with page scans.",
+  "place": "Rodrigues",
+  "status": {
+    "label": "Shipped to Île de France by the thousand in 1759",
+    "href": "#desforges-boucher-1759-squadron"
+  },
+  "source_labels": {
+    "leguat-1708-three-kinds": {
+      "author": "Leguat",
+      "work": "Voyage et avantures"
+    },
+    "leguat-1708-flocks": {
+      "author": "Leguat",
+      "work": "Voyage et avantures"
+    },
+    "leguat-1708-sentinels": {
+      "author": "Leguat",
+      "work": "Voyage et avantures"
+    },
+    "tafforet-1726-tortoises": {
+      "author": "Tafforet (attributed)",
+      "work": "Relation de l’île Rodrigue"
+    },
+    "desforges-boucher-1759-squadron": {
+      "author": "Desforges-Boucher",
+      "work": "Report to the Company"
+    },
+    "kempenfelt-1761-hospital": {
+      "author": "Grant, after Kempenfelt",
+      "work": "History of Mauritius"
+    },
+    "schoepff-1792-vosmaer-carapace": {
+      "author": "Schoepff",
+      "work": "Historia testudinum"
+    },
+    "dumeril-bibron-1835-peltastes": {
+      "author": "Duméril and Bibron",
+      "work": "Erpétologie générale"
+    }
+  },
+  "map": {
+    "region": "rodrigues",
+    "title": "Rodrigues",
+    "places": [
+      {
+        "id": "rodrigues-island",
+        "name": "Rodrigues",
+        "coordinates": [
+          63.4167,
+          -19.7167
+        ],
+        "precision": "Island-level. None of the passages locates the tortoises more closely; the Relation also reports them on several offshore islets inside the reef.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=-19.7167&mlon=63.4167#map=11/-19.7167/63.4167",
+        "entries": [
+          {
+            "target": "leguat-1708-three-kinds",
+            "label": "1691–1693 · Leguat’s three kinds",
+            "summary": "Leguat describes the land tortoises of the whole island."
+          },
+          {
+            "target": "leguat-1708-flocks",
+            "label": "1691–1693 · Flocks of thousands",
+            "summary": "Leguat names no particular place for the flocks."
+          },
+          {
+            "target": "leguat-1708-sentinels",
+            "label": "1691–1693 · “Sentinelles”",
+            "summary": "The tortoises gathered in the evening in cool places, which Leguat does not name."
+          },
+          {
+            "target": "tafforet-1726-tortoises",
+            "label": "c. 1726 · Shells up to 3 ft 8 in",
+            "summary": "The report says tortoises were commoner in the ravines than on the heights."
+          },
+          {
+            "target": "desforges-boucher-1759-squadron",
+            "label": "1759 · 3,525 taken by a squadron",
+            "summary": "Tortoises were collected on Rodrigues and shipped to Port Louis on Île de France."
+          },
+          {
+            "target": "kempenfelt-1761-hospital",
+            "label": "1761 · Shipped for the hospital",
+            "summary": "Grant’s account places a “park of land turtles” on the shore facing the superintendent’s house, without naming the bay."
+          },
+          {
+            "target": "schoepff-1792-vosmaer-carapace",
+            "label": "1792 · A shell at The Hague",
+            "summary": "The shell reached The Hague labelled as from the Cape of Good Hope; Günther (1877) assigned it to Rodrigues."
+          },
+          {
+            "target": "dumeril-bibron-1835-peltastes",
+            "label": "1835 · Testudo peltastes",
+            "summary": "The Paris specimen had no recorded origin; Günther (1877) designated Rodrigues as its locality."
+          }
+        ]
+      }
+    ],
+    "credits": [
+      {
+        "label": "© OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "A drawing made about 1770 for Commerson, an engraving of a shell sent to The Hague, and nineteenth-century plates of museum and subfossil shells.",
+    "items": [
+      {
+        "src": "./assets/rodrigues-tortoises-gallery/jossigny-c1770-profile.webp",
+        "alt": "Drawing of a large tortoise in side view, with a long neck extended and the front legs visible below a high, rounded shell.",
+        "href": "https://archive.org/details/biostor-268716/page/n1/mode/1up",
+        "title": "Tortue de Terre de Rodrigue",
+        "caption": "c. 1770 · Paul Philippe Sanguin de Jossigny for Commerson · reproduced by Vaillant 1898, fig. 1, shown rotated · identification disputed: Vaillant’s Testudo commersoni, placed under C. vosmaeri by Bour 1980 · public domain"
+      },
+      {
+        "src": "./assets/rodrigues-tortoises-gallery/schoepff-1792-tab22.webp",
+        "alt": "Engraved plate with a whole tortoise in side view at top and, below, a large tortoise shell seen from above and from below with flared, scalloped margins.",
+        "href": "https://archive.org/details/joannisdavidissc00sch/page/n200/mode/1up",
+        "title": "Historia testudinum iconibus illustrata",
+        "caption": "1792 · Johann David Schoepff · Tab. XXII; middle and lower figures after Vosmaer’s drawing of a shell at The Hague, the type of Testudo vosmaeri · public domain"
+      },
+      {
+        "src": "./assets/rodrigues-tortoises-gallery/gunther-1877-pl21.webp",
+        "alt": "Lithograph of a tortoise shell with a high, upturned front opening, shown from the side, from below and from above.",
+        "href": "https://archive.org/details/giganticlandtort00brit/page/n158/mode/1up",
+        "title": "The gigantic land-tortoises (living and extinct) in the collection of the British Museum",
+        "caption": "1877 · Albert Günther; R. Mintern lith. · pl. XXI, subfossil male carapace from Rodrigues, partly restored · public domain"
+      },
+      {
+        "src": "./assets/rodrigues-tortoises-gallery/vaillant-1893-pl2-vosmaeri.webp",
+        "alt": "Lithograph of a long tortoise shell with a high front opening, in side view above and in top and bottom views below.",
+        "href": "https://commons.wikimedia.org/wiki/File:Centenaire_de_la_fondation_du_Mus%C3%A9um_d%27histoire_naturelle_10_juin_1793_-_10_juin_1893_-_volume_comm%C3%A9moratif_(1893)_(19966916763).jpg",
+        "title": "Les tortues éteintes de l’île Rodriguez",
+        "caption": "1893 · Léon Vaillant; A. L. Clément lith. · pl. II, Testudo vosmaeri, carapace in the Paris Muséum described by Duméril and Bibron · public domain"
+      },
+      {
+        "src": "./assets/rodrigues-tortoises-gallery/vaillant-1893-pl3-peltastes.webp",
+        "alt": "Lithograph of a smaller tortoise shell in side view above and in top and bottom views below.",
+        "href": "https://commons.wikimedia.org/wiki/File:Centenaire_de_la_fondation_du_Mus%C3%A9um_d%27histoire_naturelle_10_juin_1793_-_10_juin_1893_-_volume_comm%C3%A9moratif_(1893)_(20561581906).jpg",
+        "title": "Les tortues éteintes de l’île Rodriguez",
+        "caption": "1893 · Léon Vaillant; A. L. Clément lith. · pl. III, type specimen of Testudo peltastes, Paris Muséum · public domain"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/rodrigues-tortoises-gallery/jossigny-c1770-profile.webp",
+    "alt": "Drawing of a large tortoise in side view, with a long neck extended and the front legs visible below a high, rounded shell.",
+    "caption": "Jossigny for Commerson, c. 1770, as reproduced in 1898",
+    "url": "#images"
+  },
+  "heading": {
+    "name": "Rodrigues giant tortoises",
+    "subtitle_html": "<i>Cylindraspis vosmaeri</i> · <i>C. peltastes</i>",
+    "number": "07–08"
+  }
+}

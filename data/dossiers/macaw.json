@@ -1,0 +1,198 @@
+{
+  "folio": [
+    "Bird",
+    "Caribbean"
+  ],
+  "description": "A red macaw with a yellow hind neck and blue wings, known from Cuba and the Isla de Pinos (now Isla de la Juventud). French authors called it “Ara tricolor”; Cuban sources call it “guacamayo”.",
+  "meta_description": "Cuban macaw (Ara tricolor): passages from French, Spanish and English natural histories, travel writing and faunal surveys, 1801–1905, with page scans.",
+  "place": "Cuba",
+  "status": {
+    "label": "Much reduced after 1849, according to Gundlach",
+    "href": "#gundlach-1876-zapata"
+  },
+  "source_labels": {
+    "levaillant-1801-ara-tricolor": {
+      "author": "Levaillant",
+      "work": "Histoire naturelle des perroquets"
+    },
+    "dorbigny-1839-becoming-rare": {
+      "author": "D’Orbigny",
+      "work": "Ornithologie (La Sagra, Cuba)"
+    },
+    "gundlach-1866-few-places": {
+      "author": "Gundlach",
+      "work": "Revista y catálogo de las aves cubanas"
+    },
+    "gundlach-1876-zapata": {
+      "author": "Gundlach",
+      "work": "Contribucion á la ornitologia cubana"
+    },
+    "gundlach-1876-nest": {
+      "author": "Gundlach",
+      "work": "Contribucion á la ornitologia cubana"
+    },
+    "perpina-1889-guacamayo": {
+      "author": "Perpiñá",
+      "work": "El Camagüey"
+    },
+    "cory-1886-gundlach-letter": {
+      "author": "Cory",
+      "work": "Birds of the West Indies (The Auk)"
+    },
+    "bangs-zappey-1905-last-pair": {
+      "author": "Bangs and Zappey",
+      "work": "Birds of the Isle of Pines"
+    }
+  },
+  "map": {
+    "region": "cuba",
+    "title": "Cuba and the Isla de Pinos",
+    "places": [
+      {
+        "id": "cuba-island",
+        "name": "Cuba",
+        "coordinates": [
+          -79.5,
+          21.8
+        ],
+        "precision": "Island-level. Representative point for statements that name no place on the island.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=21.8&mlon=-79.5#map=7/21.8/-79.5",
+        "entries": [
+          {
+            "target": "levaillant-1801-ara-tricolor",
+            "label": "1801 · Levaillant’s Paris skin",
+            "summary": "Levaillant names no place of origin; he describes a skin held in Paris."
+          },
+          {
+            "target": "dorbigny-1839-becoming-rare",
+            "label": "1839 · “L’île de Cuba”",
+            "summary": "D’Orbigny describes the bird as uncommon on the island as a whole and names no locality."
+          },
+          {
+            "target": "gundlach-1866-few-places",
+            "label": "1865–66 · “Pocos parajes”",
+            "summary": "Gundlach says the bird is reduced to a few places but does not name them."
+          },
+          {
+            "target": "gundlach-1876-nest",
+            "label": "1876 · Hollow palms",
+            "summary": "Gundlach does not say where the nests were reported to him."
+          },
+          {
+            "target": "cory-1886-gundlach-letter",
+            "label": "1886 · “The swamps of southern Cuba”",
+            "summary": "Gundlach’s letter, as Cory reports it, names the swamps of southern Cuba without a more exact place."
+          }
+        ]
+      },
+      {
+        "id": "hanabana",
+        "name": "Hanábana, Ciénaga de Zapata",
+        "coordinates": [
+          -80.967,
+          22.4
+        ],
+        "precision": "Locality-level. Coordinates for Hacienda Hanábana, at the northern edge of the Ciénaga de Zapata, from Wiley and Kirwan (2013).",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=22.4&mlon=-80.967#map=11/22.4/-80.967",
+        "entries": [
+          {
+            "target": "gundlach-1876-zapata",
+            "label": "1849 · Gundlach at the Hanábana",
+            "summary": "Gundlach names the Hanábana as one end of the stretch of the Ciénaga de Zapata where he observed the species."
+          }
+        ]
+      },
+      {
+        "id": "bahia-de-cochinos",
+        "name": "Ensenada (Bahía) de Cochinos",
+        "coordinates": [
+          -81.166,
+          22.18
+        ],
+        "precision": "Bay-level. Coordinates from Wiley and Kirwan (2013).",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=22.18&mlon=-81.166#map=11/22.18/-81.166",
+        "entries": [
+          {
+            "target": "gundlach-1876-zapata",
+            "label": "1876 · “La ensenada de Cochinos”",
+            "summary": "Gundlach names the bay as the other end of the area where he observed the species."
+          }
+        ]
+      },
+      {
+        "id": "valle-de-san-antonio",
+        "name": "Valle de San Antonio, Camagüey",
+        "coordinates": [
+          -77.467,
+          21.533
+        ],
+        "precision": "Approximate. Wiley and Kirwan (2013) place Perpiñá’s Valle de San Antonio near the Sierra de Cubitas, about 31 km ENE of Camagüey.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=21.533&mlon=-77.467#map=11/21.533/-77.467",
+        "entries": [
+          {
+            "target": "perpina-1889-guacamayo",
+            "label": "c. 1867 · A guacamayo taken on a hunt",
+            "summary": "The hunting party set out from the valley; Perpiñá does not say exactly where the bird was taken."
+          }
+        ]
+      },
+      {
+        "id": "san-francisco-de-la-vega",
+        "name": "San Francisco de la Vega, Isla de Pinos",
+        "coordinates": [
+          -82.767,
+          21.617
+        ],
+        "precision": "Settlement-level. Bangs and Zappey write “La Vega, near the Cienaga”; Wiley and Kirwan (2013) identify it with San Francisco de la Vega on the Isla de Pinos, not La Vega in Cienfuegos province.",
+        "coordinate_source": "https://www.openstreetmap.org/?mlat=21.617&mlon=-82.767#map=11/21.617/-82.767",
+        "entries": [
+          {
+            "target": "bangs-zappey-1905-last-pair",
+            "label": "c. 1864 · Last pair on the Isle of Pines",
+            "summary": "The plantation owner told Zappey in 1904 that the last known pair had been shot there about 1864."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Images",
+    "intro": "Two engraved plates made from specimens while the species still existed, a 1907 plate painted from a museum skin, and a mounted specimen.",
+    "items": [
+      {
+        "src": "./assets/macaw-gallery/martinet-petit-ara-pl641.webp",
+        "alt": "Hand-coloured engraving of a red macaw with a yellow hind neck and blue wings perched on a branch, inside a yellow frame.",
+        "href": "https://archive.org/details/planchesenlumin07mart/page/n88/mode/1up",
+        "title": "Planches enluminées d’histoire naturelle, pl. 641, “Le petit Ara”",
+        "caption": "c. 1765–1783 · Martinet workshop, ed. Daubenton · pl. 641 · Smithsonian Libraries · public domain"
+      },
+      {
+        "src": "./assets/macaw-gallery/barraband-ara-tricolor-pl5.webp",
+        "alt": "Colour-printed plate of a red macaw with a yellow nape, blue wings and a long red and blue tail on a bare branch.",
+        "href": "https://archive.org/details/mobot31753003742951/page/n33/mode/1up",
+        "title": "Levaillant, Histoire naturelle des perroquets, vol. I, pl. 5, “L’Ara tricolor”",
+        "caption": "1801 · Jacques Barraband for François Levaillant · pl. 5 · Ernst Mayr Library, Harvard / BHL · public domain"
+      },
+      {
+        "src": "./assets/macaw-gallery/keulemans-1907-pl10.webp",
+        "alt": "Chromolithograph of an orange-red macaw with blue wings on a branch against foliage.",
+        "href": "https://commons.wikimedia.org/wiki/File:Extinctbirds1907_P10_Ara_tricolor0301.png",
+        "title": "Rothschild, Extinct Birds, pl. 10, “Ara tricolor”",
+        "caption": "1907 · John Gerrard Keulemans, from a specimen in the Liverpool Museum · pl. 10 · public domain"
+      },
+      {
+        "src": "./assets/macaw-gallery/naturalis-rmnh-110095.webp",
+        "alt": "Mounted macaw specimen with red and yellow head and blue wings on a white stand with a handwritten label.",
+        "href": "https://commons.wikimedia.org/wiki/File:Ara_tricolor_Bechstein,_1811_2433873096.jpg",
+        "title": "Mounted specimen, RMNH.AVES.110095",
+        "caption": "Mount, undated · Naturalis Biodiversity Center, Leiden · photograph Naturalis · CC0"
+      }
+    ]
+  },
+  "figure": {
+    "src": "./assets/macaw-gallery/martinet-petit-ara-pl641.webp",
+    "alt": "Hand-coloured engraving of a red macaw with a yellow hind neck and blue wings perched on a branch, inside a yellow frame.",
+    "caption": "Planches enluminées, pl. 641, c. 1765–1783",
+    "url": "#images"
+  }
+}

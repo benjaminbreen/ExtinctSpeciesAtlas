@@ -8,10 +8,15 @@
     <title>Atlas of Historically Lost Species</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="./assets/gfs-didot.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=footer-3" />
-    <link rel="stylesheet" href="./home.css" />
-    <script type="module" src="./main.js?v=footer-3"></script>
-  <link rel="stylesheet" href="./ui.css?v=2" /></head>
+    <link rel="stylesheet" href="./styles.css?v=layout-1" />
+    <link rel="stylesheet" href="./home.css?v=layout-1" />
+    <script type="application/json" id="index-labels">{"classical-era": "Classical era", "mediterranean": "Mediterranean", "medicinal": "Medicinal", "early-modern": "Early modern", "north-atlantic": "North Atlantic", "north-pacific": "North Pacific", "indian-ocean": "Indian Ocean", "south-atlantic": "South Atlantic", "southern-africa": "Southern Africa", "europe": "Europe", "caribbean": "Caribbean", "mammal": "Mammals", "bird": "Birds", "reptile": "Reptiles", "cyrenaica": "Cyrenaica", "rome": "Rome", "bering-sea": "Bering Sea", "mauritius": "Mauritius", "leiden": "Leiden", "london": "London", "st-kilda": "St Kilda", "funk-island": "Funk Island", "eldey": "Eldey", "rodrigues": "Rodrigues", "cape": "Cape, South Africa", "cuba": "Cuba", "falkland-islands": "Falkland Islands"}</script>
+    <script type="module" src="./main.js?v=record-2"></script>
+  <link rel="stylesheet" href="./ui.css?v=layout-1" /><script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
   <body data-page="home">
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="site-seal-disc" aria-hidden="true"></div>
@@ -44,7 +49,7 @@
         </section>
 
         <section id="index" class="index-section" aria-labelledby="index-title">
-          <div class="section-heading"><h2 id="index-title">Index</h2><span>01—12</span></div>
+          <div class="section-heading"><h2 id="index-title">Index</h2><span>01—15</span></div>
           <div class="filter-status" id="filter-status" role="status" hidden><span id="filter-description"></span><a href="./index.html#index">Show all entries ↗</a></div>
           <a class="species-entry observe-species" id="species-silphium" data-species="silphium" data-tags="classical-era mediterranean medicinal" data-places="cyrenaica rome" href="./silphium.html" aria-label="Read the silphium dossier">
             <span class="entry-number">01</span>
@@ -65,70 +70,91 @@
             <span class="entry-icon icon-seacow" aria-hidden="true"></span>
             <span class="entry-main"><strong>Steller’s sea cow</strong><small><i>Hydrodamalis gigas</i></small></span>
             <span class="entry-place">Bering Sea</span>
-            <span class="entry-status">4 sources · 1 place <span aria-hidden="true">↗</span></span>
+            <span class="entry-status">7 passages · 1 place <span aria-hidden="true">↗</span></span>
           </a>
           <a class="species-entry observe-species" id="species-dodo" data-species="dodo" data-tags="early-modern indian-ocean bird" data-places="mauritius leiden london" href="./dodo.html" aria-label="Dodo: historical sources and images">
             <span class="entry-number">04</span>
             <span class="entry-icon icon-dodo" aria-hidden="true"></span>
             <span class="entry-main"><strong>Dodo</strong><small><i>Raphus cucullatus</i></small></span>
             <span class="entry-place">Mauritius</span>
-            <span class="entry-status">4 sources · 3 places <span aria-hidden="true">↗</span></span>
+            <span class="entry-status">8 sources · 3 places <span aria-hidden="true">↗</span></span>
           </a>
           <a class="species-entry observe-species" id="species-aurochs" data-species="aurochs" data-tags="classical-era early-modern europe mammal" data-places="europe" href="./aurochs.html" aria-label="Aurochs, historical sources">
             <span class="entry-number">05</span>
             <span class="entry-icon icon-aurochs" aria-hidden="true"></span>
             <span class="entry-main"><strong>Aurochs</strong><small><i>Bos primigenius</i></small></span>
             <span class="entry-place">Europe</span>
-            <span class="entry-status">3 sources · 1 place <span aria-hidden="true">↗</span></span>
+            <span class="entry-status">11 sources · 1 place <span aria-hidden="true">↗</span></span>
           </a>
           <a class="species-entry observe-species" id="species-solitaire" data-species="solitaire" data-tags="early-modern indian-ocean bird" data-places="rodrigues" href="./solitaire.html" aria-label="Rodrigues solitaire, historical sources">
             <span class="entry-number">06</span>
             <span class="entry-icon icon-solitaire" aria-hidden="true"></span>
             <span class="entry-main"><strong>Rodrigues solitaire</strong><small><i>Pezophaps solitaria</i></small></span>
             <span class="entry-place">Rodrigues</span>
-            <span class="entry-status">3 sources · 1 place <span aria-hidden="true">↗</span></span>
+            <span class="entry-status">11 sources · 1 place <span aria-hidden="true">↗</span></span>
           </a>
-          <article class="species-entry observe-species" id="species-saddle" data-species="saddle" data-tags="early-modern indian-ocean reptile" data-places="rodrigues" aria-labelledby="saddle-title">
+          <a class="species-entry observe-species" id="species-saddle" data-species="saddle" data-tags="early-modern indian-ocean reptile" data-places="rodrigues" href="./rodrigues-tortoises.html" aria-label="Read the Rodrigues giant tortoises dossier">
             <span class="entry-number">07</span>
             <span class="entry-icon icon-saddle" aria-hidden="true"></span>
-            <span class="entry-main"><strong id="saddle-title">Rodrigues saddle-backed tortoise</strong><small><i>Cylindraspis vosmaeri</i></small></span>
+            <span class="entry-main"><strong>Rodrigues saddle-backed tortoise</strong><small><i>Cylindraspis vosmaeri</i></small></span>
             <span class="entry-place">Rodrigues</span>
-            <span class="entry-status">Dossier in preparation</span>
-          </article>
-          <article class="species-entry observe-species" id="species-domed" data-species="domed" data-tags="early-modern indian-ocean reptile" data-places="rodrigues" aria-labelledby="domed-title">
+            <span class="entry-status">7 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="species-entry observe-species" id="species-domed" data-species="domed" data-tags="early-modern indian-ocean reptile" data-places="rodrigues" href="./rodrigues-tortoises.html" aria-label="Read the Rodrigues giant tortoises dossier">
             <span class="entry-number">08</span>
             <span class="entry-icon icon-domed" aria-hidden="true"></span>
-            <span class="entry-main"><strong id="domed-title">Rodrigues domed tortoise</strong><small><i>Cylindraspis peltastes</i></small></span>
+            <span class="entry-main"><strong>Rodrigues domed tortoise</strong><small><i>Cylindraspis peltastes</i></small></span>
             <span class="entry-place">Rodrigues</span>
-            <span class="entry-status">Dossier in preparation</span>
-          </article>
+            <span class="entry-status">7 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
           <a class="species-entry observe-species" id="species-bluebuck" data-species="bluebuck" data-tags="early-modern southern-africa mammal" data-places="cape" href="./bluebuck.html" aria-label="Bluebuck, historical sources">
             <span class="entry-number">09</span>
             <span class="entry-icon icon-bluebuck" aria-hidden="true"></span>
             <span class="entry-main"><strong>Bluebuck</strong><small><i>Hippotragus leucophaeus</i></small></span>
             <span class="entry-place">Cape, South Africa</span>
-            <span class="entry-status">2 sources · 1 place <span aria-hidden="true">↗</span></span>
+            <span class="entry-status">10 sources · 1 place <span aria-hidden="true">↗</span></span>
           </a>
-          <article class="species-entry observe-species" id="species-bluepigeon" data-species="bluepigeon" data-tags="early-modern indian-ocean bird" data-places="mauritius" aria-labelledby="bluepigeon-title">
+          <a class="species-entry observe-species" id="species-bluepigeon" data-species="bluepigeon" data-tags="early-modern indian-ocean bird" data-places="mauritius" href="./bluepigeon.html" aria-label="Read the Mauritius blue pigeon dossier">
             <span class="entry-number">10</span>
             <span class="entry-icon icon-bluepigeon" aria-hidden="true"></span>
-            <span class="entry-main"><strong id="bluepigeon-title">Mauritius blue pigeon</strong><small><i>Alectroenas nitidissimus</i></small></span>
+            <span class="entry-main"><strong>Mauritius blue pigeon</strong><small><i>Alectroenas nitidissimus</i></small></span>
             <span class="entry-place">Mauritius</span>
-            <span class="entry-status">Dossier in preparation</span>
-          </article>
-          <article class="species-entry observe-species" id="species-macaw" data-species="macaw" data-tags="early-modern caribbean bird" data-places="cuba" aria-labelledby="macaw-title">
+            <span class="entry-status">9 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="species-entry observe-species" id="species-macaw" data-species="macaw" data-tags="early-modern caribbean bird" data-places="cuba" href="./macaw.html" aria-label="Read the Cuban macaw dossier">
             <span class="entry-number">11</span>
             <span class="entry-icon icon-macaw" aria-hidden="true"></span>
-            <span class="entry-main"><strong id="macaw-title">Cuban macaw</strong><small><i>Ara tricolor</i></small></span>
+            <span class="entry-main"><strong>Cuban macaw</strong><small><i>Ara tricolor</i></small></span>
             <span class="entry-place">Cuba</span>
-            <span class="entry-status">Dossier in preparation</span>
-          </article>
-          <a class="species-entry observe-species" id="species-warrah" data-species="warrah" data-tags="early-modern south-atlantic mammal" data-places="falkland-islands" href="./research-notes-warrah.html" aria-label="Falkland Islands wolf, research notes">
+            <span class="entry-status">8 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="species-entry observe-species" id="species-warrah" data-species="warrah" data-tags="early-modern south-atlantic mammal" data-places="falkland-islands" href="./warrah.html" aria-label="Read the Falkland Islands wolf dossier">
             <span class="entry-number">12</span>
             <span class="entry-icon icon-warrah" aria-hidden="true"></span>
             <span class="entry-main"><strong>Falkland Islands wolf</strong><small><i>Dusicyon australis</i> · warrah</small></span>
             <span class="entry-place">Falkland Islands</span>
-            <span class="entry-status">Research notes <span aria-hidden="true">↗</span></span>
+            <span class="entry-status">11 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="species-entry observe-species" id="species-mtortoises" data-species="mtortoises" data-tags="early-modern indian-ocean reptile" data-places="mauritius" href="./mauritius-tortoises.html" aria-label="Read the Mauritius giant tortoises dossier">
+            <span class="entry-number">13</span>
+            <span class="entry-icon icon-pending" aria-hidden="true"></span>
+            <span class="entry-main"><strong>Mauritius giant tortoises</strong><small><i>Cylindraspis inepta</i> · <i>C. triserrata</i></small></span>
+            <span class="entry-place">Mauritius</span>
+            <span class="entry-status">13 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="species-entry observe-species" id="species-sheldgoose" data-species="sheldgoose" data-tags="early-modern indian-ocean bird" data-places="mauritius" href="./sheldgoose.html" aria-label="Read the Mauritius sheldgoose dossier">
+            <span class="entry-number">14</span>
+            <span class="entry-icon icon-pending" aria-hidden="true"></span>
+            <span class="entry-main"><strong>Mauritius sheldgoose</strong><small><i>Alopochen mauritiana</i></small></span>
+            <span class="entry-place">Mauritius</span>
+            <span class="entry-status">4 passages · 1 place <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="species-entry observe-species" id="species-mduck" data-species="mduck" data-tags="early-modern indian-ocean bird" data-places="mauritius" href="./mauritius-duck.html" aria-label="Read the Mauritius duck dossier">
+            <span class="entry-number">15</span>
+            <span class="entry-icon icon-pending" aria-hidden="true"></span>
+            <span class="entry-main"><strong>Mauritius duck</strong><small><i>Anas theodori</i></small></span>
+            <span class="entry-place">Mauritius</span>
+            <span class="entry-status">1 passage · 1 place <span aria-hidden="true">↗</span></span>
           </a>
           <p class="index-image-note">Index figures are generated illustrations informed by historical depictions; they are not source images.</p>
         </section>

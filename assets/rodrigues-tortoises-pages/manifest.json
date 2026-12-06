@@ -1,0 +1,67 @@
+[
+  {
+    "file": "leguat-1708-p89.webp",
+    "caption": "Leguat, Voyage et avantures, vol. I, p. 89 (London: David Mortier, 1708).",
+    "edition_url": "https://doi.org/10.3931/e-rara-37251",
+    "page_url": "https://www.e-rara.ch/zuz/content/zoom/11340135",
+    "download_url": "https://www.e-rara.ch/zuz/download/webcache/2000/11340135",
+    "credit": "Zentralbibliothek Zürich, NR 1953 · e-rara · public domain",
+    "description": "Complete page. Downloaded at 2000 px and resized to 1800 px wide; the scan includes the binding edge and part of the facing page.",
+    "sha256": "9862501cb81479d6ecf4df4c498d1760e16a24617b95aba97f2223700709c102"
+  },
+  {
+    "file": "leguat-1708-p90.webp",
+    "caption": "Leguat, Voyage et avantures, vol. I, p. 90 (London: David Mortier, 1708).",
+    "edition_url": "https://doi.org/10.3931/e-rara-37251",
+    "page_url": "https://www.e-rara.ch/zuz/content/zoom/11340136",
+    "download_url": "https://www.e-rara.ch/zuz/download/webcache/2000/11340136",
+    "credit": "Zentralbibliothek Zürich, NR 1953 · e-rara · public domain",
+    "description": "Complete page. Downloaded at 2000 px and resized to 1800 px wide; the scan includes the binding edge and part of the facing page.",
+    "sha256": "54ea5c723320e5ca0c10689f2e20390e4483267e71f709eaab430ccd6e1dc547"
+  },
+  {
+    "file": "milne-edwards-1875-p10.webp",
+    "caption": "Milne-Edwards, Annales des sciences naturelles, Zoologie, 6th ser., vol. II, art. 4, p. 10 (1875), printing the “Relation de l’île Rodrigue”.",
+    "edition_url": "https://archive.org/details/india.history.resource.90504/page/n255/mode/1up",
+    "download_url": "https://archive.org/download/india.history.resource.90504/page/n255.jpg",
+    "credit": "Internet Archive (Digital Library of India copy) · public domain",
+    "description": "Complete page. Native scan width 1500 px.",
+    "sha256": "a2a9a1fe25e6be1c158d9d2b6c664e6559f1b33797bc66129c363e0a2389c897"
+  },
+  {
+    "file": "milne-edwards-1875-p19.webp",
+    "caption": "Milne-Edwards, Annales des sciences naturelles, Zoologie, 6th ser., vol. II, art. 4, p. 19 (1875), with extracts from Desforges-Boucher’s reports in note 2.",
+    "edition_url": "https://archive.org/details/india.history.resource.90504/page/n264/mode/1up",
+    "download_url": "https://archive.org/download/india.history.resource.90504/page/n264.jpg",
+    "credit": "Internet Archive (Digital Library of India copy) · public domain",
+    "description": "Complete page. Native scan width 1500 px.",
+    "sha256": "89acf4bf4473fe0a0ea458179bd8473db975789f7eccddbc40eee4558ec9323c"
+  },
+  {
+    "file": "grant-1801-p100.webp",
+    "caption": "Grant, The History of Mauritius, p. 100 (London, 1801).",
+    "edition_url": "https://archive.org/details/historyofmaurit00vaux/page/n135/mode/1up",
+    "download_url": "https://archive.org/download/historyofmaurit00vaux/page/n135.jpg",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "description": "Complete page.",
+    "sha256": "93b3c66206419bf762ef1882d3d4f8ab3e207a4b96ee7ca3e6adf43398533b78"
+  },
+  {
+    "file": "schoepff-1792-p103.webp",
+    "caption": "Schoepff, Historia testudinum iconibus illustrata, p. 103 (Erlangen, 1792).",
+    "edition_url": "https://archive.org/details/joannisdavidissc00sch/page/n120/mode/1up",
+    "download_url": "https://archive.org/download/joannisdavidissc00sch/page/n120.jpg",
+    "credit": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "bc3f35b5bbc701e787ee08d72735ae53d9e2a62df4268d97c22d599abc478f9b"
+  },
+  {
+    "file": "dumeril-bibron-1835-p138.webp",
+    "caption": "Duméril and Bibron, Erpétologie générale, vol. II, p. 138 (Paris, 1835).",
+    "edition_url": "https://archive.org/details/erptologiegn21835dum/page/n149/mode/1up",
+    "download_url": "https://archive.org/download/erptologiegn21835dum/page/n149.jpg",
+    "credit": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library / Internet Archive · public domain",
+    "description": "Complete page.",
+    "sha256": "e10e73b20c80fd1e015b4ad8fdd0d21af3b6546742bcd85c295ee14c3efd9b39"
+  }
+]

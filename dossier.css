@@ -1,0 +1,233 @@
+/* The species header and source reader use the same layout as the great auk. */
+.species-dossier .detail-hero:has(.species-description) {
+  grid-template-areas: "name figure" "description figure" "tags figure";
+}
+.species-dossier .detail-hero:not(:has(figure)) {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "name" "description" "tags";
+}
+.species-description {
+  grid-area: description;
+  max-width: 58ch;
+  margin: 0;
+  font: 1rem/1.45 var(--font-text);
+}
+.species-dossier .detail-title-block, .species-dossier .detail-hero-figure { min-width: 0; }
+.species-dossier .species-folio-seal:not(:has(svg)) { display: none; }
+.species-dossier .detail-hero-figure img {
+  width: auto; height: auto; max-width: 100%; max-height: 10rem; justify-self: center;
+}
+.species-dossier .detail-hero-figure figcaption { max-width: 30ch; margin: .25rem auto 0; text-wrap: balance; }
+.record-status {
+  display: block;
+  width: fit-content;
+  margin: .3rem 0 .4rem;
+  color: var(--muted);
+  font: .76rem/1.4 var(--font-ui);
+  text-decoration: underline;
+  text-decoration-color: var(--quiet);
+  text-underline-offset: .2em;
+}
+.species-dossier .record-left { min-width: 0; }
+.record-title-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: .75rem;
+  border-bottom: 1px solid var(--ink);
+}
+.record-title-row h2 { border: 0; }
+.record-map-jump { display: none; }
+.species-dossier .source-heading { gap: .75rem; }
+.species-dossier .source-heading h3 { line-height: 1.14; overflow-wrap: anywhere; }
+.panel-author img {
+  width: 2rem; height: 2rem;
+  margin-right: .4em; vertical-align: middle;
+  border: 1px solid var(--quiet); border-radius: 50%;
+  object-fit: cover; filter: grayscale(1);
+}
+.panel-author:hover, .record-status:hover { color: var(--accent); }
+.species-dossier .source-quote { margin-inline: 0; }
+.species-dossier .source-panel { scroll-margin-top: 1rem; }
+.species-dossier .source-panel + .source-panel { margin-top: 1.65rem; }
+.species-dossier .record-section:has([data-tabs-ready]) .source-panel { margin-top: 0; }
+.species-dossier :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.species-dossier .source-tab:focus-visible { outline-offset: -2px; }
+.species-dossier .visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+/* The inset shares the reader's top rule; the enlarged sheet gets its own row. */
+.dossier-map .atlas-locator { width: 100%; }
+.dossier-map .locator-head {
+  min-height: 2.05rem; margin-bottom: .8rem; padding-bottom: .3rem;
+  border-bottom: 1px solid var(--ink);
+}
+.dossier-map .locator-head h2 { font-size: 1.35rem; line-height: 1.08; }
+.dossier-map .locator-resize { color: var(--muted); }
+.dossier-map .locator-regions { min-width: 0; }
+.dossier-map .locator-ready:not(.locator-expanded) .locator-object {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+}
+.dossier-map .locator-pin[data-current-source] .locator-dot {
+  background: var(--accent); outline: 2px solid var(--ink); outline-offset: 2px;
+}
+.locator-current { margin-top: .6rem; }
+.locator-expanded .locator-current { display: none; }
+.locator-current-place + .locator-current-place { margin-top: .7rem; padding-top: .6rem; border-top: 1px solid var(--quiet); }
+.locator-current-place h3 { margin: 0; font: 400 1rem/1.2 var(--font-display); }
+.locator-current .locator-entry-summary { margin: .3rem 0 0; color: var(--ink); font: .84rem/1.4 var(--font-text); }
+.locator-current-none { margin: 0; color: var(--muted); font: .78rem/1.4 var(--font-ui); }
+@media (min-width: 761px) {
+  .species-dossier .record-section:not(:has(.record-map)) { grid-template-columns: minmax(11rem, 24%) minmax(0, 1fr); }
+  .species-dossier .record-section:not(:has(.record-map)) .record-right { padding-right: 0; }
+  .species-dossier .record-section:has(.locator-expanded) > .record-left { grid-row: 1; }
+  .species-dossier .record-section:has(.locator-expanded) > .record-right { grid-column: 2 / -1; }
+  .species-dossier .record-section > .record-map:has(.locator-expanded) {
+    grid-column: 1 / -1;
+    margin: 1rem 0 0; padding: 1rem 0 0;
+    border-left: 0; border-top: 1px solid var(--quiet);
+  }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  .dossier-map .atlas-locator:not(.locator-expanded) { width: min(100%, 22rem); }
+}
+@media (max-width: 980px) {
+  .record-map-jump {
+    display: inline-flex; align-items: center; min-height: 2.75rem;
+    font: .78rem/1 var(--font-ui); text-decoration: underline;
+    text-decoration-color: var(--quiet); text-underline-offset: .2em;
+  }
+}
+@media (max-width: 760px) {
+  .species-dossier .detail-hero:has(.species-description):has(figure) {
+    grid-template-areas: "name figure" "description description" "tags tags";
+    row-gap: .75rem;
+  }
+  .species-dossier .tab-copy small { display: block; font-size: .72rem; }
+  .species-dossier .source-tab { flex-basis: 10.5rem; }
+  .species-dossier .source-tabs { scroll-padding-inline: .2rem; }
+  .species-dossier .record-map { margin-top: 1.25rem; padding-top: .8rem; }
+  .dossier-map .atlas-locator:not(.locator-expanded) { width: min(100%, 20rem); }
+  .dossier-map .locator-head { align-items: center; margin-bottom: .65rem; }
+  .species-dossier .detail-hero-figure img { max-height: 7.5rem; }
+}
+@media (max-width: 460px) {
+  .species-dossier .detail-hero { grid-template-columns: minmax(0, 1fr) minmax(4.7rem, 27%); }
+  .species-dossier .detail-hero h1 { font-size: clamp(2.05rem, 9vw, 2.65rem); }
+  .species-dossier .detail-hero-figure img { max-height: 5.8rem; }
+  .species-dossier .detail-hero-figure figcaption { font-size: .67rem; }
+}
+
+/* Additional editions, source notes and datasets stay behind native disclosures. */
+.species-dossier summary { list-style: none; cursor: pointer; }
+.species-dossier summary::-webkit-details-marker { display: none; }
+.record-details { position: relative; margin-top: .55rem; border-top: 1px solid var(--quiet); }
+.record-details > summary {
+  display: flex; width: fit-content; align-items: center; gap: .65rem; min-height: 2.75rem;
+  color: var(--muted); font: .8rem/1.35 var(--font-ui);
+}
+.record-details > summary:hover, .dossier-table > summary:hover .table-title, .dossier-notes:hover {
+  color: var(--ink); text-decoration: underline; text-underline-offset: .2em;
+}
+.disclosure-mark { position: relative; flex: none; width: .8rem; height: .8rem; }
+.disclosure-mark::before, .disclosure-mark::after {
+  content: ""; position: absolute; top: 50%; left: 0; width: 100%; height: 1px; background: currentColor;
+}
+.disclosure-mark::after { transform: rotate(90deg); }
+details[open] > summary .disclosure-mark::after { display: none; }
+.record-content { padding: .3rem 0 .5rem; }
+.record-citation, .record-count, .dossier-notes { font: .8rem/1.45 var(--font-ui); color: var(--muted); }
+.record-citation { margin: 0 0 .75rem; }
+.record-details, .dossier-table, .record-content [id] { scroll-margin-top: 1rem; }
+.record-anchor { position: absolute; top: 0; }
+.dossier-table { border-bottom: 1px solid var(--quiet); }
+.dossier-table > summary { display: flex; gap: .8rem; align-items: center; min-height: 3.1rem; }
+.table-title { font: 400 1.25rem/1.2 var(--font-display); letter-spacing: -.025em; }
+.dossier-table .record-count { margin-left: auto; white-space: nowrap; }
+.dossier-table > summary .disclosure-mark { margin: 0 .2rem 0 .3rem; }
+.dossier-notes { display: inline-block; padding: .85rem 0; }
+.dossier-reading { list-style: none; margin: 0; padding: 0 0 1.25rem; }
+.dossier-reading li { max-width: 78ch; padding: .5rem 0; font: 1rem/1.45 var(--font-text); }
+.record-citation a, .dossier-reading a, .dossier-notes { text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: .2em; }
+
+/* Reading panel: the scan crop, the whole edited extract, then its citation. */
+.species-dossier .source-panel { position: relative; }
+.species-dossier .source-tab { grid-template-columns: 16px minmax(0, 1fr); }
+.panel-position { display: none; color: var(--muted); font: .76rem/1.4 var(--font-ui); white-space: nowrap; }
+.panel-byline { margin: 0 0 .9rem; color: var(--muted); font: .76rem/1.5 var(--font-ui); }
+.panel-byline a { text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: .2em; }
+.passage-text { max-width: 66ch; }
+.passage-text p { margin: 0 0 .75rem; font: 400 1rem/1.55 var(--font-text); }
+.passage-text mark {
+  color: inherit; background: color-mix(in srgb, var(--accent) 16%, transparent);
+  box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0 .08em;
+}
+.record-qualification {
+  max-width: 66ch; margin: .2rem 0 .9rem; padding-left: .7rem;
+  border-left: 2px solid var(--accent); font: .9rem/1.45 var(--font-text);
+}
+.passage-original { margin: 0 0 .8rem; border-top: 1px solid var(--quiet); }
+.passage-original > summary {
+  display: flex; width: fit-content; align-items: center; gap: .65rem; min-height: 2.5rem;
+  color: var(--muted); font: .8rem/1.35 var(--font-ui);
+}
+.passage-original > summary:hover { color: var(--ink); }
+.passage-original .passage-text p { color: #3d392f; }
+.species-dossier .source-panel .source-metadata { margin-top: .4rem; }
+.species-dossier .source-panel .record-citation { margin: .5rem 0 0; max-width: 72ch; font-size: .76rem; }
+
+.line-crop {
+  display: block; margin: 0 0 1rem; color: var(--muted); text-decoration: none;
+}
+.line-crop-stage { display: block; border: 1px solid var(--quiet); background: #efe9dc; }
+.line-crop-frame { position: relative; display: block; width: 100%; overflow: hidden; }
+.line-crop-frame img { position: absolute; max-width: none; mix-blend-mode: multiply; }
+.line-crop-mark {
+  position: absolute; pointer-events: none;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-bottom: 2px solid color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.line-crop-label { display: block; margin-top: .3rem; font: .74rem/1.4 var(--font-ui); }
+.line-crop-action { text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: .2em; }
+.line-crop:hover .line-crop-stage { border-color: var(--accent); }
+.line-crop:hover .line-crop-action { color: var(--ink); text-decoration-color: currentColor; }
+.line-crop-failed .line-crop-stage { display: none; }
+
+/* Comparison panels stack the editions so each keeps a readable measure. */
+.source-panel-comparison .passage-comparison { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.source-panel-comparison .compared-passage { padding: 1rem 0; border-top: 1px solid var(--quiet); }
+.source-panel-comparison .compared-passage:first-child { border-top-color: var(--ink); }
+.compared-passage h4 { margin: .2rem 0 0; font: 400 1.16rem/1.22 var(--font-display); }
+.compared-passage .line-crop { margin-top: .6rem; }
+
+/* Timeline: long intervals between sources get extra space and a label. */
+@media (min-width: 761px) {
+  .species-dossier .source-tab.has-gap { margin-top: 1.5rem; }
+  .species-dossier .source-tab.has-gap::before {
+    content: ""; position: absolute; left: 7px; top: -1.5rem; height: 1.5rem;
+    border-left: 1px dashed var(--muted); background: var(--paper); width: 0;
+  }
+  .timeline-gap {
+    position: absolute; left: 22px; top: -1.25rem;
+    color: var(--muted); font: .7rem/1.3 var(--font-ui); letter-spacing: .02em;
+  }
+}
+@media (max-width: 760px) {
+  .species-dossier .source-tab { grid-template-columns: minmax(0, 1fr); }
+  .timeline-gap { display: none; }
+  .panel-position { display: inline; }
+  .species-dossier .source-heading { display: flex; justify-content: space-between; align-items: baseline; }
+}
+
+/* Page scan beside the passage, for dossiers without a map. */
+.dossier-scan { margin: 0; }
+.dossier-scan-head {
+  display: flex; justify-content: space-between; gap: .5rem; align-items: baseline;
+  padding-bottom: .35rem; border-bottom: 1px solid var(--ink);
+  font: 400 1.35rem/1.1 var(--font-display);
+}
+.dossier-scan-head span + span { color: var(--muted); font: .75rem/1.3 var(--font-ui); }
+.dossier-scan > a { display: block; margin-top: .9rem; }
+.dossier-scan img { display: block; width: 100%; max-height: 26rem; object-fit: contain; mix-blend-mode: multiply; }
+.dossier-scan-caption { margin: .6rem 0 0; color: var(--muted); font: .76rem/1.4 var(--font-ui); }
+.dossier-scan-caption a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: .2em; }
+.dossier-gallery .gallery-grid { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); }
+.dossier-gallery .gallery-item > a { height: 16rem; }

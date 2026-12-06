@@ -1,0 +1,463 @@
+[
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "levaillant-1801-ara-tricolor",
+    "source_id": "levaillant-1801-perroquets-1",
+    "authority_id": "levaillant",
+    "author": "François Levaillant",
+    "title": "Histoire naturelle des perroquets",
+    "edition": "François Levaillant, Histoire naturelle des perroquets, vol. I (Paris: Levrault; Strasbourg: imprimerie de Levrault, an IX [1801]), p. 14.",
+    "credit": "Ernst Mayr Library, Museum of Comparative Zoology, Harvard University / Biodiversity Heritage Library · public domain",
+    "publication_date": 1801,
+    "printed_page": "14",
+    "scan_url": "https://archive.org/details/mobot31753003742951/page/n35/mode/1up",
+    "original_passage": "Quant à la couleur des yeux, je ne puis la déterminer, n’ayant vu que la dépouille de cet oiseau dans les galeries du Muséum d’histoire naturelle de Paris.",
+    "translation": "As for the colour of the eyes, I cannot determine it, having seen only the skin of this bird in the galleries of the Muséum d’histoire naturelle in Paris.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "les galeries du Muséum d’histoire naturelle de Paris",
+    "record_label": "A skin in the Paris museum",
+    "summary": "Levaillant describes “l’Ara tricolor” from a single skin he saw in the galleries of the Paris Muséum and says he could not record the colour of its eyes.",
+    "evidence_type": "Species description",
+    "identification_argument": "The account (pp. 13–14, pl. 5) describes a small red macaw with a yellow hind neck, blue wings, a black bill and bare white cheeks crossed by three rows of small red feathers; Levaillant says no other known macaw has a yellow nape. Bechstein’s Psittacus tricolor (1811), the basis of the name Ara tricolor, is a German rendering of this description. Levaillant gives no place of origin and does not mention Cuba; the link to Cuba rests on later specimens and on d’Orbigny (1839).",
+    "note": "Levaillant describes a museum specimen, not a living bird, and gives no place of origin.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 132 (Levaillant 1801 vol. 1, pl. 5 among early illustrations based on specimens). Wiley & Kirwan, p. 146, list MNHN CG 2000-726 (type; probably pre-1789 Jardin du roi collection); whether it is the skin Levaillant saw is not stated there. Bechstein, Johann Lathams allgemeine Uebersicht der Vögel 4 (1) (1811), pp. 64–65 (archive.org johannlathamsall4118lath) translates this account and gives “Südamerika” as the homeland. Levaillant names Lacépède as the source of the name “Ara tricolor” in the Paris galleries (p. 13). Apostrophes as printed (’).",
+    "novelty_status": "known",
+    "scan": "./assets/macaw-pages/levaillant-1801-p14.webp",
+    "regions": [
+      [
+        0.391,
+        0.598,
+        0.416,
+        0.014
+      ],
+      [
+        0.338,
+        0.6125,
+        0.468,
+        0.014
+      ],
+      [
+        0.338,
+        0.627,
+        0.164,
+        0.0135
+      ]
+    ],
+    "scan_sha256": "c1a85cd6f552fb0d5f278e1432a8f5709c514bd5b5ef4b8cc03c59fd072c0bdf"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "dorbigny-1839-becoming-rare",
+    "source_id": "sagra-cuba-ornithologie-1839",
+    "authority_id": "dorbigny",
+    "author": "Alcide d’Orbigny",
+    "title": "Histoire physique, politique et naturelle de l’île de Cuba: Ornithologie",
+    "edition": "Alcide d’Orbigny, “Ornithologie”, in Ramón de la Sagra, Histoire physique, politique et naturelle de l’île de Cuba, vol. III, part 2 (Paris: Arthus Bertrand, 1839), p. 162.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1839,
+    "printed_page": "162",
+    "scan_url": "https://archive.org/details/histoirephysiqu321839sagr/page/162/mode/1up",
+    "original_passage": "La peau que nous avons reçue de cette espèce n’était accompagnée d’aucune note, de sorte que nous ne savons rien de ses mœurs dans l’île de Cuba, où elle est maintenant peu commune et y devient d’autant plus rare, que les habitations s’y multiplient davantage.",
+    "translation": "The skin of this species that we received came with no note, so that we know nothing of its habits in the island of Cuba, where it is now uncommon and becomes all the rarer as dwellings multiply there.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "fr",
+    "place_verbatim": "l’île de Cuba",
+    "record_label": "Uncommon and becoming rarer",
+    "summary": "D’Orbigny, describing a skin received from Cuba without notes, states that the macaw is now uncommon on the island and growing rarer as settlement spreads.",
+    "evidence_type": "Species description",
+    "identification_argument": "The entry “Ara tricolor. Macrocercus tricolor”, with the Cuban name “Guacamayo”, cites Levaillant’s pl. 5 and describes red head and underparts, a yellow hind neck and blue wings (pp. 161–162). This is the earliest printed statement read for this dossier that ties the species to Cuba.",
+    "note": "D’Orbigny worked from a skin sent without notes; the statement on rarity is not said to rest on his own observation.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 133 and 143 cite “d’Orbigny (1839: 120–121)” in the Spanish edition (Historia física, política y natural de la isla de Cuba) for the bird becoming rare as land was cultivated; the Spanish edition was not seen. Cory, Birds of the West Indies (1889), p. 177, cites the French edition as Ois. p. 161 (1840). Archive.org item catalogued as “[t.3:pt.2] (1839)”; title page not checked. The printed text has a space before the comma after “Cuba”; normalised.",
+    "novelty_status": "known",
+    "scan": "./assets/macaw-pages/dorbigny-1839-p162.webp",
+    "regions": [
+      [
+        0.216,
+        0.176,
+        0.709,
+        0.0185
+      ],
+      [
+        0.188,
+        0.1955,
+        0.738,
+        0.017
+      ],
+      [
+        0.188,
+        0.215,
+        0.738,
+        0.0185
+      ],
+      [
+        0.186,
+        0.2345,
+        0.738,
+        0.0185
+      ],
+      [
+        0.187,
+        0.257,
+        0.1,
+        0.0185
+      ]
+    ],
+    "scan_sha256": "4d05ce233e4d08962d1a720e7286dce0a021640ae43ae06f0fcc59f81c064f9f"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "gundlach-1866-few-places",
+    "source_id": "gundlach-1866-revista-catalogo",
+    "authority_id": "gundlach",
+    "author": "Juan Gundlach",
+    "title": "Revista y catálogo de las aves cubanas",
+    "edition": "Juan Gundlach, “Revista y catálogo de las aves cubanas”, in Felipe Poey (ed.), Repertorio físico-natural de la isla de Cuba, vol. I (Havana: Imprenta del Gobierno y Capitanía General, 1865–1866), p. 297.",
+    "credit": "Smithsonian Libraries / Internet Archive · public domain",
+    "publication_date": 1866,
+    "date_label": "1865–66",
+    "printed_page": "297",
+    "scan_url": "https://archive.org/details/repertoriofisico118651866poey/page/297/mode/1up",
+    "original_passage": "Sedentario, reducido hoy á pocos parajes, y allí en menor número; su carne no es apreciada; puede causar daño á los frutales; ave estimada para criarla, pero menos propia para enseñarle á hablar que la Cotorra; tiempo de anidar no observado.",
+    "translation": "Resident; now reduced to a few places, and there in smaller numbers; its flesh is not valued; it can damage fruit trees; a bird prized for rearing, but less suited than the Cuban parrot to being taught to speak; breeding season not observed.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "es",
+    "place_verbatim": "pocos parajes",
+    "record_label": "Reduced to a few places",
+    "summary": "Gundlach’s catalogue of Cuban birds describes the guacamayo as resident but now reduced to a few places and fewer there, kept as a cage bird, and with its breeding season unobserved.",
+    "evidence_type": "Catalogue entry",
+    "identification_argument": "The entry is headed “Gen. Macrocercus … tricolor Vaill. Ara … Guacamayo”, Gundlach’s name for the Cuban macaw in all his later lists. Gundlach lived in Cuba from 1839 and had collected the species in the Ciénaga de Zapata (see his 1876 account).",
+    "note": "The entry names no localities.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 133, 138, 141, 143 cite “Gundlach (1865–66)” for the species being confined to a few places, its flesh, crop damage and its value as a cage bird. Cory 1889, p. 177, cites “Gundl. Repert. Fisico-Nat. Cuba, I, p. 297 (1866)”. The volume covers April 1865–September 1866; the issue date of p. 297 was not established, so 1866 follows Cory. The “d” of “reducido” is damaged in the print. Spaces before semicolons normalised.",
+    "novelty_status": "known",
+    "scan": "./assets/macaw-pages/gundlach-1866-p297.webp",
+    "regions": [
+      [
+        0.168,
+        0.432,
+        0.666,
+        0.021
+      ],
+      [
+        0.108,
+        0.455,
+        0.726,
+        0.0195
+      ],
+      [
+        0.108,
+        0.477,
+        0.726,
+        0.0215
+      ],
+      [
+        0.108,
+        0.4995,
+        0.724,
+        0.021
+      ],
+      [
+        0.107,
+        0.522,
+        0.13,
+        0.019
+      ]
+    ],
+    "scan_sha256": "dd201c2948a8e99cd6efbc5b7ec8ac6208cf7c2cc9894acb6e6a4527d233b462"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "gundlach-1876-zapata",
+    "source_id": "gundlach-1876-contribucion",
+    "authority_id": "gundlach",
+    "author": "Juan Gundlach",
+    "title": "Contribucion á la ornitologia cubana",
+    "edition": "Juan Gundlach, Contribucion á la ornitologia cubana (Havana: Imprenta “La Antilla” de N. Cacho-Negrete, 1876), p. 126.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1876,
+    "printed_page": "126",
+    "scan_url": "https://archive.org/details/contribucionlaor00gund/page/126/mode/1up",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "es",
+    "evidence_type": "Natural history",
+    "scan": "./assets/macaw-pages/gundlach-1876-p126.webp",
+    "observation_date": "1849 and after",
+    "original_passage": "Yo la he observado solamente en la Ciénaga de Zapata desde la Hanábana hasta la ensenada de Cochinos. En 1849 se la podía encontrar aún fácilmente, pero desde entonces ha disminuido notablemente el número y se ha reducido la localidad donde vive.",
+    "translation": "I have observed it only in the Ciénaga de Zapata, from the Hanábana to the Ensenada de Cochinos. In 1849 it could still be found easily, but since then its numbers have decreased markedly and the area where it lives has shrunk.",
+    "place_verbatim": "la Ciénaga de Zapata desde la Hanábana hasta la ensenada de Cochinos",
+    "record_label": "Zapata, 1849 and after",
+    "summary": "Gundlach writes that he has seen the macaw only in the Ciénaga de Zapata, between the Hanábana and the Ensenada de Cochinos, that it was still easy to find there in 1849, and that its numbers and range have since fallen markedly.",
+    "identification_argument": "The account is headed “Macrocercus tricolor (Ara) Vaill. Guacamayo” and opens “Esta especie es hoy muy rara en la isla de Cuba”. Gundlach collected the species; one of his skins, sent to Berlin in 1880 (ZMB 24886), is attributed to Hanábana, 1849 or 1850 (Wiley & Kirwan 2013, p. 146).",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 133 (Gundlach 1876: 126; range Hanábana to the Ensenada de Cochinos; nine months in the Ciénaga, Sept. 1849 to mid-1850, after González López 1990), 135 (diet, nest), 138, 141. Wiley & Kirwan, p. 133, also cite Gundlach 1893: 151 for the macaw being still fairly common at Hanábana in 1850; Gundlach 1893 (Ornitología cubana) was not found in an open scan (BHL and HathiTrust behind bot checks).",
+    "novelty_status": "known",
+    "regions": [
+      [
+        0.405,
+        0.1955,
+        0.5,
+        0.0175
+      ],
+      [
+        0.143,
+        0.2125,
+        0.761,
+        0.0155
+      ],
+      [
+        0.143,
+        0.2295,
+        0.761,
+        0.016
+      ],
+      [
+        0.143,
+        0.247,
+        0.761,
+        0.016
+      ],
+      [
+        0.143,
+        0.2645,
+        0.093,
+        0.0155
+      ]
+    ],
+    "scan_sha256": "8b4208767cad672abe3e8e821852620c387c8695bf9216be0e6c3d424afb0ea8"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "gundlach-1876-nest",
+    "source_id": "gundlach-1876-contribucion",
+    "authority_id": "gundlach",
+    "author": "Juan Gundlach",
+    "title": "Contribucion á la ornitologia cubana",
+    "edition": "Juan Gundlach, Contribucion á la ornitologia cubana (Havana: Imprenta “La Antilla” de N. Cacho-Negrete, 1876), p. 126.",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library · public domain",
+    "publication_date": 1876,
+    "printed_page": "126",
+    "scan_url": "https://archive.org/details/contribucionlaor00gund/page/126/mode/1up",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "es",
+    "evidence_type": "Natural history",
+    "scan": "./assets/macaw-pages/gundlach-1876-p126.webp",
+    "original_passage": "No he podido observar su nido ni los huevos, pero me han asegurado que escoge palmas huecas para anidar.",
+    "translation": "I have not been able to observe its nest or eggs, but I have been assured that it chooses hollow palms to nest in.",
+    "record_label": "Nesting in hollow palms",
+    "summary": "Gundlach reports that he never saw the macaw’s nest or eggs but was told that it nests in hollow palms.",
+    "identification_argument": "The sentence closes Gundlach’s account of “Macrocercus tricolor (Ara) Vaill. Guacamayo” on the same page.",
+    "note": "This is hearsay: Gundlach says he did not see a nest himself and does not name his informants or a place.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 135 (nest described as a hollow in a palm, from sites shown by local residents, citing Gundlach 1876; the egg has not been preserved or described). The printed page does not say the sites were shown to him; it says he was assured (“me han asegurado”).",
+    "novelty_status": "known",
+    "regions": [
+      [
+        0.167,
+        0.388,
+        0.739,
+        0.0175
+      ],
+      [
+        0.143,
+        0.4055,
+        0.571,
+        0.0175
+      ]
+    ],
+    "scan_sha256": "8b4208767cad672abe3e8e821852620c387c8695bf9216be0e6c3d424afb0ea8"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "perpina-1889-guacamayo",
+    "source_id": "perpina-1889-camaguey",
+    "authority_id": "perpina",
+    "author": "Antonio Perpiñá",
+    "title": "El Camagüey: viajes pintorescos por el interior de Cuba y por sus costas",
+    "edition": "Antonio Perpiñá, El Camagüey: viajes pintorescos por el interior de Cuba y por sus costas, con descripciones del país (Barcelona: J. A. Bastinos; Luis Niubó, 1889), p. 33.",
+    "credit": "University of North Carolina at Chapel Hill Library / Internet Archive · public domain",
+    "publication_date": 1889,
+    "printed_page": "33",
+    "observation_date": "Not dated in the passage; Wiley and Kirwan (2013) date the journey to 1867",
+    "scan_url": "https://archive.org/details/elcamagueyviajes00perp/page/33/mode/1up",
+    "original_passage": "y toda su cabeza, el cuello, pecho y extremidades inferiores eran de un bello color rojo. Entre las alas se descubría un amarillo precioso, que orillaba con el bermellón.",
+    "translation": "and its whole head, the neck, breast and legs were a fine red. Between the wings a beautiful yellow could be seen, bordering the vermilion.",
+    "translation_credit": "English translation by Claude for the Atlas.",
+    "language": "es",
+    "place_verbatim": "valle de San Antonio",
+    "record_label": "A guacamayo taken on a hunt",
+    "summary": "Perpiñá describes a large guacamayo taken by Bustamante, a member of his party, during a day’s hunting from the Valle de San Antonio in Camagüey, giving its red head, neck and breast and yellow between the wings.",
+    "evidence_type": "Travel account",
+    "identification_argument": "A red macaw with yellow on the upper back fits Ara tricolor, the only macaw accepted for Cuba; Wiley and Kirwan (2013, pp. 133–134) treat the description as acceptable and credible. Two details do not fit well: Perpiñá gives the length as “algunos 80 centímetros”, against about 50 cm for museum skins, and he says the tail was vermilion with sky-blue and yellow. His preface states that he used the forms of the novel in places. The identification is probable rather than secure.",
+    "note": "Perpiñá does not date the hunt; the book was published about twenty years after his travels.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 133–135 (Perpiña 1889: 32, macaw shot in Valle de San Antonio, c. 31 km ENE of Camagüey; further macaws pp. 242–243 near Jobabo and 247 at Lomas de Rompe; journey dated 1867). The bird is described on p. 33 of the scan; the chapter heading and arrival at the valley are on pp. 29–32. Pp. 242–243 (“un precioso guacamayo” killed by the party) seen in OCR only; p. 247 not checked. The book cites population figures for 1867 in other chapters. “extremi-dades” joined at the line break. Pencil annotation in the margin of the scanned copy.",
+    "novelty_status": "known",
+    "scan": "./assets/macaw-pages/perpina-1889-p33.webp",
+    "regions": [
+      [
+        0.205,
+        0.597,
+        0.625,
+        0.0235
+      ],
+      [
+        0.072,
+        0.624,
+        0.758,
+        0.0175
+      ],
+      [
+        0.072,
+        0.6475,
+        0.759,
+        0.018
+      ],
+      [
+        0.072,
+        0.671,
+        0.248,
+        0.0175
+      ]
+    ],
+    "scan_sha256": "1ad556de0640a7872b6ffb5f796040a8b798fbb9150d658167637a87b32a0053"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "cory-1886-gundlach-letter",
+    "source_id": "cory-1886-auk-birds-west-indies",
+    "authority_id": "cory",
+    "author": "Charles B. Cory",
+    "title": "The birds of the West Indies, including the Bahama Islands, the Greater and the Lesser Antilles, excepting the islands of Tobago and Trinidad",
+    "edition": "Charles B. Cory, “The birds of the West Indies …” (continued), The Auk 3, no. 4 (October 1886), p. 455.",
+    "credit": "Biodiversity Heritage Library via BioStor / Internet Archive · public domain",
+    "publication_date": 1886,
+    "printed_page": "455",
+    "observation_date": "Letter undated; published October 1886",
+    "scan_url": "https://archive.org/details/biostor-124890/page/455/mode/1up",
+    "original_passage": "Dr. Gundlach writes me he believes A. tricolor is still to be found in the swamps of Cuba, and that years ago he killed a number of birds of this species in the swamps of southern Cuba. He has several fine specimens in his collection.",
+    "language": "en",
+    "place_verbatim": "the swamps of southern Cuba",
+    "record_label": "Gundlach’s letter to Cory",
+    "summary": "Cory reports that Gundlach had written to him that he believed the macaw still survived in the Cuban swamps and that years earlier he had killed several in the swamps of southern Cuba.",
+    "evidence_type": "Reported letter",
+    "identification_argument": "Cory’s entry “Ara tricolor (Bechst.)” gives a description and synonymy and lists the habitat as “Cuba. Jamaica.” Gundlach’s statement concerns Cuba only.",
+    "note": "Gundlach reports a belief, not a recent sighting; the frequently cited extinction date of about 1885 has no dated observation behind it.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 133 (“Gundlach told Cory (1886, 1889: 177–178) that he believed A. tricolor still survived in Zapata about 1885”) and 137 (dates proposed for extinction: c.1884, c.1885 (Greenway 1967), etc.). The printed text says “the swamps of Cuba” and does not name Zapata or a year. The same paragraph is reprinted in Cory, The Birds of the West Indies (Boston, 1889), p. 178 (archive.org birdsofwestindie00cory).",
+    "novelty_status": "known",
+    "scan": "./assets/macaw-pages/cory-1886-p455.webp",
+    "regions": [
+      [
+        0.208,
+        0.361,
+        0.644,
+        0.0155
+      ],
+      [
+        0.085,
+        0.3805,
+        0.767,
+        0.0165
+      ],
+      [
+        0.085,
+        0.399,
+        0.766,
+        0.0145
+      ],
+      [
+        0.085,
+        0.417,
+        0.553,
+        0.015
+      ]
+    ],
+    "scan_sha256": "fa761fab3e5c5abd173fda4d66bc017f7835533467101a36bdc3f6a70b342f0f"
+  },
+  {
+    "taxon_ids": [
+      "cuban-macaw"
+    ],
+    "place_key": "cuba",
+    "relationships": [],
+    "record_id": "bangs-zappey-1905-last-pair",
+    "source_id": "bangs-zappey-1905-isle-of-pines",
+    "authority_id": "bangs-zappey",
+    "author": "Outram Bangs and W. R. Zappey",
+    "title": "Birds of the Isle of Pines",
+    "edition": "Outram Bangs and W. R. Zappey, “Birds of the Isle of Pines”, The American Naturalist 39, no. 460 (April 1905), p. 200.",
+    "credit": "JSTOR Early Journal Content / Internet Archive · public domain",
+    "publication_date": 1905,
+    "printed_page": "200",
+    "observation_date": "About 1864; reported to Zappey in 1904",
+    "scan_url": "https://archive.org/details/jstor-2455378/page/n22/mode/1up",
+    "original_passage": "The last pair known in the island was shot at La Vega, near the Cienaga, about the year 1864, and none have been seen since. This information was furnished by the man on whose plantation they were shot.",
+    "language": "en",
+    "place_verbatim": "La Vega, near the Cienaga",
+    "record_label": "Last pair on the Isle of Pines",
+    "summary": "Bangs and Zappey report that the last known pair of macaws on the Isle of Pines was shot at La Vega about 1864, according to the owner of the plantation where it happened.",
+    "evidence_type": "Faunal survey",
+    "identification_argument": "The entry is headed “Ara tricolor (Bechst.)” with the local name printed “Guaeamáyo”, and refers to “the Cuban Macaw”. No specimen of the pair is known.",
+    "note": "This is a recollection gathered some forty years later; “La Vega” is a place on the Isle of Pines (Isla de la Juventud), not La Vega in Cienfuegos province.",
+    "scholarship_check": "Wiley & Kirwan, Bull. B.O.C. 133 (2013): 134 (San Francisco de la Vega, 21°37′N 82°46′W, 13 km north of the Ciénaga de Lanier; many authors wrongly place it at La Vega, Cienfuegos; often wrongly reported as a single bird), 137 (“possibly Zappey’s second-hand record from Isla de Pinos in 1864”). Also cited by Todd, Birds of the Isle of Pines (1916), per Wiley & Kirwan; not read.",
+    "novelty_status": "known",
+    "scan": "./assets/macaw-pages/bangs-zappey-1905-p200.webp",
+    "regions": [
+      [
+        0.717,
+        0.7425,
+        0.172,
+        0.0175
+      ],
+      [
+        0.111,
+        0.765,
+        0.778,
+        0.0175
+      ],
+      [
+        0.11,
+        0.786,
+        0.78,
+        0.0155
+      ],
+      [
+        0.111,
+        0.807,
+        0.778,
+        0.0155
+      ],
+      [
+        0.113,
+        0.8315,
+        0.126,
+        0.0125
+      ]
+    ],
+    "scan_sha256": "ba651aee402545cfdd96323340036fcdeea4c25cb266b9315e0678204da79b03"
+  }
+]

@@ -1,0 +1,298 @@
+{
+  "region": "mediterranean",
+  "title": "Places in the ancient sources",
+  "credits": [
+    {
+      "label": "Pleiades, CC BY 3.0",
+      "url": "https://pleiades.stoa.org/downloads"
+    }
+  ],
+  "places": [
+    {
+      "id": "cyrenaica",
+      "name": "Cyrenaica",
+      "summary": "Ancient authors describe the plant’s coastal range, root harvest and eventual scarcity.",
+      "coordinates": [
+        20.872,
+        32.5
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/373777",
+      "entries": [
+        {
+          "target": "source-panel-0",
+          "label": "Herodotus · Histories 4.169",
+          "summary": "Herodotus traces a coastal range from Platea to the Syrtis. The endpoints are uncertain."
+        },
+        {
+          "target": "source-panel-1",
+          "label": "Theophrastus · Enquiry into Plants 6.3",
+          "summary": "Theophrastus describes the root harvest and reports that the plant grew most abundantly near the Syrtis."
+        },
+        {
+          "target": "ref-strabo",
+          "label": "Strabo · Geography 17.3.23",
+          "summary": "Strabo describes a long, narrow strip of silphium country south of Cyrenaica."
+        },
+        {
+          "target": "source-panel-2",
+          "label": "Pliny · Natural History 19.38–40",
+          "summary": "Pliny reports that a single stalk found in his lifetime was sent to Nero."
+        },
+        {
+          "target": "source-panel-3",
+          "label": "Pliny · Natural History 22.100–101",
+          "summary": "Pliny says Cyrenaic resin had disappeared from the market."
+        },
+        {
+          "target": "source-panel-4",
+          "label": "Synesius · Letter 106",
+          "summary": "Synesius mentions silphium from his brother’s garden. Its location and the plant’s identity are uncertain."
+        }
+      ]
+    },
+    {
+      "id": "cyrene",
+      "name": "Cyrene",
+      "summary": "Silphium appears in the city’s founding tradition, poetry and shipments to Rome.",
+      "coordinates": [
+        21.857,
+        32.82
+      ],
+      "precision": "Ancient city",
+      "coordinate_source": "https://pleiades.stoa.org/places/373778",
+      "entries": [
+        {
+          "target": "source-panel-1",
+          "label": "Theophrastus · Enquiry into Plants 6.3",
+          "summary": "The Cyreneans traced the plant’s appearance to seven years before the founding of their city."
+        },
+        {
+          "target": "ref-catullus",
+          "label": "Catullus · Poem 7",
+          "summary": "Catullus calls Cyrene “silphium-bearing” in a poem to Lesbia."
+        },
+        {
+          "target": "source-panel-2",
+          "label": "Pliny · Natural History 19.38–40",
+          "summary": "Pliny records an official shipment of thirty pounds of laserpicium from Cyrene to Rome."
+        },
+        {
+          "target": "ref-synesius-134",
+          "label": "Synesius · Letter 134",
+          "summary": "Synesius lists silphium juice among gifts from Cyrene."
+        }
+      ]
+    },
+    {
+      "id": "euesperides",
+      "name": "Euesperides",
+      "coordinates": [
+        20.096,
+        32.146
+      ],
+      "precision": "Ancient city",
+      "coordinate_source": "https://pleiades.stoa.org/places/373786",
+      "entries": [
+        {
+          "target": "source-panel-1",
+          "label": "Theophrastus · Enquiry into Plants 6.3",
+          "summary": "Theophrastus uses Euesperides as a landmark for the richer silphium country around the Syrtis."
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "coordinates": [
+        12.492,
+        41.89
+      ],
+      "precision": "Ancient city",
+      "coordinate_source": "https://pleiades.stoa.org/places/423025",
+      "entries": [
+        {
+          "target": "source-panel-2",
+          "label": "Pliny · Natural History 19.38–40",
+          "summary": "Pliny lists a shipment from Cyrene and resin held in the Roman treasury."
+        }
+      ]
+    },
+    {
+      "id": "capua",
+      "name": "Capua",
+      "coordinates": [
+        14.25,
+        41.086
+      ],
+      "precision": "Ancient city",
+      "coordinate_source": "https://pleiades.stoa.org/places/432754",
+      "entries": [
+        {
+          "target": "ref-plautus",
+          "label": "Plautus · Rudens 630–31",
+          "summary": "A character in Rudens wishes for a good harvest and a safe shipment to Capua."
+        }
+      ]
+    },
+    {
+      "id": "piraeus",
+      "name": "Piraeus",
+      "coordinates": [
+        23.645,
+        37.937
+      ],
+      "precision": "Ancient port",
+      "coordinate_source": "https://pleiades.stoa.org/places/580062",
+      "entries": [
+        {
+          "target": "source-panel-1",
+          "label": "Theophrastus · Enquiry into Plants 6.3",
+          "summary": "Theophrastus describes the resin arriving at Piraeus and being mixed with meal to preserve it."
+        }
+      ]
+    },
+    {
+      "id": "peloponnese",
+      "name": "Peloponnese",
+      "coordinates": [
+        22.336,
+        37.093
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/570577",
+      "entries": [
+        {
+          "target": "ref-hippocratic",
+          "label": "Hippocratic corpus · Diseases IV.34",
+          "summary": "Diseases IV describes an unsuccessful attempt to grow Libyan silphium in the Peloponnese."
+        }
+      ]
+    },
+    {
+      "id": "ionia",
+      "name": "Ionia",
+      "coordinates": [
+        26.802,
+        38.299
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/550597",
+      "entries": [
+        {
+          "target": "ref-hippocratic",
+          "label": "Hippocratic corpus · Diseases IV.34",
+          "summary": "Diseases IV describes an unsuccessful attempt to grow Libyan silphium in Ionia."
+        }
+      ]
+    },
+    {
+      "id": "syria",
+      "name": "Syria",
+      "summary": "Dioscorides and Pliny name Syria as a source of resin.",
+      "coordinates": [
+        37.5,
+        37.5
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/1306",
+      "entries": [
+        {
+          "target": "ref-dioscorides",
+          "label": "Dioscorides · De materia medica 3.80",
+          "summary": "Dioscorides names Syria among the sources of silphium."
+        },
+        {
+          "target": "source-panel-3",
+          "label": "Pliny · Natural History 22.100–101",
+          "summary": "Pliny says that most imported resin in his day came from Syria."
+        }
+      ]
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "summary": "Dioscorides and Pliny describe resin from Armenia.",
+      "coordinates": [
+        42.167,
+        38.74
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/874350",
+      "entries": [
+        {
+          "target": "ref-dioscorides",
+          "label": "Dioscorides · De materia medica 3.80",
+          "summary": "Dioscorides names Armenia among the sources of silphium."
+        },
+        {
+          "target": "source-panel-2",
+          "label": "Pliny · Natural History 19.38–40",
+          "summary": "Pliny lists Armenia among the sources of resin sold in place of the Cyrenaic product."
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Media",
+      "summary": "Greek and Roman accounts compare Median resin with other imports.",
+      "coordinates": [
+        48.919,
+        35.048
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/903080",
+      "entries": [
+        {
+          "target": "ref-dioscorides",
+          "label": "Dioscorides · De materia medica 3.80",
+          "summary": "Dioscorides names Media among the sources of silphium."
+        },
+        {
+          "target": "source-panel-2",
+          "label": "Pliny · Natural History 19.38–40",
+          "summary": "Pliny mentions resin from Media among the imports available in his time."
+        },
+        {
+          "target": "source-panel-3",
+          "label": "Pliny · Natural History 22.100–101",
+          "summary": "Pliny ranks Median resin below the Syrian and Parthian products."
+        }
+      ]
+    },
+    {
+      "id": "persia",
+      "name": "Persia",
+      "coordinates": [
+        52.491,
+        30.103
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/922698",
+      "entries": [
+        {
+          "target": "source-panel-2",
+          "label": "Pliny · Natural History 19.38–40",
+          "summary": "Pliny lists Persia among the sources of resin sold in place of the Cyrenaic product."
+        }
+      ]
+    },
+    {
+      "id": "parthia",
+      "name": "Parthia",
+      "coordinates": [
+        57.5,
+        38.5
+      ],
+      "precision": "Region · approximate",
+      "coordinate_source": "https://pleiades.stoa.org/places/952097",
+      "entries": [
+        {
+          "target": "source-panel-3",
+          "label": "Pliny · Natural History 22.100–101",
+          "summary": "Pliny rates Parthian resin above the Syrian import."
+        }
+      ]
+    }
+  ]
+}

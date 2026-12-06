@@ -1,0 +1,41 @@
+[
+  {
+    "file": "leguat-1708-solitary-bird.webp",
+    "title": "The Solitary-Bird",
+    "creator": "Engraver not named; published with François Leguat’s account",
+    "date": "1708",
+    "source_page": "https://archive.org/details/bim_eighteenth-century_a-new-voyage-to-the-east_le-guat-franois_1708/page/n141/mode/1up",
+    "original_url": "https://archive.org/download/bim_eighteenth-century_a-new-voyage-to-the-east_le-guat-franois_1708/page/n141.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Internet Archive (Eighteenth Century Collections microfilm)",
+    "description": "Engraved plate marked “Pag. 71” in Leguat, A New Voyage to the East-Indies (London, 1708). Cropped from the microfilm page image.",
+    "sha256": "b837ec6c90b7a6d36cab26798641a496e32c14eafcbc76d79edadf4571f970bb"
+  },
+  {
+    "file": "strickland-melville-1848-pl13.webp",
+    "title": "Cranium and sternum of the solitaire, incrusted with stalagmite",
+    "creator": "H. E. Strickland and A. G. Melville",
+    "date": "1848",
+    "source_page": "https://archive.org/details/dodoitskindredor00stri/page/n194/mode/1up",
+    "original_url": "https://archive.org/download/dodoitskindredor00stri/page/n194.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Smithsonian Libraries / Internet Archive",
+    "description": "Plate XIII of Strickland and Melville, The Dodo and its Kindred (London, 1848): figs. 1–4 a cranial fragment drawn from sketches supplied by de Blainville, figs. 5–6 a sternum, both in stalagmite from Rodrigues.",
+    "sha256": "cb9d54ca6479bd55e6aee56e63f22bd056bc45d7c5aa6e0499e2cd9f40b95a93"
+  },
+  {
+    "file": "newton-1869-pl19.webp",
+    "title": "Wing and leg bones of the solitaire",
+    "creator": "Alfred and Edward Newton; lithograph by G. H. Ford",
+    "date": "1869",
+    "source_page": "https://archive.org/details/philtrans02008558/page/n47/mode/1up",
+    "original_url": "https://archive.org/download/philtrans02008558/page/n47.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Royal Society / Internet Archive",
+    "description": "Plate XIX of A. and E. Newton, “On the osteology of the solitaire or didine bird of the island of Rodriguez,” Philosophical Transactions 159 (1869). Includes metacarpals with the bony knobs at the wrist (figs. 87–90). Drawn on stone from the specimens by G. H. Ford.",
+    "sha256": "bc1adeb3c1cff7bdd9077ff450190f71885af2af7764739cdd217227dee4afe7"
+  }
+]

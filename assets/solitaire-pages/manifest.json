@@ -1,0 +1,74 @@
+[
+  {
+    "file": "herbert-1634-p207.webp",
+    "caption": "Herbert, A relation of some yeares travaile, p. 207 (London, 1634).",
+    "edition_url": "https://archive.org/details/b30326825/page/n224/mode/1up",
+    "download_url": "https://archive.org/download/b30326825/page/n224.jpg",
+    "credit": "Wellcome Library · Internet Archive · public domain",
+    "description": "Complete page. Downloaded at 3184 px and resized to 1800 px wide; the scan includes the fore-edge.",
+    "sha256": "6006ffbc573881dc82b2d11fd6353f437f6cc0d999099142a2b721c65de1fc2e"
+  },
+  {
+    "file": "leguat-1708-p72.webp",
+    "caption": "Leguat, A New Voyage to the East-Indies, p. 72 (London, 1708).",
+    "edition_url": "https://archive.org/details/bim_eighteenth-century_a-new-voyage-to-the-east_le-guat-franois_1708/page/n143/mode/1up",
+    "download_url": "https://archive.org/download/bim_eighteenth-century_a-new-voyage-to-the-east_le-guat-franois_1708/page/n143.jpg",
+    "credit": "Internet Archive (microfilm copy) · public domain",
+    "description": "Complete page. Downloaded at 4305 px, cropped to remove the facing page, and resized to 1800 px wide.",
+    "sha256": "4a307003a75c400a12b36ac98c2cff438fd257ed1739fc29f9ffd22a7bd7706b"
+  },
+  {
+    "file": "heguerty-1754-p79.webp",
+    "caption": "D’Héguerty, Discours of 26 March 1751, Mémoires de la Société royale des sciences et belles-lettres de Nancy, vol. I, p. 79 (Nancy, 1754).",
+    "edition_url": "https://archive.org/details/bub_gb_YVS0A3FoADMC/page/n249/mode/1up",
+    "download_url": "https://archive.org/download/bub_gb_YVS0A3FoADMC/page/n249.jpg",
+    "credit": "Internet Archive (Google Books scan) · public domain",
+    "description": "Complete page. Native scan width 1420 px.",
+    "sha256": "3400428b13b1f4df915d950f1af5f35c43f76597002f492d27c6cd8962e8aebe"
+  },
+  {
+    "file": "newton-1869-p358.webp",
+    "caption": "Newton and Newton, Philosophical Transactions 159, p. 358 (1869), printing an extract from Pingré’s manuscript.",
+    "edition_url": "https://archive.org/details/philtrans02008558/page/n31/mode/1up",
+    "download_url": "https://archive.org/download/philtrans02008558/page/n31.jpg",
+    "credit": "Internet Archive (Philosophical Transactions, early journal content) · public domain",
+    "description": "Complete page. Downloaded at 4544 px and resized to 1800 px wide.",
+    "sha256": "35bd7673f349a924bc05890f292be3b8b781bb7e94f4ddba0e346696f0b619f1"
+  },
+  {
+    "file": "pzs-1833-p31.webp",
+    "caption": "Proceedings of the Zoological Society of London, Part I, p. 31 (1833).",
+    "edition_url": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1833/page/n38/mode/1up",
+    "download_url": "https://archive.org/download/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1833/page/n38.jpg",
+    "credit": "Internet Archive (microfilm copy) · public domain",
+    "description": "Complete page. Downloaded at 5608 px and resized to 1800 px wide.",
+    "sha256": "c6474117ac84e38264f22d9c38b069a49f0a35997cf9081c9f6e18b5cb9afbeb"
+  },
+  {
+    "file": "strickland-1848-p51.webp",
+    "caption": "Strickland and Melville, The Dodo and Its Kindred, p. 51 (London, 1848).",
+    "edition_url": "https://archive.org/details/dodoitskindredor00stri/page/n82/mode/1up",
+    "download_url": "https://archive.org/download/dodoitskindredor00stri/page/n82.jpg",
+    "credit": "Smithsonian Libraries · Internet Archive · public domain",
+    "description": "Complete page. Downloaded at 2584 px and resized to 1800 px wide.",
+    "sha256": "537826f1bc90e6c201ad6377691a3e3220af77b8fd25fbc1ad7786877dc96869"
+  },
+  {
+    "file": "newton-1869-p329.webp",
+    "caption": "Newton and Newton, Philosophical Transactions 159, p. 329 (1869).",
+    "edition_url": "https://archive.org/details/philtrans02008558/page/n2/mode/1up",
+    "download_url": "https://archive.org/download/philtrans02008558/page/n2.jpg",
+    "credit": "Internet Archive (Philosophical Transactions, early journal content) · public domain",
+    "description": "Complete page. Downloaded at 4544 px and resized to 1800 px wide.",
+    "sha256": "7943e574a2aea06be700d832f73ebe3ccbfe48d0a46922ca26c8d5db27ab1a14"
+  },
+  {
+    "file": "newton-1869-p342.webp",
+    "caption": "Newton and Newton, Philosophical Transactions 159, p. 342 (1869).",
+    "edition_url": "https://archive.org/details/philtrans02008558/page/n15/mode/1up",
+    "download_url": "https://archive.org/download/philtrans02008558/page/n15.jpg",
+    "credit": "Internet Archive (Philosophical Transactions, early journal content) · public domain",
+    "description": "Complete page. Downloaded at 4544 px and resized to 1800 px wide.",
+    "sha256": "8b7ea14bdd3072134128d9a90445285d34e427313856acd07e754b7a3b274950"
+  }
+]

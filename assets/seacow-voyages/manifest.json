@@ -1,0 +1,44 @@
+[
+  {
+    "file": "assets/seacow-voyages/jls-82.webp",
+    "source": "https://archive.org/details/neuenachrichtenv00schu/page/82/mode/1up",
+    "download": "https://archive.org/download/neuenachrichtenv00schu/neuenachrichtenv00schu.pdf",
+    "credit": "John Carter Brown Library / Internet Archive",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "82",
+    "pdf_page": 88,
+    "width": 1486,
+    "height": 2200,
+    "checked_on": "2026-12-03",
+    "sha256": "96f8991630cbd9e21085272651749e092e83dca34d29efd088371c55beed3978"
+  },
+  {
+    "file": "assets/seacow-voyages/coxe-90.webp",
+    "source": "https://archive.org/details/accountofrussian00coxe/page/90/mode/1up",
+    "download": "https://archive.org/download/accountofrussian00coxe/accountofrussian00coxe.pdf",
+    "credit": "MBLWHOI Library / Biodiversity Heritage Library / Internet Archive",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "90",
+    "pdf_page": 120,
+    "width": 1581,
+    "height": 2200,
+    "checked_on": "2026-12-03",
+    "sha256": "3c21ce5df7d3052ac7cd1dc7f5453251d2004024aa0159b0181551b0a539fd37"
+  },
+  {
+    "file": "assets/seacow-voyages/nordenskiold-274.webp",
+    "source": "https://archive.org/details/voyageofvegaroun21881nord/page/274/mode/1up",
+    "download": "https://archive.org/download/voyageofvegaroun21881nord/voyageofvegaroun21881nord.pdf",
+    "credit": "Smithsonian Libraries / Internet Archive",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "274",
+    "pdf_page": 308,
+    "width": 1365,
+    "height": 2200,
+    "checked_on": "2026-12-03",
+    "sha256": "cff0d0f1bbeab5d27cfa91286be3047b90b187186f5c53dc0436f87c4ace7c9f"
+  }
+]

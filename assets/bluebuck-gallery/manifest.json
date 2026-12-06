@@ -1,0 +1,67 @@
+[
+  {
+    "file": "allamand-1778.webp",
+    "title": "Le Tzeiran",
+    "creator": "Drawn by “J. N.”, engraved by de Bakker; published by J. N. S. Allamand",
+    "date": "1778",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bluebuck_by_Allamand,_1778.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bluebuck_by_Allamand%2C_1778.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Special Collections, University of Amsterdam (Iconographia Zoologica), via Wikimedia Commons",
+    "description": "Hand-coloured engraving, tome XV pl. LV of the Amsterdam edition of Buffon’s Histoire naturelle edited by Allamand; a manuscript note cross-refers to Suppl. tome IV p. 151 pl. LXIII. Plate signed “J. N. del.” and “de Bakker sc.”",
+    "sha256": "8dd9fbd743ae6a461bee8d37048a5277704ba06857297dadcce23a2da699be09"
+  },
+  {
+    "file": "gordon-atlas.webp",
+    "title": "Hippotragus leucophaeus (Bluebuck)",
+    "creator": "Robert Jacob Gordon",
+    "date": "1777–1786",
+    "source_page": "https://www.rijksmuseum.nl/en/collection/RP-T-1914-17-159",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bloubok.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Rijksmuseum, Amsterdam (RP-T-1914-17-159), via Wikimedia Commons",
+    "description": "Watercolour drawing from the Gordon Atlas with a scale in Rhineland feet and a Dutch inscription identifying it as the blue buck of the Cape. Dated by the Rijksmuseum October 1777 to March 1786.",
+    "sha256": "8c905e625f1c15c095f858e514348d13aa423ad436e1a66fd5b01d8549f7946a"
+  },
+  {
+    "file": "sclater-thomas-1899-pl76.webp",
+    "title": "The Blue-buck, male and female",
+    "creator": "Joseph Wolf (drawing), Joseph Smit (lithograph)",
+    "date": "1899",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_book_of_antelopes_(1894)_Hippotragus_leucophaeus.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/The_book_of_antelopes_%281894%29_Hippotragus_leucophaeus.png",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Smithsonian Libraries / Biodiversity Heritage Library, via Wikimedia Commons",
+    "description": "Plate LXXVI of P. L. Sclater and O. Thomas, The Book of Antelopes, vol. 4 (text dated January 1899). The authors state that Smit put Wolf’s watercolour on stone many years earlier, probably from the Paris specimen, and that the neck mane is probably exaggerated.",
+    "sha256": "c4f90aa0268239b2d095d87b27c484519fb805007f5a8ec5e38d638fb32d2d9b"
+  },
+  {
+    "file": "vienna-mounted-skin.webp",
+    "title": "Mounted skin of a bluebuck, Naturhistorisches Museum Wien",
+    "creator": "Sandstein (Wikimedia Commons user)",
+    "date": "2009",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hippotragus_leucophaeus,_Naturhistorisches_Museum_Wien.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Hippotragus_leucophaeus%2C_Naturhistorisches_Museum_Wien.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Photograph by Sandstein, 2009, via Wikimedia Commons",
+    "description": "Mounted skin on display in the Naturhistorisches Museum, Vienna. The blue cast comes from the display lighting.",
+    "sha256": "4210331d87484e72413ecfd9255f9ceb162f4850be174c53814bf33b65c7292b"
+  },
+  {
+    "file": "paris-mounted-skin.webp",
+    "title": "Mounted skin of a bluebuck, Muséum national d’histoire naturelle, Paris",
+    "creator": "Shagshag (Flickr user)",
+    "date": "2015",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paris_bluebuck.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Paris_bluebuck.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "Photograph by Shagshag, 2015, via Wikimedia Commons",
+    "description": "Head and forequarters of the mounted skin in the Muséum national d’histoire naturelle, Paris, photographed through display glass.",
+    "sha256": "fcceabdbe608e2791d0638c41536cb812e6767b23a49d4c853d3d0c22f4d07d5"
+  }
+]
