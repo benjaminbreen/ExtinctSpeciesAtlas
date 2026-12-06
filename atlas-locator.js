@@ -66,14 +66,18 @@ function mountLocator(map) {
       panelPlaces.get(panel).add(place.id);
     }
   });
-  // Under the small map, list only the places named by the selected source.
-  const current = document.createElement('div');
-  current.className = 'locator-current';
-  current.setAttribute('aria-live', 'polite');
-  directory.before(current);
+  // Under a dossier's small map, list only the places named by the selected source.
+  // Other pages (the silphium overview) place the map in the hero and have no room for the list.
+  const current = map.closest('.dossier-map') ? document.createElement('div') : null;
+  if (current) {
+    current.className = 'locator-current';
+    current.setAttribute('aria-live', 'polite');
+    directory.before(current);
+  }
   function highlightPlaces(panel) {
     const places = panelPlaces.get(panel);
     pins.forEach(pin => pin.toggleAttribute('data-current-source', Boolean(places?.has('map-place-' + pin.dataset.place))));
+    if (!current) return;
     const items = [];
     for (const id of places || []) {
       const place = document.getElementById(id);
