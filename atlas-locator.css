@@ -58,6 +58,12 @@
 .locator-entry-label { display: block; color: var(--ink); }
 .locator-entry-label::after { content: " ↘"; color: var(--muted); }
 .locator-entry-summary { display: block; margin-top: .15rem; color: var(--muted); font: .84rem/1.4 var(--font-text); }
+.locator-current { margin-top: .6rem; }
+.locator-expanded .locator-current { display: none; }
+.locator-current-place + .locator-current-place { margin-top: .7rem; padding-top: .6rem; border-top: 1px solid var(--quiet); }
+.locator-current-place h3 { margin: 0; font: 400 1rem/1.2 var(--font-display); }
+.locator-current .locator-entry-summary { margin: .3rem 0 0; color: var(--ink); font: .84rem/1.4 var(--font-text); }
+.locator-current-none { margin: 0; color: var(--muted); font: .78rem/1.4 var(--font-ui); }
 .locator-popover {
   position: absolute; z-index: 15; width: min(18rem,calc(100vw - 2rem)); max-height: min(19rem,48vh);
   overflow-y: auto; overscroll-behavior: contain; padding: .8rem 1rem; background: var(--paper);

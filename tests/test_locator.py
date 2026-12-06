@@ -1,4 +1,5 @@
 """Check the geographic index and its links into existing species records."""
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -7,6 +8,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from atlas_basemap import HEIGHT, WIDTH, project
 from atlas_data import read
 from build_locator import render
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 class LocatorTests(unittest.TestCase):
@@ -43,3 +46,17 @@ class LocatorTests(unittest.TestCase):
         self.assertTrue(0 < kamchatka < unalaska < WIDTH)
         self.assertTrue(0 < y < HEIGHT)
         self.assertEqual(project('north-pacific', -180, 54), project('north-pacific', 180, 54))
+
+    def test_script_classes_are_styled_on_every_page_that_loads_it(self):
+        script = (ROOT / 'atlas-locator.js').read_text(encoding='utf-8')
+        created = set(re.findall(r"className = '([\w-]+)'", script))
+        created |= set(re.findall(r"classList\.(?:add|toggle)\('([\w-]+)'", script))
+        self.assertIn('locator-current', created)
+        pages = [p for p in sorted(ROOT.glob('*.html')) if 'src="./atlas-locator.js' in p.read_text(encoding='utf-8')]
+        self.assertTrue(pages)
+        for page in pages:
+            sheets = re.findall(r'href="\./([\w-]+\.css)', page.read_text(encoding='utf-8'))
+            css = '\n'.join((ROOT / sheet).read_text(encoding='utf-8') for sheet in sheets)
+            for name in sorted(created):
+                with self.subTest(page=page.name, css_class=name):
+                    self.assertRegex(css, r'\.' + re.escape(name) + r'(?![\w-])')
