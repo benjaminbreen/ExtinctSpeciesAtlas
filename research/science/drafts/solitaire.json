@@ -1,0 +1,379 @@
+{
+ "species_id": "solitaire",
+ "drafted": "2026-12-07",
+ "studies": [
+  {
+   "id": "citron-2026-sensory",
+   "doi": "10.1093/zoolinnean/zlag123",
+   "authors": [
+    "Sara Citron",
+    "Christy Anna Hipsley",
+    "Julian Hume",
+    "Helen James",
+    "Peter Andrew Hosner",
+    "Kálmán Czeibert",
+    "Aubrey Keirnan",
+    "Ana Cecilia Castro Rodrigues Silva",
+    "Stig Walsh",
+    "Vera Weisbecker",
+    "Andrew N Iwaniuk"
+   ],
+   "year": 2026,
+   "title": "The sensory world of the Dodo and Solitaire revealed by endocast and skull anatomy",
+   "journal": "Zoological Journal of the Linnean Society",
+   "volume": "207",
+   "issue": "4",
+   "pages": "zlag123",
+   "url": "https://doi.org/10.1093/zoolinnean/zlag123",
+   "open_access": true,
+   "topic": "anatomy",
+   "material": "CT scans of 57 specimens from 36 columbiform species, including four Rodrigues solitaire specimens (NHMUK-PV-A-1376, Natural History Museum, London, endocast only; UMZC Vertebrates 415.R, 643 and 647, University Museum of Zoology, Cambridge) and three dodo skulls; virtual endocasts and measurements of brain regions, orbits, nerve foramina and the inner ear.",
+   "summary": "The authors ask what the dodo and the solitaire could perceive, as a guide to their behaviour. They built virtual endocasts from CT scans and compared the size of sensory brain regions, nerve openings, orbits and inner-ear structures with those of living and extinct pigeons and doves using phylogenetic comparative statistics.",
+   "findings": [
+    "Apart from its unusual skull, with a flattened braincase bounded in front and behind by domed protuberances, the authors consider the solitaire largely a scaled-up pigeon.",
+    "The solitaire's optic lobes occupy 2.47% of the brain (against 0.88% in the dodo), and its eyes and optic lobes are proportionally similar to those of other columbiforms; relative to skull base length its orbits are about 8% smaller than the Nicobar pigeon's.",
+    "Its olfactory bulbs scale as expected for its size.",
+    "The authors conclude that the solitaire's sensory niche was largely that of living pigeons in vision, smell and touch from the beak, but that it may have used lower-frequency calls; they caution that the hearing-range estimates for both birds appear unrealistically narrow."
+   ],
+   "datasets": [
+    {
+     "label": "Supplementary Tables S1 (links to endocasts and CT scans) and S2 (measurements)",
+     "repository": "Journal supplementary data",
+     "url": "https://doi.org/10.1093/zoolinnean/zlag123"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Read from the OUP article HTML (open access, CC BY-NC-ND) through a text extraction tool; solitaire passages quoted below were returned verbatim on a second request.",
+    "Material: Materials and methods: 'the Solitaire include: NHMUK-PV-A-1376 (endocast only), UMZC: Vertebrates: 415.R, 643, and 647'; 57 specimens, 36 species.",
+    "Finding 1: Results ('the Solitaire has a flattened neurocranium bounded anteriorly and posteriorly by domed protuberances'); Discussion: 'the Solitaire can largely be considered a scaled-up pigeon'.",
+    "Finding 2: Results, visual system: 'in the Solitaire the optic lobes occupy 2.47% of the brain, while in the Dodo only the 0.88%'; 'the Solitaire's orbits are approximately 8% smaller relative to basicranial length'; Discussion: 'the Solitaire has eyes and optic lobes that are proportionally similar to other columbiforms'.",
+    "Finding 3: 'the Solitaire's olfactory bulbs scale as expected for its size'.",
+    "Finding 4: Conclusion: 'The Solitaire's sensory niche appears largely consistent with that of extant pigeons'; 'might have used lower frequency vocalizations'; Discussion: hearing values 'appear unrealistically narrow from a biological perspective'.",
+    "Not reported: the extraction flagged that the trigeminal (V1) results for the solitaire are worded inconsistently between Results and Discussion, so they are left out.",
+    "Datasets: Data availability: links to endocasts and CT scans in Supplementary Table S1; measurements in Table S2 (repository links inside S1 not opened)."
+   ]
+  },
+  {
+   "id": "parish-2025-phylogeny",
+   "doi": "10.1080/08912963.2025.2473546",
+   "authors": [
+    "Jolyon C. Parish"
+   ],
+   "year": 2025,
+   "title": "The phylogenetic relationships of the Dodo (<i>Raphus cucullatus</i>) and the Solitaire (<i>Pezophaps solitaria</i>) within Columbidae (Aves: Columbiformes), including other large extinct taxa, based on morphological data",
+   "journal": "Historical Biology",
+   "volume": "38",
+   "issue": "1",
+   "pages": "193–208",
+   "url": "https://doi.org/10.1080/08912963.2025.2473546",
+   "open_access": false,
+   "topic": "relationships",
+   "material": "A morphological character matrix of 32 columbid taxa, including the dodo, the solitaire and the extinct <i>Bountyphaps</i>, <i>Microgoura</i>, <i>Natunaornis</i>, <i>Gallicolumba nui</i> and <i>G. longitarsus</i>, scored for 140 osteological, soft-part and behavioural characters.",
+   "summary": "Earlier morphological studies had not produced robust relationships for the dodo and solitaire that agreed with the DNA evidence, and several other large extinct ground pigeons had never been included in any analysis. The author ran a new parsimony analysis of skeletal, soft-part and behavioural characters across 32 columbid taxa.",
+   "findings": [
+    "The analysis places the dodo and solitaire close to the crowned pigeons (<i>Goura</i>), in agreement with {janoo-2000-rooting} and {shapiro-2002-flight}.",
+    "It recovers clades similar to those of Shapiro et al.'s molecular study.",
+    "The author attributes remaining differences between morphological and molecular results to homoplasy (convergence on ground-dwelling habits and large size) and heterochrony, which he regards as important in the evolution of the dodo and solitaire."
+   ],
+   "datasets": [],
+   "read": "abstract only",
+   "evidence": [
+    "Read from the abstract (OpenAlex). Published online 25 March 2025; print issue 38(1), January 2026 (Crossref). Year kept as 2025 to match the dodo draft.",
+    "Material: abstract: '32 columbid taxa ... and 140 osteological, soft-part and behavioural characters'.",
+    "Finding 1: abstract: 'support the findings of Janoo and Shapiro et al. in the placement of the Dodo and Solitaire close to Goura'.",
+    "Finding 2: abstract: 'and of the latter authors' analysis in recovering similar clades'.",
+    "Finding 3: abstract, final sentence.",
+    "Dataset not listed: figshare 10.6084/m9.figshare.28425248 ('Dodo Phylogenetic Analysis supplementary data', J. C. Parish) matches the subject, but neither the DataCite nor the figshare record links this article, and the data statement could not be read."
+   ]
+  },
+  {
+   "id": "rijsdijk-2024-aggression",
+   "doi": "10.1016/j.isci.2024.111236",
+   "authors": [
+    "Kenneth F. Rijsdijk",
+    "Jasper C. Croll",
+    "Julian P. Hume",
+    "Anwar Janoo",
+    "Robin Aguilée",
+    "Johannes De Groeve",
+    "Rosemarie Kentie",
+    "Menno Schilthuizen",
+    "Ben H. Warren",
+    "Leon P. A. M. Claessens"
+   ],
+   "year": 2024,
+   "title": "Sea level rise and the evolution of aggression on islands",
+   "journal": "iScience",
+   "volume": "27",
+   "issue": "11",
+   "pages": "111236",
+   "url": "https://doi.org/10.1016/j.isci.2024.111236",
+   "open_access": true,
+   "topic": "ecology",
+   "material": "Solitaire and dodo skeletal material in museum collections, with counts of healed fractures in 250 solitaire wing bones from the Natural History Museum, London (bulk registrations NHMUK u/r and A1441); reconstructions of the coastlines and areas of Rodrigues and Mauritius from sea-level curves and bathymetry, compared with 68 other volcanic islands; a population model of territory competition built on a Hawk–Dove game.",
+   "summary": "The solitaire was sexually dimorphic and armed with wing weapons, while its sister species the dodo showed no such traits. The authors ask whether differences in how fast the two islands shrank as sea level rose after glacial periods could explain why aggression evolved on Rodrigues. They combine fossil observations, sea-level modelling and a mathematical model of competition for breeding territories.",
+   "findings": [
+    "Healed fractures were found in 21 of 250 solitaire wing bones examined, 14 of them in the ulna; only one broken dodo bone, a coracoid, was observed.",
+    "In the sea-level model Rodrigues lost about 90% of its Last Glacial Maximum area, the largest proportion of the 68 volcanic islands compared, including more than 40% between 12,000 and 11,000 years ago, when Mauritius lost about 10%.",
+    "In the population model, rapid shrinkage raised competition for territories more on Rodrigues than on Mauritius, and aggressive behaviour became fixed once island area fell below a threshold that only Rodrigues crossed.",
+    "The authors state that the model shows qualitative patterns only, is not suited to quantitative prediction, and does not exclude other mechanisms."
+   ],
+   "historical_sources": "The authors cite Leguat's description of the carpal knob as a “musket ball” and early reports of solitaires fighting with their wings as evidence of territorial aggression.",
+   "atlas_passages": [
+    "leguat-solitaire-description"
+   ],
+   "datasets": [
+    {
+     "label": "Sea-level modelling inputs and outputs, area curves, coastline reconstructions and population-model R script",
+     "repository": "University of Amsterdam figshare",
+     "url": "https://doi.org/10.21942/uva.26776705",
+     "doi": "10.21942/uva.26776705"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Full text read from Europe PMC (PMC11574790, open access).",
+    "Material: 'Skeletal materials' and 'Anatomical observations' (STAR Methods): healed-fracture data 'derived from the NHMUK collections', bulk registrations 'NHMUK u/r and NHMUK A1441'; Figure 3D: 68 volcanic islands.",
+    "Finding 1: Table 1: coracoid 2 of 45, humerus 2 of 23, radius 1 of 63, ulna 14 of 99, carpometacarpus 2 of 20 (total 21 of 250, my sum); 'Only a single broken dodo bone, a coracoid, has been observed during our study.'",
+    "Finding 2: Figure 3D caption: 'Rodrigues ... lost the largest proportion of area (90%) of all'; 'Mauritius ... lost about 30% of its LGM surface'; 'Emergence of aggression': 'between 12 and 11 ky BP ... a reduction of more than 40%'; 'Land area loss for Mauritius ... approximately 10%'.",
+    "Finding 3: 'Emergence of aggression': '3.14% more floaters present on Rodrigues ... only 0.73% more floaters present on Mauritius'; 'Fixation of aggressive traits': 'Of the two islands, only Rodrigues drops below the critical threshold'.",
+    "Finding 4: 'Limitations of the study': 'not suitable for quantitative analysis and prediction'; 'this does not imply that this is the only mechanism'.",
+    "Historical sources: 'Anatomy': 'described as a “musket ball” by observers who saw the bird alive (refs 23, 28)'; ref. 23 is Leguat, A New Voyage to the East-Indies (English edition).",
+    "Dataset: Data and code availability and Key resources table: https://doi.org/10.21942/uva.26776705; DataCite record 'DATA FROM: Sea level rise and the evolution of aggression on islands' resolves to uvaauas.figshare.com."
+   ]
+  },
+  {
+   "id": "soares-2016-mitogenomes",
+   "doi": "10.1186/s12862-016-0800-3",
+   "authors": [
+    "André E. R. Soares",
+    "Ben J. Novak",
+    "James Haile",
+    "Tim H. Heupink",
+    "Jon Fjeldså",
+    "M. Thomas P. Gilbert",
+    "Hendrik Poinar",
+    "George M. Church",
+    "Beth Shapiro"
+   ],
+   "year": 2016,
+   "title": "Complete mitochondrial genomes of living and extinct pigeons revise the timing of the columbiform radiation",
+   "journal": "BMC Evolutionary Biology",
+   "volume": "16",
+   "issue": "1",
+   "pages": "230",
+   "url": "https://doi.org/10.1186/s12862-016-0800-3",
+   "open_access": true,
+   "topic": "relationships",
+   "material": "Ancient DNA from bone powder of a Rodrigues solitaire (sample S1B1; average mitochondrial coverage 11.1×), assembled into a partial mitochondrial genome, together with a complete dodo mitogenome and other new and published mitogenomes, 24 pigeon and dove species in all.",
+   "summary": "Earlier genetic work placed the dodo and solitaire with the Nicobar pigeon but dated their split to before Mauritius and Rodrigues existed. The authors sequenced mitochondrial genomes from eleven pigeons, including the solitaire and dodo, and re-estimated the phylogeny and divergence dates of pigeons and doves.",
+   "findings": [
+    "The analysis supports a close relationship of the solitaire, dodo and Nicobar pigeon, with the crowned pigeons (<i>Goura</i>) as sister to this group.",
+    "The authors estimate that the solitaire and dodo diverged about 13.1 million years ago (95% CI 9.5–17.3), later than the earlier estimates of 22.8 and 25.6 million years.",
+    "Their common ancestor is estimated to have split from <i>Caloenas</i> about 18 million years ago (95% CI 13.6–23.2); the authors conclude that both lineages diverged well before Mauritius and Rodrigues emerged."
+   ],
+   "datasets": [
+    {
+     "label": "Rodrigues solitaire partial mitochondrial genome",
+     "repository": "GenBank",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/KX902238"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Full text read from Europe PMC (PMC5080718).",
+    "Material: Methods, 'bone powder for the dodo and solitaire'; Table 1 row 'S1B1 KX902238 Rodrigues solitaire 11.1'.",
+    "Finding 1: Results and discussion: 'support the previously identified close relationship between the dodo..., solitaire..., and Nicobar pigeon'; 'this group is sister to the crowned pigeons Goura'.",
+    "Findings 2–3: Results and discussion: 'diverged around 13.1 Mya (95 % CI 9.5–17.3 Mya)'; '(22.8 Mya [5] and 25.6 Mya [13])'; 'around 18 Mya (95 % CI 13.6–23.2 Mya)'.",
+    "Dataset: Availability of data and materials, GenBank KX902235–KX902250; KX902238 confirmed in the dodo draft as 'Pezophaps solitaria mitochondrion, partial genome'."
+   ]
+  },
+  {
+   "id": "burney-2015-karst",
+   "doi": "10.4311/2013PA0132",
+   "authors": [
+    "David A. Burney",
+    "Julian P. Hume",
+    "Gregory J. Middleton",
+    "Lorna Steel",
+    "Lida Pigott Burney",
+    "Nick Porch"
+   ],
+   "year": 2015,
+   "title": "Stratigraphy and chronology of karst features on Rodrigues Island, southwestern Indian Ocean",
+   "journal": "Journal of Cave and Karst Studies",
+   "volume": "77",
+   "issue": "1",
+   "pages": "37–51",
+   "url": "https://doi.org/10.4311/2013PA0132",
+   "open_access": true,
+   "topic": "specimens",
+   "material": "Sediment cores up to 10 m long from Canyon Tiyel and caves of the Plaine Caverne and Plaine Corail, south-west Rodrigues; bones excavated from nearby caves, including a 240 cm profile in Caverne Monseigneur; radiocarbon dates on sediment and bone.",
+   "summary": "Little was known about the age and layering of the cave deposits that hold the bones of Rodrigues' extinct fauna. The authors cored and excavated caves and a collapsed cave in the south-west of the island, dated the sediments and compiled a provisional list of the vertebrates found.",
+   "findings": [
+    "Sediments in Canyon Tiyel accumulated mainly in the early and middle Holocene and have built up slowly in recent millennia, so bones of animals that died out after human arrival lie on or near the surface.",
+    "Solitaire bones from the Caverne Monseigneur profile could not be radiocarbon dated because they lacked collagen; the authors describe the cave bones as generally porous and friable.",
+    "Finds include an essentially complete adult solitaire skeleton covered in flowstone in Caverne Poule Rouge, an associated female skeleton from Caverne L'Affouche, and the radius of an adult female with a healed mid-shaft break from Grotte Fougère."
+   ],
+   "datasets": [],
+   "read": "full text",
+   "evidence": [
+    "Full text read from the PDF in the Deakin University repository (figshare 20904169).",
+    "Finding 1: Abstract: 'sediments in Canyon Tiyel ... primarily accumulated during the early and middle Holocene'; 'many bones of fauna that went extinct after human arrival in recent centuries are on or near the surface'.",
+    "Finding 2: text on Caverne Monseigneur: 'These sediments yielded bones of solitaire and other extinct species, but these proved undatable due to a lack of collagen'; Table 2: 'Pezophaps solitaria, Caverne Monseigneur RMS-1: 114 cm ... insufficient collagen'; 'the bones were generally porous and friable'.",
+    "Finding 3: text and Fig. 11: 'a unique virtually complete skeleton of an adult solitaire, mantled in flowstone'; 'an associated female solitaire from Caverne L'Affouche'; Grotte Fougère: 'a radius of an adult female solitaire that had a healed break mid-shaft'.",
+    "Datasets: no data-availability statement or supplementary data found."
+   ]
+  },
+  {
+   "id": "hume-2013-fightclub",
+   "doi": "10.1111/bij.12087",
+   "authors": [
+    "Julian P. Hume",
+    "Lorna Steel"
+   ],
+   "year": 2013,
+   "title": "Fight club: a unique weapon in the wing of the solitaire, <i>Pezophaps solitaria</i> (Aves: Columbidae), an extinct flightless bird from Rodrigues, Mascarene Islands",
+   "journal": "Biological Journal of the Linnean Society",
+   "volume": "110",
+   "issue": "1",
+   "pages": "32–44",
+   "url": "https://doi.org/10.1111/bij.12087",
+   "open_access": false,
+   "topic": "anatomy",
+   "material": "Subfossil solitaire bones from cave localities on Rodrigues, including thin sections of the carpal knob, compared with the pectoral and wing skeleton of the dodo.",
+   "summary": "Two observers who saw the solitaire alive described a bony knob on the wing that the birds used as a weapon and to make a sound in territorial fights. The authors describe this carpal knob from subfossil bones, including its microscopic structure, and compare the solitaire's shoulder and wing skeleton with the dodo's.",
+   "findings": [
+    "The carpal knob formed after the bird reached skeletal maturity and was largest in adult males.",
+    "The knob is an outgrowth of the extensor process of the carpometacarpus but differs in form from comparable structures in other birds, and the authors regard it as unique among birds.",
+    "The dodo had a similar pectoral and wing skeleton but no bony outgrowths on the wing."
+   ],
+   "historical_sources": "The study starts from eyewitness descriptions of the “musket ball” on the wing, used as a weapon and to make an audible signal.",
+   "atlas_passages": [
+    "leguat-solitaire-description"
+   ],
+   "datasets": [],
+   "read": "abstract only",
+   "evidence": [
+    "Read from the abstract (OpenAlex/publisher); no open copy found.",
+    "Finding 1: abstract: 'the carpal knob formed after skeletal maturity, and reached its greatest size in adult males'.",
+    "Finding 2: abstract: 'an outgrowth of the processus extensorius of the carpometacarpus'; 'differs morphologically from homologous structures'; 'unique in Aves'.",
+    "Finding 3: abstract: 'the dodo, which had a similar morphology, but lacked any bony outgrowths on the wing'.",
+    "Historical sources: abstract: 'recorded in detail by two observers'; 'a prominent wing structure termed the 'musket ball''. The phrase is Leguat's (English edition); the second observer is not named in the abstract, so no other passage is linked.",
+    "Datasets: none located; not checked against the full text."
+   ]
+  },
+  {
+   "id": "shapiro-2002-flight",
+   "doi": "10.1126/science.295.5560.1683",
+   "authors": [
+    "Beth Shapiro",
+    "Dean Sibthorpe",
+    "Andrew Rambaut",
+    "Jeremy Austin",
+    "Graham M. Wragg",
+    "Olaf R. P. Bininda-Emonds",
+    "Patricia L. M. Lee",
+    "Alan Cooper"
+   ],
+   "year": 2002,
+   "title": "Flight of the dodo",
+   "journal": "Science",
+   "volume": "295",
+   "issue": "5560",
+   "pages": "1683",
+   "url": "https://doi.org/10.1126/science.295.5560.1683",
+   "open_access": false,
+   "topic": "relationships",
+   "material": "About 1.4 kb of mitochondrial DNA (360 bp of 12S rRNA and 1050 bp of cytochrome <i>b</i>) from 37 pigeon and dove species, including the solitaire and the dodo; the solitaire sequences were independently replicated at the Natural History Museum, London.",
+   "summary": "Morphology had linked the dodo and solitaire with pigeons, but their exact position was unresolved and they were sometimes placed in a family of their own. This short report used ancient DNA to place them in the pigeon family tree and a molecular clock to date their divergence.",
+   "findings": [
+    "The solitaire and dodo are sister taxa nested within the pigeon family Columbidae; their closest living relative is the Nicobar pigeon, and the crowned pigeons (<i>Goura</i>) are sister to this clade.",
+    "The dodo–solitaire lineage and <i>Caloenas</i> diverged about 42.6 million years ago (95% CI 31.9–56.1), and the dodo and solitaire separated about 25.6 million years ago (17.6–35.9), long before Rodrigues emerged about 1.5 million years ago.",
+    "The authors suggest that the ancestors dispersed from Southeast Asia, perhaps using now-submerged islands of the Mascarene Plateau as stepping stones, and that the solitaire may have kept the capacity for flight until at least 1.5 million years ago."
+   ],
+   "datasets": [],
+   "qualification": "{soares-2016-mitogenomes}, with mitochondrial genomes, dates the dodo–solitaire split to about 13.1 million years ago and their split from <i>Caloenas</i> to about 18 million years ago.",
+   "read": "full text",
+   "evidence": [
+    "Full one-page text read from a PDF on co-author Bininda-Emonds's University of Oldenburg site (uol.de/.../Publications/Dodo.pdf); the online supplement was not read.",
+    "Material: 'amplified 1.4 kb of mitochondrial sequence [360–base pair (bp) 12S rRNA and 1050-bp cytochrome b] from 37 species'; 'the solitaire sequences were independently replicated at the Natural History Museum, London'.",
+    "Finding 1: 'the dodo and the solitaire are sister taxa'; 'nested within the family Columbidae'; 'The closest living relative is the monotypic Nicobar pigeon'; 'the sister taxa to this clade are the crowned pigeons (Goura)'.",
+    "Finding 2: '42.6 million years ago (Ma) (95% confidence interval = 31.9 to 56.1 Ma)'; 'about 25.6 Ma (17.6 to 35.9 Ma)'; 'Rodrigues did not emerge until 1.5 Ma'.",
+    "Finding 3: 'island steppingstones may have been used'; 'the dodo and the solitaire dispersed from Southeast Asia'; 'the solitaire, at least, may have retained a capacity for flight up until at least 1.5 Ma'.",
+    "Datasets: GenBank accessions are in the online supplement, which was not read."
+   ]
+  },
+  {
+   "id": "janoo-2000-rooting",
+   "doi": "10.1080/00306525.2000.9639942",
+   "authors": [
+    "Anwar Janoo"
+   ],
+   "year": 2000,
+   "title": "Rooting the Dodo <i>Raphus cucullatus</i> Linnaeus 1758 and the Solitaire <i>Pezophaps solitaria</i> Gmelin 1789 within the Ornithurae: a cladistic reappraisal",
+   "journal": "Ostrich",
+   "volume": "71",
+   "issue": "1–2",
+   "pages": "323–329",
+   "url": "https://doi.org/10.1080/00306525.2000.9639942",
+   "open_access": false,
+   "topic": "relationships",
+   "material": "Osteological characters taken from Verheyen's study of the Columbiformes and from a study of dodo and solitaire skeletons, with outgroups from the Gruiformes, Charadriiformes, Ciconiiformes and Ardeidae.",
+   "summary": "This preliminary cladistic analysis tests where the dodo and solitaire belong among birds, using skeletal characters of pigeons and several outgroups.",
+   "findings": [
+    "The dodo and solitaire form a monophyletic group, which the author takes as support for the family Raphidae.",
+    "The sandgrouse (Pteroclididae) come out as a basal group to the pigeons and doves.",
+    "Relationships within the pigeons were not fully resolved, and the author calls for more detailed study of their characters."
+   ],
+   "datasets": [],
+   "qualification": "{shapiro-2002-flight} places the dodo and solitaire within the pigeon family Columbidae rather than in a family of their own.",
+   "read": "abstract only",
+   "evidence": [
+    "Read from the abstract (OpenAlex); no open copy found.",
+    "Material: abstract: 'osteological characters retrieved from Verheyen's study of the Columbiformes, and from a detailed study of dodo and solitaire skeletons'.",
+    "Finding 1: abstract: 'The dodo and the solitaire are monophyletic corroborating the status of Raphidae'.",
+    "Finding 2: abstract: 'The Pteroclididae come out as a basal group to the strict columbiforms'.",
+    "Finding 3: abstract: 'complete resolution was not obtained'.",
+    "Datasets: none located."
+   ]
+  },
+  {
+   "id": "livezey-1993-ecomorphology",
+   "doi": "10.1111/j.1469-7998.1993.tb02686.x",
+   "authors": [
+    "Bradley C. Livezey"
+   ],
+   "year": 1993,
+   "title": "An ecomorphological review of the dodo (<i>Raphus cucullatus</i>) and solitaire (<i>Pezophaps solitaria</i>), flightless Columbiformes of the Mascarene Islands",
+   "journal": "Journal of Zoology",
+   "volume": "230",
+   "issue": "2",
+   "pages": "247–292",
+   "url": "https://doi.org/10.1111/j.1469-7998.1993.tb02686.x",
+   "open_access": false,
+   "topic": "body-size",
+   "material": "Measurements of 387 skeletal elements of the dodo and solitaire, with comparative measurements of four flying pigeon species and other Columbiformes, and the published literature.",
+   "summary": "This morphological study compares the skeletons of the dodo and solitaire with those of flying pigeons. It estimates body mass and examines how the two birds' proportions relate to flightlessness, diet and breeding.",
+   "findings": [
+    "Sexual size dimorphism in the solitaire may be the greatest of any carinate bird; estimated body masses, adjusted for flightlessness and seasonal fat, were 28 kg for males and 17 kg for females.",
+    "Reduction of the wing and shoulder skeleton was less marked in the solitaire than in the dodo; the solitaire had long tibiotarsi and short tarsometatarsi and toes.",
+    "The author suggests that the solitaire's extreme dimorphism and territoriality point to polygyny and perhaps lek breeding.",
+    "He found that the common assumption that the dodo and solitaire form a single group (Raphidae) lacked rigorous analytical support."
+   ],
+   "datasets": [],
+   "qualification": "{shapiro-2002-flight} found the dodo and solitaire to be sister taxa within Columbidae.",
+   "read": "abstract only",
+   "evidence": [
+    "Read from the abstract (OpenAlex); no open copy found. Included as the older study that later papers on solitaire size and behaviour respond to (cited by Citron et al. 2026 and Rijsdijk et al. 2024).",
+    "Material: abstract: 'mensural data from 387 skeletal elements, comparative data from four flighted species of Columbidae'.",
+    "Finding 1: abstract: 'sexual dimorphism of P. solitaria may be the greatest of any carinate bird'; '28 and 17 for male and female P. solitaria'.",
+    "Finding 2: abstract: 'Pectoral reduction is greater in R. cucullatus than in P. solitaria'; 'P. solitaria has disproportionately long tibiotarsi, short tarsometatarsi and short digits'.",
+    "Finding 3: abstract: 'may have been polygynous and perhaps lek-breeding'.",
+    "Finding 4: abstract: 'The common assumption of monophyly of the flightless species (i.e. Raphidae) lacks rigorous analytical support'.",
+    "Datasets: none."
+   ]
+  }
+ ]
+}

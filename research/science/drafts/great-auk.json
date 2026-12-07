@@ -1,0 +1,652 @@
+{
+  "species_id": "great-auk",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "snyderman-2026-extinction-dates",
+      "doi": "10.1098/rsbl.2026.0223",
+      "authors": [
+        "Lucia S. Snyderman",
+        "Kevin R. Burgio",
+        "Arthur W. Anderson",
+        "Olivia L. Olson",
+        "Samuel T. Turvey",
+        "Alexis M. Mychajliw"
+      ],
+      "year": 2026,
+      "title": "When dates disagree: radiocarbon and sighting-based models reveal range-wide variability in great auk (<i>Pinguinus impennis</i>) extinction estimates",
+      "journal": "Biology Letters",
+      "volume": "22",
+      "issue": "11",
+      "pages": "20260223",
+      "url": "https://doi.org/10.1098/rsbl.2026.0223",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "A radiocarbon dataset of 143 dates (79 after thinning) from 28 sites across the Holocene range, including nine direct dates on great auk bone, all from the Northeast Atlantic; and a database of 130 dated historical sightings (75 Northeast Atlantic, 55 Northwest Atlantic, two of them from Maine), searched under 89 names and spellings and scored for credibility from specimen-based to unconfirmed.",
+      "summary": "The study asks when the great auk became extinct in different parts of its range, and whether radiocarbon dates and historical sightings give compatible answers. The authors scored each record for quality and applied a radiocarbon-based model (GRIWM) and a Bayesian sighting model (Solow and Beet) to the whole range and to Northwest Atlantic, Maine and Northeast Atlantic subsets.",
+      "findings": [
+        "The sighting model put range-wide extinction at 1860 CE (95% CI 1846–1867 CE); the Northwest Atlantic estimate was also 1860 CE (95% CI 1825–1867 CE) and the Northeast Atlantic estimate 1851 CE (95% CI 1848–1867 CE), with substantially overlapping intervals.",
+        "Restricting the sighting data to specimen-based and confirmed records gave a range-wide estimate of 1848 CE, close to the last confirmed capture on Eldey in 1844.",
+        "Radiocarbon-based estimates were implausible for a historical extinction: the thinned range-wide estimate was 2137 CE (95% CI 1853–3184 CE), while high-quality dates alone gave 1416 CE (95% CI 1250–1641 CE).",
+        "The authors suggest the Northwest Atlantic population may have persisted longer than the Northeast Atlantic one, and conclude that radiocarbon dates, especially marine ones, are too imprecise to time extinctions in the historical period."
+      ],
+      "historical_sources": "Historical sightings, from Cartier's 1534 account of Funk Island to Newton's 1861 publication of the 1844 Eldey testimony and reports up to 1870, were scored for credibility and used directly as data in the sighting model.",
+      "atlas_passages": [
+        "newton"
+      ],
+      "datasets": [
+        {
+          "label": "Supplementary material: radiocarbon dataset, historical sighting dataset and R code",
+          "repository": "Figshare (Royal Society)",
+          "url": "https://doi.org/10.6084/m9.figshare.c.8690868",
+          "doi": "10.6084/m9.figshare.c.8690868"
+        },
+        {
+          "label": "Great auk radiocarbon and historical sightings dataset",
+          "repository": "GitHub",
+          "url": "https://github.com/luciasnyderman528/Great-auk-radiocarbon-historical-sighting-dataset"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the PMC HTML (PMC13730643). Received 31 Mar 2026, accepted 19 Aug 2026; licence CC BY 4.0.",
+        "Material: Methods 2(a): 'a final radiocarbon dataset of 79 thinned dates from 28 sites' (NW Atlantic 74 total, 45 thinned; NE Atlantic 69 total, 34 thinned); 'All direct great auk radiocarbon dates (nine) were from the Northeast Atlantic.' Methods 2(c): '89 alternative names and spelling variations'; quality scores 1–3. Results: NE Atlantic n = 75, NW Atlantic n = 55, 'only two historical sightings from Maine'.",
+        "Sighting estimates: Results and figure 3 caption: range-wide 1860 CE (95% CI 1846–1867), NW 1860 (1825–1867), NE 1851 (1848–1867); 'error ranges for all these estimates overlap substantially.'",
+        "Specimen-based and confirmed (scores 1+2): Results: 'generated an extinction date estimate of 1848 CE' (CI not printed in the text read).",
+        "Radiocarbon: Results: unthinned and thinned range-wide '2037 CE (95% CI: 1826–2234 CE) and 2137 CE (95% CI: 1853–3184 CE)'; high-quality dates 'early extinction estimate of 1416 CE (95% CI: 1250–1641 CE)'.",
+        "Conclusions: abstract and Discussion: NW Atlantic 'may have persisted longer'; radiocarbon dates 'seem to constitute an imprecise tool for determining extinction timings at the temporal resolution of the historical era'.",
+        "Historical sources: Table 3 quotes Newton 1861 (Eldey 1844 testimony), Cartier 1534 and an 1859 Disko report as examples of quality scores; sightings modelled to 1870 CE.",
+        "Datasets: Data accessibility: 'uploaded as part of the supplementary material and can also be found on GitHub' (refs 82, 83). Both URLs opened and resolve to the named items."
+      ]
+    },
+    {
+      "id": "montgomerie-2025-mass",
+      "doi": "10.1111/ibi.13350",
+      "authors": [
+        "Robert D. Montgomerie",
+        "Tim R. Birkhead"
+      ],
+      "year": 2025,
+      "title": "Estimating the mass of the Great Auk (<i>Pinguinus impennis</i>) and its egg",
+      "journal": "Ibis",
+      "volume": "167",
+      "issue": "1",
+      "pages": "237–247",
+      "url": "https://doi.org/10.1111/ibi.13350",
+      "open_access": true,
+      "topic": "body-size",
+      "material": "Hindlimb bone lengths (femur, tibiotarsus) of the great auk and extant alcids from published datasets (Livezey 1988; Smith 2016); size and shape of 51 great auk eggs measured from the standardized photographs in Tomkinson and Tomkinson (1966); body masses, egg volumes and fresh egg masses for the 23 extant alcid species.",
+      "summary": "No great auk or great auk egg was ever weighed. The authors re-estimated adult body mass and fresh egg mass by regression on extant alcids, with and without correction for phylogeny, using two independent predictors of body mass: leg-bone length and egg volume.",
+      "findings": [
+        "The best estimate of adult body mass is 3561 g, the average of 3441 g predicted from femur and tibiotarsus length and 3681 g predicted from egg volume (95% prediction limits 2037–4751 g); the authors conclude that earlier estimates of 4500–5000 g were 25–40% too high.",
+        "Fresh egg mass is estimated at 351 g (95% prediction limits 268–493 g in the phylogenetic model); the 51 eggs measured ranged in volume from 245 to 386 mL.",
+        "The earlier mass figure traces to Feilden's 1872 report of a bird caught in 1808 said to weigh nine Danish pounds (about 4495 g), which the authors treat as hearsay that may have been a guess.",
+        "Relative egg size (about 0.099 g of egg per g of body mass) and an estimated hatchling mass of about 6.7% of adult mass support earlier conclusions that the chick followed the 'intermediate' mode of development."
+      ],
+      "historical_sources": "The paper traces the long-repeated adult mass of about 5 kg to an 1872 interview with an elderly Faroese man about a bird taken in 1808, and shows that a 16-pound figure attributed to Clusius and Worm referred to a penguin.",
+      "datasets": [
+        {
+          "label": "Great Auk body and egg mass: data and R code",
+          "repository": "Borealis",
+          "url": "https://doi.org/10.5683/SP3/TIMQAP",
+          "doi": "10.5683/SP3/TIMQAP"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the published version deposited in White Rose Research Online (eprint 215465), licence CC BY-NC-ND. Online 26 July 2024; Ibis 167(1), January 2025.",
+        "Body mass: Abstract; Discussion: 'Our best estimate of the body mass of the Great Auk is 3561 g'; Table 1b: egg volume, semi-precocial species, 3681 (2037–4751); femur and tibiotarsus excluding Alle alle, 3441 (no prediction limits for two-predictor models). Discussion: 'previously been overestimated by 25–40%'.",
+        "Egg mass: Results, 'Estimating fresh egg mass'; Table 1b: 351 (268–493). Egg volume 'varied from 245 to 386 mL', mean 339.1 mL, n = 51.",
+        "Hearsay: Introduction, quoting Feilden (1872): bird of 1 July 1808 'weighed nine Danish pounds'; 'we cannot be certain that it was not a guess'. Penguin confusion: Introduction, citing Mullens (1922).",
+        "Development: Implications: '0.099 g egg/g body mass'; hatchling 'about 6.7% of adult body mass'; 'they corroborate recent studies showing that their chicks were very likely to have been the ‘intermediate’ type'.",
+        "Dataset: Data Availability Statement: 'Borealis: doi:10.5683/SP3/TIMQAP'. DOI resolves to borealisdata.ca record 'Great Auk body and egg mass' by Montgomerie and Birkhead."
+      ]
+    },
+    {
+      "id": "hufthammer-2023-norway",
+      "doi": "10.1002/oa.3161",
+      "authors": [
+        "Anne Karin Hufthammer",
+        "Karl Ove Hufthammer"
+      ],
+      "year": 2023,
+      "title": "The great auk in Norway: From common to locally extinct",
+      "journal": "International Journal of Osteoarchaeology",
+      "volume": "33",
+      "issue": "4",
+      "pages": "588–597",
+      "url": "https://doi.org/10.1002/oa.3161",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "477 great auk bones from 53 localities in Norway, almost all from Holocene archaeological sites (mainly 6000–2000 cal years BP) and two from naturally deposited Ice Age sites; nine bone elements measured, with missing measurements handled by multiple imputation.",
+      "summary": "The authors combine museum archive data, dating evidence and bone measurements to trace when and where the great auk occurred along the Norwegian coast, in what season, and whether bone size varied by region or period.",
+      "findings": [
+        "The species disappeared from southernmost Norway (and Sweden and Denmark) before about 4000 years BP, declined further about 2000 years ago, and has been absent from the Norwegian coast for the last 1000 years; the youngest Norwegian date, from Kobbehelleren, calibrates to 914–1118 CE.",
+        "The authors infer that great auks occurred on the coast and in the fjords in late winter and early spring; bones of juveniles or subadults in Nordland and Finnmark suggest autumn presence and proximity to breeding grounds.",
+        "Bones from Nordland were on average larger and those from the northernmost sites smaller; size differences within some sites could not be assigned to individual or sexual variation.",
+        "The authors read the distribution pattern as supporting human predation at breeding sites as the main cause of extinction."
+      ],
+      "datasets": [
+        {
+          "label": "Supporting Information (bone data)",
+          "repository": "Journal supporting information",
+          "url": "https://doi.org/10.1002/oa.3161"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the published version (CC BY-NC-ND) deposited in the Norwegian NVA archive (hdl 11250/3046362). Online October 2022; volume 33(4), 2023.",
+        "Material: Abstract: '477 bones ... from 53 localities and 55 periods'; two non-anthropogenic Ice Age sites; 'nine bone elements have been measured'; 'Multiple imputation was used'.",
+        "Chronology: Abstract and Conclusions: disappeared from the south 'more than 4000 years ago'; 'further decline ... 2000 years ago'; 'absent from the Norwegian coast for the last 1000 years'. Discussion: youngest date 1545 ± 70 (TUa-1535), 'Calibrated age (1 sigma) is 914–1118 CE'.",
+        "Season: Conclusions: 'along the Norwegian coast in late winter/early spring'; juveniles/subadults 'suggest proximity to breeding grounds' and autumn presence.",
+        "Size: Abstract and Conclusions: Nordland larger, Finnmark smaller; 'It has not been verified if this is due to individual variation or sexual differences.'",
+        "Cause: Abstract: 'supports the theory that human predation at breeding sites was the main cause of its extinction.'",
+        "Dataset: Data availability statement: 'available in the Supporting Information of this article' (files not opened)."
+      ]
+    },
+    {
+      "id": "birkhead-2022-brood-patches",
+      "doi": "10.1111/ibi.13019",
+      "authors": [
+        "Tim R. Birkhead",
+        "Jürgen Fiebig",
+        "Robert Montgomerie",
+        "Karl Schulze-Hagen"
+      ],
+      "year": 2022,
+      "title": "The Great Auk (<i>Pinguinus impennis</i>) had two brood patches, not one: confirmation and implications",
+      "journal": "Ibis",
+      "volume": "164",
+      "issue": "2",
+      "pages": "494–504",
+      "url": "https://doi.org/10.1111/ibi.13019",
+      "open_access": true,
+      "topic": "life-history",
+      "material": "The ventral plumage of eight mounted great auk specimens in German museums, searched feather by feather for bare brood-patch skin; published data on brood-patch number and clutch size in all extant alcids, mapped onto a phylogeny.",
+      "summary": "Since the late seventeenth century the great auk had been described as having a single central brood patch, like the guillemots, and inferences about its upright incubation posture rested on that. The authors examined museum skins to check the claim and traced how the single-patch statement passed through the literature.",
+      "findings": [
+        "All eight specimens had a bare area of about 5 cm diameter on each flank and no gap in the central belly plumage: two lateral brood patches, as in the razorbill.",
+        "The authors trace the single-patch claim through Martin (1698) and later secondary authors to Bengtson (1984), who probably misread Faber (1826); Naumann's 1844 description of two lateral patches had been overlooked.",
+        "With two lateral patches the great auk probably incubated lying horizontally, as razorbills do, rather than upright like the guillemots.",
+        "Horizontal incubation implies a breeding density of around four pairs per square metre and a maximum of about 250,000 pairs on Funk Island."
+      ],
+      "historical_sources": "The paper compares the specimens with Martin's 1698 St Kilda report of a 'hatching spot', Faber's 1826 account and Naumann's 1844 description, and uses early reports of dense breeding on Funk Island to estimate colony size.",
+      "atlas_passages": [
+        "martin"
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Read from the accepted manuscript deposited at Queen's University (hdl 1974/29447); page numbers of the version of record not checked. Online October 2021; Ibis 164(2), April 2022.",
+        "Material: Methods: 'The ventral plumage of eight mounted Great Auk specimens was examined'; all in German national museums (Appendix S1, not opened).",
+        "Two patches: Results: 'bare areas of about 5 cm in diameter were detected in the lateral regions on both flanks'; 'present on both flanks of all eight Great Auks examined'.",
+        "Literature: Introduction: Bengtson cites Faber (1826), 'Nowhere does Faber state unequivocally that the Great Auk has a single brood patch'; Martin (1698: 48) quoted; Discussion: Naumann (1844: 630–646) 'overlooked description'.",
+        "Posture: Abstract: 'would have incubated in a horizontal posture like the Razorbill'.",
+        "Density: Abstract: 'around four pairs per square meter and, hence numbers on its largest known colony, Funk Island ... (maximum 250,000 pairs)'; Discussion: if birds occupied 25% of the island, after Lucas (1891).",
+        "No data deposit mentioned in the accepted manuscript."
+      ]
+    },
+    {
+      "id": "watanabe-2021-wing-muscles",
+      "doi": "10.1093/iob/obaa040",
+      "authors": [
+        "Junya Watanabe",
+        "Daniel J. Field",
+        "Hiroshige Matsuoka"
+      ],
+      "year": 2021,
+      "title": "Wing Musculature Reconstruction in Extinct Flightless Auks (<i>Pinguinus</i> and <i>Mancalla</i>) Reveals Incomplete Convergence with Penguins (Spheniscidae) Due to Differing Ancestral States",
+      "journal": "Integrative Organismal Biology",
+      "volume": "3",
+      "issue": "1",
+      "pages": "obaa040",
+      "url": "https://doi.org/10.1093/iob/obaa040",
+      "open_access": true,
+      "topic": "anatomy",
+      "material": "Subfossil great auk bones in the University Museum of Zoology, Cambridge (UMZC 187.d and 187.G), checked against a dried partial skeleton with remnants of elbow and forearm muscles (NHMUK 1972.1.156); fossil Mancalla material; dissections of 12 extant charadriiform species and four other waterbirds including a penguin.",
+      "summary": "Flightless wing-propelled diving evolved separately in penguins and in auks, but the wing anatomy of flightless auks is known only from bones. The authors mapped muscle and ligament attachment scars on great auk and Mancalla bones and reconstructed their wing musculature from the condition in living relatives.",
+      "findings": [
+        "In both flightless auks the wing elevator and retractor muscles had greater mechanical advantage than in flying auks, which the authors interpret as an adaptation for a powerful upstroke underwater.",
+        "The wings were stiffened by a reduced propatagium and increased ligament bracing of the elbow; <i>Pinguinus</i> had an extremely elongated insertion of the ventral collateral ligament.",
+        "The muscle positions reconstructed from bone scars agreed with the soft tissue preserved on the dried NHMUK skeleton.",
+        "Convergence with penguins is incomplete: individual muscles and ligaments in flightless auks resemble those of flying auks rather than penguins, reflecting different ancestral starting points."
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Read from the published version (CC BY) in the Cambridge repository (handle 1810/326789). Online November 2020; volume 3, 2021.",
+        "Material: Methods, '(Sub)fossil specimens': 'UMZC 187.d and 187.G were the primary source of osteological data'; NHMUK 1972.1.156 'became available after the reconstruction'. Abstract: '12 species of extant charadriiforms and 4 aequornithine waterbirds including a penguin'.",
+        "Mechanical advantage: Discussion: 'The mechanical advantage of many extrinsic wing muscles appears to have been comparatively greater in Pinguinus and Mancalla'.",
+        "Stiffening: Discussion summary of four modifications; 'Pinguinus is characterized by an extremely elongated insertion of the lig. collaterale ventrale'.",
+        "Verification: Results: positions 'were consistent with those preserved in this specimen (Fig. 40)'.",
+        "Convergence: Abstract; Discussion: 'the nature of convergent evolutionary change ... is dictated to an important degree by ancestral starting points'.",
+        "No external data deposit; supplementary figures only."
+      ]
+    },
+    {
+      "id": "langeveld-2020-netherlands",
+      "doi": "10.5253/arde.v108i1.a10",
+      "authors": [
+        "Bram W. Langeveld"
+      ],
+      "year": 2020,
+      "title": "New Finds, Sites and Radiocarbon Dates of Skeletal Remains of the Great Auk <i>Pinguinus impennis</i> from the Netherlands",
+      "journal": "Ardea",
+      "volume": "108",
+      "issue": "1",
+      "pages": "5–19",
+      "url": "https://doi.org/10.5253/arde.v108i1.a10",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "91 subfossil and fossil great auk bones recovered by amateur collectors over five years from Dutch beaches replenished with sediment dredged from the North Sea floor, from fourteen new localities and one previously known locality; four radiocarbon dates.",
+      "summary": "Great auk bones had been considered rare in the southern North Sea. The paper lists, measures and photographs a large body of new finds from Dutch beach-nourishment sites and reports new radiocarbon dates.",
+      "findings": [
+        "The four radiocarbon dates range from 1425–1300 BC to beyond 48,000 cal BP, considerably extending the species' known time range in the area.",
+        "The author concludes from the number of remains that the great auk was probably a common or regular wintering bird in the southern North Sea over the past millennia, not a rare one."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Abstract (Crossref/OpenAlex and BioOne landing page). The BioOne PDF and full-text pages could not be retrieved (blocked to automated access).",
+        "Material and dates: Abstract: '91 (sub-)fossil specimens', 'fourteen new localities and one previously known locality', 'four radiocarbon dates (1425–1300 BC till beyond 48,000 cal BP)'.",
+        "Status: Abstract: 'from a rare bird to most likely a common or regular wintering bird'."
+      ]
+    },
+    {
+      "id": "birkhead-2020-eggs",
+      "doi": "10.1111/ibi.12820",
+      "authors": [
+        "Tim Birkhead",
+        "Douglas Russell",
+        "Amin Garbout",
+        "Marie Attard",
+        "Jamie Thompson",
+        "Duncan Jackson"
+      ],
+      "year": 2020,
+      "title": "New insights from old eggs – the shape and thickness of Great Auk <i>Pinguinus impennis</i> eggs",
+      "journal": "Ibis",
+      "volume": "162",
+      "issue": "4",
+      "pages": "1345–1354",
+      "url": "https://doi.org/10.1111/ibi.12820",
+      "open_access": true,
+      "topic": "life-history",
+      "material": "Shape indices of 51 great auk eggs measured from the photographs in Tomkinson and Tomkinson (1966), compared with eggs of razorbill, common guillemot (735) and Brünnich's guillemot (296); micro-CT scans of three whole great auk eggs from the Natural History Museum, Tring; stability tests with 3D-printed model eggs.",
+      "summary": "The authors compared the shape and shell thickness of great auk eggs with those of its closest living relatives to infer how and where it incubated.",
+      "findings": [
+        "Great auk eggs did not differ significantly in any of three shape indices from those of Brünnich's guillemot, and model eggs of the two shapes were equally stable on slopes.",
+        "The shell was absolutely thicker than in common guillemot and razorbill, and its regional pattern (relatively thick at the equator and pointed end) resembled that of the common guillemot.",
+        "The authors suggested the great auk incubated upright on open ground with little or no nest, and that a single brood patch, pyriform egg and upright posture were the ancestral state in this group of auks."
+      ],
+      "datasets": [
+        {
+          "label": "Egg shape indices and measurements",
+          "repository": "University of Sheffield ORDA (Figshare)",
+          "url": "https://doi.org/10.15131/shef.data.11854416.v1",
+          "doi": "10.15131/shef.data.11854416.v1"
+        }
+      ],
+      "qualification": "The inference of upright incubation rested on a reported single brood patch; {birkhead-2022-brood-patches} found two lateral patches and concluded that the bird probably incubated horizontally.",
+      "read": "full text",
+      "evidence": [
+        "Read from the submitted manuscript (revised 16 Dec 2019) in the NHM repository (hdl 10141/622680); the version of record was not accessible, so wording and figures may differ slightly.",
+        "Material: Methods: Great Auk 'n = 51 from Tomkinson & Tomkinson 1966'; Common Guillemot n = 735; Brünnich's Guillemot n = 296; 'the three scanned Great Auk eggs were from the Natural History Museum, Tring'.",
+        "Shape: Results: Tukey tests Great Auk vs Brünnich's Guillemot, P = 0.924, 0.582, 0.408; stability: slope angle 20.19° ± 3.99 vs 22.27° ± 4.79, P = 0.269.",
+        "Thickness: Results: 'the eggshell of the Great Auk egg was absolutely thicker'; Abstract: relative thickness 'more similar to that of the Common Guillemot'.",
+        "Upright incubation and ancestral state: Abstract.",
+        "Dataset: DataCite record 10.15131/shef.data.11854416.v1 is marked IsSupplementTo 10.1111/ibi.12820; URL opened and resolves to the Sheffield figshare item."
+      ]
+    },
+    {
+      "id": "thomas-2019-ancient-dna",
+      "doi": "10.7554/eLife.47509",
+      "authors": [
+        "Jessica E Thomas",
+        "Gary R Carvalho",
+        "James Haile",
+        "Nicolas J Rawlence",
+        "Michael D Martin",
+        "Simon YW Ho",
+        "Arnór Þ Sigfússon",
+        "Vigfús A Jósefsson",
+        "Morten Frederiksen",
+        "Jannie F Linnebjerg",
+        "Jose A Samaniego Castruita",
+        "Jonas Niemann",
+        "Mikkel-Holger S Sinding",
+        "Marcela Sandoval-Velasco",
+        "André ER Soares",
+        "Robert Lacy",
+        "Christina Barilaro",
+        "Juila Best",
+        "Dirk Brandis",
+        "Chiara Cavallo",
+        "Mikelo Elorza",
+        "Kimball L Garrett",
+        "Maaike Groot",
+        "Friederike Johansson",
+        "Jan T Lifjeld",
+        "Göran Nilson",
+        "Dale Serjeanston",
+        "Paul Sweet",
+        "Errol Fuller",
+        "Anne Karin Hufthammer",
+        "Morten Meldgaard",
+        "Jon Fjeldså",
+        "Beth Shapiro",
+        "Michael Hofreiter",
+        "John R Stewart",
+        "M Thomas P Gilbert",
+        "Michael Knapp"
+      ],
+      "year": 2019,
+      "title": "Demographic reconstruction from ancient DNA supports rapid extinction of the great auk",
+      "journal": "eLife",
+      "volume": "8",
+      "issue": "",
+      "pages": "e47509",
+      "url": "https://doi.org/10.7554/eLife.47509",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Complete mitochondrial genomes of 41 great auks spanning about 170 to 15,000 years before present: 35 from bones that passed quality filters (of 66 sequenced) from sites across the range, including 14 from Funk Island, plus six published sequences from museum tissue and feathers; tracks of two GPS drift capsules in the North Atlantic; population viability simulations.",
+      "summary": "The authors ask whether the great auk was already declining before intensive hunting began around 1500, or whether hunting alone could have caused its extinction. They reconstructed genetic diversity, population structure and population size through time from ancient mitogenomes, and simulated harvest rates that would drive a large population extinct within 350 years.",
+      "findings": [
+        "Haplotype diversity was high to the end, with no reduction in recent samples and no geographic or temporal population structure.",
+        "Demographic models supported a constant population size, with a female effective population size of about 9558 (95% credibility interval 4548–19,665); the authors find no genetic evidence that the species was at risk before intensive hunting.",
+        "Under deliberately optimistic settings, annual harvests up to 9% of the pre-hunting population were sustainable, but 10.5% plus 5% of eggs caused extinction within 350 years in all simulations; for a population of 2 million birds, about 210,000 birds and fewer than 26,000 eggs a year would suffice.",
+        "The authors caution that the mitogenome is a single marker, that nuclear DNA could not be recovered, and that genetic data have little power to detect a rapid final decline."
+      ],
+      "historical_sources": "Historical reports of hunting, including an account of about 1000 birds killed in half an hour off Funk Island and of 300–400 fishing ships a year off Newfoundland, are used to judge whether the simulated harvest rates were realistic.",
+      "datasets": [
+        {
+          "label": "Great auk mitochondrial genomes, GenBank MF776841–MF776875 (35 samples)",
+          "repository": "NCBI GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=MF776841:MF776875%5Baccn%5D"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the published version of record (pure.au.dk PDF). Received 8 April 2019, published 26 November 2019; CC BY.",
+        "Material: Results, 'Mitogenome sequence data': 66 bone samples, 35 passed, plus six from Thomas et al. 2017; 41 mitogenomes spanning '170–15,000 years before present'; Figure 1 legend: Funk Island n = 14.",
+        "Diversity and structure: Results: 'No reduction of haplotype diversity could be identified in more recent samples'; 'We observed no structure'.",
+        "Population size: Results: 'support for a constant population size'; Nef 9558 (95% credibility interval 4548–19,665).",
+        "Harvest: Results: 'annual harvest rates up to 9% ... were sustainable'; 'A harvest rate of 10.5% (egg harvest rate 5%) ... led to extinction within 350 years in all of our simulations'. Discussion: '210,000 birds and fewer than 26,000 eggs'.",
+        "Limits: Discussion: 'The mitochondrial genome is only a single genetic marker and our samples were insufficiently preserved to yield nuclear SNP data (Appendix 9)'.",
+        "Historical reports: Discussion: 'approximately 1000 great auks were caught and killed within half an hour'; fleets of '300 to 400 ships'.",
+        "Dataset: Data availability: 'NCBI GenBank under the Popset IDs 1735592912 and 1208276182'. NCBI retired PopSet in 2025 and the PopSet URL now redirects to a notice. The accessions MF776841–MF776875 were identified by an Entrez search on Pinguinus impennis mitochondrion: 35 records with isolate names matching the sample codes (e.g. MK103_FunkIsland), created 2019-09-09. Check against Supplementary file 1d before publishing."
+      ]
+    },
+    {
+      "id": "horn-2019-proteomics",
+      "doi": "10.1093/zoolinnean/zlz012",
+      "authors": [
+        "Ivo R Horn",
+        "Yvo Kenens",
+        "N Magnus Palmblad",
+        "Suzanne J van der Plas-Duivesteijn",
+        "Bram W Langeveld",
+        "Hanneke J M Meijer",
+        "Hans Dalebout",
+        "Rob J Marissen",
+        "Anja Fischer",
+        "F B Vincent Florens",
+        "Jonas Niemann",
+        "Kenneth F Rijsdijk",
+        "Anne S Schulp",
+        "Jeroen F J Laros",
+        "Barbara Gravendeel"
+      ],
+      "year": 2019,
+      "title": "Palaeoproteomics of bird bones for taxonomic classification",
+      "journal": "Zoological Journal of the Linnean Society",
+      "volume": "186",
+      "issue": "3",
+      "pages": "650–665",
+      "url": "https://doi.org/10.1093/zoolinnean/zlz012",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Collagen (COL1A1 and COL1A2) from three great auk bones from the Netherlands: a femur from the Roman castellum at Velsen (first century AD) and two humeri from beaches replenished with North Sea sediment (radiocarbon dated 7000–6890 and 46,460–45,690 cal BP), analysed by mass spectrometry with dodo bones and bones of four living bird species.",
+      "summary": "The study tests whether protein sequences preserved in old bone can be used to classify extinct birds, as a complement to ancient DNA. The great auk and the dodo served as test cases; peptide sequences were compared with those of living species in phylogenetic analyses.",
+      "findings": [
+        "All three great auk bones, including the Late Pleistocene humerus, yielded collagen peptides, with coverage up to 26% for COL1A1 and 23% for COL1A2.",
+        "In the protein-based tree the great auk grouped with the razorbill, consistent with DNA evidence, although that clade lay within a poorly resolved part of the tree."
+      ],
+      "datasets": [
+        {
+          "label": "Mass spectrometry proteomics data",
+          "repository": "PRIDE (ProteomeXchange)",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD009204"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the OUP article HTML (open access, CC BY-NC) through a summarising fetch tool; the great auk details below were checked only in that summary, not in the PDF.",
+        "Material: Table 1 and Methods: femur V.53, Velsen, 'dated to the first century ad based on its context'; humerus RMNH.5070466, Zandmotor, 7000–6890 cal BP; humerus RMNH.5070467, Hoek van Holland, 46,460–45,690 cal BP (provenance probably Eurogeul).",
+        "Coverage: Table 2: maximum '26% and 23%' for great auk.",
+        "Grouping: Abstract: 'protein data obtained from great auk grouped with data from a recently sequenced razorbill (Alca torda) genome'; Results: clade within an unresolved group.",
+        "Dataset: PRIDE project PXD009204 'Paleoproteomics of birds - proteome data analysis' cites DOI 10.1093/zoolinnean/zlz012 (checked through the PRIDE API)."
+      ]
+    },
+    {
+      "id": "thomas-2017-last-auks",
+      "doi": "10.3390/genes8060164",
+      "authors": [
+        "Jessica E. Thomas",
+        "Gary R. Carvalho",
+        "James Haile",
+        "Michael D. Martin",
+        "Jose A. Samaniego Castruita",
+        "Jonas Niemann",
+        "Mikkel-Holger S. Sinding",
+        "Marcela Sandoval-Velasco",
+        "Nicolas J. Rawlence",
+        "Errol Fuller",
+        "Jon Fjeldså",
+        "Michael Hofreiter",
+        "John R. Stewart",
+        "M. Thomas P. Gilbert",
+        "Michael Knapp"
+      ],
+      "year": 2017,
+      "title": "An ‛Aukward’ Tale: A Genetic Approach to Discover the Whereabouts of the Last Great Auks",
+      "journal": "Genes",
+      "volume": "8",
+      "issue": "6",
+      "pages": "164",
+      "url": "https://doi.org/10.3390/genes8060164",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "Mitochondrial genomes from the preserved organs of the last two great auks killed on Eldey in June 1844 (oesophagi, and the heart of the female; Natural History Museum of Denmark, NHMD153069 and NHMD153070) and from five mounted skins proposed by Errol Fuller as candidates: the Bremen, Brussels (RBINS 5355), Kiel, Los Angeles and Oldenburg birds.",
+      "summary": "The organs of the last two reliably recorded great auks survive in Copenhagen, but the whereabouts of their skins were unknown. The authors compared mitochondrial genomes from the organs with those of five museum skins suspected of being the same birds.",
+      "findings": [
+        "The male's oesophagus and the Brussels skin had identical mitogenomes (no differences over 15,790 positions); the authors conclude that the Brussels Auk is the skin of the last male.",
+        "None of the five skins matched the female's heart; the Bremen, Kiel, Oldenburg and Los Angeles birds are excluded as skins of the last pair.",
+        "The authors suggest that a mix-up of specimens after the sale of Vivian Hewitt's collection may explain the Los Angeles mismatch, and propose the Cincinnati skin as a candidate for the female."
+      ],
+      "historical_sources": "Specimen provenance is reconstructed from dealer histories in Fuller (1999) and from Wolley's and Newton's records of the 1844 Eldey expedition, which the genetic results are used to test.",
+      "atlas_passages": [
+        "newton"
+      ],
+      "datasets": [
+        {
+          "label": "Mitogenome sequences, GenBank MF188883–MF188889",
+          "repository": "NCBI GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/?term=MF188883:MF188889%5Baccn%5D"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the MDPI PDF (CC BY). Published 15 June 2017.",
+        "Material: Abstract; Methods and Figure 3: oesophagi NHMD153069 (male, MK131) and NHMD153070 (female, MK132); heart of the female (LastGA2_Heart) used because MK132 gave low coverage; candidate skins MK133 Oldenburg, MK134 Bremen, MK135 Brussels (RBINS 5355), MK136 Los Angeles, MK138 Kiel.",
+        "Match: Results and Table 3: MK131 vs MK135 distance 0 over '15,790 positions'; 'No other consensus sequences match.'",
+        "Exclusions: Results: 'only the male last Great Auk has a corresponding DNA match among the candidate skin samples'; Discussion on Bremen, Kiel, Oldenburg and Los Angeles.",
+        "Cincinnati: Discussion: 'we speculate that their identities were not correctly resolved'; Summary: Cincinnati skin 'a likely candidate'.",
+        "Historical sources: Discussion: Wolley's 'Garefowl books' published in Newton (1861); Newton's notes at Cambridge.",
+        "Dataset: Table 2 lists GenBank accessions MF188883–MF188889; Entrez confirms these are Pinguinus impennis isolates MK131_LastGA1 to LastGA2_Heart."
+      ]
+    },
+    {
+      "id": "smith-2014-bone-histology",
+      "doi": "10.1002/ar.22771",
+      "authors": [
+        "N. Adam Smith",
+        "Julia A. Clarke"
+      ],
+      "year": 2014,
+      "title": "Osteological Histology of the Pan-Alcidae (Aves, Charadriiformes): Correlates of Wing-Propelled Diving and Flightlessness",
+      "journal": "The Anatomical Record",
+      "volume": "297",
+      "issue": "2",
+      "pages": "188–199",
+      "url": "https://doi.org/10.1002/ar.22771",
+      "open_access": false,
+      "topic": "anatomy",
+      "material": "Histological thin-sections of humeri, ulnae and femora of four auk species (razorbill, the extinct <i>Alca grandis</i>, the great auk and <i>Mancalla cedrosensis</i>) and a long-tailed skua as outgroup.",
+      "summary": "The first study of bone microstructure in wing-propelled diving auks, comparing flying and flightless species with a non-diving relative.",
+      "findings": [
+        "The forelimb bones of the flightless auks, including the great auk, are osteosclerotic, as in penguins, but unlike penguins their femora have relatively thin walls.",
+        "Medullary bone was identified in the great auk specimen sampled; the authors suggest further histology could address questions of sexual dimorphism in the species."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Abstract only (OpenAlex/Crossref); Wiley full text not accessible.",
+        "Material: Abstract: 'Histological thin-sections of four species of pan-alcids (Alca torda, †Alca grandis, †Pinguinus impennis, †Mancalla cedrosensis) and one outgroup charadriiform (Stercorarius longicaudus)'.",
+        "Osteosclerosis: Abstract: 'as in penguins, the forelimbs of flightless pan-alcids are found to be osteosclerotic', with 'relatively thinner femoral cortices'.",
+        "Medullary bone: Abstract: 'the identification of medullary bone in the sampled †Pinguinus impennis specimen suggests that further osteohistological investigation could provide an answer to longstanding questions regarding sexual dimorphism'."
+      ]
+    },
+    {
+      "id": "houston-2010-chick-rearing",
+      "doi": "10.1111/j.1420-9101.2010.02047.x",
+      "authors": [
+        "A. I. Houston",
+        "J. Wood",
+        "M. Wilkinson"
+      ],
+      "year": 2010,
+      "title": "How did the Great Auk raise its young?",
+      "journal": "Journal of Evolutionary Biology",
+      "volume": "23",
+      "issue": "9",
+      "pages": "1899–1906",
+      "url": "https://doi.org/10.1111/j.1420-9101.2010.02047.x",
+      "open_access": true,
+      "topic": "life-history",
+      "material": "A time and energy budget model of chick provisioning, and phylogenetic comparison of chick-rearing strategies across the extant auks.",
+      "summary": "Living auks raise chicks in three ways: precocial chicks leave the colony within days, 'intermediate' chicks leave at about 20% of adult mass, and semi-precocial chicks at about 65%. The authors combined an energy budget model with phylogenetic comparison to estimate which strategy the great auk used.",
+      "findings": [
+        "For reasonable parameter values the energy budget model indicates that the great auk could have followed the intermediate strategy, and for a limited range of parameters the semi-precocial one.",
+        "Phylogenetic comparison makes a precocial strategy unlikely; the authors conclude that the great auk probably raised its young like its closest living relative, the razorbill."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Abstract only (Crossref/OpenAlex/PubMed 20695972); Wiley full text not retrieved (blocked to automated access).",
+        "Strategies: Abstract: 'precocial ..., intermediate (young raised to a mass of around 20% of adult mass) and semi-precocial (... around 65% of adult mass)'.",
+        "Model: Abstract: 'the Great Auk could have followed an intermediate strategy. For a limited range of parameters, the Great Auk could have followed the semi-precocial strategy.'",
+        "Phylogeny: Abstract: 'it is unlikely that the Great Auk followed a precocial strategy'; 'as does its presumed closest extant relative the Razorbill'."
+      ]
+    },
+    {
+      "id": "moum-2002-mtdna",
+      "doi": "10.1093/oxfordjournals.molbev.a004206",
+      "authors": [
+        "Truls Moum",
+        "Ulfur Arnason",
+        "Einar Árnason"
+      ],
+      "year": 2002,
+      "title": "Mitochondrial DNA Sequence Evolution and Phylogeny of the Atlantic Alcidae, Including the Extinct Great Auk (<i>Pinguinus impennis</i>)",
+      "journal": "Molecular Biology and Evolution",
+      "volume": "19",
+      "issue": "9",
+      "pages": "1434–1439",
+      "url": "https://doi.org/10.1093/oxfordjournals.molbev.a004206",
+      "open_access": false,
+      "topic": "relationships",
+      "material": "A 4.2-kb region of the mitochondrial genome from a feather and skin of a great auk caught in Iceland in 1821 and held by the Icelandic Natural History Museum, with the same region from razorbill, dovekie, common and thick-billed murres and black guillemot.",
+      "summary": "The first DNA-based study of the great auk's relationships. The authors sequenced the same mitochondrial region in the Atlantic auks, authenticated the great auk sequence by independent replication in a second laboratory, and analysed the relationships of the group.",
+      "findings": [
+        "The great auk and the razorbill are sister species, with the dovekie as their closest relative and the murres forming a separate lineage.",
+        "The authors infer that the flightless great auk originated late relative to other divergences in the group, and that <i>Alca</i>, <i>Alle</i> and <i>Pinguinus</i> diversified from a single Atlantic lineage."
+      ],
+      "datasets": [
+        {
+          "label": "Mitochondrial sequences, EMBL AJ242683–AJ242688 (great auk: AJ242685)",
+          "repository": "ENA (EMBL-EBI)",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/AJ242685"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Read from the OUP article HTML through a summarising fetch tool; details checked only in that summary.",
+        "Material: Materials and Methods: bird 'caught in Iceland in 1821', 'in the possession of the Icelandic Natural History Museum in Reykjavik'; tail contour feather and abdominal skin; 4,258 bp contiguous sequence; Lund replication 2,389 bp, 'in complete agreement'.",
+        "Relationships: Abstract: 'A sister group relationship was identified between Alca and Pinguinus to the exclusion of Alle'; Results: dovekie–razorbill–great auk clade bootstrap 92 (96 in the reduced data set).",
+        "Late origin: Abstract: 'the flightless great auk originated late relative to other divergences within the assemblage'.",
+        "Dataset: accessions AJ242683–AJ242688 given in the article; ENA summaries confirm AJ242685 is Pinguinus impennis (nadh5, cytb region) and the others are the comparison species."
+      ]
+    },
+    {
+      "id": "serjeantson-2001-gannet",
+      "doi": "10.1002/oa.545",
+      "authors": [
+        "Dale Serjeantson"
+      ],
+      "year": 2001,
+      "title": "The great auk and the gannet: a prehistoric perspective on the extinction of the great auk",
+      "journal": "International Journal of Osteoarchaeology",
+      "volume": "11",
+      "issue": "1–2",
+      "pages": "43–55",
+      "url": "https://doi.org/10.1002/oa.545",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "Archaeological finds of great auk and northern gannet from prehistoric and historic coastal sites around the British Isles.",
+      "summary": "The paper uses archaeological bird bones to reconstruct the earlier distribution of the great auk and the gannet in Britain and Ireland, and compares the two species to ask why one survived exploitation and the other did not.",
+      "findings": [
+        "The archaeological finds suggest that the great auk bred more widely in the eastern Atlantic than the few historically recorded breeding sites indicate.",
+        "The author argues that both the method of exploitation and each species' biology and behaviour contributed to the extinction of the great auk and the survival of the gannet."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Abstract only (Crossref/OpenAlex); Wiley full text and the Southampton repository copy (eprints.soton.ac.uk/43094) not accessible.",
+        "Distribution: Abstract: 'They suggest that the great auk bred more widely in the eastern Atlantic than on the few breeding sites which are attested historically.'",
+        "Comparison: Abstract: 'the method of exploitation as well as the biology and behaviour of each contributed to the extinction of the former and the survival of the latter.'"
+      ]
+    },
+    {
+      "id": "hobson-1991-isotopes",
+      "doi": "10.1007/BF00320416",
+      "authors": [
+        "Keith A. Hobson",
+        "William A. Montevecchi"
+      ],
+      "year": 1991,
+      "title": "Stable isotopic determinations of trophic relationships of great auks",
+      "journal": "Oecologia",
+      "volume": "87",
+      "issue": "4",
+      "pages": "528–531",
+      "url": "https://doi.org/10.1007/BF00320416",
+      "open_access": false,
+      "topic": "ecology",
+      "material": "Nitrogen isotope ratios in bone collagen of great auks and of extant alcids from the northwest Atlantic and high Arctic, with marine organisms from coastal Newfoundland and Georges Bank used to build a model of trophic level.",
+      "summary": "The authors built a model predicting bone collagen δ¹⁵N values for seabirds at different trophic levels, tested it on living auks, and applied it to great auk bones to reconstruct the species' diet.",
+      "findings": [
+        "Great auk bone collagen indicates a trophic range from level 3 (crustacean diets) to level 5 (diets of fish-eating fish).",
+        "The authors suggest that chicks and juveniles fed at lower trophic levels, probably on euphausiids, and that adults fed their young by regurgitation, as dovekies and penguins do."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Abstract only, from Europe PMC (PMID 28313695); the Springer article was not accessible. Pre-2000; included because no later isotopic diet study of the species was found and later papers (e.g. Thomas et al. 2019 reference list not checked) build on its diet inference.",
+        "Trophic range: Abstract: 'occupied a trophic continuum from TL3 (crustacean diets) to TL5 (diets of piscivorous fish)'.",
+        "Chicks: Abstract: 'great auk chicks and juveniles occupied lower trophic levels and probably consumed euphausiids'; 'fed offspring via regurgitation, as do dovekies (Alle alle) ... and unrelated penguins'.",
+        "The abstract does not say where the great auk bones came from or how many were analysed."
+      ]
+    }
+  ]
+}

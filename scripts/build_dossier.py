@@ -6,6 +6,7 @@ from string import Template
 
 from atlas_data import ROOT, read, index_labels
 import build_locator
+import build_science
 from dossier_evidence import (LANGUAGES, READER_HEAD, add_passage_line, comparison, event_table, full_text, line_crop,
                                line_viewer, passage_quote, page_label, scan_figure, source_links)
 
@@ -41,7 +42,7 @@ def panel_heading(author_html, work, number, total):
     return f'<div class="source-heading"><h3>{author_html} <i>{escape(work)}</i></h3>{position}</div>'
 
 
-def passage_row(record, lines, *, number=1, total=1, labels=None, portraits=(), group=None, editions=()):
+def passage_row(record, lines, *, number=1, total=1, labels=None, portraits=(), group=None, editions=(), studies=''):
     """Render a reading panel, including the anchors used in earlier editions of the atlas."""
     labels = labels or {}
     content = record.get('content') or {}
@@ -55,7 +56,7 @@ def passage_row(record, lines, *, number=1, total=1, labels=None, portraits=(), 
                    + (f'<span class="panel-position">{number} of {total}</span>' if total > 1 else '') + '</div>')
         byline = f'<p class="panel-byline">{escape(catalog["date_label"])} · {len(editions)} editions compared</p>'
         anchors = anchor_spans([key, key + '-title'])
-        body = comparison(editions, lines)
+        body = comparison(editions, lines) + studies
         return f'''<section id="dossier-panel-{panel_id}" class="source-panel source-panel-comparison" role="tabpanel" aria-labelledby="dossier-tab-{panel_id}" data-source-panel>
         {anchors}{heading}
         {byline}
@@ -131,7 +132,7 @@ def passage_row(record, lines, *, number=1, total=1, labels=None, portraits=(), 
     link_html = '<div class="passage-links">' + source_links(links) + '</div>'
     citation_html = f'<p class="record-citation">{citation}</p>' if citation else ''
     anchors = anchor_spans([record['id'], catalog['anchor'], *record.get('legacy_anchors', [])])
-    body = '\n        '.join(part for part in (*parts, original, metadata, link_html, citation_html) if part)
+    body = '\n        '.join(part for part in (*parts, original, metadata, studies, link_html, citation_html) if part)
     return f'''<section id="dossier-panel-{panel_id}" class="source-panel" role="tabpanel" aria-labelledby="dossier-tab-{panel_id}" data-source-panel>
         {anchors}{heading}
         <p class="panel-byline">{' · '.join(b for b in byline if b)}</p>
@@ -147,7 +148,7 @@ def gap_label(years):
     return f'{years} years'
 
 
-def record_rows(config, records, lines):
+def record_rows(config, records, lines, species_id=None):
     """Build the paired timeline, reading panels and page scans in publication order."""
     ordered = sorted(records, key=lambda record: record['catalog']['sort_year'])
     groups_by_root = {}
@@ -190,8 +191,9 @@ def record_rows(config, records, lines):
           {gap_html}<span class="timeline-dot" aria-hidden="true"></span>
           <span class="tab-copy"><strong>{escape(author)}</strong><em>{escape(work)}, {escape(year)}</em>{topic}</span>
         </a>''')
+        studies = build_science.passage_studies(species_id, [e['id'] for e in editions] or [record_id]) if species_id else ''
         panels.append(passage_row(record, lines, number=number, total=total, labels=labels, portraits=portraits,
-                                  group=group, editions=editions))
+                                  group=group, editions=editions, studies=studies))
         scans.append(scan_figure(record, 'dossier-panel-' + key))
     return '\n'.join(tabs), '\n'.join(panels), scans, keys
 
@@ -308,7 +310,7 @@ def render(species, records):
     if not records:
         raise ValueError(f'{species["id"]}: a dossier needs at least one passage')
     lines = {}
-    source_tabs, source_panels, scans, keys = record_rows(config, records, lines)
+    source_tabs, source_panels, scans, keys = record_rows(config, records, lines, species['id'])
     default = config.get('default_source')
     if default and default not in keys:
         raise ValueError(f'{species["id"]}: default_source {default!r} is not a source-list entry')
@@ -333,5 +335,6 @@ def render(species, records):
         map_jump='<a class="record-map-jump" href="#places-map">Map ↓</a>' if has_map else '',
         default_source=default_index,
         source_tabs=source_tabs, source_panels=source_panels, gallery=gallery(config),
+        science=build_science.render(species['id'], records),
         tables=table_html, reading=further_reading(species['id']), notes=notes,
         reader_head=READER_HEAD if lines else '', reader_dialog=line_viewer(lines)))

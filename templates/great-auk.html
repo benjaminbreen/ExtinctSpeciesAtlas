@@ -14,7 +14,9 @@
   <script type="module" src="./main.js?v=record-2"></script>
   <script type="module" src="./auk-map.js"></script>
   <script type="module" src="./catalog.js"></script>
-<link rel="stylesheet" href="./ui.css?v=layout-1" /></head>
+<link rel="stylesheet" href="./ui.css?v=layout-1" />
+<link rel="stylesheet" href="./science.css" />
+<script type="module" src="./science.js"></script></head>
 <body data-page="detail" data-species="auk" data-default-source="2" class="auk-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page-shell">
@@ -58,6 +60,7 @@ $species_overview
       <section id="sources" class="catalog-section" aria-labelledby="catalog-title"><div class="section-intro"><div><span class="folio-label">Textual record</span><h2 id="catalog-title">Source index <span class="catalog-count">${source_count}</span></h2></div><p>Five transcribed records with edition references and links to the digitized originals.</p></div><div class="catalog-toolbar"><label for="catalog-sort">Sort <select id="catalog-sort"><option value="oldest">Oldest first</option><option value="newest">Newest first</option><option value="author">Author A–Z</option></select></label><div class="catalog-view" role="group" aria-label="Source view"><button type="button" data-catalog-view="list" aria-pressed="true">List</button><button type="button" data-catalog-view="cards" aria-pressed="false">Cards</button></div></div><ol id="source-catalog" class="catalog-list" data-view="list">
 ${source_index}
         </ol><p class="catalog-note">The index will expand as further passages are transcribed. <a href="./authorities.html">Browse the authorities ↗</a> · <a href="https://github.com/benjaminbreen/ExtinctSpeciesAtlas/issues" target="_blank" rel="noopener noreferrer">Suggest a passage ↗</a></p></section>
+$science
     </main>
     <footer class="site-footer"><span>Atlas of Historically Lost Species</span><a href="./index.html#index">Return to index ↗</a></footer>
   </div>

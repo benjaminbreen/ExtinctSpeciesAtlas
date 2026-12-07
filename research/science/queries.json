@@ -1,0 +1,16 @@
+{
+  "dodo": {"since": "2005-01-01", "terms": ["\"Raphus cucullatus\"", "dodo Mauritius", "\"Didus ineptus\""]},
+  "seacow": {"since": "2005-01-01", "terms": ["\"Hydrodamalis gigas\"", "\"Steller's sea cow\"", "\"Steller sea cow\""]},
+  "great-auk": {"since": "2000-01-01", "terms": ["\"Pinguinus impennis\"", "\"great auk\""]},
+  "silphium": {"since": "2000-01-01", "terms": ["silphium Cyrene", "silphion", "\"Ferula drudeana\""]},
+  "aurochs": {"since": "2010-01-01", "terms": ["\"Bos primigenius\" genome", "\"Bos primigenius\" ancient DNA", "aurochs extinction", "aurochs Holocene"], "max_pages": 2},
+  "solitaire": {"since": "2000-01-01", "terms": ["\"Pezophaps solitaria\"", "\"Rodrigues solitaire\""]},
+  "saddle": {"since": "2000-01-01", "terms": ["\"Cylindraspis\"", "Rodrigues tortoise"]},
+  "bluebuck": {"since": "2000-01-01", "terms": ["\"Hippotragus leucophaeus\"", "bluebuck"]},
+  "bluepigeon": {"since": "2000-01-01", "terms": ["\"Alectroenas nitidissimus\"", "\"Alectroenas nitidissima\"", "Mauritius blue pigeon"]},
+  "macaw": {"since": "2000-01-01", "terms": ["\"Ara tricolor\"", "\"Cuban macaw\""]},
+  "warrah": {"since": "2000-01-01", "terms": ["\"Dusicyon australis\"", "\"Falkland Islands wolf\"", "\"Falklands wolf\""]},
+  "mauritius-tortoises": {"since": "2000-01-01", "terms": ["\"Cylindraspis inepta\"", "\"Cylindraspis triserrata\"", "Mauritius giant tortoise"]},
+  "sheldgoose": {"since": "2000-01-01", "terms": ["\"Alopochen mauritiana\"", "\"Mauritius sheldgoose\"", "\"Mascarene sheldgoose\""]},
+  "mauritius-duck": {"since": "2000-01-01", "terms": ["\"Anas theodori\"", "\"Mascarene teal\"", "\"Mauritius duck\""]}
+}

@@ -1,0 +1,125 @@
+{
+  "species_id": "bluebuck",
+  "headlines": {
+    "hempel-2024-genome": "A high-coverage genome shows blue antelope numbers were low and declining for at least 400,000 years, making colonial-era hunting and land change the likely decisive factors.",
+    "plaxton-2023-specimens": "Of five further museum specimens tested, only the London frontlet NHMUK GERM 636e is a blue antelope, bringing the DNA-confirmed historical specimens to five.",
+    "hempel-2022-paleogenome": "Historical and early Holocene genomes date the blue–sable split to about 1.67 million years ago (1.48–1.86) and show low diversity since at least the early Holocene.",
+    "hempel-2021-specimens": "Mitochondrial genomes show that only four of ten putative blue antelope museum specimens belong to the species, and no complete skull among those tested does.",
+    "glenn-2020-paris": "Archival records, cut marks and horn-ring counts lead Glenn to conclude that the mounted blue antelope in Paris is the animal Levaillant shot in 1782.",
+    "espregueira-themudo-2018-mitogenome": "The first complete blue antelope mitochondrial genome places it as sister to the sable antelope, about 2.8 million years apart, with the roan outside both.",
+    "faith-2013-migration": "Fossil tooth age profiles suggest that blue antelope calved mainly in the winter-rainfall zone of the Cape and probably migrated east in summer.",
+    "kerley-2009-extinction": "Modelling suggests the pre-colonial blue antelope numbered about 370 animals in about 4,300 km²; the authors conclude colonial hunting delivered the final blow to an already non-viable population."
+  },
+  "atlas_passages": {
+    "hempel-2021-specimens": {
+      "add": [
+        "kolb-1719-troop-1708",
+        "pallas-1766-skins",
+        "lichtenstein-1803-leiden-skin"
+      ],
+      "evidence": "Introduction: 'P. Kolb 12 was the first to characterize it in more detail when he encountered it during his travels near Caledon in 1708' (ref. 12: Kolb, Caput Bonae Spei hodiernum, Nürnberg 1719; the atlas passage is Kolb's 1708 sighting on the way to the warm baths, p. 142). 'It was first formally described as Antilope leucophaea in 1766 by P. S. Pallas, based on several skins in The Hague 9' (ref. 9: Pallas, Miscellanea zoologica, 1766). 'Around 1800 ... the blue antelope went extinct 13, 14' (ref. 13: Lichtenstein, Reisen im südlichen Africa, Berlin 1811, the volume containing the atlas passage on the last animal shot in 1800)."
+    },
+    "hempel-2022-paleogenome": {
+      "add": [
+        "lichtenstein-1803-leiden-skin"
+      ],
+      "evidence": "Introduction: 'It went extinct ∼1800 AD (Lichtenstein 1811, 1814)'; reference list gives Lichtenstein 1811, Reisen im südlichen Africa in den Jahren 1803, 1804, 1805 und 1806 (Berlin: C. Salfeld), the work and volume of the atlas passage."
+    },
+    "hempel-2024-genome": {
+      "add": [
+        "lichtenstein-1803-leiden-skin"
+      ],
+      "evidence": "Introduction: the species is 'the only large African mammal species documented to have gone extinct since 1500.22,23'; ref. 22 is Lichtenstein (1811), Reisen im südlichen Africa (Berlin: C. Salfeld). Cited for the extinction, not quoted."
+    },
+    "plaxton-2023-specimens": {
+      "add": [
+        "lichtenstein-1803-leiden-skin"
+      ],
+      "evidence": "Introduction: the species was 'recorded more elaborately, albeit inaccurately, by Peter Kolb during his travels around South Africa (Kolb 1719)' (reference list: Kolb, Caput Bonae Spei hodiernum, Nürnberg 1719; cited generally, so the link is to the atlas's main Kolb passage); 'became extinct around 1799–1800 (Lichtenstein 1811, 1814)' (reference list: Lichtenstein 1811, Reisen im südlichen Africa)."
+    }
+  },
+  "specimens": [
+    {
+      "id": "nrm-590107",
+      "name": "Mounted skin (subadult male)",
+      "holder": "Swedish Museum of Natural History, Stockholm",
+      "catalogue": "NRM 590107",
+      "url": null,
+      "studies": [
+        "hempel-2021-specimens",
+        "hempel-2022-paleogenome",
+        "hempel-2024-genome"
+      ],
+      "evidence": "hempel-2021-specimens: Table 1 and 'Specimens analyzed' (received by A. U. Grill from C. P. Thunberg; donated 1829; source of the revised reference mitogenome MW222233). hempel-2022-paleogenome: Results, 'Sequencing Results' (3.44× nuclear genome from NRM 590107). hempel-2024-genome: STAR Methods, 'Experimental model' ('mounted skin (NRM 590107)'; 40× genome built from the extract and library of the 2021 study). plaxton-2023-specimens used its published mitogenome (MW222233) as a comparison but did not resample it."
+    },
+    {
+      "id": "nmw-st-715",
+      "name": "Mounted skin (the only known female)",
+      "holder": "Natural History Museum Vienna, Vienna",
+      "catalogue": "NMW ST 715",
+      "url": null,
+      "studies": [
+        "hempel-2021-specimens",
+        "plaxton-2023-specimens"
+      ],
+      "evidence": "hempel-2021-specimens: Fig. 1a caption and 'Specimens analyzed' (only known female; X-ray in 2017 showed no skull inside; partial mitogenome). plaxton-2023-specimens: Material and methods and Results (existing library re-captured; complete mitogenome; 'NHMUK GERM 636e and NMW ST 715 have identical sequences')."
+    },
+    {
+      "id": "rmnh-mam-20681a",
+      "name": "Premaxilla and mandible fragments",
+      "holder": "Naturalis Biodiversity Center, Leiden",
+      "catalogue": "RMNH.MAM.20681.a",
+      "url": "https://bioportal.naturalis.nl/en/specimen/RMNH.MAM.20681.a",
+      "studies": [
+        "hempel-2021-specimens",
+        "plaxton-2023-specimens"
+      ],
+      "evidence": "hempel-2021-specimens: Table 1 ('Leiden 1', premaxilla and mandible fragments, H. leucophaeus) and 'Specimens analyzed' (they 'may derive from the same specimen represented also by the mounted skin in this collection (RMNH.MAM.20681.b)'); the table names the mounted skin RMNH.MAM.20681.b as the lectotype. plaxton-2023-specimens: Results (hybridisation capture gave a complete mitogenome; possibly the same haplotype as NMW ST 715). The Naturalis record for RMNH.MAM.20681.a (skull, loose bones, Swellendam) itself carries the type status 'lectotype', so the holder and Hempel et al. attach the lectotype label to different parts of what may be one individual."
+    },
+    {
+      "id": "upszmc-78488",
+      "name": "Pair of horns with traces of fur",
+      "holder": "Museum of Evolution, Uppsala University, Uppsala",
+      "catalogue": "UPSZMC 78488",
+      "url": null,
+      "studies": [
+        "hempel-2021-specimens",
+        "espregueira-themudo-2018-mitogenome"
+      ],
+      "evidence": "hempel-2021-specimens: Table 1 and 'Specimens analyzed' (confirmed H. leucophaeus; received by Thunberg from D. F. Immelmann in 1781 according to Rookmaaker; the horns 'had already been used earlier to generate a mitochondrial genome of the blue antelope 23', i.e. espregueira-themudo-2018-mitogenome). The 2018 study was read in abstract only, which does not give the catalogue number; the identification of its specimen rests on Hempel et al. 2021."
+    },
+    {
+      "id": "nhmuk-germ-636e",
+      "name": "Frontlet with horns",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK GERM 636e",
+      "url": null,
+      "studies": [
+        "plaxton-2023-specimens"
+      ],
+      "evidence": "plaxton-2023-specimens: Material and methods, 'Specimens' (focus specimen; 'variously referred to in previous publications as NHMUK GERM 636c, NHMUK GERM 636e and NHMUK GMCM 105e'), Table 2 and Fig. 2 (only one of the five tested specimens to align with blue antelope; the study settles its identity). hempel-2021-specimens lists it among specimens not analysed (Lydekker's catalogue: 'provisionally referred to this species')."
+    },
+    {
+      "id": "mnhn-paris-mount",
+      "name": "Mounted skin",
+      "holder": "Muséum national d'Histoire naturelle, Paris",
+      "catalogue": "MNHN-ZM-MO-1994-1103",
+      "url": null,
+      "studies": [
+        "glenn-2020-paris"
+      ],
+      "evidence": "glenn-2020-paris: Fig. 1 and 'Physical details' (specimen examined in September 2018; about 112 cm at the withers; 28 horn rings; cut marks), concluding that it is Levaillant's animal. Glenn gives no catalogue number; the number is from hempel-2021-specimens, Table 1, which lists the Paris mount as not analysed. plaxton-2023-specimens counts it as very likely a blue antelope on morphology, without DNA confirmation."
+    },
+    {
+      "id": "nbc-rb4-d3",
+      "name": "Deciduous premolar from Nelson Bay Cave",
+      "holder": "Iziko Museums of South Africa, Cape Town",
+      "catalogue": "NBC RB4 D3",
+      "url": null,
+      "studies": [
+        "hempel-2022-paleogenome"
+      ],
+      "evidence": "hempel-2022-paleogenome: fig. 1C and Methods ('Only one sample from Nelson Bay Cave (NBC RB4 D3 …) yielded sufficient endogenous DNA'); dated 9,800–9,300 cal BP; the only fossil genome of the species (2.14×). The catalogue designation is as printed in the paper; it was not checked against an Iziko record."
+    }
+  ]
+}

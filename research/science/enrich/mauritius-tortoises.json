@@ -1,0 +1,77 @@
+{
+  "species_id": "mauritius-tortoises",
+  "headlines": {
+    "kehlmaier-2023-wio": "Ancient mitogenomes suggest the Mascarene tortoises came from Africa by way of now-sunken islands north-east of Madagascar, diverging about 27.5–4.5 million years ago.",
+    "kehlmaier-2019-mitogenomics": "Near-complete mitogenomes show <i>Cylindraspis</i> is an ancient lineage whose radiation began in the mid-Oligocene (mean 27.93 million years ago), before the present Mascarene islands existed.",
+    "le-2017-dispersal": "A reanalysis of available tortoise DNA supports <i>Cylindraspis</i> evolving in the Mascarenes since the early mid-Miocene after long-distance ocean dispersal, not human transport.",
+    "austin-2001-radiation": "Short ancient DNA sequences support five <i>Cylindraspis</i> species, with saddle-backed shells evolving independently on each of the three Mascarene islands.",
+    "cordelier-2026-carie": "Jaw ridges identify 34 <i>C. inepta</i> and 16 <i>C. triserrata</i> mandibles from Mare aux Songes, and the supraoccipital crest is proposed as diagnostic.",
+    "cordelier-2026-paleoproteomics": "Collagen peptides identified 214 of 216 Mare aux Songes tortoise bones to species and agreed with every identification made beforehand from the supraoccipital crest.",
+    "vandersluis-2014-taphonomy": "Femora from Mare aux Songes indicate whole carcasses buried in oxygen-poor sediment and a diet of C3 plants, with the two species differing in δ¹⁵N.",
+    "rijsdijk-2011-mortality": "Radiocarbon dates place the Mare aux Songes mass mortality at 4235–4100 cal. yr BP, during a megadrought that the island's tortoises and other vertebrates survived.",
+    "rijsdijk-2009-lagerstatte": "Giant tortoises make up 63% of individuals (294 of at least 461) in the mid-Holocene Mare aux Songes bone bed, which accumulated over several centuries."
+  },
+  "atlas_passages": {},
+  "specimens": [
+    {
+      "id": "testudo-schweigeri-holotype",
+      "name": "Holotype shell of <i>Testudo schweigeri</i> (juvenile, with horny scutes)",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK 1876.10.28.4; BMNH 1947.3.5.5 in the 2001 GenBank record",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2023-wio"
+      ],
+      "evidence": "kehlmaier-2023-wio: Results ('Our sequence from the type specimen of T. schweigeri (NHMUK 1876.10.28.4, juvenile of unknown provenance) clustered with a mitogenome from a C. triserrata'), described as the only known complete C. triserrata shell with scutes; mitogenome ENA OW244303. The same passage says this confirms the earlier identification by Austin and Arnold (2001) from a short mtDNA fragment. austin-2001-radiation: that short sequence is GenBank AF371248, but its voucher is given as 'BMNH 1947.3.5.5 Type specimen' (note 'synonym: Testudo schweigeri'), and kehlmaier-2019-mitogenomics labels it 'NHM(UK) 1947.3.5.5' (Fig. S6) without resampling it. The catalogue numbers disagree; NHM's records on GBIF list 1876.10.28.4 as the Testudo schweigeri type (a shell) and 1947.3.5.5 under Chelonoidis nigra. The Austin paper itself was not readable."
+    },
+    {
+      "id": "nhmuk-r3992-triserrata",
+      "name": "Subfossil bone, <i>C. triserrata</i>",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK R3992",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "austin-2001-radiation: cytochrome b sequence GenBank AF371249 (voucher 'BMNH R3992'). kehlmaier-2019-mitogenomics: the only C. triserrata near-complete mitogenome, LR697065 (Supplementary Information, p. 2; Fig. S5); its sequence matched Austin and Arnold's (p. 7)."
+    },
+    {
+      "id": "nhmuk-r3991",
+      "name": "Subfossil bone catalogued as <i>C. inepta</i>, identified as <i>C. triserrata</i> by Kehlmaier et al. 2019",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK R3991",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "kehlmaier-2019-mitogenomics: Supplementary Information, p. 8: 'morphologically identified as C. inepta'; Austin and Arnold (2001) could not obtain a cytochrome b sequence from it; the new complete cytochrome b sequence (ENA LR694550) 'unambiguously identified it as a C. triserrata' (Fig. S6). NHM's record on GBIF still lists it as C. inepta. The Austin paper was not readable; its failed attempt on this specimen is known only from Kehlmaier et al."
+    },
+    {
+      "id": "nhmuk-r4021-inepta",
+      "name": "Subfossil bone, <i>C. inepta</i>",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK R4021",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "austin-2001-radiation: cytochrome b sequence GenBank AF371250 (voucher 'BMNH R4021'). kehlmaier-2019-mitogenomics: C. inepta near-complete mitogenome LR697062 (Supplementary Information, p. 2; Fig. S5); sequence matched Austin and Arnold's (p. 7)."
+    },
+    {
+      "id": "nhmuk-2000-55-inepta",
+      "name": "Subfossil bone, <i>C. inepta</i>",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK 2000.55",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "austin-2001-radiation: cytochrome b sequence GenBank AF371251 (voucher 'BMNH 2000.55'). kehlmaier-2019-mitogenomics: C. inepta near-complete mitogenome LR697063 (Supplementary Information, p. 2; Fig. S5); sequence matched Austin and Arnold's (p. 7). NHM's record on GBIF gives the locality as a cave on Île aux Aigrettes, south-west Mauritius."
+    }
+  ]
+}

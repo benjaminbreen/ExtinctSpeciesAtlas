@@ -1,0 +1,32 @@
+{
+  "species_id": "warrah",
+  "headlines": {
+    "clark-2021-replacement": "Hair isotopes show the warrah ate a more marine, higher-trophic diet than the introduced foxes; the authors conclude the foxes may play similar roles but probably others as well.",
+    "hamley-2021-prehistoric": "The oldest warrah date (3396–3752 cal BP) and evidence the authors read as pre-European human visits reopen the disputed possibility that people brought the warrah.",
+    "meloro-2017-ecomorphology": "Skull and mandible shape group both <i>Dusicyon</i> species with Old World jackals, with weak convergence and a more carnivorous feeding morphology than other South American foxes.",
+    "austin-2013-origins": "Ancient DNA from mainland <i>Dusicyon avus</i> dates the warrah's separation to about 16,000 years ago (7,900–31,100), consistent with a crossing during the last glaciation.",
+    "slater-2009-evolutionary": "DNA from five museum specimens shows the warrah's closest living relative is the maned wolf, from which it split about 6.7 million years ago (4.2–8.9)."
+  },
+  "atlas_passages": {
+    "clark-2021-replacement": {
+      "add": [
+        "darwin-1838-zoology-prediction"
+      ],
+      "evidence": "Introduction: 'In the 19th century, Darwin (1838) noted that upland geese (Chloephaga picta) bred only on small outlying islands, attributing this to the threat of predation from FIWs'; reference: Darwin (1838), The zoology of the voyage of H.M.S. Beagle (Smith, Elder). The geese remark is in Darwin's signed note on Canis antarcticus in Mammalia, p. 9; the atlas passage is the close of the same note on p. 10."
+    }
+  },
+  "specimens": [
+    {
+      "id": "nhmuk-1837-3-15-47",
+      "name": "Specimen collected by Darwin on East Falkland",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK 1837.3.15.47",
+      "url": null,
+      "studies": [
+        "slater-2009-evolutionary",
+        "austin-2013-origins"
+      ],
+      "evidence": "slater-2009-evolutionary: main text says the five sampled specimens include 'one specimen collected by Darwin himself' but gives no catalogue numbers; the GenBank sequences submitted with the paper (GQ485608, GQ485612) carry the isolate name DAU_NHM_37.3.15.47. austin-2013-origins: Supplementary Table (D. australis NHM37.3.15.47, 1,069 bp) and Fig. 2, a reanalysis of the 2009 sequences, not a new sample. The NHM data portal API record for 1837.3.15.47 gives East Falkland, collector Charles R. Darwin, male, and type status holotype of Dusicyon darwini Thomas 1914. The portal web page for the record could not be opened (security check), so no URL is given. clark-2021-replacement sampled eight of the nine known skins, including NHM material, but its catalogue list (Table S1) was not seen."
+    }
+  ]
+}

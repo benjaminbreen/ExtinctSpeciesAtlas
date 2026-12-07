@@ -1,0 +1,725 @@
+{
+  "species_id": "aurochs",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "rosengren-2026-scandinavia",
+      "doi": "10.1177/09596836261477271",
+      "authors": [
+        "Erika Rosengren",
+        "Conor Rossi",
+        "Ola Magnell",
+        "Fredrik Hallgren",
+        "Jonas Ekström",
+        "Maria Mostadius",
+        "Lasse Vilien Sørensen",
+        "Mikkel-Holger S. Sinding"
+      ],
+      "year": 2026,
+      "title": "The immigration history and extinction dynamics of the Scandinavian aurochs (<i>Bos primigenius</i>)",
+      "journal": "The Holocene",
+      "volume": "36",
+      "issue": "12",
+      "pages": "1492–1507",
+      "url": "https://doi.org/10.1177/09596836261477271",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Mitogenomes of 11 Scandinavian aurochs analysed with published sequences (34 mitogenomes in all); 28 ancient bovine genomes including six Scandinavian, with two Scanian genomes (Ska1, Ska3) resequenced for runs-of-homozygosity analysis; radiocarbon dates of 108 aurochs specimens from eastern Denmark and southern Sweden; relative abundance, genomic sex and age-at-death data from Mesolithic bone assemblages on Zealand and in Scania.",
+      "summary": "The aurochs disappeared from southern Scandinavia thousands of years before its extinction in Poland, and the reasons have been debated. The authors combined ancient mitochondrial and nuclear DNA with modelled radiocarbon date frequencies, the share of aurochs in Mesolithic bone assemblages, and hunting age profiles, and compared these with palaeoenvironmental and archaeological evidence from southern Sweden and eastern Denmark.",
+      "findings": [
+        "All 11 Scandinavian aurochs belong to mitochondrial haplogroup P1 and share a maternal ancestor dated 18,200–12,500 cal BP; the authors read the data as colonisation from a Western European (Franco-Iberian) refugium, with limited contact with the mainland until the Danish-Swedish straits flooded around 8500–8000 cal BP.",
+        "The Scandinavian genomes are genetically drifted relative to mainland European aurochs, and the two Scanian genomes carry the highest total of runs of homozygosity among sampled aurochs (Ska1 918 Mb, Ska3 917 Mb), mostly short runs that the authors attribute to a historically small population rather than recent inbreeding; the inferences rest on two individuals.",
+        "Radiocarbon date frequencies (12,400–6450 cal BP) rise and then decline after a changepoint at 9268 cal BP, and aurochs fall steeply as a share of Mesolithic ungulate bones between 10,000 and 7800 cal BP; the authors link the decline to increasing forest, human settlement and hunting, while noting sampling biases.",
+        "The authors consider it increasingly likely that a small population persisted in southern Sweden until at least 6500 cal BP, and conclude that habitat degradation was the decisive factor, acting with genetic depletion and prolonged human pressure."
+      ],
+      "historical_sources": "The introduction notes that much of what is known about aurochs biology comes from documentary accounts of the last Polish population, citing van Vuure (2005).",
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "Sequence data (ENA project PRJEB107756)",
+          "repository": "European Nucleotide Archive",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB107756"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Version read: publisher PDF (CC BY) from the University of Copenhagen repository; received 19 April 2026, accepted 22 July 2026.",
+        "Material: Methods, Mitochondrial analysis ('a total of 34 mitogenomes, including 11 from Scandinavia'); Genomic analysis ('28 ancient bovine genomes above 0.06X, including six Scandinavian samples'); Fig. 5 caption ('radiocarbon dates of 108 aurochs specimens').",
+        "Haplogroup and colonisation: Results ('All 11 sampled Scandinavian aurochs belong to the socalled P1 mitochondrial haplogroup', 18,200–12,500 cal BP 95% HPD); Discussion, Initial colonisation (contact maintained 'until the final inundation of the DanishSwedish straits around 8500–8000 cal BP').",
+        "Drift and ROH: Results (Ska1 = 918 MB, Ska3 = 917 MB; 'attributable to a historically small Scandinavian aurochs population rather than recent inbreeding'); Fig. 4 caption; Discussion ('the demographic inferences are based on just two individuals').",
+        "Demography: Results (KDE 12,400–6450 cal BP; chpt 9268 cal BP; NISP decline 10,000–7800 cal BP); Discussion on sampling bias ('apparent patterns should be interpreted with caution').",
+        "Persistence and cause: Discussion, Persistence and disappearance ('a small population of aurochs persisted in Southern Sweden until at least 6500 cal BP'); 'habitat degradation, likely served as the decisive factor'; Conclusion.",
+        "Historical accounts: Introduction ('owing to documented accounts of the last remaining population (e.g. van Vuure, 2005)').",
+        "Dataset: Data availability statement gives PRJEB107756; ENA record title matches the article."
+      ]
+    },
+    {
+      "id": "cubric-curik-2026-adriatic",
+      "doi": "10.1111/mec.70449",
+      "authors": [
+        "Vlatka Cubric-Curik",
+        "Dinko Novosel",
+        "Zvonimir Mijadžiković",
+        "Ivana Keršić",
+        "Maja Ferenčaković",
+        "Siniša Radović",
+        "Aurélien Capitan",
+        "Mekki Boussaha",
+        "Jesper Stenderup",
+        "Ana Prohaska",
+        "Eske Willerslev",
+        "Ino Curik",
+        "Preston T. Miracle"
+      ],
+      "year": 2026,
+      "title": "Genomic Diversity of Aurochs From a Mediterranean Ice-Age Refugium",
+      "journal": "Molecular Ecology",
+      "volume": "35",
+      "issue": "13",
+      "pages": "e70449",
+      "url": "https://doi.org/10.1111/mec.70449",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "Two carpal bones of female aurochs from the Upper Palaeolithic cave of Šandalja (Istria, Croatia), directly radiocarbon dated to 14,847–14,163 and 11,825–11,361 cal BP; low-coverage genomes (0.052× and 0.078×) and near-complete mitogenomes, compared with 167 mitochondrial sequences and 20 aurochs genomes from Rossi et al. (2024).",
+      "summary": "Little genetic data existed for aurochs that survived the Last Glacial Maximum in south-eastern Europe. The authors sequenced two directly dated aurochs from Šandalja on the edge of the former Great Adriatic Plain and placed them in mitochondrial and genome-wide comparisons with other ancient aurochs and cattle.",
+      "findings": [
+        "Both specimens fall in mitochondrial haplogroup P but outside the main P sub-haplogroup found in most ancient aurochs and in modern cattle; one belongs to an 'alternative' P lineage whose split from the main lineage is dated about 26.8–19.4 ka, and the placement of the other varies between analyses.",
+        "At the genome-wide level the two Šandalja aurochs group with Late Pleistocene and Early Holocene aurochs from Italy, which the authors read as a regional Adriatic–Italian population, possibly connected across the now-submerged Great Adriatic Plain.",
+        "The authors suggest this Adriatic lineage contributed little, if anything, to the maternal ancestry of modern European cattle, and stress that the conclusions rest on two low-coverage specimens."
+      ],
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "Mitochondrial consensus sequences and genomic data",
+          "repository": "ANGEN, University of Zagreb Faculty of Agriculture",
+          "url": "https://angen.agr.hr/en/318/Cubric-Curik+et+al.+%282026.%29+Molecular+Ecology+-+data"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Version read: open-access article PDF from the Cambridge repository (journal layout, 'OPEN ACCESS'); received 19 December 2025, accepted 10 June 2026. Also in PMC (PMC13315516).",
+        "Material and dates: Methods 2.1 (SA5 right carpal 2+3, 11,825–11,361 cal BP; SA6 right carpal 4, 14,847–14,163 cal BP; direct dates show stratigraphic mixing); Results 3.1 (both female; coverage 0.052× and 0.078×).",
+        "Mitogenomes: Results 3.2 ('alternative' P sub-haplogroup; split 'approximately 26.8–19.4 ky BP'; HRV_SA6_14757 'generally placed outside both' sub-haplogroups, position 'varied across analytical models').",
+        "Autosomal: Results 3.3 and Fig. 3 (22 aurochs, 1,634,099 SNPs; Italian and Istrian aurochs 'formed a relatively homogeneous group'); Abstract ('should be interpreted cautiously').",
+        "Contribution to cattle: Discussion ('contributed little, if at all, to the maternal ancestry of modern European cattle').",
+        "Dataset: Data Availability Statement gives the angen.agr.hr page; the URL redirects to a page titled 'Cubric-Curik et al. (2026.) Molecular Ecology - data'."
+      ]
+    },
+    {
+      "id": "rossi-2024-genomes",
+      "doi": "10.1038/s41586-024-08112-6",
+      "authors": [
+        "Conor Rossi",
+        "Mikkel-Holger S. Sinding",
+        "Victoria E. Mullin",
+        "Amelie Scheu",
+        "Jolijn A. M. Erven",
+        "Marta Pereira Verdugo",
+        "Kevin G. Daly",
+        "Marta Maria Ciucani",
+        "Valeria Mattiangeli",
+        "Matthew D. Teasdale",
+        "Deborah Diquelou",
+        "Aurélie Manin",
+        "Pernille Bangsgaard",
+        "Matthew Collins",
+        "Tom C. Lord",
+        "Viktor Zeibert",
+        "Roberto Zorzin",
+        "Michael Vinter",
+        "Zena Timmons",
+        "Andrew C. Kitchener",
+        "Martin Street",
+        "Ashleigh F. Haruda",
+        "Kristina Tabbada",
+        "Greger Larson",
+        "Laurent A. F. Frantz",
+        "Birgit Gehlen",
+        "Francesca Alhaique",
+        "Antonio Tagliacozzo",
+        "Mariagabriella Fornasiero",
+        "Luca Pandolfi",
+        "Nadezhda Karastoyanova",
+        "Lasse Sørensen",
+        "Kirill Kiryushin",
+        "Jonas Ekström",
+        "Maria Mostadius",
+        "Aurora Grandal-d’Anglade",
+        "Amalia Vidal-Gorosquieta",
+        "Norbert Benecke",
+        "Claus Kropp",
+        "Sergei P. Grushin",
+        "M. Thomas P. Gilbert",
+        "Ilja Merts",
+        "Viktor Merts",
+        "Alan K. Outram",
+        "Erika Rosengren",
+        "Pavel Kosintsev",
+        "Mikhail Sablin",
+        "Alexey A. Tishkin",
+        "Cheryl A. Makarewicz",
+        "Joachim Burger",
+        "Daniel G. Bradley"
+      ],
+      "year": 2024,
+      "title": "The genomic natural history of the aurochs",
+      "journal": "Nature",
+      "volume": "635",
+      "issue": "8037",
+      "pages": "136–141",
+      "url": "https://doi.org/10.1038/s41586-024-08112-6",
+      "open_access": false,
+      "topic": "genetics",
+      "material": "Genomes of 38 aurochs (33 newly reported) from across Eurasia and North Africa, dating from more than 47,000 to 4,000 cal BP (0.06–22.47×, mean 3.9×), with 8 new Central Asian ancient cattle genomes and published ancient and modern cattle; whole mitogenomes, X and Y chromosomes, and imputed genotypes for 43 genomes above 0.5×.",
+      "summary": "The authors set out to reconstruct the population history of the wild aurochs across its range and its contribution to domestic cattle. They analysed ancient genomes with clustering, admixture-graph, coalescent (MSMC2, PSMC), runs-of-homozygosity and dated mitochondrial phylogenies.",
+      "findings": [
+        "The genomes fall into four ancestries, European, Southwest Asian, North Asian and South Asian (the last represented by <i>Bos indicus</i>); North Asian and European–Southwest Asian aurochs diverged about 89–63 ka and remained separate until mixing in the Holocene.",
+        "Although aurochs reached Europe about 650 ka, all sampled genomes coalesce within the last glaciation; the two oldest German genomes (over 46 ka) carry about 3% ancestry from an unsampled basal population and a highly divergent mitochondrial haplogroup (G).",
+        "European aurochs went through the more severe bottleneck during the Last Glacial Maximum, retreated to refugia in Franco-Iberia, Italy and the Balkans, and western Europe was recolonised mainly from the Franco-Iberian refugium; the Alps probably limited northward gene flow from Italy.",
+        "Domestication drew on a small number of Southwest Asian aurochs around 11 ka (over 98% of cattle mtDNA falls in haplogroups T and Q), followed by early, widespread and male-biased introgression from each aurochs ancestry into cattle."
+      ],
+      "historical_sources": "The introduction cites the death of the last aurochs cow in Poland in AD 1627, the shooting of the last bull seven years earlier, and the use of aurochs horns as royal hunting horns and drinking vessels; no historical text is analysed.",
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "Sequence reads and alignments of new data (ENA project PRJEB75467)",
+          "repository": "European Nucleotide Archive",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75467"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Version read: publisher PDF (version of record) in the University of Groningen repository; received 3 May 2024, accepted 25 September 2024, published online 30 October 2024. Publisher page not open access.",
+        "Material: main text ('38 (33 newly reported) aurochs specimens ... more than 47,000 cal. bp to 4,000 cal. bp; 0.06–22.47×, mean 3.9×'; 8 Central Asian cattle genomes); 'Forty-three (25 wild, 18 domesticated) ... more than 0.5×'.",
+        "Four ancestries and North Asian split: Abstract; 'Divergent demography' and Fig. 3 ('North Asian genomes diverged from European and Southwest Asian genomes 89–63 ka'); final summary paragraph.",
+        "Archaic input: 'European archaic introgression' section ('additional minor (3%) input into these pre-LGM genomes from an unsampled basal population'; haplogroup G).",
+        "LGM and recolonisation: Abstract ('retreating to southern refugia before recolonizing from Iberia'); 'Dynamic genetic geography' ('the Alps are likely to have formed a barrier'); Fig. 4c and ROH text.",
+        "Domestication: 'Domestication of the aurochs' ('more than 98% of sampled ancient and modern B. taurus mtDNA falls into just two such clades'; 'The introgression was male biased').",
+        "Historical: Introduction ('the death of the last cow in ad 1627 in Poland. The last bull had been shot seven years earlier').",
+        "Dataset: Data availability ('available through the ENA under accession number PRJEB75467'); ENA record title matches the article."
+      ]
+    },
+    {
+      "id": "hou-2024-eastasia",
+      "doi": "10.1016/j.scib.2024.09.016",
+      "authors": [
+        "Jiawen Hou",
+        "Xiwen Guan",
+        "Xiaoting Xia",
+        "Yang Lyu",
+        "Xin Liu",
+        "Yuri Mazei",
+        "Ping Xie",
+        "Fengqin Chang",
+        "Xiaonan Zhang",
+        "Jialei Chen",
+        "Xinyi Li",
+        "Fengwei Zhang",
+        "Liangliang Jin",
+        "Xiaoyu Luo",
+        "Mikkel-Holger S. Sinding",
+        "Xin Sun",
+        "Alessandro Achilli",
+        "Nicola Rambaldi Migliore",
+        "Dongju Zhang",
+        "Johannes A. Lenstra",
+        "Jianlin Han",
+        "Qiaomei Fu",
+        "Xinyi Liu",
+        "Xiaoming Zhang",
+        "Ningbo Chen",
+        "Chuzhao Lei",
+        "Hucai Zhang"
+      ],
+      "year": 2024,
+      "title": "Evolution and legacy of East Asian aurochs",
+      "journal": "Science Bulletin",
+      "volume": "69",
+      "issue": "21",
+      "pages": "3425–3433",
+      "url": "https://doi.org/10.1016/j.scib.2024.09.016",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "Sixty radiocarbon-dated bovine remains from the Songnen Plain and one from the YWY site in north-east China (43.27–3.59 cal ka BP); ancient DNA from 19, giving 16 aurochs genomes and mitogenomes and three steppe bison mitogenomes; seven aurochs genomes above 0.01× compared with published aurochs and 253 ancient and modern cattle.",
+      "summary": "The genetic place of East Asian aurochs, and whether they contributed to domestic cattle, had not been examined with genomes. The authors sequenced aurochs from north-east China and compared them with aurochs from Europe, the Near East and Africa and with ancient and modern cattle.",
+      "findings": [
+        "All East Asian aurochs mitogenomes belong to haplogroup C, subdivided here into C1–C3, with divergence from other aurochs estimated at about 150 ka; the female effective population size rose after the Last Glacial Maximum, around 12 ka, and declined sharply from about 3 ka, which the authors attribute to overhunting and habitat loss.",
+        "Nuclear genomes show East Asian aurochs to be markedly divergent from European, Near Eastern and African aurochs; on this basis the authors propose classifying them as a separate subspecies, <i>B. p. sinensis</i>.",
+        "About 3%–7% of the ancestry of Late Neolithic Shimao cattle (about 3.9 ka) is modelled as coming from north-east Asian aurochs, and modern Tibetan breeds share more alleles with them, which the authors read as introgression into early East Asian cattle."
+      ],
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Version read: publisher version (CC BY) from the Utrecht University repository; available online 19 September 2024.",
+        "Material: Section 3.1 (60 remains; AMS dates 43.27–3.59 cal ka BP; 'Among these well-dated samples, 19 were selected for aDNA analysis'); Methods ('Sixteen remains were successfully aligned' to cattle; three to bison); Section 3.2 (seven genomes >0.01×; 253 cattle).",
+        "Haplogroup C, divergence and population size: Section 3.1 ('approximately 150 ka BP'; increase 'approximately 12 ka BP'; 'sharp decline ... around 3 ka BP, can be attributed to overhunting and habitat loss').",
+        "Divergence and subspecies: Section 3.2, Fig. 2; Discussion ('supports the taxonomic classification of the East Asian aurochs as an aurochs subspecies, designated as B. p. sinensis Zhang').",
+        "Shimao and Tibetan cattle: Section 3.2 ('3%–7% of Shimao cattle ancestry was derived from NEA aurochs'); Fig. 3.",
+        "Datasets: no data-availability statement found in the repository copy; accession numbers for the new sequences not located, so none listed."
+      ]
+    },
+    {
+      "id": "rosengren-2024-isotopes",
+      "doi": "10.1016/j.palaeo.2024.112257",
+      "authors": [
+        "Erika Rosengren",
+        "Ola Magnell"
+      ],
+      "year": 2024,
+      "title": "Ungulate niche partitioning and behavioural plasticity of aurochs in Early Holocene southern Scandinavia revealed by stable isotope analysis of bone collagen",
+      "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "volume": "648",
+      "issue": "",
+      "pages": "112257",
+      "url": "https://doi.org/10.1016/j.palaeo.2024.112257",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "Radiocarbon dates and carbon and nitrogen stable isotopes of bone collagen from aurochs, European bison, red deer and elk in southern Scandinavia, with molecular sex identification of aurochs (sample numbers not given in the abstract).",
+      "summary": "The study asks how the climatic and vegetation changes of the Early Holocene affected the feeding ecology of large herbivores in southern Scandinavia. The authors compared dated isotope values across four species and used genetic sexing to interpret differences among aurochs.",
+      "findings": [
+        "The species changed their diets at different times, and the authors attribute the trends in foraging and habitat use to the shift from open landscape to forest.",
+        "Molecular sex information was used to explain intraspecific differences in aurochs isotope values.",
+        "The authors conclude that environmental change and/or competition contributed to the local extinction of European bison and altered the niches of the remaining species, with overlap among cervids and partitioning between cervids and aurochs."
+      ],
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read: OpenAlex abstract only; ScienceDirect returned 403 and the Lund repository record has no file. Licence CC BY 4.0 (Crossref).",
+        "Diachronic change and forest: Abstract ('can be attributed to the directional vegetation change from open landscape to forest').",
+        "Sex: Abstract ('Molecular sex information is utilised in the study of aurochs').",
+        "Bison and niche partitioning: Abstract ('niche overlap (cervids) and partitioning (between cervids and aurochs)').",
+        "Later use: {rosengren-2026-scandinavia} (Discussion) summarises this study as showing more negative δ13C in aurochs from about 8000 cal BP, read as grazing in dense forest; not checked in this paper."
+      ]
+    },
+    {
+      "id": "kosintsev-2023-kazakhstan",
+      "doi": "10.1134/s1062359023070154",
+      "authors": [
+        "P. A. Kosintsev",
+        "A. Z. Beisenov",
+        "D. O. Gimranov"
+      ],
+      "year": 2023,
+      "title": "Finding the Aurochs (<i>Bos primigenius</i> Bojanus 1825) in the Late Holocene of Asia",
+      "journal": "Biology Bulletin",
+      "volume": "50",
+      "issue": "7",
+      "pages": "1423–1428",
+      "url": "https://doi.org/10.1134/s1062359023070154",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "A single lower third molar (m3) of a large <i>Bos</i>, 47.3 mm long, from the Late Holocene (Subatlantic 1) archaeological site of Abylay, Kazakhstan (49.15° N, 75.07° E), compared with Holocene aurochs teeth from Europe and Middle and Late Holocene cattle teeth from Eastern Europe and Western Siberia.",
+      "summary": "The authors examine whether a large bovine tooth from a Late Holocene site in central Kazakhstan belonged to an aurochs or to domestic cattle, by comparing its length with measured teeth of both. The identification rests on size alone.",
+      "findings": [
+        "The Abylay tooth is noticeably larger than those of Middle and Late Holocene cattle and similar in size to Holocene aurochs teeth, and the authors attribute it to an aurochs.",
+        "The authors conclude that the aurochs lived in the Kazakh Uplands during the Late Holocene (Subatlantic 1), and suggest this was the last area inhabited by aurochs in Asia."
+      ],
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read: OpenAlex abstract only; publisher page paywalled.",
+        "Tooth and comparison: Abstract ('The tooth, 47.3 mm in length ... noticeably larger than that of the cattle and similar to the size of the teeth of the aurochs').",
+        "Conclusion: Abstract ('This seems to have been the last area inhabited by aurochs in Asia').",
+        "Volume 50(7) is dated December 2023 (Crossref)."
+      ]
+    },
+    {
+      "id": "boev-2021-bulgaria",
+      "doi": "10.37520/lynx.2021.010",
+      "authors": [
+        "Zlatozar Boev"
+      ],
+      "year": 2021,
+      "title": "The last <i>Bos primigenius</i> survived in Bulgaria (Cetartiodactyla: Bovidae)",
+      "journal": "Lynx, n. s. (Praha)",
+      "volume": "52",
+      "issue": "1",
+      "pages": "139–142",
+      "url": "https://doi.org/10.37520/lynx.2021.010",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "The proximal third of one horn-core (basal diameters 100.6 × 83.6 mm, fragment about 270 mm long) with axe cut-marks, excavated in 2020 in central Sofia (Exarch Joseph Street 35) from a layer the excavator assigned to the second half of the 17th to first half of the 18th century; National Museum of Natural History, Sofia.",
+      "summary": "The author reports a horn-core from late Ottoman-period deposits in Sofia and identifies it as aurochs by its size relative to the small-horned domestic cattle from the same layer and to published aurochs horn-core diameters. The date rests on the archaeological layer; no direct radiocarbon date is reported.",
+      "findings": [
+        "The horn-core's basal diameter falls between van Vuure's ranges for aurochs bulls (10–18 cm) and cows (7–10 cm) and is much larger than horn-cores of contemporary brachycerous cattle from the same layer; the author considers the identification beyond doubt.",
+        "On the excavator's layer dating, the author places the deposition in the 18th century and argues that aurochs survived in the forested mountains around the Sofia Valley about a century after the last recorded Polish aurochs of 1627.",
+        "Citing earlier Bulgarian finds, the author states that aurochs survived at least until the 16th century in the Preslav Mountains and until the 16th–18th centuries in the foothills around the Sofia Valley."
+      ],
+      "historical_sources": "The note takes the 1627 Polish date from Łukaszewicz (1952, 1958) and suggests that Ottoman archival documents could yield further information on aurochs in Bulgaria, but analyses no historical text.",
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Version read: PDF from the National Museum Prague publications site. The printed issue is dated 2021; Crossref gives 2022.",
+        "Specimen and dating: p. 139 ('excavated in a layer of deposits of the second half of the 17th century to the first half of the 18th century AD'; 'suggests deposition of the find to the 18th century'); dating information 'provided by the archaeologist'. No radiocarbon date reported.",
+        "Measurements and identification: p. 140 (100.6 mm and 83.6 mm; bulls 10–18 cm, cows 7–10 cm; 'The identification of the finding is beyond doubt'; axe cut-marks).",
+        "Survival claim: Abstract ('survived in the Central Balkans a century later than the reported known date (1627)'); p. 141.",
+        "Earlier Bulgarian finds: p. 141 ('until the 16th century in the Preslav Mts.' and 'until the 16th–18th century in the foothills of the mountains surrounding the Sofia Valley')."
+      ]
+    },
+    {
+      "id": "hofman-kaminska-2019-isotopes",
+      "doi": "10.1111/gcb.14733",
+      "authors": [
+        "Emilia Hofman-Kamińska",
+        "Hervé Bocherens",
+        "Dorothée G. Drucker",
+        "Ralph M. Fyfe",
+        "Witold Gumiński",
+        "Daniel Makowiecki",
+        "Martina Pacher",
+        "Giedrė Piličiauskienė",
+        "Tomasz Samojlik",
+        "Jessie Woodbridge",
+        "Rafał Kowalczyk"
+      ],
+      "year": 2019,
+      "title": "Adapt or die—Response of large herbivores to environmental changes in Europe during the Holocene",
+      "journal": "Global Change Biology",
+      "volume": "25",
+      "issue": "9",
+      "pages": "2915–2930",
+      "url": "https://doi.org/10.1111/gcb.14733",
+      "open_access": false,
+      "topic": "ecology",
+      "material": "Carbon and nitrogen stable isotopes of bone collagen from Holocene moose, European bison and aurochs in Central and Eastern Europe (sample numbers not given in the abstract), analysed against sample age, longitude, elevation and forest cover.",
+      "summary": "The study tracks how the habitat use and diet of three large herbivores responded to forest expansion and human land clearance through the Holocene. The authors compared isotope values over time and tested which environmental factors explained their variation.",
+      "findings": [
+        "All three species show significant shifts in δ13C from more open foraging habitats in the Early and pre-Neolithic Holocene to more forested ones in the Neolithic and Late Holocene; the shift was strongest in bison and smallest in aurochs.",
+        "Variation in aurochs isotope values was explained by time, longitude and forest cover.",
+        "The authors conclude that forests served as a refugial habitat for bison and aurochs from the Neolithic onwards, and that flexible foraging was the key to survival of large herbivores in Holocene conditions."
+      ],
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read: OpenAlex abstract only; the accepted manuscript in the Plymouth repository returned 403.",
+        "δ13C shift: Abstract ('This shift was strongest in European bison ... more limited in moose, and the least in aurochs').",
+        "Factors: Abstract ('time, longitude and forest cover in aurochs').",
+        "Refuge and flexibility: Abstract ('forests playing a major role as a refugial habitat since the Neolithic, particularly for European bison and aurochs')."
+      ]
+    },
+    {
+      "id": "bro-jorgensen-2018-horns",
+      "doi": "10.1016/j.jas.2018.09.001",
+      "authors": [
+        "Maiken Hemme Bro-Jørgensen",
+        "Christian Carøe",
+        "Filipe G. Vieira",
+        "Sofia Nestor",
+        "Ann Hallström",
+        "Kristian M. Gregersen",
+        "Vivian Etting",
+        "M. Thomas P. Gilbert",
+        "Mikkel-Holger S. Sinding"
+      ],
+      "year": 2018,
+      "title": "Ancient DNA analysis of Scandinavian medieval drinking horns and the horn of the last aurochs bull",
+      "journal": "Journal of Archaeological Science",
+      "volume": "99",
+      "issue": "",
+      "pages": "47–54",
+      "url": "https://doi.org/10.1016/j.jas.2018.09.001",
+      "open_access": false,
+      "topic": "specimens",
+      "material": "Material from the horn attributed to the last aurochs bull (died 1620) and from five medieval Scandinavian drinking horns attributed to aurochs on the basis of size; near-complete mitochondrial genomes of 15,063–16,338 nucleotides.",
+      "summary": "Medieval drinking horns and the horn of the last known aurochs bull are among the few surviving objects that may come from late aurochs. The authors sequenced mitochondrial genomes from these horns and placed them in a phylogeny of aurochs and cattle.",
+      "findings": [
+        "Three of the drinking horns carry the European aurochs mitochondrial haplogroup P.",
+        "Two drinking horns and the horn of the last aurochs bull carry haplogroup T, typical of modern domestic taurine cattle.",
+        "The authors conclude that the last European aurochs likely underwent some admixture with domestic cattle, and that drinking horns are a useful source of aurochs DNA."
+      ],
+      "historical_sources": "The study analyses surviving historical objects: medieval drinking horns and the horn ascribed to the last aurochs bull, which the abstract dates to his death in 1620.",
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read: abstract only (Semantic Scholar/Crossref record). The listed Zenodo copy has been deleted (record 3497974, status 410) and the Royal Library repository PDF returned 403.",
+        "Material: Abstract ('between 15063 and 16338 nucleotides'; 'the horn of the last aurochs bull (died in 1620) as well as five medieval period Scandinavian drinking horns that have been attributed to aurochs based on their size').",
+        "Haplogroups: Abstract ('three drinking horns carry European aurochs haplotype P, while two of the drinking horns and the horn of the last aurochs bull carry modern domestic taurine cattle T haplotypes').",
+        "Admixture: Abstract ('the last European aurochs likely underwent a degree of admixture with domestic cattle').",
+        "Not checked: where the horn is held, how its attribution to the last bull is documented, and sequence accessions."
+      ]
+    },
+    {
+      "id": "crees-2016-range",
+      "doi": "10.1098/rspb.2015.2152",
+      "authors": [
+        "Jennifer J. Crees",
+        "Chris Carbone",
+        "Robert S. Sommer",
+        "Norbert Benecke",
+        "Samuel T. Turvey"
+      ],
+      "year": 2016,
+      "title": "Millennial-scale faunal record reveals differential resilience of European large mammals to human impacts across the Holocene",
+      "journal": "Proceedings of the Royal Society B: Biological Sciences",
+      "volume": "283",
+      "issue": "1827",
+      "pages": "20152152",
+      "url": "https://doi.org/10.1098/rspb.2015.2152",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "About 18,700 zooarchaeological records of 15 large mammal species in Europe over the last 11,700 years, including 1,699 aurochs records, grouped into seven archaeological periods from the Mesolithic to the Late Medieval (AD 1000–1500).",
+      "summary": "The study reconstructs Holocene range change in Europe's large mammals to see when and how fast human pressure reduced them. For each period the authors mapped the extent of occurrence from archaeological records and compared it with bootstrapped expectations to control for sample size.",
+      "findings": [
+        "The aurochs range shows a statistically significant decline from the Iron Age onwards.",
+        "The authors estimate that the total extinction of wild aurochs and bison across Europe took about 3000 years from the first evidence of range decline.",
+        "Herbivores declined significantly more than carnivores, and the authors suggest that habitat loss drove the declines in large herbivores such as aurochs."
+      ],
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "Records in map form, electronic supplementary material figure S2",
+          "repository": "Journal supplementary material",
+          "url": "https://doi.org/10.1098/rspb.2015.2152"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Version read: PMC full text (PMC4822451), via a fetch tool that summarised the page; the quoted phrases below are from that output, and the article PDF was not opened.",
+        "Material: Section 2a ('approximately 18 670' records); Table 1 aurochs records by period (232, 666, 329, 152, 113, 108, 99; total 1,699 is a sum of these); Section 2b periods; historical era after AD 1500 excluded.",
+        "Decline: Results ('aurochs experienced a statistically significant decline from the Iron Age').",
+        "3000 years: Discussion ('Total extinction of wild populations of aurochs and bison across Europe took approximately 3000 years').",
+        "Herbivores and habitat loss: Abstract; Discussion.",
+        "Dataset: Data accessibility ('uploaded in map form as part of the electronic supplementary material figure S2'); no separate repository."
+      ]
+    },
+    {
+      "id": "park-2015-genome",
+      "doi": "10.1186/s13059-015-0790-2",
+      "authors": [
+        "Stephen D. E. Park",
+        "David A. Magee",
+        "Paul A. McGettigan",
+        "Matthew D. Teasdale",
+        "Ceiridwen J. Edwards",
+        "Amanda J. Lohan",
+        "Alison Murphy",
+        "Martin Braud",
+        "Mark T. Donoghue",
+        "Yuan Liu",
+        "Andrew T. Chamberlain",
+        "Kévin Rue-Albrecht",
+        "Steven Schroeder",
+        "Charles Spillane",
+        "Shuaishuai Tai",
+        "Daniel G. Bradley",
+        "Tad S. Sonstegard",
+        "Brendan J. Loftus",
+        "David E. MacHugh"
+      ],
+      "year": 2015,
+      "title": "Genome sequencing of the extinct Eurasian wild aurochs, <i>Bos primigenius</i>, illuminates the phylogeography and evolution of cattle",
+      "journal": "Genome Biology",
+      "volume": "16",
+      "issue": "1",
+      "pages": "234",
+      "url": "https://doi.org/10.1186/s13059-015-0790-2",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "The proximal half of an aurochs humerus (CPC98) from Carsington Pasture Cave, Derbyshire, England, radiocarbon dated to 6,738 ± 68 cal BP; whole-genome sequence at mean depth 6.23× and mitogenome at 158×, compared with genomes of 81 modern cattle and SNP-array data from over 1,200 modern animals.",
+      "summary": "This was the first nuclear genome of an aurochs analysed in depth. The authors asked where the British aurochs sits relative to modern taurine cattle, whether wild aurochs contributed to early domestic herds in Britain, and which genes changed under domestication.",
+      "findings": [
+        "In phylogenetic and principal-component analyses the British aurochs is an outgroup to all modern taurine cattle (100% bootstrap support), supporting a predominantly Near Eastern origin of European cattle.",
+        "Traditional British and Irish breeds such as Highland, Dexter, Kerry, Welsh Black and White Park share more variants with this aurochs than other European cattle do, which the authors interpret as local gene flow from British aurochs into the ancestors of these breeds.",
+        "Genes showing evidence of selection in the taurine lineage are enriched for neurobiology, growth, metabolism and immunity; the selection-scan results did not survive correction for multiple testing and are described as suggestive."
+      ],
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "CPC98 aurochs sequence reads and alignment (BioProject PRJNA294709)",
+          "repository": "NCBI BioProject",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA294709"
+        },
+        {
+          "label": "Additional file 2: Variant effect predictor results",
+          "repository": "Figshare (Springer Nature)",
+          "url": "https://springernature.figshare.com/articles/dataset/Additional_file_2_of_Genome_sequencing_of_the_extinct_Eurasian_wild_aurochs_Bos_primigenius_illuminates_the_phylogeography_and_evolution_of_cattle/4329536/1",
+          "doi": "10.6084/m9.figshare.c.3600032_d2.v1"
+        }
+      ],
+      "qualification": "{rossi-2024-genomes} confirms aurochs introgression into cattle and finds it widespread and male-biased across Eurasia.",
+      "read": "full text",
+      "evidence": [
+        "Version read: Europe PMC full-text XML (PMC4620651).",
+        "Specimen: Background ('radiocarbon dated to 6,738 ± 68 calibrated (cal.) years before present'); Methods, Archaeological specimen details (proximal half of a humerus, chamber 3, Carsington Pasture Cave). Abstract rounds to 'approximately 6,750-year-old'.",
+        "Coverage: Results, Aurochs genome sequence coverage ('mean sequencing depth of 6.23×'; mtDNA '158.06×').",
+        "Outgroup: Results ('an outgroup—with 100 % bootstrap support—to the entire modern B. taurus clade').",
+        "British/Irish gene flow: Results, Hybridization section ('most apparent in traditional or landrace cattle breeds of Scottish, Irish, Welsh and English origin'); Fig. 5–6; note that three-population tests found no significant admixture.",
+        "Selection: Results, Functional analyses ('these results should be considered suggestive').",
+        "Datasets: Data availability ('NCBI BioProject Repository (project number: PRJNA294709)'); ENA mirror shows 'Bos primigenius isolate:CPC98 Raw sequence reads'. Figshare item is labelled IsSupplementTo this DOI in DataCite."
+      ]
+    },
+    {
+      "id": "wright-2015-size",
+      "doi": "10.1016/j.jas.2014.11.021",
+      "authors": [
+        "Elizabeth Wright",
+        "Sarah Viner-Daniels"
+      ],
+      "year": 2015,
+      "title": "Geographical variation in the size and shape of the European aurochs (<i>Bos primigenius</i>)",
+      "journal": "Journal of Archaeological Science",
+      "volume": "54",
+      "issue": "",
+      "pages": "8–22",
+      "url": "https://doi.org/10.1016/j.jas.2014.11.021",
+      "open_access": false,
+      "topic": "body-size",
+      "material": "Published and recorded biometrical data (bone and tooth measurements) for aurochs from sites across Europe, and an aurochs population from Ilford, Essex (UK), dated to Marine Isotope Stage 7.",
+      "summary": "Aurochs and domestic cattle overlap in size, and earlier morphological studies were patchy, so zooarchaeologists often compare their finds with aurochs from unrelated regions or periods. The authors survey aurochs measurements across Europe to describe geographical variation in size and shape.",
+      "findings": [
+        "The authors argue that comparative data for identifying aurochs should come from the same geographical and climatic setting as the material being studied.",
+        "They propose a set of standard measurements from the Ilford aurochs population for use in identifying wild cattle."
+      ],
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read: abstract only, from the AGRIS record (paraphrased by a fetch tool); the abstract is withheld from OpenAlex and Semantic Scholar, and the article is paywalled. The specific size and shape patterns reported in the body were not seen.",
+        "Comparative data: Abstract (geographically and climatically appropriate comparison data).",
+        "Ilford standard: Abstract ('standard' measurements from Ilford, Essex, dated to MIS 7)."
+      ]
+    },
+    {
+      "id": "bejenaru-2013-romania",
+      "doi": "10.1177/0959683612465448",
+      "authors": [
+        "Luminita Bejenaru",
+        "Simina Stanc",
+        "Mariana Popovici",
+        "Adrian Balasescu",
+        "Vasile Cotiuga"
+      ],
+      "year": 2013,
+      "title": "Holocene subfossil records of the auroch (<i>Bos primigenius</i>) in Romania",
+      "journal": "The Holocene",
+      "volume": "23",
+      "issue": "4",
+      "pages": "603–614",
+      "url": "https://doi.org/10.1177/0959683612465448",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "Published and studied aurochs identifications from 190 archaeological sites in Romania, from the Neolithic and Chalcolithic to the Middle Ages, grouped by region (Moldavia, Dobrudja, Wallachia, Banat, Transylvania).",
+      "summary": "The authors review where and when aurochs remains occur in Romanian archaeological assemblages across the Holocene and how much aurochs hunting contributed to local economies. They compare the zooarchaeological record with documentary sources.",
+      "findings": [
+        "Hunted aurochs contributed relatively little to local economies, with variation by region and period.",
+        "Aurochs still occur in medieval samples of the 14th–15th centuries, and the authors note a marked agreement between the zooarchaeological evidence and documentary sources."
+      ],
+      "historical_sources": "The authors compare the archaeozoological record with documentary sources on aurochs in the Romanian lands (not seen in detail).",
+      "atlas_passages": [],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read: OpenAlex abstract only; article paywalled. Online 2012; volume 23(4) dated April 2013 (Crossref).",
+        "Sites: Abstract ('data from 190 archaeological sites').",
+        "Economic role: Abstract ('rather low contribution of hunted aurochs to local economies, though with spatial and temporal variations').",
+        "Medieval records: Abstract ('aurochs still appear in the medieval samples from the 14–15th centuries, and the coincidence of the archaeozoological data with those from documentary sources is marked')."
+      ]
+    },
+    {
+      "id": "zeyland-2013-mitogenome",
+      "doi": "10.2478/pjvs-2013-0037",
+      "authors": [
+        "J. Zeyland",
+        "Ł. Wolko",
+        "J. Bocianowski",
+        "M. Szalata",
+        "R. Słomski",
+        "A. M. Dzieduszycki",
+        "M. Ryba",
+        "H. Przystałowska",
+        "D. Lipiński"
+      ],
+      "year": 2013,
+      "title": "Complete mitochondrial genome of wild aurochs (<i>Bos primigenius</i>) reconstructed from ancient DNA",
+      "journal": "Polish Journal of Veterinary Sciences",
+      "volume": "16",
+      "issue": "2",
+      "pages": "265–273",
+      "url": "https://doi.org/10.2478/pjvs-2013-0037",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "One bone fragment (laboratory code PWA, 'Polish Wild Aurochs') found near Pisz in the Pisz Forest, north-eastern Poland, reported as radiocarbon dated to about 1500 years BP; complete mitochondrial genome amplified with 41 overlapping primer sets, cloned and sequenced.",
+      "summary": "The authors reconstructed the complete mitochondrial genome of a late Holocene aurochs from Poland and compared it with published cattle and aurochs mitogenomes. The paper reports the radiocarbon age only as about 1500 years BP, without laboratory details.",
+      "findings": [
+        "The Pisz aurochs belongs to haplogroup P, the lineage typical of northern and central European aurochs.",
+        "The sequence shows nine differences unique to it compared with the two other complete haplogroup P sequences then available, and three positions shared with T, Q, R and I cattle sequences, which the authors take to place it closer to the common ancestor of P, Q and T.",
+        "The authors caution that the small amount of material limits conclusions about aurochs demography."
+      ],
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "Complete mitochondrial genome, GenBank JQ437479",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JQ437479"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Version read: PDF from journals.pan.pl.",
+        "Specimen and date: Materials and Methods ('fragment of a pedicle bone of an aurochs'; 'radiocarbon dated to about 1500 yBP by an external radiocarbon dating laboratory'; morphological check at the Pisz Land Museum). Laboratory code of the date not given.",
+        "Haplogroup P: Abstract; Discussion ('We identified haplotype P').",
+        "Unique differences: Results ('nine unique differences compared to the two haplotype P sequences'; positions 4252, 4293, 16051 'correspond to TQRI bovine sequences').",
+        "Caution: Discussion ('we should be very careful about forming theories on aurochs demography').",
+        "Affiliation: two authors are listed with the Polish Foundation for Restoration of the Aurochs.",
+        "Dataset: GenBank JQ437479 given in the Abstract; NCBI record titled 'Bos primigenius mitochondrion, complete genome'."
+      ]
+    },
+    {
+      "id": "mona-2010-mtdna",
+      "doi": "10.1186/1471-2148-10-83",
+      "authors": [
+        "Stefano Mona",
+        "Giulio Catalano",
+        "Martina Lari",
+        "Greger Larson",
+        "Paolo Boscato",
+        "Antonella Casoli",
+        "Luca Sineo",
+        "Carolina Di Patti",
+        "Elena Pecchioli",
+        "David Caramelli",
+        "Giorgio Bertorelle"
+      ],
+      "year": 2010,
+      "title": "Population dynamic of the extinct European aurochs: genetic evidence of a north-south differentiation pattern and no evidence of post-glacial expansion",
+      "journal": "BMC Evolutionary Biology",
+      "volume": "10",
+      "issue": "1",
+      "pages": "83",
+      "url": "https://doi.org/10.1186/1471-2148-10-83",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "56 pre-Neolithic aurochs samples from Italian sites, of which 14 yielded mitochondrial control-region sequences; analysed with 55 published aurochs sequences from Italy and northern and central Europe and 800 modern cattle from 53 breeds.",
+      "summary": "The authors compared the maternal genetic history of aurochs in Italy and in northern and central Europe, and tested earlier claims of a post-glacial population expansion. They used only samples older than the Neolithic to avoid confusion with domestic cattle, and simulated the effect of samples of different ages on tests for expansion.",
+      "findings": [
+        "Twelve of the 14 new Italian sequences belong to haplogroup T, typical of modern European cattle, and two to haplogroup P; Italian and northern/central European aurochs were strongly differentiated (Φst = 0.727), suggesting very limited gene flow across the Alps.",
+        "Neither group shows evidence of demographic expansion after the last glaciation; the authors show that a star-like network can arise in a stable population when sample ages are ignored, and judge earlier expansion signals likely artefactual.",
+        "The authors propose that northern and central Europe was recolonised after the last glaciation by migrants from eastern rather than southern refugia, while cautioning that the assumed absence of T haplotypes in northern aurochs rests on limited evidence."
+      ],
+      "atlas_passages": [],
+      "datasets": [
+        {
+          "label": "Mitochondrial control-region sequences, GenBank GU434117–GU434130",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/GU434117"
+        }
+      ],
+      "qualification": "{rossi-2024-genomes} and {rosengren-2026-scandinavia} infer instead that western and northern Europe were recolonised mainly from the Franco-Iberian refugium.",
+      "read": "full text",
+      "evidence": [
+        "Version read: Europe PMC full-text XML (PMC2858146).",
+        "Samples: Methods ('A total of 56 Bos primigenius samples'; pre-Neolithic only); Results ('Fourteen samples provided ancient DNA fragments'); 55 published sequences and 800 modern cattle from 53 breeds.",
+        "Haplogroups and Φst: Results, Analysis of haplotype diversity ('12 sequences were assigned to the T haplogroups and two sequences belong to the P haplogroup'; 'very high (0.727, P < 0.0001)'; 'very limited gene flow across the Alps').",
+        "No expansion: Discussion ('the shape of the network ... cannot be taken per se as evidence for population expansion'); Conclusion ('previously reported signatures may be artefactual').",
+        "Eastern refugia: Conclusion ('recolonized after the last glaciation by eastern immigrants'); 'A final warning' on T haplotypes.",
+        "Dataset: Results ('GenBank under the accession numbers from GU434117 to GU434130'); NCBI records GU434117 and GU434130 are Bos primigenius control-region sequences (Au-It6, Au-It19)."
+      ]
+    }
+  ]
+}

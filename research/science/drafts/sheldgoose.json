@@ -1,0 +1,43 @@
+{
+  "species_id": "sheldgoose",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "mourerchauvire-1999-reunion",
+      "doi": "10.5479/si.00810266.89.1",
+      "authors": [
+        "Cécile Mourer-Chauviré",
+        "Roger Bour",
+        "Sonia Ribes",
+        "François Moutou"
+      ],
+      "year": 1999,
+      "title": "The avifauna of Réunion Island (Mascarene Islands) at the time of the arrival of the first Europeans",
+      "journal": "Smithsonian Contributions to Paleobiology",
+      "volume": "89",
+      "issue": "",
+      "pages": "1–38",
+      "url": "https://doi.org/10.5479/si.00810266.89.1",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Fossil birds from five localities on Réunion, including skull and limb bones of the Réunion sheldgoose; for the Mauritius sheldgoose, the published holotype carpometacarpus from the Mare aux Songes (Newton and Gadow 1893), compared with Egyptian geese and with <i>Alopochen sirabensis</i> from Madagascar.",
+      "summary": "A survey of the extinct and surviving birds found as fossils on Réunion. In describing the Réunion sheldgoose, the authors compare it with the Mauritius sheldgoose, which is known from only a few bones, and with the extinct Madagascar sheldgoose.",
+      "findings": [
+        "The holotype carpometacarpus of the Mauritius sheldgoose (77 mm long) falls within the size range of <i>A. sirabensis</i> of Madagascar and is slightly larger than the largest Réunion sheldgoose bones.",
+        "The authors suggest the Mauritius bird may also have been an endemic insular form, and that more fossil material from Mauritius would be needed to find characters distinguishing it from the Madagascar and Réunion forms.",
+        "The bill of the Mauritius sheldgoose is unknown, so the short, deep bill that distinguishes the Réunion sheldgoose cannot be compared."
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Read in the scan of the full volume (Olson, S. L., ed., Avian Paleontology at the Close of the 20th Century, Smithsonian Contributions to Paleobiology 89, 1999), Internet Archive item avianpaleontolo89soci. The DOI is for the volume; the paper is pp. 1–38.",
+        "Material: p. 15, 'Comparison with Fossil Forms': holotype of Sarkidiornis mauritianus 'is a left carpometacarpus'; Table 6 (p. 14) gives A. sirabensis measurements from MNHN material.",
+        "Finding 1: p. 15: 'The length of this carpometacarpus (77 mm) is within the variation of A. sirabensis (Table 6) and is slightly larger than the largest individuals of A. (M.) kervazoi'.",
+        "Finding 2: p. 15: 'The Mauritian form also may be an endemic insular form. With more fossil material from Mauritius, it might be possible to discern distinctive characteristics'.",
+        "Finding 3: p. 16: 'Unfortunately, the bill is unknown in A. sirabensis ... as well as in A. mauritianus'.",
+        "Figure 5 (p. 16) caption lists A. mauritianus in the ratio diagram, but the text does not discuss its proportions.",
+        "Most of the paper concerns Réunion species; only the passages above report on A. mauritiana."
+      ]
+    }
+  ]
+}

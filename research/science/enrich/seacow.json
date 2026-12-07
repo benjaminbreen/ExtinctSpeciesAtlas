@@ -1,0 +1,82 @@
+{
+  "species_id": "seacow",
+  "headlines": {
+    "hautier-2023-teeth-to-pad": "The toothless sea cow mandible keeps the dental canals of toothed sirenians; several enamel genes show signs of pseudogenization, while dentin genes appear intact.",
+    "signore-2023-hemoglobin": "One fixed substitution gave sea cow hemoglobin a lower oxygen affinity (P50 8.8 versus 3.5–5.4 mm Hg in relatives), no DPG sensitivity and reduced temperature sensitivity.",
+    "campos-2022-ecological-context": "Range maps indicate the Commander Islands population was always isolated by deep channels, so genomic declines inferred from it may reflect isolation, not species-wide contraction.",
+    "le-duc-2022-skin-genomes": "Twelve sea cow genomes share inactivated skin lipoxygenase genes, linked to the bark-like skin, and show population decline over at least the last 500,000 years.",
+    "roopnarine-2022-kelp-resilience": "In a model of a central Californian kelp forest, communities with sea cows were significantly more resistant to sea star wasting disease than communities without them.",
+    "bullen-2021-ghost-of-a-giant": "The authors propose six ways sea cows may have shaped North Pacific kelp forests, while noting that the size of these effects is uncertain.",
+    "sharko-2021-genome": "A genome from one Bering Island female shows low heterozygosity and a decline bottoming out about 400,000 years ago; the authors conclude the Commander Islands population was probably near extinction by 1741.",
+    "signore-2019-globin": "Sea cow hemoglobin had a lower oxygen affinity than dugong, manatee and ancestral dugongid hemoglobin (P50 13.9 versus 9.5–10.4 mm Hg), attributed mainly to one substitution.",
+    "crerar-2017-mermaid-ivory": "A mitochondrial DNA test identified 146 samples as sea cow bone and showed that some bone sold as sea cow came from protected whale and dolphin species.",
+    "warner-2017-microsatellites": "Four microsatellite primer pairs designed for manatees and dugongs amplified loci from sea cow bone, the first microsatellites reported for the species.",
+    "estes-2016-sea-otters": "Models suggest that kelp loss after sea otters were hunted out around 1750 would almost inevitably have led to the sea cow's extinction, alongside direct hunting.",
+    "pyenson-2016-trade-samples": "The authors argue that the St Lawrence Island bones lacked museum vouchers, documented identification and verifiable provenance, and so cannot support the conclusions drawn from them.",
+    "springer-2015-gene-capture": "Nuclear gene sequences robustly group Steller’s sea cow with the dugong, with an Oligocene divergence, and show a splice-site mutation in the enamel gene ENAM.",
+    "crerar-2014-st-lawrence": "Rib fragments said to come from St Lawrence Island middens were sea cow bone dated about 800–920 CE, and their nitrogen isotopes suggested a second, separate population.",
+    "jousse-2006-lyon": "The Lyon museum holds a nearly complete, partly composite sea cow skeleton, two skulls and two mandibles, acquired in the nineteenth century.",
+    "mattioli-2006-skeletal-material": "At least 27 skeletons, 62 further skulls and over 550 bones from the Commander Islands survive in 51 museums; most skeletons combine several animals.",
+    "turvey-2006-modelling-extinction": "Hunting in 1743–1763 took an estimated 7.25 times the sustainable catch, enough to exterminate 1,500 animals by 1756 (95% CI 1754–1757) without other causes."
+  },
+  "atlas_passages": {
+    "campos-2022-ecological-context": {
+      "add": [
+        "steller-seacow-habits"
+      ],
+      "evidence": "Cites Steller, De bestiis marinis (1751) as ref. 9 (with his Journal, ref. 10) for the sea cow as a strictly coastal animal 'depending on a constant supply of shallow water macroalgae, and possibly freshwater sources' (paragraph beginning 'The assessments conducted by Krasheninnikov and Steller'), and for its limited mobility (paragraph beginning 'The North Pacific-wide presence'). Read from the Nature HTML with reference numbers."
+    },
+    "sharko-2021-genome": {
+      "add": [
+        "steller-seacow-habits"
+      ],
+      "evidence": "Ref. 38 is Steller in Jordan (ed.), The Fur Seals and Fur Seal Islands of the North Pacific Ocean, pp. 179–218 (1899), the translation of De bestiis marinis; cited in the final paragraph of the Discussion for the population size ('around 2000 animals38'). The figure is not in the atlas excerpt, which covers herds and feeding."
+    }
+  },
+  "specimens": [
+    {
+      "id": "ber-07-yk-1",
+      "name": "Petrous bone",
+      "holder": "Museum of the World Ocean, Kaliningrad",
+      "catalogue": "Ber/07/Yk-1 (field number)",
+      "url": null,
+      "studies": [
+        "sharko-2021-genome"
+      ],
+      "evidence": "sharko-2021-genome: Methods, 'Steller’s sea cow specimen description': 'field number: Ber/07/Yk-1', collected on Bering Island for the Museum of the World Ocean; Fig. 1C; sex determined as female ('Sex determination'). It is the only specimen behind the 25.4× genome. The paper gives a field number, not a museum catalogue number. Signore et al. (2023) screened published reads under BioProject PRJNA484555, which holds these data, but do not name the specimen."
+    },
+    {
+      "id": "snmb-n51667",
+      "name": "Petrous bone",
+      "holder": "Staatliches Naturhistorisches Museum Braunschweig",
+      "catalogue": "SNMB N51667",
+      "url": null,
+      "studies": [
+        "le-duc-2022-skin-genomes"
+      ],
+      "evidence": "le-duc-2022-skin-genomes: Results, first paragraph, and Methods ('one sample (SNMB N51667) that is part of the collection at the Braunschweig Natural History Museum'); one of the two high-coverage genomes and the only museum specimen among the 26 sampled; radiocarbon dated (GMP391) and used as the reference individual for variant calling. Signore et al. (2023) screened reads from BioProject PRJEB43951 but do not name the specimen."
+    },
+    {
+      "id": "usnm-593920",
+      "name": "Rib",
+      "holder": "National Museum of Natural History, Smithsonian Institution, Washington, DC",
+      "catalogue": "USNM 593920",
+      "url": null,
+      "studies": [
+        "crerar-2017-mermaid-ivory"
+      ],
+      "evidence": "crerar-2017-mermaid-ivory: Methods, 'Sample Acquisition' ('A verified H. gigas rib was loaned from the National Museum of Natural History ... (USNM#593920)'); Results and Fig. 4, used as the known sea cow reference sample. Crerar et al. (2014), Material and methods, also used 'a complete rib from a Bering Island sea cow' from the same museum but give no number, so it cannot be confirmed as the same rib. Not found in GBIF under this number."
+    },
+    {
+      "id": "lyon-skeleton",
+      "name": "Mounted skeleton, partly composite",
+      "holder": "Muséum d’Histoire naturelle de Lyon (now Musée des Confluences)",
+      "catalogue": null,
+      "url": null,
+      "studies": [
+        "jousse-2006-lyon"
+      ],
+      "evidence": "jousse-2006-lyon: French and English abstracts (abstract only); the paper describes this skeleton together with two skulls and two mandibles. No catalogue number seen. The Lyon natural history collections are now held by the Musée des Confluences; not checked."
+    }
+  ]
+}

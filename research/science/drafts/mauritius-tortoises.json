@@ -1,0 +1,389 @@
+{
+  "species_id": "mauritius-tortoises",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "cordelier-2026-paleoproteomics",
+      "doi": "10.1080/08912963.2026.2722248",
+      "authors": [
+        "Enzo Cordelier",
+        "Fabrice Bray",
+        "Patrick Auguste",
+        "Jérôme Tabouelle"
+      ],
+      "year": 2026,
+      "title": "Validation of a new morphological diagnostic criterion in Mauritian giant tortoises of the genus <i>Cylindraspis</i> (Cryptodira, Testudinidae) thanks to paleoproteomics",
+      "journal": "Historical Biology",
+      "volume": "",
+      "issue": "",
+      "pages": "1–14",
+      "url": "https://doi.org/10.1080/08912963.2026.2722248",
+      "open_access": false,
+      "topic": "identification",
+      "material": "All 216 <i>Cylindraspis</i> subfossils from Mare aux Songes in the Paul Carié collection, Elbeuf museum, France (about 4200 years BP), analysed by paleoproteomics (MALDI-FTICR and LC-MS/MS).",
+      "summary": "The anatomical study of this collection ({cordelier-2026-carie}) could identify only some of the bones to species and proposed a new skull character for telling <i>C. inepta</i> from <i>C. triserrata</i>. Here the authors identified every specimen from preserved bone collagen and tested the proposed character against the protein results.",
+      "findings": [
+        "Collagen peptides identified 214 of the 216 specimens to species.",
+        "The authors revised the reference peptide profiles of the two Mauritian species, finding four new marker peptides and reassigning the diagnostic masses of three previously known markers.",
+        "The protein results agreed with all identifications made beforehand from the underside of the supraoccipital crest, which the authors accept as a new diagnostic character for the two species."
+      ],
+      "datasets": [
+        {
+          "label": "Supplementary material (spreadsheet and document)",
+          "repository": "Taylor & Francis figshare",
+          "url": "https://doi.org/10.6084/m9.figshare.34150160",
+          "doi": "10.6084/m9.figshare.34150160"
+        }
+      ],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex). Published online 7 October 2026 (Crossref); no volume or issue yet; the article page could not be opened.",
+        "Material: abstract: 'all specimens were analysed using paleoproteomics (MALDI-FTICR and LC-MS/MS)'; 216 tortoise bones.",
+        "Finding 1: abstract: 'the species identification in 214 cases'.",
+        "Finding 2: abstract: 'four new marker peptides'; 'reassignment of the diagnostic masses for the three marker peptides already known'.",
+        "Finding 3: abstract: 'being consistent with all the anatomical pre-identifications ... validate this cranial region as a new morphological diagnostic criterion'.",
+        "Dataset: DataCite record for 10.6084/m9.figshare.34150160 'IsSupplementTo' 10.1080/08912963.2026.2722248; files ghbi_a_2722248_sm8821.xlsx and sm8820.docx (contents not opened).",
+        "Not listed: Zenodo 10.5281/zenodo.18956876 ('Paleoproteomic data on Mauritian giant tortoises of the genus Cylindraspis', Bray, Auguste, Cordelier, Tabouelle; MALDI-FTICR spectra for the 216 Paul Carié specimens) matches the study, but the record does not link the article and the paper's data statement could not be read."
+      ]
+    },
+    {
+      "id": "cordelier-2026-carie",
+      "doi": "10.5281/zenodo.19695293",
+      "authors": [
+        "Enzo Cordelier",
+        "Jérôme Tabouelle"
+      ],
+      "year": 2026,
+      "title": "The Holocene Mauritian tortoises, <i>Cylindraspis</i>, from the Paul Carié Collection",
+      "journal": "Revue de Paléobiologie",
+      "volume": "45",
+      "issue": "1",
+      "pages": "1–14",
+      "url": "https://doi.org/10.5281/zenodo.19695293",
+      "open_access": true,
+      "topic": "identification",
+      "material": "216 <i>Cylindraspis</i> subfossils from Mare aux Songes excavated by Paul Carié (1876–1930) and bequeathed to the Elbeuf museum in 2015: 58 cranial elements, 57 mandibles, 81 vertebrae, three shell fragments, two long bones and ten unidentifiable bones.",
+      "summary": "The tortoise bones in Paul Carié's Mare aux Songes collection had not been studied. The authors identified them to species where existing anatomical criteria allowed and examined the skulls for further characters that could separate <i>C. inepta</i> from <i>C. triserrata</i>.",
+      "findings": [
+        "Using the number of ridges on the jaws' chewing surfaces, 50 of the 57 mandibles were identified, 34 as <i>C. inepta</i> and 16 as <i>C. triserrata</i>; the vertebrae and shell fragments could not be identified to species.",
+        "Eighteen skulls preserve the underside of the supraoccipital crest, which shows four forms; the authors assign two to each species, propose the crest as a new diagnostic character, and attribute the two forms within each species to individual variation or sexual dimorphism rather than age.",
+        "The skull bones of <i>C. triserrata</i> appear more fragile than those of <i>C. inepta</i>, which the authors suggest may explain why it is less common in the collection; they caution that the ratio need not reflect the species' relative abundance 4200 years ago.",
+        "Three skulls show deformation or fracture of the supraoccipital crest that occurred during life."
+      ],
+      "historical_sources": "The collection was excavated by Paul Carié at Mare aux Songes in the early twentieth century; the study also compares the skulls with Gadow's 1894 descriptions.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Full text read from the open-access PDF on Zenodo (CC BY 4.0). Header: 'Revue de Paléobiologie, Genève (2026) 45 (1): 1-14'; 'published: 23.04.2026'; DOI printed in the article: 10.5281/zenodo.19695293 (Zenodo concept DOI 10.5281/zenodo.19695292).",
+        "Material: section 2 'Material': '216 Cylindraspis subfossils (Appendix 1), including 58 cranial elements'; 'Fifty-seven mandibles'; 'Eighty-one vertebrae'; Introduction: Carié's descendants 'in 2015 ... bequeathed a large collection'.",
+        "Finding 1: 4.2 'Mandibles': 'On the 57 mandibles of the collection, 50 have been identified, revealing the presence of 34 C. inepta specimens and 16 C. triserrata'; 4.1: identification of the vertebrae and shell fragments 'have not been possible'; dental-ridge criterion in section 2.",
+        "Finding 2: Results on the supraoccipital crest: '18 skulls still present a good preservation of this region'; 'four different morphologies'; Discussion: 'the two hypotheses that we favour ... variability in morphotypes within the population and sexual dimorphism'; 'not due to ontogenetic differences'.",
+        "Finding 3: Discussion: 'the skull bones of C. triserrata appear to be more fragile than those of C. inepta, which could explain why this first species is less frequently found'; 'this ratio does not necessarily reflect the relative abundance'.",
+        "Finding 4: 'sensitive to deformations and fractures, as seen on three skulls'; 'These bone deformations clearly occurred during the lifetime of these individuals'.",
+        "Datasets: none in the paper."
+      ]
+    },
+    {
+      "id": "kehlmaier-2023-wio",
+      "doi": "10.1126/sciadv.abq2574",
+      "authors": [
+        "Christian Kehlmaier",
+        "Eva Graciá",
+        "Jason R. Ali",
+        "Patrick D. Campbell",
+        "Sandra D. Chapman",
+        "V. Deepak",
+        "Flora Ihlow",
+        "Nour-Eddine Jalil",
+        "Laure Pierre-Huyet",
+        "Karen E. Samonds",
+        "Miguel Vences",
+        "Uwe Fritz"
+      ],
+      "year": 2023,
+      "title": "Ancient DNA elucidates the lost world of western Indian Ocean giant tortoises and reveals a new extinct species from Madagascar",
+      "journal": "Science Advances",
+      "volume": "9",
+      "issue": "2",
+      "pages": "eabq2574",
+      "url": "https://doi.org/10.1126/sciadv.abq2574",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Near-complete mitochondrial genomes from historical and subfossil tortoises of the western Indian Ocean, including two <i>Cylindraspis</i> specimens: the holotype of <i>Testudo schweigeri</i> (NHMUK 1876.10.28.4, a juvenile of unknown provenance) and an alcohol-preserved hatchling from Rodrigues (MNHN-RA-0.1991); analysed with mitogenomes of most living tortoise lineages in a fossil-calibrated time tree.",
+      "summary": "The study reconstructs the diversity and origins of the extinct giant tortoises of the western Indian Ocean by combining ancient DNA with phylogenetic, ancestral-range and molecular-clock analyses and with radiocarbon and palaeogeographic evidence. It also describes a new extinct species from Madagascar.",
+      "findings": [
+        "The mitogenome of the holotype of <i>Testudo schweigeri</i> clusters with <i>C. triserrata</i> from Mauritius, confirming an earlier identification based on a short DNA fragment; it is the only known complete <i>C. triserrata</i> shell with its horny scutes.",
+        "The authors propose that the ancestor of the Mascarene tortoises spread from Africa in the Eocene to now-sunken islands north-east of Madagascar, from which the Mascarenes were colonised repeatedly.",
+        "They date the divergences among the five Mascarene species to between about 27.5 and 4.5 million years ago, and suggest that at least some species did not diverge on the present islands but arrived from the sunken islands to the north."
+      ],
+      "historical_sources": "The <i>T. schweigeri</i> holotype is a museum shell of a juvenile collected before the species became extinct; its provenance is unknown.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Full text read from Europe PMC (PMC9833658; CC BY-NC).",
+        "Material: Results: 'Both Cylindraspis specimens yielded near-complete mitogenomes, with a 606- and 2686-fold average coverage'; 'the holotype of Testudo schweigeri'; 'one of the two only Cylindraspis hatchlings known to exist'.",
+        "Finding 1: Results: 'type specimen of T. schweigeri (NHMUK 1876.10.28.4, juvenile of unknown provenance) clustered with ... C. triserrata'; 'the only known complete C. triserrata shell with epidermal scutes'.",
+        "Finding 2: Abstract: 'spread from Africa in the Eocene to now-sunken islands northeast of Madagascar'; 'the Mascarenes were repeatedly colonized'",
+        "Finding 3: Discussion: 'our inferred divergence ages of the five Mascarene tortoise species (c. 27.5 to 4.5 Ma ago; Fig. 2)'; 'at least some, if not all, Cylindraspis species did not diverge on the Mascarenes'.",
+        "Datasets: ENA accession numbers for the new mitogenomes are in supplementary table S1, which was not opened; not listed."
+      ]
+    },
+    {
+      "id": "kehlmaier-2019-mitogenomics",
+      "doi": "10.1038/s41598-019-54019-y",
+      "authors": [
+        "Christian Kehlmaier",
+        "Eva Graciá",
+        "Patrick D. Campbell",
+        "Margaretha D. Hofmeyr",
+        "Silke Schweiger",
+        "Albert Martínez-Silvestre",
+        "Walter Joyce",
+        "Uwe Fritz"
+      ],
+      "year": 2019,
+      "title": "Ancient mitogenomics clarifies radiation of extinct Mascarene giant tortoises (<i>Cylindraspis</i> spp.)",
+      "journal": "Scientific Reports",
+      "volume": "9",
+      "issue": "",
+      "pages": "17487",
+      "url": "https://doi.org/10.1038/s41598-019-54019-y",
+      "open_access": true,
+      "topic": "relationships",
+      "datasets": [
+        {
+          "label": "Data for 'Ancient mitogenomics clarifies radiation of extinct Mascarene giant tortoises'",
+          "repository": "Dryad",
+          "url": "https://doi.org/10.5061/dryad.08kprr4xz",
+          "doi": "10.5061/dryad.08kprr4xz"
+        }
+      ],
+      "read": "full text",
+      "material": "Eighteen subfossil bones and one historic shell of <i>Cylindraspis</i> from the Natural History Museums in London and Vienna, covering all five species; near-complete mitochondrial genomes (15,335–15,348 bp) were obtained from eight, two of them <i>C. inepta</i> and one <i>C. triserrata</i>, with complete cytochrome <i>b</i> sequences from three more, and analysed with mitogenomes of all living tortoise genera (45 sequences).",
+      "summary": "An earlier study with short DNA sequences had established the five Mascarene tortoise species but not where the genus came from, and the authenticity of the <i>C. triserrata</i> sequence had been questioned. The authors sequenced near-complete mitochondrial genomes from subfossil and historic material and built a fossil-calibrated time tree and an ancestral-range analysis of tortoises.",
+      "findings": [
+        "<i>Cylindraspis</i> is a single, deeply divergent lineage that separated from other tortoises in the middle Eocene (mean estimate 39.78 million years ago); no living tortoise is closely related to it.",
+        "<i>C. triserrata</i> is deeply divergent from the other four species, splitting off at the start of the radiation in the mid-Oligocene (mean 27.93 million years ago), while <i>C. inepta</i> is the sister species of <i>C. indica</i> of Réunion, from which it diverged in the early Pliocene (mean 4.42 million years ago).",
+        "Because the radiation began long before the Mascarenes emerged, the authors reject arrival in recent geological time or by human transport, and propose that the genus came from Africa and diversified on now-submerged islands of the Réunion hotspot, with the two Mauritian species resulting from separate colonisations."
+      ],
+      "evidence": [
+        "Full text read from Europe PMC (PMC6877638; CC BY 4.0).",
+        "Material: 'Studied specimens': 'Eighteen subfossil bone samples and one historic Cylindraspis specimen from the Natural History Museums in London (NHM[UK]) and Vienna (NMW)'; Results: 'Eight out of the 19 Cylindraspis samples produced high-quality data ... (15,335–15,348 bp length)'; 'two for C. inepta'; 'Three additional samples (C. inepta, C. peltastes, C. triserrata) yielded complete cytochrome b sequences'.",
+        "Finding 1: Results: 'mean estimate of 39.78 Ma'; Discussion: 'There are no other extant tortoise taxa that are closely related to Cylindraspis'.",
+        "Finding 2: Results: 'C. triserrata from Mauritius was deeply divergent from the remaining four species'; 'mean estimate 27.93 Ma'; 'Cylindraspis inepta, also from Mauritius, was sister to C. indica'; 'means of 4.42 Ma and 4.35 Ma, respectively'.",
+        "Finding 3: Discussion: 'categorically rules out the possibility of Cylindraspis having colonized the Mascarenes over the course of human history'; 'we infer an African origin and radiation of up to three Cylindraspis lineages on Nazareth that later successfully colonized Mauritius'.",
+        "Dataset: Dryad record 10.5061/dryad.08kprr4xz names this article as its primary article; no data-availability statement found in the article text read."
+      ]
+    },
+    {
+      "id": "le-2017-dispersal",
+      "doi": "10.1111/jbi.13055",
+      "authors": [
+        "Minh Le",
+        "Christopher J. Raxworthy"
+      ],
+      "year": 2017,
+      "title": "Human-mediated dispersals do not explain tortoise distribution on the Indian Ocean's islands",
+      "journal": "Journal of Biogeography",
+      "volume": "44",
+      "issue": "10",
+      "pages": "2421–2424",
+      "url": "https://doi.org/10.1111/jbi.13055",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "All molecular sequences then available for extinct and living giant tortoises of the Indian Ocean islands, including the short ancient mitochondrial DNA sequences of the five <i>Cylindraspis</i> species, analysed with sequences from the major clades of the tortoise family Testudinidae.",
+      "summary": "Wilmé and colleagues had proposed that early Austronesian voyagers carried giant tortoises to the western Indian Ocean islands. The authors tested this with Bayesian and maximum-likelihood phylogenies of all available tortoise sequences and a relaxed molecular clock.",
+      "findings": [
+        "The analyses most strongly support <i>Cylindraspis</i> having evolved in situ in the Mascarene Islands since the early mid-Miocene.",
+        "The authors conclude that the time-scale of these speciation events and the island endemism of each lineage do not support human translocation, and instead show that giant tortoises dispersed long distances across oceans."
+      ],
+      "datasets": [],
+      "qualification": "{kehlmaier-2019-mitogenomics}, using near-complete mitogenomes, dates the start of the <i>Cylindraspis</i> radiation to the mid-Oligocene, and reports that the short <i>C. triserrata</i> sequence used in earlier analyses groups with South American tortoises, which casts doubt on its authenticity.",
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex). Unpaywall lists a free publisher PDF, but the Wiley PDF and article pages returned 403 to automated requests.",
+        "Material: abstract: 'we analyse all available molecular sequences from extinct and extant Indian Ocean's giant tortoises'.",
+        "Finding 1: abstract: 'Cylindraspis evolving in situ in the Mascarene Islands since the early mid‐Miocence' [sic].",
+        "Finding 2: abstract: 'do not support human translocation, but rather demonstrate the impressive ability of giant tortoises to disperse long distances'.",
+        "Qualification: Kehlmaier et al. 2019, Introduction: 'the authenticity of the aDNA sequences for one species (C. triserrata) was doubted as it clustered in a re-analysis with South American tortoise species', citing Le & Raxworthy 2017 (ref. 9).",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "vandersluis-2014-taphonomy",
+      "doi": "10.1016/j.palaeo.2014.06.003",
+      "authors": [
+        "Laura G. van der Sluis",
+        "Hege I. Hollund",
+        "Michael Buckley",
+        "Perry G. B. de Louw",
+        "Kenneth F. Rijsdijk",
+        "Henk Kars"
+      ],
+      "year": 2014,
+      "title": "Combining histology, stable isotope analysis and ZooMS collagen fingerprinting to investigate the taphonomic history and dietary behaviour of extinct giant tortoises from the Mare aux Songes deposit on Mauritius",
+      "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "volume": "416",
+      "issue": "",
+      "pages": "80–91",
+      "url": "https://doi.org/10.1016/j.palaeo.2014.06.003",
+      "open_access": false,
+      "topic": "ecology",
+      "material": "Thirty femur samples of <i>Cylindraspis</i> from the Mare aux Songes deposit, about 4200 years old, examined in thin section, analysed for carbon and nitrogen stable isotopes, and identified to species by ZooMS collagen fingerprinting.",
+      "summary": "The study uses the tortoise bones of Mare aux Songes to learn how the deposit formed and what the tortoises ate. The authors combined microscopic study of bone preservation, stable isotope analysis and species identification from collagen.",
+      "findings": [
+        "The bones show no microbial attack, which the authors take to mean that the animals entered the sediment whole and were sealed off from oxygen; the bones were nevertheless altered by pyrite formation, mineral dissolution and staining linked to changes in the site's hydrology.",
+        "Narrowly distributed δ¹³C values indicate a diet of terrestrial C3 plants; δ¹⁵N values vary widely, which the authors attribute most likely to the tortoises' ability to alter their metabolism during drought.",
+        "ZooMS identified both <i>C. triserrata</i> and <i>C. inepta</i> in the assemblage, and the two species differed significantly in δ¹⁵N; the authors suggest that increased aridity at the time could explain the very high δ¹⁵N values."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract on the University of Amsterdam repository page (dare.uva.nl); full text paywalled and no open copy found.",
+        "Material: abstract: 'A total of 30 tortoise (Cylindraspis) femur bone samples from the Mare aux Songes site (Mauritius) were studied histologically'.",
+        "Finding 1: abstract: 'The absence of microbial attack ... suggests the animals rapidly entered the soil whole-bodied and were sealed anoxically'; '(i.e. pyrite formation/oxidation, mineral dissolution and staining) related to changes in the site's hydrology'.",
+        "Finding 2: abstract: 'narrowly distributed δ13C ratios, indicating a terrestrial C3 plant-based diet'; 'most likely related to the tortoises' drought-adaptive ability to change their metabolic processes'.",
+        "Finding 3: abstract: 'successfully identified two tortoise species (C. triserrata and C. inepta)'; 'significantly different δ15N ratios between the two tortoise species'; 'increased aridity ... could explain the extremely elevated δ15N ratio'.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "rijsdijk-2011-mortality",
+      "doi": "10.1177/0959683611405236",
+      "authors": [
+        "Kenneth F. Rijsdijk",
+        "Jens Zinke",
+        "Perry G. B. de Louw",
+        "Julian P. Hume",
+        "Hans (J.) van der Plicht",
+        "Henry Hooghiemstra",
+        "Hanneke J. M. Meijer",
+        "Hubert B. Vonhof",
+        "Nick Porch",
+        "F. B. Vincent Florens",
+        "Claudia Baider",
+        "Bas van Geel",
+        "Joost Brinkkemper",
+        "Tamara Vernimmen",
+        "Anwar Janoo"
+      ],
+      "year": 2011,
+      "title": "Mid-Holocene (4200 kyr BP) mass mortalities in Mauritius (Mascarenes): insular vertebrates resilient to climatic extremes but vulnerable to human impact",
+      "journal": "The Holocene",
+      "volume": "21",
+      "issue": "8",
+      "pages": "1179–1194",
+      "url": "https://doi.org/10.1177/0959683611405236",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "The Mare aux Songes fossil assemblage, with bones of more than 100,000 individual vertebrates dominated by <i>C. triserrata</i>, <i>C. inepta</i> and the dodo; nine radiocarbon dates on bones; geological, palaeontological and hydrological data from the site; oxygen isotopes from a uranium-series-dated stalagmite on Rodrigues.",
+      "summary": "The paper asks what killed the animals, mostly giant tortoises, whose bones fill the Mare aux Songes deposit. It combines radiocarbon dating of bones with geological, hydrological and palaeoclimate evidence.",
+      "findings": [
+        "Nine radiocarbon dates on bones statistically overlap and suggest that the mass mortality occurred between 4235 and 4100 cal. yr BP, coinciding with a widely recognised megadrought.",
+        "The authors infer that the lake lay in a dry coastal setting and dried out at this time, and propose that falling water tables deprived the animals of fresh water, causing mass deaths and possibly local extirpations.",
+        "All the island's species, the tortoises included, survived until at least the seventeenth century, which the authors take as evidence that they were resilient to climatic extremes but vulnerable to human impact."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex/publisher); full text paywalled and no open copy found.",
+        "Material: abstract: 'bones of 100 000+ individual vertebrates'; 'dominated by two species of giant tortoises'.",
+        "Finding 1: abstract: 'Nine radiocarbon dates of bones statistically overlap and suggest mass mortality occurred between 4235 and 4100 cal. yr BP.'",
+        "Finding 2: abstract: 'the lake was located in a dry coastal setting and had desiccated'; 'deprived these insular vertebrates of fresh water, which led to natural mass mortalities and possibly to extirpations'.",
+        "Finding 3: abstract: 'all insular species survived until at least the seventeenth century, confirming their resistance to climatic extremes'; title.",
+        "Which bones were dated is not stated in the abstract.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "rijsdijk-2009-lagerstatte",
+      "doi": "10.1016/j.quascirev.2008.09.018",
+      "authors": [
+        "Kenneth F. Rijsdijk",
+        "Julian P. Hume",
+        "Frans Bunnik",
+        "F. B. Vincent Florens",
+        "Claudia Baider",
+        "Beth Shapiro",
+        "Johannes van der Plicht",
+        "Anwar Janoo",
+        "Owen Griffiths",
+        "Lars W. van den Hoek Ostende",
+        "Holger Cremer",
+        "Tamara Vernimmen",
+        "Perry G. B. De Louw",
+        "Assenjee Bholah",
+        "Salem Saumtally",
+        "Nicolas Porch",
+        "James Haile",
+        "Mike Buckley",
+        "Matthew Collins",
+        "Edmund Gittenberger"
+      ],
+      "year": 2009,
+      "title": "Mid-Holocene vertebrate bone Concentration-Lagerstätte on oceanic island Mauritius provides a window into the ecosystem of the dodo (<i>Raphus cucullatus</i>)",
+      "journal": "Quaternary Science Reviews",
+      "volume": "28",
+      "issue": "1–2",
+      "pages": "14–24",
+      "url": "https://doi.org/10.1016/j.quascirev.2008.09.018",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "Trenches, cores and sieved bulk samples from the Mare aux Songes marsh, excavated from 2005; vertebrate remains from a minimum of 461 individuals, 294 of them giant tortoises; radiocarbon dates on bone, including tortoise carapace; stable carbon and nitrogen isotopes; collagen and ancient DNA analyses.",
+      "summary": "This first report on the fossil bed rediscovered at Mare aux Songes in 2005 describes its age, contents and preservation. Giant tortoises make up most of the animals found, and the study uses the deposit to reconstruct the ecosystem before human arrival.",
+      "findings": [
+        "By minimum number of individuals the deposit is dominated by the giant tortoises <i>C. triserrata</i> and <i>C. inepta</i> (63%, 294 individuals); fragmented carapace makes up 86% of the 3821 bone fragments, and five partly associated tortoise skeletons and adult and juvenile tortoise skulls were found.",
+        "Duplicate radiocarbon measurements on five elements give a weighted average of 3870 ± 20 BP, but older dates, and younger ages of about 1490–1580 BP previously obtained on museum tortoise specimens collected at the site in the mid-1800s, lead the authors to conclude that the fossil layer accumulated over several centuries.",
+        "Isotope ratios suggest that the giant tortoises and the dodo ate a predominantly herbivorous diet based on C3 plants.",
+        "Bone collagen was well preserved, but no ancient DNA was recovered from tortoise or dodo bones, which the authors attribute to a thermal age of about 49 kyr at 10 °C."
+      ],
+      "historical_sources": "The authors compare their dates with radiocarbon ages on tortoise bones collected at Mare aux Songes in the mid-nineteenth century, whose exact provenance is unknown.",
+      "datasets": [],
+      "qualification": "{rijsdijk-2011-mortality} places the mass mortality in a narrower window, 4235–4100 cal. yr BP, during a megadrought.",
+      "read": "full text",
+      "evidence": [
+        "Full text read from the publisher's PDF in the University of Groningen repository (pure.rug.nl/ws/files/6728502/2009QuatSciRevRijsdijk.pdf).",
+        "Finding 1: Section 4.3.1: 'dominated by the extinct giant tortoises Cylindraspis triserrata and Cylindraspis inepta (63% ni = 294)'; 'giant tortoise (n = 5)' partly associated constellations; 'Fragmented tortoise carapace dominates the bone assemblage (86% nf ... 3821)'; 'Cranial elements include adult and juvenile tortoise'.",
+        "Finding 2: Section 6.2: 'Duplicate radiocarbon analysis of five different elements ... weighted averaged 14C age of 3870 ± 20 BP'; 'MAS museum specimens of Cylindraspis sp. collected in the mid1800s yielded significantly younger radiocarbon ages, between ca 1490 and 1580 BP (Burleigh and Arnold, 1986)'; 'a wider time window of several centuries'. Table 1 lists Cylindraspis carapace samples among the dated material (table layout not fully legible in extraction).",
+        "Finding 3: Section 5 (Discussion): 'stable isotope ratios d13C and d15N (Table 1) presented here suggest a predominantly herbivorous diet ... based on C3 plants'.",
+        "Finding 4: Section 4.4: 'The absence of aDNA within the dodo and giant tortoise collagen'; 'thermal age ... of ca 49 ky at 10 °C'.",
+        "Datasets: no data-availability statement or supplementary data found."
+      ]
+    },
+    {
+      "id": "austin-2001-radiation",
+      "doi": "10.1098/rspb.2001.1825",
+      "authors": [
+        "Jeremy J. Austin",
+        "E. Nicholas Arnold"
+      ],
+      "year": 2001,
+      "title": "Ancient mitochondrial DNA and morphology elucidate an extinct island radiation of Indian Ocean giant tortoises (<i>Cylindraspis</i>)",
+      "journal": "Proceedings of the Royal Society of London B: Biological Sciences",
+      "volume": "268",
+      "issue": "1485",
+      "pages": "2515–2523",
+      "url": "https://doi.org/10.1098/rspb.2001.1825",
+      "open_access": true,
+      "topic": "relationships",
+      "datasets": [],
+      "read": "abstract only",
+      "material": "Short ancient mitochondrial DNA sequences from all five <i>Cylindraspis</i> species, analysed together with morphological evidence from shells and skulls.",
+      "summary": "The study used ancient DNA from the extinct Mascarene tortoises to test the species recognised from morphology and to reconstruct how the genus spread across Mauritius, Rodrigues and Réunion.",
+      "findings": [
+        "Mitochondrial DNA supports five species related as <i>C. triserrata</i> ((<i>C. vosmaeri</i>, <i>C. peltastes</i>) (<i>C. inepta</i>, <i>C. indica</i>)).",
+        "The authors infer that the ancestor of the group first colonised Mauritius, where speciation within the island produced <i>C. triserrata</i> and the ancestor of the other species, including the second Mauritian form, <i>C. inepta</i>.",
+        "With almost no predators, the shells' defensive features were largely lost in two stages; saddle-backed shells with high fronts evolved independently on all three islands and, with a derived jaw structure and small body size, may reflect niche differences between species living together."
+      ],
+      "qualification": "{kehlmaier-2019-mitogenomics} recovers the same species relationships but dates the start of the radiation to the mid-Oligocene, before the islands existed, and proposes an origin on now-submerged islands rather than a first colonisation of Mauritius.",
+      "evidence": [
+        "Read from the abstract (OpenAlex); the PMC copy (PMC1088909) and the publisher PDF returned bot-check or 403 pages. Included as the study later ancient-DNA work responds to.",
+        "Material: abstract: 'Ancient mitochondrial DNA sequences were used'; 'Mitochondrial DNA corroborates morphological evidence'. Sequence length (about 400 bp) is given in Kehlmaier et al. 2019 but not used here.",
+        "Finding 1: abstract: 'Cylindraspis triserrata ((Cylindraspis vosmaeri and Cylindraspis peltastes) (Cylindraspis inepta and Cylindraspis indica))'.",
+        "Finding 2: abstract: 'first colonized Mauritius where speciation produced C. triserrata'; 'a second sympatric Mauritian form, C. inepta'.",
+        "Finding 3: abstract: 'the defensive features of the shells of Mascarene tortoises were largely dismantled, apparently in two stages'; ''Saddlebacked' shells with high fronts evolved independently on all three islands'; 'may be associated with niche differentiation in sympatric species'.",
+        "Datasets: GenBank accessions not checked."
+      ]
+    }
+  ]
+}

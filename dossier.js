@@ -39,3 +39,4 @@ if (scanFigures.length) {
     for (const figure of scanFigures) figure.hidden = figure.dataset.scanFor !== id;
   });
 }
+

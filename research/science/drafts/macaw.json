@@ -1,0 +1,239 @@
+{
+  "species_id": "macaw",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "zelenkov-2024-pleistocene",
+      "doi": "10.1134/s0012496624700947",
+      "authors": [
+        "Nikita V. Zelenkov"
+      ],
+      "year": 2024,
+      "title": "Cuban Macaw <i>Ara tricolor</i> in the Upper Pleistocene of Western Cuba",
+      "journal": "Doklady Biological Sciences",
+      "volume": "516",
+      "issue": "1",
+      "pages": "32–35",
+      "url": "https://doi.org/10.1134/s0012496624700947",
+      "open_access": false,
+      "topic": "ecology",
+      "material": "A fragmentary left carpometacarpus (PIN 5781/39, Borissiak Paleontological Institute, Moscow) from the top of layer VI in El Abrón Cave, Pinar del Río province, excavated in 2019; compared with modern skeletons of the Military Macaw, Cuban Amazon and Rock Dove and with published measurements of Cuban macaw bones.",
+      "summary": "Before this study the Cuban macaw was known as a fossil only from central Cuba and the Havana area. The author describes a wing bone from a dated cave sequence in the far west of the island and uses the other animals found with it to reconstruct the bird's habitat.",
+      "findings": [
+        "The bone has the carpometacarpus characters of parrots, and its estimated length of about 45 mm matches the two known Cuban macaw carpometacarpi (42.6–45.2 mm) and far exceeds that of the Cuban Amazon (32.3 mm); since no other extinct parrot is known from Cuba, it is referred to <i>Ara tricolor</i>.",
+        "It is the fourth fossil record of the species, the only one from a stratified site with dated Pleistocene fauna, and the first documented evidence of the species in western Cuba; the layer is placed at the end of the Pleistocene (layer VII below it is dated to about 20,050–21,474 calibrated years ago).",
+        "The Pleistocene layers contain open-country and wetland birds, unlike the forest birds of the Holocene layers, and the author infers that the macaw lived in mosaic, semi-open marshy landscapes, perhaps like the palm savannas of the Ciénaga de Zapata where the last birds were reported."
+      ],
+      "historical_sources": "The author sets the find against Barbour's second-hand report that macaws were not seen in the far west of Cuba after the hurricane of 1844.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Read in the Russian original, which is open access: Зеленков Н. В., 'Кубинский ара (Ara tricolor) в верхнем плейстоцене западной Кубы', Доклады Российской академии наук. Науки о жизни 516 (2024): 15–19, DOI 10.31857/S2686738924030033 (https://journals.rcsi.science/2686-7389/article/download/263910/244470). Page references below are to the Russian original. The English translation in Doklady Biological Sciences (DOI above; Springer, published online 27 March 2024) was not read.",
+        "Material: pp. 15–16: excavations in El Abrón Cave, November–December 2019; specimen 'экз. ПИН, № 5781/39'; Fig. 2 caption lists comparison specimens (Ara militaris, Barcelona 2006.0311; Amazona leucocephala PIN 97-231-1; Columba livia PIN 91-1-1).",
+        "Finding 1: p. 16–17: parrot characters of the carpometacarpus; restored length 'около 45 мм (42.6–45.2 мм у двух известных экземпляров Ara tricolor [2]; 32.3 мм у Amazona leucocephala'; 'Других вымерших попугаев с Кубы неизвестно'.",
+        "Finding 2: abstract and p. 15: fourth fossil find, 'единственная, происходящая из стратифицированного местонахождения с датированными остатками плейстоценовой фауны'; p. 16: layer VII radiocarbon date 17,406 ± 161 (calibrated 20,050–21,474); layer VI 'можно уверенно относить к финалу плейстоцена'.",
+        "Finding 3: p. 17: Pleistocene layers include birds of open and wetland landscapes ('утки, пастушки, кулики'), Holocene layers almost exclusively forest birds; macaw lived in 'мозаичных открытых или полуоткрытых ландшафтов – возможно, сходных с болотистыми пальмовыми саваннами' of Ciénaga de Zapata.",
+        "Historical source: p. 16, citing Barbour (1923): no macaws in Guane after the 1844 hurricane, reported by an unnamed source."
+      ]
+    },
+    {
+      "id": "jimenez-2021-havana",
+      "doi": "10.33800/nc.vi17.251",
+      "authors": [
+        "Osvaldo Jiménez",
+        "Johanset Orihuela"
+      ],
+      "year": 2021,
+      "title": "Nuevos hallazgos de aves en contextos paleontológicos y arqueológicos de Cuba",
+      "journal": "Novitates Caribaea",
+      "volume": "",
+      "issue": "17",
+      "pages": "163–176",
+      "url": "https://doi.org/10.33800/nc.vi17.251",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "Two bones from colonial refuse deposits in Old Havana: a fragment of a right tibiotarsus (CAZGA-265) from site A-36, Tacón and Empedrado streets, in a layer of the first half of the eighteenth century, and an upper bill (CAZGA-266, since lost) from site A-52, Palacio del Segundo Cabo, in seventeenth-century fill; compared with 15 skeletons of the Cuban Amazon.",
+      "summary": "The paper reports new Cuban bird records from caves and archaeological sites, among them the first remains of the Cuban macaw from the archaeological record of Old Havana. The authors identify the bones by comparison with Cuban parrots and discuss what the finds suggest about the macaw's habitat, diet and use by the city's inhabitants.",
+      "findings": [
+        "The tibiotarsus lacks a supratendinal bridge and has a round shaft, as in <i>Ara</i>; its distal width of 8.7 mm (estimated at about 9.0 mm when complete) is well above the 6.4–7.1 mm of 15 Cuban Amazons, and the bill is larger and more robust than those of <i>Amazona</i> and <i>Psittacara</i>.",
+        "The authors rule out an imported macaw because sixteenth- to eighteenth-century documents mention only native parrots in Havana, imported species appearing in Cuban sources only in the nineteenth century.",
+        "They suggest the birds were kept as captives or eaten, and, citing the skull evidence of Olson and Suárez and Gundlach's notes on diet, that palm seeds were probably important in the species' diet."
+      ],
+      "historical_sources": "The authors cite a document of 1598 and Gemelli Careri's account of macaw hunting near Havana as the earliest references to the species there, and Gundlach for its range and food.",
+      "atlas_passages": [
+        "gundlach-1876-zapata"
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Material: Materiales y Métodos, p. 164: tibiotarsus collected 2006, site A-36, 'unidad estratigráfica 54', first half of 18th century, CAZGA-265; upper bill collected 2011, site A-52, 17th-century strata, CAZGA-266. Results, p. 165–166: 'El pico superior, extraviado al presente'.",
+        "Finding 1: Resultados, p. 165: 'ausencia total del puente supratendinal, indicando que representa los géneros Ara o Amazona'; 'anchura del extremo distal ... es de 8.7 mm ... (6.4–7.1 mm)'; estimated 9.0 mm; bill 'mayor tamaño y robustez que los de Amazona y Psittacara'.",
+        "Finding 2: p. 166: 'Se descarta que la muestra corresponda a una especie exótica de Ara' and imports mentioned 'a partir del siglo XIX'.",
+        "Finding 3: Discusión, pp. 171–172: 'pudiera obedecer a que dichas aves fueron mantenidas en cautiverio o consumidas como alimento'; citing Olson y Suárez (2008b) on the flattened skull roof and Gundlach (1876) on diet, palms 'es probable que jugaran un rol importante en la dieta'.",
+        "Historical sources: Discusión, pp. 171–172: 1598 document (Torre 1857); Gemelli Careri, 1688 (as dated by these authors; Wiley & Kirwan 2013 give 20 January 1698); Gundlach (1876) for Zapata and diet including Roystonea regia.",
+        "The paper also reports Pulsatrix arredondoi and Campephilus principalis; only the macaw section is summarised here."
+      ]
+    },
+    {
+      "id": "johansson-2018-mitogenome",
+      "doi": "10.1111/ibi.12591",
+      "authors": [
+        "Ulf S. Johansson",
+        "Per G. P. Ericson",
+        "Mozes P. K. Blom",
+        "Martin Irestedt"
+      ],
+      "year": 2018,
+      "title": "The phylogenetic position of the extinct Cuban Macaw <i>Ara tricolor</i> based on complete mitochondrial genome sequences",
+      "journal": "Ibis",
+      "volume": "160",
+      "issue": "3",
+      "pages": "666–672",
+      "url": "https://doi.org/10.1111/ibi.12591",
+      "open_access": false,
+      "topic": "relationships",
+      "material": "Complete mitochondrial genomes of two Cuban macaw museum specimens (GenBank isolates Atri523094 and Atri569592, submitted from the Swedish Museum of Natural History), analysed with those of other macaws.",
+      "summary": "On the basis of plumage, the Cuban macaw had been thought to be closest to the Scarlet Macaw. The authors sequenced complete mitochondrial genomes from museum specimens to test its place among the macaws and to estimate when its lineage separated.",
+      "findings": [
+        "The results do not support a sister-species relationship with the Scarlet Macaw (<i>Ara macao</i>).",
+        "The Cuban macaw is placed as sister to a group formed by the two large red macaws (<i>A. macao</i> and <i>A. chloropterus</i>) and the two large green macaws (<i>A. militaris</i> and <i>A. ambiguus</i>).",
+        "Divergence estimates suggest the Cuban macaw separated from this group approximately 4 million years ago."
+      ],
+      "datasets": [
+        {
+          "label": "Ara tricolor mitochondrion, complete genome, isolate Atri569592",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/MG432916"
+        },
+        {
+          "label": "Ara tricolor mitochondrion, complete genome, isolate Atri523094",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/MG432917"
+        }
+      ],
+      "read": "abstract only",
+      "evidence": [
+        "Published online 24 March 2018; issue 160(3), July 2018 (Crossref).",
+        "Material: Abstract: 'we use complete mitochondrial genome sequences'. The number of specimens and isolate names come from the GenBank records MG432916 and MG432917, whose reference is this paper; the museum catalogue numbers and the tissue sampled were not confirmed from the paper.",
+        "Finding 1: Abstract: 'Our results do not indicate a sister-species relationship with the Scarlet Macaw'.",
+        "Finding 2: Abstract: 'place the Cuban Macaw as sister to the two red species and the two large green macaws, the Military Macaw Ara militaris and the Great Green Macaw Ara ambiguus'; the red species are named earlier in the abstract as Ara macao and Ara chloropterus.",
+        "Finding 3: Abstract: 'separated from this group approximately 4 million years ago'. No confidence interval in the abstract.",
+        "Datasets: GenBank MG432916 (isolate Atri569592) and MG432917 (isolate Atri523094), each 16,985 bp, reference 'The phylogenetic position of the extinct Cuban Macaw Ara tricolor', Ibis 2018; submitted 3 Nov. 2017 by the Department of Zoology, Swedish Museum of Natural History. Both URLs resolve. RefSeq NC_037895 duplicates MG432916 and is not listed. The paper's own data statement was not read."
+      ]
+    },
+    {
+      "id": "wiley-2013-macaws",
+      "doi": "10.5281/zenodo.16292671",
+      "authors": [
+        "James W. Wiley",
+        "Guy M. Kirwan"
+      ],
+      "year": 2013,
+      "title": "The extinct macaws of the West Indies, with special reference to Cuban Macaw <i>Ara tricolor</i>",
+      "journal": "Bulletin of the British Ornithologists' Club",
+      "volume": "133",
+      "issue": "2",
+      "pages": "125–156",
+      "url": "https://doi.org/10.5281/zenodo.16292671",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Published and archival accounts of West Indian macaws from the fifteenth to the twentieth century, the fossil records, and a catalogue of the 19 known skins and mounts of the Cuban macaw in 15 collections, compiled from the literature and from information supplied by museum staff.",
+      "summary": "The authors review the evidence for the macaws reported from the Caribbean islands and assemble what is known of the Cuban macaw: its range, habitat, diet, the causes of its decline, the date of its last records, and the history of each surviving specimen.",
+      "findings": [
+        "Of the as many as 15 macaw species proposed for the West Indies, the authors accept only the Cuban macaw, the St Croix macaw (<i>Ara autochthones</i>) and perhaps a Montserrat macaw on firm evidence, with reasonably strong evidence for Gosse's macaw of Jamaica.",
+        "The last reliable reports of the Cuban macaw are Gundlach's from the Ciénaga de Zapata in the early 1850s and Perpiña's from central Cuba in 1867, with a possible second-hand record of a pair killed on Isla de Pinos about 1864; the 1867 reports suggest the range was wider than usually admitted.",
+        "The 1864 record from 'La Vega' refers to San Francisco de la Vega on Isla de Pinos, not, as many authors assumed, La Vega in Cienfuegos province, Cuba.",
+        "The authors conclude that hunting, the capture of young birds for the pet trade (including felling of nest trees) and habitat change together caused the extinction, with hurricanes and introduced disease as possible contributing factors."
+      ],
+      "historical_sources": "The review rests largely on early accounts, especially Gundlach's reports from the Ciénaga de Zapata, Perpiña's travel account of 1889, and Zappey's information published by Bangs and Zappey.",
+      "atlas_passages": [
+        "dorbigny-1839-becoming-rare",
+        "gundlach-1866-few-places",
+        "gundlach-1876-zapata",
+        "gundlach-1876-nest",
+        "perpina-1889-guacamayo",
+        "cory-1886-gundlach-letter",
+        "bangs-zappey-1905-last-pair"
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Read in the BHL/BioStor scan (archive.org item biostor-246796). The article has no publisher DOI; the Zenodo DOI is for a deposit of the BHL copy and resolves to record 16292672, which links to https://www.biodiversitylibrary.org/part/272412.",
+        "Material: Table 2, p. 145: 19 specimens in 15 collections; specimen entries pp. 146–148 cite museum staff ('A. Previato pers. comm.', 'H.-M. Berg pers. comm.'); p. 145: 'No modern skeletal specimens of A. tricolor exist'; IES specimen 'stolen from IES in 2007' (p. 146).",
+        "Finding 1: Summary, p. 125: 'only two or three, St. Croix Macaw Ara autochthones, A. tricolor and perhaps Montserrat Macaw Ara sp., and can be definitively admitted, with reasonably strong evidence for another, Gosse's Macaw Ara gossei'. Table 3, p. 150.",
+        "Finding 2: p. 137: 'The last reliable reports, however, were Gundlach's from Cienaga de Zapata in the early 1850s, Perpena's in central and south-west Cuba in 1867, and possibly Zappey's second-hand record from Isla de Pinos in 1864.' Summary: 'historical data that suggest the species' range was wider than is often admitted'. Perpiña's localities near Camagüey and Las Tunas, pp. 133–134.",
+        "Finding 3: p. 134: 'many authors ... have wrongly assigned the location to La Vega, Cienfuegos province'; also that the record involved a pair, not a single bird.",
+        "Finding 4: 'Extinction of West Indian macaws', pp. 149–150; 'Causes of extinction' section from p. 137.",
+        "Atlas passages: d'Orbigny 1839 'becoming rare' (p. 133); Gundlach 1865–66 'confined to only a few places' (p. 133); Gundlach 1876: 126 on Hanabana to Ensenada de Cochinos (p. 133); Gundlach 1876 on nests in palm hollows (p. 136, 'Breeding'); Perpiña 1889 description (p. 134); Cory 1886/1889 on Gundlach's belief it survived about 1885 (p. 133); Bangs & Zappey 1905 on the last pair (p. 134).",
+        "The specimen catalogue reports provenance from records rather than new physical examination; the paper reports no new measurements."
+      ]
+    },
+    {
+      "id": "olson-2008-cranium",
+      "doi": "10.18475/cjos.v44i3.a3",
+      "authors": [
+        "Storrs L. Olson",
+        "William Suárez"
+      ],
+      "year": 2008,
+      "title": "A fossil cranium of the Cuban Macaw <i>Ara tricolor</i> (Aves: Psittacidae) from Villa Clara Province, Cuba",
+      "journal": "Caribbean Journal of Science",
+      "volume": "44",
+      "issue": "3",
+      "pages": "287–290",
+      "url": "https://doi.org/10.18475/cjos.v44i3.a3",
+      "open_access": false,
+      "topic": "anatomy",
+      "material": "A cranium from a Quaternary sinkhole in Villa Clara Province, Cuba.",
+      "summary": "The authors describe a fossil macaw skull from a flooded sinkhole deposit in central Cuba. It is one of very few bones of any West Indian macaw and allows comparison of the Cuban macaw's skull and size with those of other macaws.",
+      "findings": [
+        "The cranium is the third palaeontological record of the Cuban macaw in Cuba, and of any macaw in the West Indies.",
+        "It is the most northerly and easterly proven occurrence of the species.",
+        "The specimen adds information on the osteology and size of <i>Ara tricolor</i> relative to other members of the genus.",
+        "The authors suggest that aquatic deposits may be important for establishing the true distribution of macaws in the West Indies."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Material: Abstract: 'A cranium ... from a Quaternary sinkhole in Villa Clara Province'. Full text on BioOne was not reachable (bot block).",
+        "Finding 1: Abstract: 'the third paleontological record for the species in Cuba or for any macaw in the West Indies'.",
+        "Finding 2: Abstract: 'the northern and easternmost proven occurrence of the species'.",
+        "Finding 3: Abstract: 'adds further information bearing on the osteology and size of Ara tricolor relative to other members of the genus'. Later papers (Wiley & Kirwan 2013, p. 136; Jiménez & Orihuela 2021, p. 172) cite this paper for a flattened skull roof suggesting a diet of hard palm seeds; not in the abstract, so not drafted as a finding.",
+        "Finding 4: Abstract, last sentence."
+      ]
+    },
+    {
+      "id": "mey-2005-louse",
+      "doi": null,
+      "authors": [
+        "Eberhard Mey"
+      ],
+      "year": 2005,
+      "title": "<i>Psittacobrosus bechsteini</i>: ein neuer ausgestorbener Federling (Insecta, Phthiraptera, Amblycera) vom Dreifarbenara <i>Ara tricolor</i> (Psittaciiformes), nebst einer annotierten Übersicht über fossile und rezent ausgestorbene Tierläuse",
+      "journal": "Anzeiger des Vereins Thüringer Ornithologen",
+      "volume": "5",
+      "issue": "2",
+      "pages": "201–217",
+      "url": "https://ornithologen-thueringen.de/fileadmin/user_upload/Downloads/Anzeiger/Band5.pdf",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "Skins of the Cuban macaw in the Museum für Naturkunde, Berlin (ZMB 24886, collected by Gundlach, probably around 1849, and sent to Berlin in 1880) and the Museum für Tierkunde, Dresden, searched for lice in 1986; one female louse recovered from the Berlin skin is the holotype, now in the Naturhistorisches Museum Rudolstadt.",
+      "summary": "Feather lice are host-specific, and the skins of extinct birds can preserve species of lice that died out with their hosts. The author searched two Cuban macaw skins and describes a new chewing louse from a single mummified specimen, together with a review of fossil and recently extinct lice.",
+      "findings": [
+        "Only the Berlin skin yielded a louse, a poorly preserved mummified female, which the author describes as a new species, <i>Psittacobrosus bechsteini</i> (body length 2.40 mm).",
+        "It differs from other <i>Psittacobrosus</i> in the setae of the abdominal tergites; only <i>P. patagoni</i> shares that pattern, and the two differ in the sterna and terminalia.",
+        "The author regards the louse as extinct with its host, one of twelve bird lice he lists as certainly or probably extinct."
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "No DOI. Read in the PDF of the whole volume 5 published by the Verein Thüringer Ornithologen (link above), pp. 201–217; German text with English summary. Issue 2 dated December 2005.",
+        "Material: p. 203: of the 19 skins, the author examined those in Berlin and Dresden 'schon vor fast 20 Jahren'; holotype 'aus einem Balg (Inv.-Nr. alt: B 16554 ..., neu: 24886) ... leg. E. Mey (7.2.1986)'; skin 'von J. Gundlach an das ZMB eingesandt Dezember 1880, aber lange zuvor (schon 1849?) ... gesammelt' (quoting Stresemann 1955); holotype in Rudolstadt.",
+        "Finding 1: p. 203: 'Nur auf dem Berliner Balg konnte ... ein leider schlecht erhaltener mumifizierter Haftfußfederling geborgen werden'; Table 1, p. 203: Gesamtlänge 2,40 mm.",
+        "Finding 2: Differentialdiagnose, p. 204: tergo-central setae on segments ii–viii; 'Nur bei P. patagoni ... findet sich dasselbe Beborstungsmuster'; separated by meso- and metasternum and terminalia.",
+        "Finding 3: Summary, p. 202: the louse is marked † and listed with 11 other extinct or probably extinct bird lice ('apart from † Psittacobrosus bechsteini n. sp., the following 11 species').",
+        "Wiley & Kirwan (2013, p. 136) also cite two papers by Cuervo Pineda & Pérez Ortiz (Poeyana 497, 2009; 499, 2010) reporting feather mites from Cuban macaw skins, including a new species; these could not be found online and were not drafted."
+      ]
+    }
+  ]
+}

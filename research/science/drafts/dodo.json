@@ -1,0 +1,1056 @@
+{
+  "species_id": "dodo",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "citron-2026-sensory",
+      "doi": "10.1093/zoolinnean/zlag123",
+      "authors": [
+        "Sara Citron",
+        "Christy Anna Hipsley",
+        "Julian Hume",
+        "Helen James",
+        "Peter Andrew Hosner",
+        "Kálmán Czeibert",
+        "Aubrey Keirnan",
+        "Ana Cecilia Castro Rodrigues Silva",
+        "Stig Walsh",
+        "Vera Weisbecker",
+        "Andrew N Iwaniuk"
+      ],
+      "year": 2026,
+      "title": "The sensory world of the Dodo and Solitaire revealed by endocast and skull anatomy",
+      "journal": "Zoological Journal of the Linnean Society",
+      "volume": "207",
+      "issue": "4",
+      "pages": "zlag123",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag123",
+      "open_access": true,
+      "topic": "anatomy",
+      "material": "CT scans of 57 specimens from 36 columbiform species, including three dodo skulls (NHMD 129015, Copenhagen; OUMNH-ZC-11605, the Oxford Dodo; NHMUK-PV-A-9040, London) and four Rodrigues solitaire specimens, with a Nicobar pigeon as the closest living relative; virtual endocasts and measurements of brain regions, orbits, nerve foramina and the inner ear.",
+      "summary": "The authors ask what the dodo and the Rodrigues solitaire could perceive, as a guide to their behaviour. They built virtual endocasts from CT scans and compared the size of sensory brain regions, nerve openings, orbits and inner-ear structures with those of 36 living and extinct pigeon and dove species using phylogenetic comparative statistics.",
+      "findings": [
+        "The skulls of both the dodo and the solitaire differ markedly from those of other columbiforms; the solitaire's sensory measures fall largely within the range of living pigeons, while the dodo departs further from them.",
+        "The dodo's optic lobes are significantly smaller than expected (0.88% of brain volume, against 2.47% in the solitaire), and its orbits are larger than expected for skull size; the authors suggest the dodo was not exclusively diurnal.",
+        "The dodo's olfactory bulbs averaged larger than expected relative to brain volume, but the two intact braincases differed widely (3.44% and 1.36% of endocast volume), and the authors call the result inconclusive pending more material.",
+        "The dodo's cochlear duct is about 40% longer than the Nicobar pigeon's; the authors read the inner-ear data as support for the idea that dodo and solitaire produced mainly low-frequency sounds, while cautioning that low-frequency hearing estimates may be unreliable."
+      ],
+      "datasets": [
+        {
+          "label": "Supplementary Tables S1 (links to endocasts and CT scans) and S2 (measurements)",
+          "repository": "Journal supplementary data",
+          "url": "https://doi.org/10.1093/zoolinnean/zlag123"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Received 27 April 2026, accepted 10 June 2026, published 5 August 2026 (article page). Licence CC BY-NC-ND.",
+        "Specimens: Materials and Methods: 57 specimens, 36 species; dodo skulls NHMD 129015, OUMNH-ZC-11605, NHMUK-PV-A-9040; NHMD 129015 rostral braincase damage prevented olfactory bulb reconstruction.",
+        "Skull difference / solitaire vs dodo: Abstract; Discussion: 'The skull morphology of the Dodo and Solitaire is strikingly different from other columbiforms'.",
+        "Optic lobes: Results, optic tectum, P < .0001; 0.88% vs 2.47% of brain; orbits larger for basicranial length, P < .0001. Discussion: 'we posit that the Dodo was not exclusively diurnal'.",
+        "Olfaction: Results, olfactory bulbs P = .01; 3.44% vs 1.36% of endocast volume. Discussion: 'examination of additional Dodo material is needed'.",
+        "Hearing: Results, cochlear duct ~40% longer than Nicobar pigeon (P = .03; P = .0003). Discussion: 'support the idea that the Dodo and Solitaire produced mainly low-frequency sounds'.",
+        "Historical reports: Discussion, mention of reports of dodos approaching conspecifics emitting distress calls (read through the article HTML; exact wording not checked).",
+        "Datasets: Data availability: links to endocasts and CT scans in Supplementary Table S1; measurements in Table S2; supplementary zip on the article page (repository links inside S1 not opened)."
+      ]
+    },
+    {
+      "id": "parish-2025-phylogeny",
+      "doi": "10.1080/08912963.2025.2473546",
+      "authors": [
+        "Jolyon C. Parish"
+      ],
+      "year": 2025,
+      "title": "The phylogenetic relationships of the Dodo (<i>Raphus cucullatus</i>) and the Solitaire (<i>Pezophaps solitaria</i>) within Columbidae (Aves: Columbiformes), including other large extinct taxa, based on morphological data",
+      "journal": "Historical Biology",
+      "volume": "38",
+      "issue": "1",
+      "pages": "193–208",
+      "url": "https://doi.org/10.1080/08912963.2025.2473546",
+      "open_access": false,
+      "topic": "relationships",
+      "material": "A morphological character matrix of 32 columbid taxa, including the extinct Bountyphaps, Microgoura, Natunaornis, Gallicolumba nui and G. longitarsus, scored for 140 osteological, soft-part and behavioural characters.",
+      "summary": "Earlier morphological studies had not produced robust relationships for the dodo and solitaire that agreed with the DNA evidence, and several other large extinct ground pigeons had never been included in any analysis. The author ran a new parsimony analysis of skeletal, soft-part and behavioural characters across 32 columbid taxa.",
+      "findings": [
+        "The analysis places the dodo and solitaire close to the crowned pigeons (Goura), in agreement with the earlier results of Janoo and of Shapiro et al.",
+        "The analysis recovers clades similar to those of Shapiro et al.'s molecular study.",
+        "The author attributes remaining differences between morphological and molecular results to homoplasy (convergence on ground-dwelling habits and large size) and heterochrony, which he regards as important in the evolution of the dodo and solitaire."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Published online 25 March 2025; print issue 38(1), January 2026 (Crossref).",
+        "Material: Abstract: '32 columbid taxa ... and 140 osteological, soft-part and behavioural characters'.",
+        "Goura placement: Abstract: 'support the findings of Janoo and Shapiro et al. in the placement of the Dodo and Solitaire close to Goura'.",
+        "Similar clades: Abstract: 'and of the latter authors’ analysis in recovering similar clades'.",
+        "Homoplasy/heterochrony: Abstract, final sentence.",
+        "Dataset not listed: figshare 10.6084/m9.figshare.28425248 ('Dodo Phylogenetic Analysis supplementary data', J. C. Parish 2025, created 10 March 2025) resolves and matches the subject, but neither the DataCite record nor the figshare record links this article, and the paper's data statement could not be read (tandfonline returns 403)."
+      ]
+    },
+    {
+      "id": "warnett-2020-oxford",
+      "doi": "10.1080/08912963.2020.1782396",
+      "authors": [
+        "J. M. Warnett",
+        "Mark A. Williams",
+        "Paul F. Wilson",
+        "M. Paul Smith"
+      ],
+      "year": 2020,
+      "title": "The Oxford Dodo. Seeing more than ever before: X-ray micro-CT scanning, specimen acquisition and provenance",
+      "journal": "Historical Biology",
+      "volume": "33",
+      "issue": "10",
+      "pages": "2247–2255",
+      "url": "https://doi.org/10.1080/08912963.2020.1782396",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "The head (skull with skin, sclerotic rings and some feathers) of the Oxford Dodo, OUMNH.ZC.11605, from the Tradescant collection, scanned by X-ray micro-CT (Zeiss Versa 520) at 29 µm resolution; seventeenth-century catalogues, letters and travel accounts relating to its provenance.",
+      "summary": "The Oxford Dodo is the best-preserved seventeenth-century dodo specimen and has usually been identified with the live bird Sir Hamon L'Estrange saw exhibited in London around 1638. The authors scanned the head by micro-CT to study its anatomy and then reconsidered the specimen's provenance in light of what the scan revealed.",
+      "findings": [
+        "The scan revealed 115 metal particles in the skull and skin, concentrated in the left rear of the skull; all but five are under 1 mm in diameter, with an average of 0.7 mm.",
+        "The authors interpret the particles as lead shot, consistent with the bird being shot from the rear right of the head, perhaps from below, and consider the wound fatal.",
+        "The volume of the brain cavity, measured from the scan, is 14.6 cm³.",
+        "The authors conclude that the gunshot makes the identification with L'Estrange's living bird uncertain and that the route by which the specimen reached the Tradescants remains unknown."
+      ],
+      "historical_sources": "The paper sets the scan results against the 1656 Musæum Tradescantianum catalogue, L'Estrange's account of a live dodo in London about 1638, Peter Mundy's 1634 visit to the Tradescants, Emanuel Altham's 1628 letters and Thomas Herbert's donations, and against seventeenth-century fowling manuals on shot.",
+      "datasets": [
+        {
+          "label": "Micro-CT scan record of the Oxford Dodo head (OUMNH ZC 11605)",
+          "repository": "MorphoSource",
+          "url": "https://www.morphosource.org/concern/physical_objects/000S28110"
+        },
+        {
+          "label": "Supplementary video and figure",
+          "repository": "figshare (Taylor & Francis)",
+          "url": "https://tandf.figshare.com/articles/dataset/The_Oxford_Dodo_Seeing_more_than_ever_before_X-ray_micro-CT_scanning_specimen_acquisition_and_provenance/12848975",
+          "doi": "10.6084/m9.figshare.12848975"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Full text read from the authors' accepted/published PDF in WRAP (Warwick repository); CC BY 4.0. Published online 12 July 2020; issue 33(10), 2021.",
+        "Material: Materials and methods, p. 3: Zeiss Versa 520; '29 µm pixel resolution'; specimen OUMNH.ZC.11605, Provenance section p. 2.",
+        "115 particles: Abstract and 'Embedded gunshot' section pp. 6–7: 'only five of the pellets exceeded 1 mm in diameter'; p. 8: 'The average diameter of 0.7 mm'.",
+        "Direction and fatality: Abstract: 'shot from the rear right of the head, perhaps with a ventral component'; p. 8: 'would undoubtedly have been fatal'.",
+        "Brain cavity: Anatomical observations, p. 5: 'the volume of the brain cavity was calculated to be 14.6 cm3'.",
+        "Provenance: Discussion, pp. 8–9: gunshot 'makes uncertain the presumed link to the live bird seen by Sir Hamon L’Estrange'.",
+        "MorphoSource: p. 4: 'MorphoSource, Identifier: 28,110; Media: M55320'. MorphoSource API record 000S28110 = oumnh:zc:11605, Raphus cucullatus, uploaded 2020-01-31; the media file itself did not appear in public search (may be restricted); the old media number M55320 now resolves to an unrelated fish scan, so only the specimen record is linked.",
+        "figshare: DataCite record 10.6084/m9.figshare.12848975 has relation IsSupplementTo 10.1080/08912963.2020.1782396; files ghbi_a_1782396_sm7376.mpeg and sm7374.eps."
+      ],
+      "atlas_passages": [
+        "lestrange"
+      ]
+    },
+    {
+      "id": "cheke-2020-redhen",
+      "doi": "10.3390/quat3010004",
+      "authors": [
+        "Anthony S. Cheke",
+        "Jolyon C. Parish"
+      ],
+      "year": 2020,
+      "title": "The Dodo and the Red Hen, A Saga of Extinction, Misunderstanding, and Name Transfer: A Review",
+      "journal": "Quaternary",
+      "volume": "3",
+      "issue": "1",
+      "pages": "4",
+      "url": "https://doi.org/10.3390/quat3010004",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Published and manuscript records of dodos and red hens (<i>Aphanapteryx bonasia</i>) on Mauritius from 1598 to the 1690s, tabulated by date, observer, name used and whether a description or image survives (Appendix A, Tables A1–A2), including the faunal accounts of Johannes Pretorius (1666–1669) and Johann Hoffmann (1673–1675), Hubert Hugo's reports of 1673–1674, Isaac Lamotius's journals (1685–1688) and Benjamin Harry's account of 1681.",
+      "summary": "The review re-examines the chronology of seventeenth-century observations of the dodo and the red hen on Mauritius and the names observers used for them. Its central question is whether the undescribed birds called <i>dodaarsen</i> in Dutch records of the 1670s and 1680s were dodos or red hens.",
+      "findings": [
+        "The authors conclude that the balance of probabilities is strongly against the undescribed <i>dodaarsen</i> of the 1680s being dodos rather than red hens.",
+        "The descriptions by Pretorius and Hoffmann show that from the second Dutch settlement (1664) the dodo's name was applied to the red hen, which the authors take as indicating that the dodo was by then extinct on the mainland.",
+        "The authors place the last definite mainland records in 1638 (Cauche's associates), apart from a bird shipped to Japan in 1647, and the last definite record in Volkert Evertsz's 1662 account from an offshore islet identified as Ile d'Ambre.",
+        "They attribute the dodo's disappearance to predation by introduced pigs, and argue that a break in settlement (1658–1664) meant its extinction happened unobserved; they note that the records are too few for a statistical test."
+      ],
+      "historical_sources": "The study rests entirely on early modern records: Evertsz (1662), Cauche and Mundy (1638), Pretorius, Hoffmann, John Marshall (1668), Hugo's 1674 interrogation of the escaped slave Simon, Harry (1681) and Lamotius's hunting journals (1685–1688).",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Finding 1: Abstract, 'balance of probabilities is strongly against birds called dodaarsen without descriptions in the 1680s being dodos'.",
+        "Finding 2: Section 4, 'Name Transfer', pp. 3–4, quoting Pretorius and Hoffmann; 'during the second Dutch settlement from 1664, the red hen had inherited the dodo's name'.",
+        "Finding 3: Section 5, 'Last Definite Dodos', pp. 5–7; Table A1.",
+        "Finding 4: Abstract ('disappeared earlier due to predation by pigs'; 'extinction thus happened unobserved'); Section 6, hiatus 1658–1664; p. 7, 'the involved numbers are too low to allow for any statistical test'.",
+        "Datasets: none; supplementary notes (S1) are textual."
+      ],
+      "atlas_passages": [
+        "cauche",
+        "hugo-1674-dodo-report"
+      ]
+    },
+    {
+      "id": "horn-2019-proteomics",
+      "doi": "10.1093/zoolinnean/zlz012",
+      "authors": [
+        "Ivo R Horn",
+        "Yvo Kenens",
+        "N Magnus Palmblad",
+        "Suzanne J van der Plas-Duivesteijn",
+        "Bram W Langeveld",
+        "Hanneke J M Meijer",
+        "Hans Dalebout",
+        "Rob J Marissen",
+        "Anja Fischer",
+        "F B Vincent Florens",
+        "Jonas Niemann",
+        "Kenneth F Rijsdijk",
+        "Anne S Schulp",
+        "Jeroen F J Laros",
+        "Barbara Gravendeel"
+      ],
+      "year": 2019,
+      "title": "Palaeoproteomics of bird bones for taxonomic classification",
+      "journal": "Zoological Journal of the Linnean Society",
+      "volume": "186",
+      "issue": "3",
+      "pages": "650–665",
+      "url": "https://doi.org/10.1093/zoolinnean/zlz012",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Collagen (COL1A1 and COL1A2) extracted from two dodo bones, a femur and a tibiotarsus collected at Mare aux Songes, Mauritius, in 2005 and radiocarbon dated to about 4200 calibrated years BP, analysed by mass spectrometry alongside great auk bones and bones of chicken, rock dove, zebra finch and peregrine falcon.",
+      "summary": "The study tests whether protein sequences preserved in old bone can be used to classify extinct birds, as a complement to ancient DNA. The authors extracted collagen from mid-Holocene dodo bones and other bird bones, sequenced peptides by mass spectrometry, and compared the sequences in phylogenetic analyses.",
+      "findings": [
+        "Collagen sequence coverage from the roughly 4200-year-old dodo bones reached 46% for COL1A1 and 32% for COL1A2.",
+        "In the protein-based analyses the dodo grouped in a single clade with the rock dove, in line with its placement among pigeons from DNA evidence.",
+        "Deamidation of glutamine or asparagine reached up to 50% in the dodo bones; the authors note that the parsimony tree was not resolved enough to settle all relationships."
+      ],
+      "datasets": [
+        {
+          "label": "Mass spectrometry proteomics data",
+          "repository": "PRIDE (ProteomeXchange)",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD009204"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Full text read from the OUP article HTML (open access).",
+        "Material: Materials and Methods, 'Study sites and specimens', Table 1: dodo femur (GrA-31362) and tibiotarsus (GrA-31364), Mare aux Songes, 'radio-carbon dated to 4340–4100 and 4285–4095 calibrated years BP', collected 2005.",
+        "Coverage: Results, 'Coverage of COL1A1 and COL1A2 peptides retrieved', Table 2: 'high coverage percentages of 46% and 32%'.",
+        "Clade: Results, 'Phylogenetic analyses': 'Dodo (Raphus cucullatus) and rock dove (Columba livia) are part of a single clade.'",
+        "Deamidation: Results, 'Deamidation and oxidation': 'deamidation of glutamine or asparagine up to 50% in all dodo bones analysed'. Resolution: Discussion: 'Resolution of the Maximum Parsimony bootstrap consensus tree was insufficient'.",
+        "Dataset: Data deposition section (accession rendered as 'PDX009204' in the text read); PRIDE project PXD009204, 'Paleoproteomics of birds - proteome data analysis', references DOI 10.1093/zoolinnean/zlz012."
+      ]
+    },
+    {
+      "id": "vanheteren-2017-mass",
+      "doi": "10.7717/peerj.4110",
+      "authors": [
+        "Anneke H. van Heteren",
+        "Roland C. H. van Dierendonk",
+        "Maria A. N. E. van Egmond",
+        "Sjang L. ten Hagen",
+        "Jippe Kreuning"
+      ],
+      "year": 2017,
+      "title": "Neither slim nor fat: estimating the mass of the dodo (<i>Raphus cucullatus</i>, Aves, Columbiformes) based on the largest sample of dodo bones to date",
+      "journal": "PeerJ",
+      "volume": "5",
+      "issue": "",
+      "pages": "e4110",
+      "url": "https://doi.org/10.7717/peerj.4110",
+      "open_access": true,
+      "topic": "body size",
+      "material": "174 dodo femora (82 right, 92 left), all from the Mare aux Songes, held at the Natural History Museum of Mauritius (Mauritius Museums Council), OmniCane, the Natural History Museum (London and Tring), the Muséum national d'Histoire naturelle, Naturalis Biodiversity Center and the University Museum of Zoology, Cambridge; femoral circumferences of modern ratites, ground-dwelling birds and pigeons as a reference dataset.",
+      "summary": "Published estimates of the dodo's body mass differed by more than 100 per cent, mostly from samples of a few bones. The authors measured the mid-shaft circumference of 174 femora and estimated mass from regressions on living birds, testing several reference groups and corrections for log-transformation bias.",
+      "findings": [
+        "Using a regression on flightless birds with the ratio estimator, which the authors judge the most reliable, the mean mass is 12.4 kg (95% CI of the mean 12.1–12.6 kg), with individual estimates ranging from 7.7 to 18.2 kg.",
+        "Other reference datasets give means of 13.6 kg (heavy-bodied and flightless birds) and 14.1 kg (all birds), and the published equation of Campbell & Marcus (1992) for all birds gives 16.2 kg.",
+        "The authors conclude that the dodo weighed about 12 kg on average, roughly five times the largest living pigeon, and that earlier estimates of about 21 kg overstate its mass.",
+        "The estimated masses vary more (coefficient of variation 14.4) than expected for a bird of this size, which the authors take to indicate considerable individual variation and/or sexual dimorphism."
+      ],
+      "datasets": [
+        {
+          "label": "Raw length and circumference measurements and mass estimates for 174 dodo femora (Supplemental Information 1)",
+          "repository": "PeerJ supplemental file",
+          "url": "https://doi.org/10.7717/peerj.4110/supp-1",
+          "doi": "10.7717/peerj.4110/supp-1"
+        },
+        {
+          "label": "Femoral circumference measurements for modern birds (Supplemental Information 2)",
+          "repository": "PeerJ supplemental file",
+          "url": "https://doi.org/10.7717/peerj.4110/supp-2",
+          "doi": "10.7717/peerj.4110/supp-2"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Sample: Materials and Methods, 'In total, 174 dodo femora were measured (82 right and 92 left bones)'; same paragraph lists the holding institutions.",
+        "12.4 kg, CI 12.1–12.6, range 7.7–18.2: Results, paragraph on Table 5; 'most reliable estimates' attributed to the flightless-bird regression with ratio estimator in the Discussion.",
+        "13.6 kg and 14.1 kg means and 16.2 kg (Campbell & Marcus all-birds equation): Results, Table 5 paragraphs.",
+        "About 12 kg, five times largest columbid; Livezey's 21 kg not attained by any specimen: Conclusion and Discussion.",
+        "CV 14.4 vs expected ~10; 'considerable individual variation and/or sexual dimorphism': Discussion.",
+        "Datasets: Data Availability statement, 'The raw measurements are provided in the Supplemental Information Files'; supplementary DOIs 10.7717/peerj.4110/supp-1 and supp-2 redirect to peerj.com/articles/4110/supp-1 and supp-2 (PeerJ returns 403 to scripted requests, so file contents not opened).",
+        "Note: PMC record states the article has a published correction (PeerJ 5:e4110/correction-1); the correction text could not be retrieved (403)."
+      ]
+    },
+    {
+      "id": "angst-2017-histology",
+      "doi": "10.1038/s41598-017-08536-3",
+      "authors": [
+        "D. Angst",
+        "A. Chinsamy",
+        "L. Steel",
+        "J. P. Hume"
+      ],
+      "year": 2017,
+      "title": "Bone histology sheds new light on the ecology of the dodo (<i>Raphus cucullatus</i>, Aves, Columbiformes)",
+      "journal": "Scientific Reports",
+      "volume": "7",
+      "issue": "",
+      "pages": "7993",
+      "url": "https://doi.org/10.1038/s41598-017-08536-3",
+      "open_access": true,
+      "topic": "life history",
+      "material": "Thin sections from 22 dodo bones (five femora, fourteen tibiotarsi, two tarsometatarsi, one humerus): eighteen from the Mare aux Songes (held by Omnicane, Mauritius, and the Muséum d'Elbeuf, the latter from Paul Carié's nineteenth-century collection) and four from caves on Mauritius.",
+      "summary": "Little was recorded about the dodo's breeding or moult while it was alive. The authors sectioned limb bones and read growth marks, medullary bone and resorption cavities to infer growth, sex, and the seasonal timing of breeding and moult, which they compared with the breeding seasons of living Mauritian birds and with sailors' descriptions.",
+      "findings": [
+        "Chicks grew rapidly to near adult size, but adults took several years to reach skeletal maturity after sexual maturity, recorded by up to five or six lines of arrested growth in the outer bone layer.",
+        "Medullary bone in two specimens (a tibiotarsus and a femur) identifies them as ovulating females.",
+        "The authors interpret large resorption cavities in five bones as evidence of calcium mobilisation during moult.",
+        "Assuming the growth lines formed annually during the November–March cyclone season, the authors propose that breeding began around August and that moult ran from about March to the end of July."
+      ],
+      "historical_sources": "The authors suggest that discrepant mariners' descriptions of dodo plumage (downy, or with a few black quills and grey curled tail plumes) record birds at different stages of moult, and use descriptions written in June–September to support their moult timing.",
+      "datasets": [
+        {
+          "label": "Supplementary Tables S1–S3: specimen list with collections and localities, bone measurements, medullary bone and resorption data",
+          "repository": "Scientific Reports supplementary information",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-08536-3/MediaObjects/41598_2017_8536_MOESM1_ESM.pdf"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Material: Materials and Methods, 'Twenty-two sections from the diaphysis of dodo bones were sampled'; Carié collection donated to Muséum d'Elbeuf in 2014; four white tibiotarsi from caves. Supplementary Table S1 gives 18 MAS and 4 cave specimens.",
+        "Growth: Discussion, 'the dodo experienced rapid growth rates until the attainment of sexual maturity, but thereafter it took several years to attain skeletal maturity'; Results, 'two to five/six LAGs'.",
+        "Females: Results, 'Identification of females' (ddtbt08, ddfem04); Discussion, medullary bone 'proves unequivocally that part of the sample were ovulating females'.",
+        "Moult: Results, five specimens with enlarged erosion cavities; Discussion, 'could be interpreted as evidence of molting'.",
+        "Timing: Discussion and Conclusion, breeding 'around August'; 'the dodo molt occurred between March and the end of July'; LAGs suggested to form November–March (Fig. 6).",
+        "Historical sources: Discussion, 'mariners may have been describing the dodo at different stages of molt'; downy plumage described 'during June and July'.",
+        "Dataset: supplementary PDF linked from the article page; opened and confirmed as Supplementary Tables S1–S3."
+      ]
+    },
+    {
+      "id": "gold-2016-endocast",
+      "doi": "10.1111/zoj.12388",
+      "authors": [
+        "Maria Eugenia Leone Gold",
+        "Estelle Bourdon",
+        "Mark A. Norell"
+      ],
+      "year": 2016,
+      "title": "The first endocast of the extinct dodo (<i>Raphus cucullatus</i>) and an anatomical comparison amongst close relatives (Aves, Columbiformes)",
+      "journal": "Zoological Journal of the Linnean Society",
+      "volume": "177",
+      "issue": "4",
+      "pages": "950–963",
+      "url": "https://doi.org/10.1111/zoj.12388",
+      "open_access": false,
+      "topic": "anatomy",
+      "material": "High-resolution X-ray CT scans of dodo cranial material, compared with virtual endocasts of eight closely related columbiform species (specimens not named in the abstract).",
+      "summary": "The authors produced the first virtual endocast of the dodo's braincase from CT scans and compared it with eight close relatives to see what brain shape and size suggest about the bird's biology.",
+      "findings": [
+        "Enlarged olfactory bulbs are shared by the dodo and its close relatives in the Raphinae.",
+        "Posteriorly angled semicircular canals distinguish the dodo from the eight other species sampled.",
+        "A regression of log endocranial volume against log body size places the dodo's endocranial volume in line with that of other pigeons."
+      ],
+      "datasets": [],
+      "qualification": "A larger comparative study ({citron-2026-sensory}) reports that the dodo's relative olfactory bulb size varies widely between specimens and treats the olfactory result as inconclusive.",
+      "read": "abstract only",
+      "evidence": [
+        "Online 23 February 2016 (Crossref issued date); issue 177(4), August 2016. Publisher page and PDF link show only the abstract (paywalled), despite OpenAlex 'bronze' flag.",
+        "Olfactory bulbs: Abstract: 'Enlarged olfactory bulbs are a shared characteristic of the Raphinae'.",
+        "Semicircular canals: Abstract: 'posteriorly angled semicircular canals are particular to the dodo'.",
+        "Endocranial volume: Abstract: 'the dodo has an endocranial volume on par with other pigeons'.",
+        "Qualification: Citron et al. 2026, Results and Discussion on olfactory bulbs (3.44% vs 1.36%)."
+      ]
+    },
+    {
+      "id": "soares-2016-mitogenomes",
+      "doi": "10.1186/s12862-016-0800-3",
+      "authors": [
+        "André E. R. Soares",
+        "Ben J. Novak",
+        "James Haile",
+        "Tim H. Heupink",
+        "Jon Fjeldså",
+        "M. Thomas P. Gilbert",
+        "Hendrik Poinar",
+        "George M. Church",
+        "Beth Shapiro"
+      ],
+      "year": 2016,
+      "title": "Complete mitochondrial genomes of living and extinct pigeons revise the timing of the columbiform radiation",
+      "journal": "BMC Evolutionary Biology",
+      "volume": "16",
+      "issue": "1",
+      "pages": "230",
+      "url": "https://doi.org/10.1186/s12862-016-0800-3",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Mitochondrial genomes assembled from ancient and historical DNA, including a complete dodo mitogenome from bone powder of specimen ZMUC AVES-105485 (Natural History Museum of Denmark, Copenhagen; average coverage 21.4×) and a partial Rodrigues solitaire mitogenome; analysed with published data for 24 pigeon and dove species in total.",
+      "summary": "Earlier genetic work placed the dodo and solitaire with the Nicobar pigeon but dated their divergence to the Oligocene or earlier, before Mauritius and Rodrigues existed. The authors sequenced complete mitochondrial genomes from eleven pigeons, including the dodo and solitaire, and re-estimated the phylogeny and divergence dates of pigeons and doves with a molecular clock calibrated on a single node.",
+      "findings": [
+        "The analysis supports a close relationship of the dodo, solitaire and Nicobar pigeon, with the spotted green pigeon as sister to the Nicobar pigeon and the crowned pigeons (<i>Goura</i>) as sister to this group.",
+        "The authors estimate that the dodo and solitaire diverged about 13.1 million years ago (95% CI 9.5–17.3), later than previous estimates of 22.8 and 25.6 million years.",
+        "The common ancestor of dodo and solitaire is estimated to have split from <i>Caloenas</i> about 18 million years ago (95% CI 13.6–23.2), at least 10 million years before Mauritius and Rodrigues emerged, so the authors conclude these lineages originated elsewhere."
+      ],
+      "datasets": [
+        {
+          "label": "Dodo complete mitochondrial genome (ZMUC AVES-105485)",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/KX902236"
+        },
+        {
+          "label": "Rodrigues solitaire partial mitochondrial genome",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/KX902238"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Material: Methods and Table 1, dodo 'ZMUC AVES-105485 KX902236 Dodo 21.4'; bone powder used for dodo and solitaire; ZMUC sample extracted at University of Copenhagen.",
+        "Relationships: Results and discussion, 'support the previously identified close relationship between the dodo..., solitaire..., and Nicobar pigeon'; group sister to Goura.",
+        "13.1 Mya (9.5–17.3) and 18 Mya (13.6–23.2); 'at least 10 Mya prior to the emergence of Mauritius and Rodrigues': Results and discussion.",
+        "Calibration caveat: 'The absence of multiple calibration points limits our ability to estimate the extent to which rates may have varied'.",
+        "Datasets: Availability of data and materials, 'DNA sequences GenBank accessions KX902235–KX902250'. NCBI esummary confirms KX902236 'Raphus cucullatus mitochondrion, complete genome' (17,092 bp) and KX902238 'Pezophaps solitaria mitochondrion, partial genome'. The study's other new mitogenomes (other pigeon species) are not listed."
+      ]
+    },
+    {
+      "id": "brassey-2016-mass",
+      "doi": "10.7717/peerj.1432",
+      "authors": [
+        "Charlotte A. Brassey",
+        "Thomas G. O'Mahoney",
+        "Andrew C. Kitchener",
+        "Phillip L. Manning",
+        "William I. Sellers"
+      ],
+      "year": 2016,
+      "title": "Convex-hull mass estimates of the dodo (<i>Raphus cucullatus</i>): application of a CT-based mass estimation technique",
+      "journal": "PeerJ",
+      "volume": "4",
+      "issue": "",
+      "pages": "e1432",
+      "url": "https://doi.org/10.7717/peerj.1432",
+      "open_access": true,
+      "topic": "body size",
+      "material": "Three mounted composite dodo skeletons (National Museums Scotland NMS.Z.1993.13, digitised by LiDAR; Natural History Museum NHMUK A.9040 and S/1988.50.1, digitised by photogrammetry); CT scans of carcasses of 20 species of living pigeons, plus a published ratite and fowl dataset.",
+      "summary": "Mass estimates from limb-bone dimensions had produced both 'slim' and 'fat' dodos. The authors fitted minimum convex hulls around whole digitised skeletons, calibrated the hull volume against body mass in CT-scanned modern pigeons, and applied the equations to three museum skeletons, each assembled from more than one individual.",
+      "findings": [
+        "Using the eviscerated-pigeon equation, estimated masses are 8.0 kg (95% PI 4.6–13.9), 8.7 kg (5.0–15.0) and 10.8 kg (6.1–19.0) for the Tring, South Kensington and Edinburgh skeletons.",
+        "Adding 33% for missing organs gives tentative live masses of 10.6–14.3 kg, which the authors say should be treated with caution; an equation based on ratites and fowl gives 10.9–14.0 kg.",
+        "The authors conclude that their results overlap the lower end of earlier estimates and support a relatively slim dodo, while noting that composite skeletons estimate the mass of a hypothetical animal rather than a known individual."
+      ],
+      "historical_sources": "The authors compare their estimates with Thomas Herbert's 1634 report of a 50 lb (22 kg) bird, which only the Edinburgh skeleton's prediction interval reaches.",
+      "datasets": [
+        {
+          "label": "Supplemental Information 1: segment-specific convex hull volumes and phylogenetically corrected regressions",
+          "repository": "PeerJ supplemental file",
+          "url": "https://doi.org/10.7717/peerj.1432/supp-1",
+          "doi": "10.7717/peerj.1432/supp-1"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Specimens and imaging: Methods, 'all dodo skeletons included in the present study are composites'; NMS.Z.1993.13 by LiDAR; NHMUK by photogrammetry. Abstract gives accession numbers.",
+        "8.0/8.7/10.8 kg with PIs: Results, paragraph on Table 3.",
+        "10.6–14.3 kg with caution; 33% correction: Discussion, 'any extrapolation to a live mass should be treated with caution'. 10.9/11.6/14.0 kg ground-dwelling equation: Results.",
+        "'support recent suggestions of a relatively slim dodo': Abstract. Composite caveat: Discussion, 'estimating the body mass of the hypothetical animal represented by each articulated skeleton'.",
+        "Herbert 1634: Discussion, 'Early accounts... suggested an average mass of 50 lb (22 kg) (Herbert, 1634)'; Edinburgh PI includes 22 kg.",
+        "Dataset: Supplemental Information 1 (DOI 10.7717/peerj.1432/supp-1 redirects to peerj.com/articles/1432/supp-1; PeerJ returns 403 to scripted requests). Data Availability also cites animalsimulation.org for modern pigeon hulls and states dodo photogrammetry models are available on request; animalsimulation.org home page loads but no pigeon dataset could be located, so it is not listed."
+      ],
+      "atlas_passages": [
+        "herbert"
+      ]
+    },
+    {
+      "id": "rijsdijk-2015-ecosystem",
+      "doi": "10.1080/02724634.2015.1113803",
+      "authors": [
+        "Kenneth F. Rijsdijk",
+        "Julian P. Hume",
+        "Perry G. B. De Louw",
+        "Hanneke J. M. Meijer",
+        "Anwar Janoo",
+        "Erik J. De Boer",
+        "Lorna Steel",
+        "John De Vos",
+        "Laura G. Van Der Sluis",
+        "Henry Hooghiemstra",
+        "F. B. Vincent Florens",
+        "Cláudia Baider",
+        "Tamara J. J. Vernimmen",
+        "Pieter Baas",
+        "Anneke H. Van Heteren",
+        "Vikash Rupear",
+        "Gorah Beebeejaun",
+        "Alan Grihault",
+        "J. (Hans) Van Der Plicht",
+        "Marijke Besselink",
+        "Juliën K. Lubeek",
+        "Max Jansen",
+        "Sjoerd J. Kluiving",
+        "Hege Hollund",
+        "Beth Shapiro",
+        "Matthew Collins",
+        "Mike Buckley",
+        "Ranjith M. Jayasena",
+        "Nicolas Porch",
+        "Rene Floore",
+        "Frans Bunnik",
+        "Andrew Biedlingmaier",
+        "Jennifer Leavitt",
+        "Gregory Monfette",
+        "Anna Kimelblatt",
+        "Adrienne Randall",
+        "Pieter Floore",
+        "Leon P. A. M. Claessens"
+      ],
+      "year": 2015,
+      "title": "A review of the dodo and its ecosystem: insights from a vertebrate concentration Lagerstätte in Mauritius",
+      "journal": "Journal of Vertebrate Paleontology",
+      "volume": "35",
+      "issue": "6 (Supplement); Society of Vertebrate Paleontology Memoir 15",
+      "pages": "3–20",
+      "url": "https://doi.org/10.1080/02724634.2015.1113803",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "The Mare aux Songes bonebed in south-eastern Mauritius, rediscovered in 2005 and excavated in six successive yearly campaigns ending in 2011 (trenches TR0–TR4, with in situ excavation of TR4 in 2007–2011); about 10,000 bones from less than 15 m² at five excavation sites, about 300 of them dodo; 27 samples for radiocarbon dating; plant macrofossils, wood, pollen and diatoms; ancient DNA extracts from 12 dodo bones (2014).",
+      "summary": "This opening chapter of the memoir on the Thirioux dodo skeletons reviews the excavation history of the Mare aux Songes marsh since the first bone finds of 1865 and synthesises the interdisciplinary work carried out there from 2005 to 2011. It sets out how the 4200-year-old bonebed formed and what its animal and plant remains show about the ecosystem the dodo lived in.",
+      "findings": [
+        "The authors conclude that many thousands of vertebrates, including dodos, died in an area of about 1.8 ha approximately 4200 years ago, during a series of extreme droughts that lowered the freshwater lake and concentrated animals around it.",
+        "Stable isotope analyses of bone collagen indicate that the dodo and both giant tortoise species were predominantly herbivorous and fed mainly on C3 plants and their products, such as seeds and fruits.",
+        "Of 12 dodo bones from the site sampled for ancient DNA in 2014, three yielded between one and six mitochondrial sequence fragments, all under 45 base pairs; the authors conclude that dodo DNA at the site is present but in very poor condition.",
+        "The seed, wood and pollen remains indicate a mosaic of palm woodland and semidry forest around the site, with some taxa now confined to wet upland forest."
+      ],
+      "historical_sources": "The paper reviews 17th-century Dutch voyage accounts and illustrations, the Oxford head and other pre-extinction relics, and the 1865 discovery and dispersal of Mare aux Songes bones to Richard Owen and Alfred Newton, noting that the early excavations recorded no contextual information.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Full text read from the CC BY copy at ddd.uab.cat (jouverpal_a2015v35nsup1p3-20.pdf). Page header: 'Volume 35, Supplement to Number 6:3–20'; the PDF also states 'Published online 21 Mar 2016', while Crossref gives 2015-11-19.",
+        "Material: 'The Rediscovery of Mare aux Songes' (pp. 8–9): 'The site was excavated for six successive years'; Expeditions II–III 2007–2008, IV–VI 2009–2011; 'A total of 27 samples were taken for radiocarbon dating (Table 1)'.",
+        "Finding 1: 'Mass Mortality and Cause of Death': 'ca. 10,000 bones were excavated, of which ca. 300 were from dodo'; 'many thousands of vertebrates, including dodos, must have died in an area of only 1.8 ha'.",
+        "Finding 2: 'Taphonomic Analysis': 'Both dodo and tortoises were predominantly herbivorous and mainly fed on C3 plants'.",
+        "Finding 3: 'Taphonomic Analysis', pp. 14–15: 'Three of the 12 Mare aux Songes subbasin I extracts yielded between one and six sequence fragments'; 'all of which were less than 45 base pairs in length'.",
+        "Finding 4: 'Towards an Ecological Reconstruction': species 'typical of a wet canopy forest plant community'; 'The palm woodland may have provided an open vegetation community'.",
+        "Historical sources: 'Historical Background' section (pp. 4–8) and Fig. 1 (Oxford dodo head).",
+        "Datasets: no data-availability statement or supplementary data found in the paper."
+      ]
+    },
+    {
+      "id": "claessens-2015-morphology",
+      "doi": "10.1080/02724634.2015.1121723",
+      "authors": [
+        "Leon P. A. M. Claessens",
+        "Hanneke J. M. Meijer",
+        "Julian P. Hume"
+      ],
+      "year": 2015,
+      "title": "The morphology of the Thirioux dodos",
+      "journal": "Journal of Vertebrate Paleontology",
+      "volume": "35",
+      "issue": "6 (Supplement); Society of Vertebrate Paleontology Memoir 15",
+      "pages": "29–187",
+      "url": "https://doi.org/10.1080/02724634.2015.1121723",
+      "open_access": false,
+      "topic": "anatomy",
+      "material": "Two associated dodo skeletons collected by Louis Etienne Thirioux in the caves and crevasses around Le Pouce, Mauritius: an essentially complete single individual in the Mauritius Institute, Port Louis, and a skeleton assembled from a small number of birds in the Durban Natural Science Museum.",
+      "summary": "Most dodo skeletons in museums are composites assembled from unassociated bones excavated at the Mare aux Songes since 1865. This monograph describes the full skeletal anatomy of the two Thirioux specimens, the only known associated dodo skeletons.",
+      "findings": [
+        "The Port Louis specimen appears to represent a single bird and provides the first information on the relative proportions of the dodo skeleton.",
+        "The authors describe elements that were unknown or never scientifically described before, including the patella, tarsal sesamoids, ulnare and radiale, and distal wing phalanges.",
+        "The authors conclude that the anatomy of the Thirioux dodos supports recent reinterpretations of the dodo as a resilient bird well adapted to the Mauritian ecosystem."
+      ],
+      "historical_sources": "The study contrasts the Thirioux skeletons with the handful of relics collected before the dodo's extinction, which consist only of cranial and foot material.",
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract on the publisher's page (via OpenAlex); full text is paywalled and no open repository copy was found (Unpaywall: no OA location).",
+        "Material: abstract: 'collected around 1904 by amateur naturalist Louis Etienne Thirioux in the caves and crevasses surrounding Le Pouce'.",
+        "Finding 1: abstract: 'The Port Louis specimen provides the first information regarding relative skeletal proportions of the dodo.'",
+        "Finding 2: abstract: 'include the patella, tarsal sesamoids, ulnare and radiale, and distal wing phalanges'.",
+        "Finding 3: abstract: 'supports recent reinterpretations of the dodo as a resilient bird that was well adapted'.",
+        "Historical sources: abstract: relics from before extinction 'consist solely of cranial and pedal materials'.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "claessens-2015-provenance",
+      "doi": "10.1080/02724634.2015.1111896",
+      "authors": [
+        "Leon P. A. M. Claessens",
+        "Julian P. Hume"
+      ],
+      "year": 2015,
+      "title": "Provenance and history of the Thirioux dodos",
+      "journal": "Journal of Vertebrate Paleontology",
+      "volume": "35",
+      "issue": "6 (Supplement); Society of Vertebrate Paleontology Memoir 15",
+      "pages": "21–28",
+      "url": "https://doi.org/10.1080/02724634.2015.1111896",
+      "open_access": false,
+      "topic": "specimens",
+      "material": "The two Thirioux dodo skeletons (Mauritius Institute, Port Louis; Durban Natural Science Museum), correspondence between Louis Etienne Thirioux and Alfred Newton, Durban museum records kept by Ernest Chubb, and early photographs of Thirioux's finds.",
+      "summary": "The two associated dodo skeletons collected near Port Louis by the amateur naturalist and barber Louis Etienne Thirioux (1846–1917) lack a documented find-site. The authors use archival correspondence, museum records and early photographs to reconstruct the history of the specimens and assess how many birds each contains.",
+      "findings": [
+        "The Port Louis specimen appears to consist of the bones of a single bird, apart from an apparent extra pair of lacrimals, and lacks only the phalanx digiti minoris, which is present in the Durban specimen.",
+        "The Durban specimen most likely derives from a very small number of birds, possibly as few as two, and records indicate it was partly reconstructed, including the discarding of a cervical vertebra.",
+        "The exact provenance of both skeletons remains unresolved, but the authors regard them as the most complete associated dodo skeletal remains in existence."
+      ],
+      "historical_sources": "The study draws on Thirioux's letters to Alfred Newton at Cambridge, Ernest Chubb's records at the Durban museum, and early photographs of the finds to trace the specimens' history.",
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract on the publisher's page (via OpenAlex); full text is paywalled and no open repository copy was found (Unpaywall: no OA location).",
+        "Material and historical sources: abstract: 'Early correspondence between Thirioux and Alfred Newton', 'detailed museum records kept by Ernest Chubb', 'early photographic records'.",
+        "Finding 1: abstract: 'apart from what appear to be an extra pair of lacrimals'; 'with the sole exception of the phalanx digiti minoris (present in the Durban specimen)'.",
+        "Finding 2: abstract: 'possibly as few as two'; 'including the discarding of a cervical vertebra'.",
+        "Finding 3: abstract: 'they represent the most complete, associated skeletal remains in existence'.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "hume-2014-excavations",
+      "doi": "10.1080/08912963.2014.945927",
+      "authors": [
+        "J. P. Hume",
+        "P. G. B. de Louw",
+        "K. F. Rijsdijk"
+      ],
+      "year": 2014,
+      "title": "Rediscovery of a lost Lagerstätte: a comparative analysis of the historical and recent Mare aux Songes dodo excavations on Mauritius",
+      "journal": "Historical Biology",
+      "volume": "27",
+      "issue": "8",
+      "pages": "1127–1140",
+      "url": "https://doi.org/10.1080/08912963.2014.945927",
+      "open_access": false,
+      "topic": "specimens",
+      "material": "Fossil collections from the Mare aux Songes made in 1865, the 1890s and the early 1900s, which lack contextual data, compared with material and site data from excavations from 2005 onwards.",
+      "summary": "The authors compare the dodo-bearing collections from the 19th- and early 20th-century excavations at Mare aux Songes with those from the recent, recorded excavations. They ask why the two sets differ in taphonomy and age and how the site formed.",
+      "findings": [
+        "The authors provide evidence that two different fossil deposits were present at Mare aux Songes, differing significantly in taphonomy.",
+        "The historical collections represent a younger, seasonally desiccated lake-shore accumulation ranging from about 1600 years BP to sub-recent.",
+        "The 21st-century material, about 4200 years old, is associated with a deeper lake environment."
+      ],
+      "historical_sources": "The study treats the museum collections from the 1865, 1890s and early 20th-century excavations as evidence and reconstructs where on the site they were dug.",
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex/publisher); full text is paywalled and no open copy was found (Unpaywall: no OA location). Published online 5 September 2014; issue 27(8), 2015.",
+        "Material: abstract: 'first discovered in September 1865, again in the 1890s and early 1900s, but all without contextual data'.",
+        "Finding 1: abstract: 'two different fossil deposits were indeed present, each differing significantly taphonomically'.",
+        "Finding 2: abstract: 'a younger, seasonally desiccated, lake-shore accumulation with age range from ca. 1600 yr bp to sub-recent'.",
+        "Finding 3: abstract: 'the 4200-year-old twenty-first-century material is more associated with a deeper, lacustrine environment'.",
+        "Historical sources: rijsdijk-2015-ecosystem (p. 7) cites this paper for locating Owen's 1865 material in the small sub-basin 0.",
+        "Datasets: none located; not checked against the full text.",
+        "Published online 5 September 2014 (Crossref); print issue Historical Biology 27(8), 2015. Year given as online year, as for the other Historical Biology records."
+      ]
+    },
+    {
+      "id": "heupink-2014-pigeon",
+      "doi": "10.1186/1471-2148-14-136",
+      "authors": [
+        "Tim H. Heupink",
+        "Hein van Grouw",
+        "David M. Lambert"
+      ],
+      "year": 2014,
+      "title": "The mysterious Spotted Green Pigeon and its relation to the Dodo and its kindred",
+      "journal": "BMC Evolutionary Biology",
+      "volume": "14",
+      "issue": "1",
+      "pages": "136",
+      "url": "https://doi.org/10.1186/1471-2148-14-136",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Ancient DNA (three short 12S mitochondrial 'mini-barcodes') from two feathers of the sole surviving spotted green pigeon specimen, World Museum, National Museums Liverpool; compared with 106 published pigeon 12S sequences from GenBank, including the dodo and Rodrigues solitaire. No new dodo material was sequenced.",
+      "summary": "The spotted green pigeon, known from a single eighteenth-century specimen, had been treated as an aberrant Nicobar pigeon. The authors extracted heavily fragmented DNA from its feathers to test whether it is a distinct taxon and where it sits relative to the dodo and its relatives.",
+      "findings": [
+        "In maximum-likelihood trees, the spotted green pigeon groups first with the Nicobar pigeon and then with the dodo and Rodrigues solitaire.",
+        "Its genetic distance from the Nicobar pigeon (0.11 substitutions per site) is comparable to that between separate species, so the authors treat it as a distinct, extinct taxon.",
+        "The authors infer that the common ancestor of <i>Caloenas</i> and the dodo–solitaire lineage could fly, was semi-terrestrial and lived on islands, which they take as support for the hypothesis that the dodo's ancestors reached Mauritius by island-hopping from South or Southeast Asia."
+      ],
+      "datasets": [
+        {
+          "label": "Spotted green pigeon 12S rRNA mini-barcode sequences (KF740727–KF740729)",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/KF740727,KF740728,KF740729"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Material: Background, 'we recovered and sequenced the DNA from two feathers from the sole surviving specimen'; Methods, reference dataset of 106 pigeon 12S sequences from GenBank.",
+        "Placement: Results and discussion, 'identified the Nicobar Pigeon as the closest relative (Figure 1D,E), followed by the extinct Dodo and the Rodrigues Solitaire'.",
+        "Distance 0.11 vs 0.01 within species and 0.09 between congeneric species: Results and discussion.",
+        "Stepping-stone inference: Conclusions, 'ability of flight, semi-terrestrial habits and an affinity towards islands... agree well with the stepping stone hypothesis'.",
+        "Dataset: Availability of data, 'GenBank, accession numbers: KF740727-KF740729'; NCBI esummary confirms all three are Caloenas maculata 12S partial sequences (59, 79, 61 bp)."
+      ]
+    },
+    {
+      "id": "cheke-2014-extinction",
+      "doi": "10.1080/08912963.2014.904301",
+      "authors": [
+        "Anthony S. Cheke"
+      ],
+      "year": 2014,
+      "title": "Speculation, statistics, facts and the Dodo's extinction date",
+      "journal": "Historical Biology",
+      "volume": "27",
+      "issue": "5",
+      "pages": "624–633",
+      "url": "https://doi.org/10.1080/08912963.2014.904301",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "The historical sighting record of the dodo on Mauritius, the arguments of two recent papers for a late (1680s or later) extinction date, and recently accessible manuscripts of the Dutch settlement for 1664–1674.",
+      "summary": "Cheke responds to {jackson-2013-harry} and {roberts-2013-refuge}, which argued for a dodo extinction date in the 1680s or later. He reassesses the biological and historical evidence they cite and adds manuscript evidence from the second Dutch settlement.",
+      "findings": [
+        "Cheke argues that the evidence offered by the two papers does not alter the facts that point to the dodo's extinction on mainland Mauritius in the 1640s and on an offshore refuge in 1662.",
+        "He reports that recently accessible manuscripts indicate that Dutch settlers on Mauritius saw no dodos during 1664–1674, which he takes as reinforcing the earlier date."
+      ],
+      "historical_sources": "The paper is an assessment of the documentary record, including the 1662 offshore-islet sighting and Dutch settlement manuscripts of 1664–1674.",
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Finding 1: Abstract, 'does not in fact alter the biological and historical facts suggesting extinction on mainland Mauritius in the 1640s and on an offshore refuge in 1662'.",
+        "Finding 2: Abstract, 'manuscripts indicating that the Dutch settlers in Mauritius saw no Dodos during 1664–1674'.",
+        "Qualification: identity of the 'two recent papers' is inferred from Cheke & Parish 2020, refs 29–31 and p. 5 ('Jackson's argument (48) ... is based on misunderstandings [29]'); the publisher page was not reachable."
+      ]
+    },
+    {
+      "id": "roberts-2013-refuge",
+      "doi": "10.1111/cobi.12134",
+      "authors": [
+        "David L. Roberts"
+      ],
+      "year": 2013,
+      "title": "Refuge-Effect Hypothesis and the Demise of the Dodo",
+      "journal": "Conservation Biology",
+      "volume": "27",
+      "issue": "6",
+      "pages": "1478–1480",
+      "url": "https://doi.org/10.1111/cobi.12134",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "The dated sighting record of the dodo on mainland Mauritius and the 1662 sighting on Ile d'Ambre.",
+      "summary": "Roberts tests whether the dodo's survival on Ile d'Ambre in 1662, nearly 25 years after the previous mainland sighting, fits the hypothesis that the islet acted as a refuge. He applies the criterion that a refuge requires both spatial and temporal isolation from the cause of disturbance.",
+      "findings": [
+        "Roberts concludes that the islet was not a refuge, because the 1662 sighting was not temporally isolated from the mainland sightings.",
+        "With only about 350 m separating Ile d'Ambre from the mainland, he considers it unlikely that the islet population was spatially isolated."
+      ],
+      "historical_sources": "The test uses the dated series of historical sightings, ending with the 1662 report from Ile d'Ambre.",
+      "datasets": [],
+      "qualification": "{cheke-2014-extinction} disputes the arguments for a late extinction date in this paper and {jackson-2013-harry}.",
+      "read": "abstract only",
+      "evidence": [
+        "Material and summary: Abstract (PubMed 23992554), 'last sighted on the inshore island of Ile d'Ambre in 1662, nearly 25 years after the previous sighting'.",
+        "Finding 1: Abstract, 'the sighting in 1662 was not temporally isolated from that of the mainland sightings'.",
+        "Finding 2: Abstract, 'only approximately 350 m separating Ile d'Ambre from the mainland'.",
+        "Qualification: Cheke & Parish 2020, p. 2, cite Roberts 2013 (ref. 31) among statistical arguments for a post-1662 date and refer to the 'mainland continuum' question."
+      ]
+    },
+    {
+      "id": "jackson-2013-harry",
+      "doi": "10.1080/08912963.2013.838231",
+      "authors": [
+        "Andrew Jackson"
+      ],
+      "year": 2013,
+      "title": "Added credence for a late Dodo extinction date",
+      "journal": "Historical Biology",
+      "volume": "26",
+      "issue": "6",
+      "pages": "699–701",
+      "url": "https://doi.org/10.1080/08912963.2013.838231",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "Biographical evidence on Benjamin Harry, the English mariner whose 1681 account mentions dodos on Mauritius.",
+      "summary": "Jackson examines the reliability of Benjamin Harry's 1681 report of dodos, which had often been dismissed as anecdotal. He presents new information on Harry's scientific credentials.",
+      "findings": [
+        "Jackson argues that Harry's scientific credentials add considerable credence to his 1681 report.",
+        "He concludes that this increases the likelihood of a late extinction date, consistent with the 1690 estimate of {roberts-2003-extinction}."
+      ],
+      "historical_sources": "The paper concerns Harry's 1681 account and sets it beside Evertsz's 1662 sighting and the Lamotius hunting diaries (1685–1688).",
+      "datasets": [],
+      "qualification": "{cheke-2014-extinction} and {cheke-2020-redhen} argue that Harry, like the Dutch settlers, applied the name to the red hen.",
+      "read": "abstract only",
+      "evidence": [
+        "Finding 1: Abstract, 'new background information on Harry's scientific credentials that adds considerable credence to his 1681 report'.",
+        "Finding 2: Abstract, 'adds to the likelihood of a late date for the dodo's demise, in agreement with the 1690 lower bound'.",
+        "Historical sources: Abstract names Evertsz 1662, Roberts and Solow (2003), Hume et al. (2004) and 'Lamotius' hunting diaries (1685–1688)'.",
+        "Qualification: Cheke & Parish 2020, p. 5, 'Jackson's argument (48) that Harry would not mistake red hens for dodos is based on misunderstandings [29]'.",
+        "Bibliographic note: published online 23 Sept 2013; printed in vol. 26, issue 6 (2014)."
+      ]
+    },
+    {
+      "id": "meijer-2012-insitu",
+      "doi": "10.1007/s00114-012-0882-8",
+      "authors": [
+        "Hanneke J. M. Meijer",
+        "Arike Gill",
+        "Perry G. B. de Louw",
+        "Lars W. Van Den Hoek Ostende",
+        "Julian P. Hume",
+        "Kenneth F. Rijsdijk"
+      ],
+      "year": 2012,
+      "title": "Dodo remains from an in situ context from Mare aux Songes, Mauritius",
+      "journal": "Naturwissenschaften",
+      "volume": "99",
+      "issue": "3",
+      "pages": "177–184",
+      "url": "https://doi.org/10.1007/s00114-012-0882-8",
+      "open_access": false,
+      "topic": "specimens",
+      "material": "Dodo bones and bone fragments recovered in the excavations at Mare aux Songes from 2005 onwards, representing at least 17 individuals, together with hydrological data from the site.",
+      "summary": "The study analyses the taphonomy of the dodo bones from the recent, recorded excavations at Mare aux Songes, the first dodo material recovered there with known context. It asks how the dodos came to be preserved in the deposit.",
+      "findings": [
+        "The recently excavated dodo assemblage comprises at least 17 individuals, with small and fragile skeletal elements present, leg elements dominant, and no juveniles.",
+        "The authors suggest that dodos, like other species, were probably drawn to Mare aux Songes by fresh water during droughts.",
+        "The authors consider repeated miring of animals in the sediment the most likely origin of the deposit, a scenario that would favour preservation of hindlimbs and fits the assemblage's taphonomic characteristics."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract in PubMed (PMID 22282037); full text is paywalled and no open copy was found (Unpaywall: no OA location).",
+        "Finding 1: abstract: 'comprises at least 17 individuals'; 'a dominance of leg elements and an absence of juveniles'.",
+        "Finding 2: abstract: 'probably lured to Mare aux Songes by the presence of freshwater during times of drought'.",
+        "Finding 3: abstract: 'animals became trapped in the sediment in repeated miring events'.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "angst-2011-mass",
+      "doi": "10.1007/s00114-010-0759-7",
+      "authors": [
+        "Delphine Angst",
+        "Eric Buffetaut",
+        "Anick Abourachid"
+      ],
+      "year": 2011,
+      "title": "The end of the fat dodo? A new mass estimate for <i>Raphus cucullatus</i>",
+      "journal": "Naturwissenschaften",
+      "volume": "98",
+      "issue": "3",
+      "pages": "233–236",
+      "url": "https://doi.org/10.1007/s00114-010-0759-7",
+      "open_access": false,
+      "topic": "body size",
+      "material": "Lengths of dodo femur, tibiotarsus and tarsometatarsus (specimens and sample size not stated in the abstract).",
+      "summary": "The authors estimated dodo body mass from the lengths of three hind-limb bones, using scaling relationships in living birds, and compared the result with earlier estimates and with seventeenth-century illustrations of fat dodos.",
+      "findings": [
+        "The estimated mean mass is 10.2 kg, below previous estimates of 10.6–21.1 kg and well below a seventeenth-century eyewitness figure of 50 lb.",
+        "The authors argue that contemporary pictures of very fat dodos were exaggerations, depicted overfed captive birds, or showed birds displaying with feathers puffed out."
+      ],
+      "historical_sources": "The study compares its estimate with a seventeenth-century eyewitness report of 50 lb and with contemporary illustrations of fat dodos.",
+      "datasets": [],
+      "qualification": "{brassey-2016-mass} and {vanheteren-2017-mass}, using whole skeletons and a sample of 174 femora, give higher means (tentative live masses of 10.6–14.3 kg and 12.4 kg respectively).",
+      "read": "abstract only",
+      "evidence": [
+        "Abstract (via Europe PMC, PMID 21240603): 'based on the lengths of the femur, tibiotarsus and tarsometatarsus'; 'The obtained mean mass is 10.2 kg'; 'previous estimates... ranged from 10.6 to 21.1 kg'; '50 lbs reported by a seventeenth-century eyewitness'.",
+        "Illustrations: abstract, 'contemporary illustrations of extremely fat dodos were either exaggerations, or based on overfed specimens'; 'puffed out feathers'.",
+        "Qualification: van Heteren et al. 2017 (Discussion) cite Louchart & Mourer-Chauviré 2011, Naturwissenschaften 98:357–358, on length versus circumference; Springer full text closed and landing page blocked scripted access."
+      ]
+    },
+    {
+      "id": "rijsdijk-2011-mortality",
+      "doi": "10.1177/0959683611405236",
+      "authors": [
+        "Kenneth F. Rijsdijk",
+        "Jens Zinke",
+        "Perry G. B. de Louw",
+        "Julian P. Hume",
+        "Hans (J.) van der Plicht",
+        "Henry Hooghiemstra",
+        "Hanneke J. M. Meijer",
+        "Hubert B. Vonhof",
+        "Nick Porch",
+        "F. B. Vincent Florens",
+        "Claudia Baider",
+        "Bas van Geel",
+        "Joost Brinkkemper",
+        "Tamara Vernimmen",
+        "Anwar Janoo"
+      ],
+      "year": 2011,
+      "title": "Mid-Holocene (4200 kyr BP) mass mortalities in Mauritius (Mascarenes): insular vertebrates resilient to climatic extremes but vulnerable to human impact",
+      "journal": "The Holocene",
+      "volume": "21",
+      "issue": "8",
+      "pages": "1179–1194",
+      "url": "https://doi.org/10.1177/0959683611405236",
+      "open_access": false,
+      "topic": "ecology",
+      "material": "The Mare aux Songes fossil assemblage (bones of more than 100,000 individual vertebrates, dominated by two giant tortoise species and the dodo, with 20 other vertebrate species); nine radiocarbon dates on bones; geological, palaeontological and hydrological data from the site; oxygen isotope data from a uranium-series-dated stalagmite on Rodrigues.",
+      "summary": "The paper asks what caused the mass death of vertebrates, including dodos, recorded in the Mare aux Songes bonebed. It combines radiocarbon dating of bones with geological, hydrological and palaeoclimate evidence.",
+      "findings": [
+        "Nine radiocarbon dates on bones statistically overlap and suggest that the mass mortality occurred between 4235 and 4100 cal. yr BP, coinciding with a widely recognised megadrought.",
+        "The authors infer that the lake lay in a dry coastal setting and dried out in this period; a Rodrigues stalagmite shows alternating dry and wet periods lasting decades between 4122 and 2260 cal. yr BP.",
+        "The authors propose that falling water tables during extreme drought deprived animals of fresh water, causing natural mass mortalities and possibly local extirpations, yet all the island species survived until at least the 17th century."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex/publisher); full text is paywalled and no open repository copy was found.",
+        "Material: abstract: 'contains bones of 100 000+ individual vertebrates, dominated by two species of giant tortoises'.",
+        "Finding 1: abstract: 'Nine radiocarbon dates of bones statistically overlap and suggest mass mortality occurred between 4235 and 4100 cal. yr BP.'",
+        "Finding 2: abstract: 'frequently alternating dry and wet periods lasting for decades between 4122 and 2260 cal. yr BP'.",
+        "Finding 3: abstract: 'all insular species survived until at least the seventeenth century'.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "rijsdijk-2009-lagerstatte",
+      "doi": "10.1016/j.quascirev.2008.09.018",
+      "authors": [
+        "Kenneth F. Rijsdijk",
+        "Julian P. Hume",
+        "Frans Bunnik",
+        "F. B. Vincent Florens",
+        "Claudia Baider",
+        "Beth Shapiro",
+        "Johannes van der Plicht",
+        "Anwar Janoo",
+        "Owen Griffiths",
+        "Lars W. van den Hoek Ostende",
+        "Holger Cremer",
+        "Tamara Vernimmen",
+        "Perry G. B. De Louw",
+        "Assenjee Bholah",
+        "Salem Saumtally",
+        "Nicolas Porch",
+        "James Haile",
+        "Mike Buckley",
+        "Matthew Collins",
+        "Edmund Gittenberger"
+      ],
+      "year": 2009,
+      "title": "Mid-Holocene vertebrate bone Concentration-Lagerstätte on oceanic island Mauritius provides a window into the ecosystem of the dodo (<i>Raphus cucullatus</i>)",
+      "journal": "Quaternary Science Reviews",
+      "volume": "28",
+      "issue": "1–2",
+      "pages": "14–24",
+      "url": "https://doi.org/10.1016/j.quascirev.2008.09.018",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "Cores, trenches and sieved bulk samples from the Mare aux Songes marsh excavated from 2005 onwards; vertebrate remains (minimum 461 individuals, including 33 dodos), invertebrates, seeds, wood, pollen, diatoms and phytoliths; twelve radiocarbon ages (four duplicates); stable carbon and nitrogen isotopes; collagen protein and ancient DNA analyses.",
+      "summary": "This is the first scientific report on the fossil bed rediscovered at Mare aux Songes in 2005, the marsh where dodo bones were first found in 1865. It describes the deposit's age, contents and preservation, and uses it to reconstruct the ecosystem the dodo inhabited before human arrival.",
+      "findings": [
+        "The deposit contains 22 of the 44 recognised Mauritian vertebrate species; by minimum number of individuals it is dominated by giant tortoises (63%), passerines (about 10%), small bats (7.8%) and the dodo (7.1%, 33 individuals).",
+        "Nine radiocarbon measurements on five elements, including two dodo metatarsi, give a weighted average of 3870 ± 20 BP (2285–2270 and 2255–2205 cal BC, 1σ), but older dates lead the authors to conclude that the fossils accumulated over several centuries.",
+        "Isotope ratios suggest that the dodo and giant tortoises had a predominantly herbivorous diet based on C3 plants.",
+        "Bone collagen was well preserved, but no ancient DNA was recovered from dodo or tortoise bones, which the authors attribute to the bones' thermal age of about 49 kyr at 10 °C."
+      ],
+      "historical_sources": "The paper places the new excavations after the 1865 discovery by Harry Higginson and George Clark and the later 1889 and early 20th-century collecting, and compares its dates with younger radiocarbon ages from tortoise bones collected at the site in the mid-1800s.",
+      "datasets": [],
+      "qualification": "{rijsdijk-2011-mortality}, using further radiocarbon dates, places the mass mortality in a narrower interval of 4235–4100 cal. yr BP.",
+      "read": "full text",
+      "evidence": [
+        "Full text read from the publisher's PDF deposited at the University of Groningen (pure.rug.nl/ws/files/6728502/2009QuatSciRevRijsdijk.pdf).",
+        "Finding 1: Section 4.3, Table 2: '22 of the presently recognised 44 Mauritian vertebrate species'; 'dodo (7.1% ni = 33)'; Table 2 'Total individuals 461'.",
+        "Finding 2: Section 6.2: 'weighted averaged 14C age of 3870 ± 20 BP'; 'a wider time window of several centuries'.",
+        "Finding 3: Section 5: 'a predominantly herbivorous diet (cf. Kohn, 1999) based on C3 plants'; Table 1.",
+        "Finding 4: Section 4.4: 'The absence of aDNA within the dodo and giant tortoise collagen'; 'thermal age ... of ca 49 ky at 10 °C'.",
+        "Historical sources: Section 1 (Higginson and Clark, 1865; excavations in 1889 and early 20th century); Section 6.2 (mid-1800s specimens 'between ca 1490 and 1580 BP').",
+        "Datasets: no data-availability statement or supplementary data found in the paper.",
+        "Qualification: abstract of rijsdijk-2011-mortality."
+      ]
+    },
+    {
+      "id": "cheke-2006-extinction",
+      "doi": "10.1111/j.1474-919x.2006.00478.x",
+      "authors": [
+        "Anthony S. Cheke"
+      ],
+      "year": 2006,
+      "title": "Establishing extinction dates – the curious case of the Dodo <i>Raphus cucullatus</i> and the Red Hen <i>Aphanapteryx bonasia</i>",
+      "journal": "Ibis",
+      "volume": "148",
+      "issue": "1",
+      "pages": "155–158",
+      "url": "https://doi.org/10.1111/j.1474-919x.2006.00478.x",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "Historical records of the dodo and the red hen (<i>Aphanapteryx bonasia</i>) on Mauritius.",
+      "summary": "A short paper on how extinction dates for the dodo and the red hen can be established from seventeenth-century records.",
+      "findings": [
+        "According to the later review {cheke-2020-redhen}, the paper shows that statistical estimates of the dodo's extinction date depend heavily on which sighting dates are included in the calculation."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "No abstract is published for this short communication and the publisher page was not reachable; the record is drafted from the title and from Cheke & Parish 2020, p. 2: 'Results are highly dependent on which dates are chosen for the calculation [6,27]' (ref. 27 = this paper).",
+        "The paper's own numerical results were not verified and are not reported here.",
+        "NOT VERIFIED AGAINST THE PAPER: Wiley returned 403; no abstract exists in Crossref, OpenAlex or Semantic Scholar. The single finding is taken from Cheke & Parish 2020, p. 3: 'Results are highly dependent on which dates are chosen for the calculation [6,27]', where [27] is this paper. Check the article before publishing."
+      ]
+    },
+    {
+      "id": "janoo-2005-caves",
+      "doi": "10.1016/j.annpal.2004.12.002",
+      "authors": [
+        "Anwar Janoo"
+      ],
+      "year": 2005,
+      "title": "Discovery of isolated dodo bones [<i>Raphus cucullatus</i> (L.), Aves, Columbiformes] from Mauritius cave shelters highlights human predation, with a comment on the status of the family Raphidae Wetmore, 1930",
+      "journal": "Annales de Paléontologie",
+      "volume": "91",
+      "issue": "2",
+      "pages": "167–180",
+      "url": "https://doi.org/10.1016/j.annpal.2004.12.002",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "Isolated dodo bones found in high cave shelters on Mauritius, and other dodo bones from the lava tunnel system in the north-east of the island.",
+      "summary": "The paper reports dodo bones from cave shelters high above the lowlands where dodo remains had previously been found. The author considers how a flightless lowland bird's bones reached such sites and what that implies for its extinction; he also comments on the dodo's family classification.",
+      "findings": [
+        "The author argues that because the dodo was a lowland bird that could not reach high cliffs, the bones in high shelters strongly suggest human predation, and proposes this as probably the first concrete evidence of dodo predation linked to direct human activity.",
+        "The author suggests that fugitive slaves and convicts of the early 17th-century Dutch period may have been responsible for the rapid elimination of the species.",
+        "Other dodo bones from the north-eastern lava tunnels are interpreted as the remains of natural deaths.",
+        "The author argues that the family Raphidae is no longer valid and places the genus <i>Raphus</i> in the Columbidae."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "The publisher's page and abstract were not reachable (403) and no open copy was found; abstract read as quoted on Palaeoblog, 8 June 2005 (palaeoblog.blogspot.com/2005/06/dodo-extinction.html). Crossref lists the article language as French.",
+        "Finding 1: abstract: 'The dodo was a lowland bird and could not have had access to high level cliffs'; 'probably represents the first concrete evidence of dodo predation'.",
+        "Finding 2: abstract: 'fugitive slaves and convicts from early 17th century Dutch period may have been responsible'.",
+        "Finding 3: abstract: 'other dodo bones were found in the lava tunnel system in northeast of the island and are relics due to natural death'.",
+        "Finding 4: abstract: 'the genus Raphus is included in the family Columbidae'.",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "roberts-2003-extinction",
+      "doi": "10.1038/426245a",
+      "authors": [
+        "David L. Roberts",
+        "Andrew R. Solow"
+      ],
+      "year": 2003,
+      "title": "When did the dodo become extinct?",
+      "journal": "Nature",
+      "volume": "426",
+      "issue": "6964",
+      "pages": "245",
+      "url": "https://doi.org/10.1038/426245a",
+      "open_access": false,
+      "topic": "extinction",
+      "material": "The dated record of historical dodo sightings on Mauritius, ending with Volkert Evertsz's 1662 sighting on an islet off the coast.",
+      "summary": "The extinction of the dodo had usually been dated to its last confirmed sighting in 1662, which followed the previous sighting by 24 years. Roberts and Solow apply a statistical method to the sighting record to estimate when the species actually became extinct.",
+      "findings": [
+        "The authors estimate the dodo's extinction time as 1690, almost 30 years after its most recent sighting."
+      ],
+      "historical_sources": "The estimate is calculated from the dates of historical sightings, with Evertsz's 1662 report as the last.",
+      "datasets": [],
+      "qualification": "{cheke-2014-extinction} argues that the evidence for a late date does not alter a mainland extinction in the 1640s, and {cheke-2020-redhen} places the last definite record in 1662.",
+      "read": "abstract only",
+      "evidence": [
+        "Material and summary: Abstract, 'commonly dated to the last confirmed sighting in 1662, reported by Volkert Evertsz on an islet off Mauritius'; 'the previous sighting having been 24 years earlier'.",
+        "Finding: Abstract, 'establish the actual extinction time of the dodo as 1690, almost 30 years after its most recent sighting'.",
+        "Not verified from the paper: the confidence interval (secondary sources give c. 1669–1797/1799) and the exact list of sightings; omitted.",
+        "Qualification: Cheke & Parish 2020, p. 2, 'Results are highly dependent on which dates are chosen for the calculation'."
+      ]
+    }
+  ]
+}

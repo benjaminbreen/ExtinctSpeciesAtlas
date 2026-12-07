@@ -9,6 +9,7 @@ The site remains static HTML, CSS, and JavaScript. The build uses Python's stand
 | `data/species.json` | Twelve stable species IDs, names, page paths, tags, place associations, and homepage display fields. |
 | `data/passages.json` | Edited passage records with species and authority references, catalog entries, texts, and source links. |
 | `data/bibliography.json` | Further-reading citations grouped by dossier. |
+| `data/science.json` | Scientific studies of each species: citation, summary, findings, material examined and dataset links. Shown on every species page. |
 | `data/authorities.json` | Author names, dates, biographies, and portrait metadata. Work lists come from passage records. |
 | `templates/index.html` | Homepage surrounding the generated species entries. |
 | `data/dossiers/<species-id>.json` | Species overview, status citation, optional illustration, map, comparisons and tables. |
@@ -80,6 +81,12 @@ Each place has coordinates in longitude, latitude order, a geographic reference,
 The map bounds, terrain sources, and image checksums are in `assets/maps/provenance.json`. Markers and terrain share the projection in `scripts/atlas_basemap.py`.
 
 A region too small for the Natural Earth outline can name its own `coast_file` in `assets/maps/provenance.json`, with the source and rights recorded beside it; the Rodrigues plate uses an OpenStreetMap outline and its map carries that credit. `python3 scripts/paint_basemap.py <land.geojson> <subset directory> --only <region>` repaints one plate.
+
+## Scientific studies
+
+Each species page lists recent scientific work on the species near the end of the page (`science.css`, `science.js`): a summary, the authors' main findings, the material examined and links to published datasets, filterable by topic. Records live in `data/science.json` under the species ID, with the date of the literature search in `searched`. Text fields allow `<i>` for taxon names, and `{study-id}` links to another study on the page. `headline` is the one-sentence result shown in the collapsed row; the `summary` then opens with the study. `atlas_passages` links a study's use of historical sources to passages in the dossier, and each linked passage panel links back to the study. `qualification` notes later work on the page; `later_work` (`disputed`, `revised` or `confirmed`) adds a tag to the row. A block may list `specimens` (name, holder, catalogue number, the holder's record URL, and the studies that examine it). `topic` is one of the keys in `scripts/build_science.py`. The bars in the section header filter the list by year, or by five-year period when the studies span thirty years or more.
+
+`scripts/harvest_science.py` finds candidates through OpenAlex and DataCite; drafts are checked and copied in with `scripts/promote_science.py`. The working files are in `research/science/` (see its README).
 
 ## Build and checks
 

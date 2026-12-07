@@ -17,3 +17,6 @@ secondary sources (not for github commit)/
 
 # Python build/test caches
 __pycache__/
+
+# Literature-search output; regenerate with scripts/harvest_science.py
+research/science/candidates/

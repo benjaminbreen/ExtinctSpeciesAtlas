@@ -1,0 +1,91 @@
+{
+ "species_id": "macaw",
+ "headlines": {
+  "zelenkov-2024-pleistocene": "A carpometacarpus from El Abrón Cave is the first Cuban macaw record from western Cuba and the only one from dated late Pleistocene layers.",
+  "jimenez-2021-havana": "A tibiotarsus and an upper bill from seventeenth- and eighteenth-century refuse are the first Cuban macaw remains from the archaeological record of Old Havana.",
+  "johansson-2018-mitogenome": "Complete mitogenomes place the Cuban macaw as sister to the large red and large green macaws, from which it separated about 4 million years ago.",
+  "wiley-2013-macaws": "Of up to 15 proposed West Indian macaws, only the Cuban and St Croix macaws and perhaps a Montserrat macaw are accepted on firm evidence.",
+  "olson-2008-cranium": "A fossil cranium from a Villa Clara sinkhole is the third palaeontological record of the Cuban macaw and its most northerly and easterly proven occurrence.",
+  "mey-2005-louse": "A mummified louse from a Berlin skin of the Cuban macaw is described as a new species, <i>Psittacobrosus bechsteini</i>, regarded as extinct with its host."
+ },
+ "atlas_passages": {
+  "wiley-2013-macaws": {
+   "add": [
+    "levaillant-1801-ara-tricolor"
+   ],
+   "evidence": "'Natural history of Cuban Macaw', subsection 'Earliest records', p. 132: the species was 'illustrated in early treatments based on specimens, including Levaillant (1801 Vol. 1: Pl. 5)'; references, p. 154: 'Levaillant, F. 1801. Histoire naturelle des perroquets, vol. 1.' Wiley and Kirwan cite the plate; the atlas passage is the text on p. 14 of the same volume."
+  }
+ },
+ "specimens": [
+  {
+   "id": "zmb-24886-skin",
+   "name": "Skin",
+   "holder": "Museum für Naturkunde, Berlin",
+   "catalogue": "ZMB 24886",
+   "url": null,
+   "studies": [
+    "mey-2005-louse",
+    "wiley-2013-macaws"
+   ],
+   "evidence": "mey-2005-louse: p. 203, the skin from which the holotype louse was taken ('Inv.-Nr. alt: B 16554 ..., neu: 24886'), sent by Gundlach to Berlin in December 1880 and collected perhaps in 1849. wiley-2013-macaws: Table 2 and specimen list, p. 146: 'ZMB 24886 ... coll. Gundlach, probably in 1849 [1850?] at Hanabana, Cienaga de Zapata', received December 1880."
+  },
+  {
+   "id": "smtd-3466-mount",
+   "name": "Mounted skin",
+   "holder": "Senckenberg Naturhistorische Sammlungen Dresden (formerly Staatliches Museum für Tierkunde), Dresden",
+   "catalogue": "SMTD 3466",
+   "url": null,
+   "studies": [
+    "mey-2005-louse",
+    "wiley-2013-macaws"
+   ],
+   "evidence": "mey-2005-louse: p. 203, the Dresden specimen was searched for lice with the Berlin skin and yielded none; no catalogue number is given. wiley-2013-macaws: specimen list, p. 147: 'SMTD 3466 ... Mount', formerly a captive bird. Wiley and Kirwan list only one Cuban macaw in Dresden, so the identification of Mey's specimen with SMTD 3466 is an inference."
+  },
+  {
+   "id": "nrm-569592-mount",
+   "name": "Mounted skin",
+   "holder": "Naturhistoriska riksmuseet, Stockholm",
+   "catalogue": "NRM 569592",
+   "url": null,
+   "studies": [
+    "johansson-2018-mitogenome",
+    "wiley-2013-macaws"
+   ],
+   "evidence": "wiley-2013-macaws: specimen list, p. 147: 'NRM 569592 ... Mount. Very old specimen from private collection of A. U. Grill (1752-92)', probably acquired c. 1791–92. johansson-2018-mitogenome: mitogenome of isolate 'Atri569592' (GenBank MG432916, submitted by the Swedish Museum of Natural History); the reference list cites Lindroth's 1788 catalogue of the Grill collection. Only the abstract was read, so the match between isolate name and catalogue number is inferred, not quoted from the paper."
+  },
+  {
+   "id": "nrm-523094-mount",
+   "name": "Mounted skin",
+   "holder": "Naturhistoriska riksmuseet, Stockholm",
+   "catalogue": "NRM 523094",
+   "url": null,
+   "studies": [
+    "johansson-2018-mitogenome",
+    "wiley-2013-macaws"
+   ],
+   "evidence": "wiley-2013-macaws: specimen list, p. 147: 'NRM 523094 ... Mount. Purchased 1858 from G. A. Frank', possibly a bird that died in Amsterdam Zoo. johansson-2018-mitogenome: mitogenome of isolate 'Atri523094' (GenBank MG432917). As above, the link between isolate name and catalogue number is inferred; the paper's text was not read."
+  },
+  {
+   "id": "pin-5781-39-carpometacarpus",
+   "name": "Left carpometacarpus (fragment)",
+   "holder": "Borissiak Paleontological Institute, Russian Academy of Sciences, Moscow",
+   "catalogue": "PIN 5781/39",
+   "url": null,
+   "studies": [
+    "zelenkov-2024-pleistocene"
+   ],
+   "evidence": "zelenkov-2024-pleistocene: Russian original, pp. 15–16, specimen 'ПИН, № 5781/39' from layer VI of El Abrón Cave; the only object the study describes and the basis of its identification."
+  },
+  {
+   "id": "cazga-265-tibiotarsus",
+   "name": "Right tibiotarsus (distal fragment)",
+   "holder": "Gabinete de Arqueología, Oficina del Historiador de La Habana, Havana",
+   "catalogue": "CAZGA-265",
+   "url": null,
+   "studies": [
+    "jimenez-2021-havana"
+   ],
+   "evidence": "jimenez-2021-havana: Materiales y Métodos, p. 164, and Resultados, p. 165, Fig. 1: tibiotarsus from site A-36, Tacón and Empedrado streets, deposited as CAZGA-265; one of the two bones on which the archaeological record rests. The second, an upper bill (CAZGA-266), is reported as lost ('extraviado al presente', p. 165)."
+  }
+ ]
+}

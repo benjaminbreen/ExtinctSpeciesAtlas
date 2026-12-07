@@ -1,0 +1,153 @@
+{
+  "species_id": "silphium",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "appendino-2026-phytochemical",
+      "doi": "10.1016/j.phytochem.2026.115044",
+      "authors": [
+        "Giovanni Appendino"
+      ],
+      "year": 2026,
+      "title": "The enigmatic Silphion: A phytochemical perspective",
+      "journal": "Phytochemistry",
+      "volume": "252",
+      "issue": "",
+      "pages": "115044",
+      "url": "https://doi.org/10.1016/j.phytochem.2026.115044",
+      "open_access": true,
+      "topic": "identification",
+      "material": "A review of the ancient textual and iconographic evidence for silphion, set against published botanical and phytochemical data on its proposed modern candidates in the genera <i>Ferula</i>, <i>Margotia</i>, <i>Thapsia</i> and <i>Cachrys</i>, including the Anatolian <i>Ferula drudeana</i>.",
+      "summary": "A review that weighs the competing modern identifications of silphion by combining botanical considerations with what is known of the chemistry and bioactivity of each candidate plant. It also reconsiders the claimed contraceptive use of silphion and the cause of its disappearance. The author treats the identification as unresolved and proposes a closest living relative rather than an identity.",
+      "findings": [
+        "The author concludes that ambiguities and inconsistencies in the ancient sources complicate any identification of silphion with a modern species.",
+        "On morphological fit, the author proposes <i>Margotia gummifera</i> (Desf.) Lange as silphion's closest living relative, a suggestion first made by the botanist Link in the early nineteenth century; this is a proposal and not a confirmed identification.",
+        "The author reads the pre-extinction sources as describing silphion mainly as a luxury culinary product with occasional medicinal use, and finds no support in them for its use as a contraceptive or aphrodisiac.",
+        "Later references to abortifacient effects may, in the author's view, refer to asafoetida from various <i>Ferula</i> species, the post-extinction substitute, which contains the estrogenic compound ferutinin."
+      ],
+      "historical_sources": "The review rests on the ancient descriptions and iconography of silphion and names historical sources that blame land management and earlier overexploitation for its loss in the first century CE.",
+      "read": "abstract only",
+      "evidence": [
+        "Full text on ScienceDirect could not be retrieved (403); drafted from the abstract (Crossref/OpenAlex). Licence CC BY per Crossref; Phytochemistry 252 (December 2026), article 115044; PubMed type 'review'.",
+        "Ambiguities: abstract, 'Ambiguities and inconsistencies in the ancient sources complicate the identification of Silphion'.",
+        "Margotia: abstract, 'Margotia gummifera (Desf.) Lange seems its closest living relative'; Link named in the abstract.",
+        "Culinary use: abstract, 'pre-extinction documentation does not support its use as a contraceptive or as an aphrodisiac'.",
+        "Asafoetida and ferutinin: abstract, 'Later references to an abortifacient activity could actually refer to asafoetida'.",
+        "Extinction cause: abstract, 'greedy land management policy ... was blamed by historical sources'. Which ancient sources are used was not checked."
+      ]
+    },
+    {
+      "id": "briggs-2022-review",
+      "doi": "10.3390/heritage5020051",
+      "authors": [
+        "Lisa Briggs",
+        "Jens Jakobsson"
+      ],
+      "year": 2022,
+      "title": "Searching for Silphium: An Updated Review",
+      "journal": "Heritage",
+      "volume": "5",
+      "issue": "2",
+      "pages": "936–955",
+      "url": "https://doi.org/10.3390/heritage5020051",
+      "open_access": true,
+      "topic": "identification",
+      "material": "A literature review: ancient Greek and Latin authors, Cyrenaic coins and figurines, archaeological reports from Cyrene, Euesperides and Apollonia, and published studies of candidate plants including <i>Ferula drudeana</i>, <i>Ferula tingitana</i> and <i>Thapsia garganica</i>. The authors report no new field, laboratory or genetic data.",
+      "summary": "A review of the evidence for what silphium was, why it disappeared, and how physical remains of it might be found. The authors assess proposed living candidates, including {miski-2021-drudeana}, and set out hypotheses about the extinction drawn from climate history, harvesting, soils and plant genetics.",
+      "findings": [
+        "The authors dispute Miski's identification, arguing that <i>Ferula drudeana</i> is morphologically almost indistinguishable from other <i>Ferula</i> species and resembles the coin images no more than other candidates do.",
+        "They note that virtually all <i>Ferula</i> species exude a gum-resin when cut, and that comparing resins with silphium would require a full molecular study of each candidate species.",
+        "As causes of the disappearance they discuss a warmer climate during the Roman Warm Period (c. 250 BCE–400 CE), overharvesting and grazing, soil change, and the possibility that silphium was a polyploid or hybrid strain that depended on asexual reproduction; they present these as hypotheses.",
+        "They predict that underwater archaeology, especially at Apollonia, offers the best chance of recovering silphium remains or resin in shipwreck amphorae, from which ancient DNA might be extracted."
+      ],
+      "historical_sources": "The review uses Theophrastus, Pliny, Strabo, Dioscorides and Synesius, among others, as evidence for the plant's form, harvest regulations and range, and treats the coin images as the best evidence for its appearance.",
+      "read": "full text",
+      "evidence": [
+        "Read via the MDPI HTML (Heritage 5(2), 936–955, published 21 April 2022). Licence CC BY 4.0. No data availability statement found; no datasets.",
+        "Critique of F. drudeana: section 5.2, 'Ferula drudeana is morphologically almost indistinguishable from other Ferula species'.",
+        "Resins: section 5.2, 'virtually all Ferula species will produce a gum-resin exudate when either the stalk or the root is cut'; 'would require a full molecular study of each species'.",
+        "Causes: sections 4.1 (Roman Warm Period, 'c. 250 BCE–400 CE'), 4.2 (overharvesting, grazing), 4.3 (soil characteristics), 4.4 (polyploidy/hybridity; 'asexual reproduction ... may have been crucial'), 4.5 (nomadic raids, 'difficult to prove').",
+        "Underwater archaeology and aDNA: section 5.3 and Conclusions, 'underwater archaeological investigations will provide the first physical evidence of silphium'; 'it may be possible to extract ancient DNA from these remains'.",
+        "Historical sources: section 2 and Appendix A (table of ancient authors); Theophrastus's harvest regulations quoted in 4.2."
+      ]
+    },
+    {
+      "id": "pollaro-2021-climate",
+      "doi": "10.3389/fcosc.2021.785962",
+      "authors": [
+        "Paul Pollaro",
+        "Paul Robertson"
+      ],
+      "year": 2021,
+      "title": "Reassessing the Role of Anthropogenic Climate Change in the Extinction of Silphium",
+      "journal": "Frontiers in Conservation Science",
+      "volume": "2",
+      "issue": "",
+      "pages": "785962",
+      "url": "https://doi.org/10.3389/fcosc.2021.785962",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "No new data. The authors combine ancient descriptions of silphium (Theophrastus, Pliny, Strabo, Herodotus, Dioscorides, Arrian) with published germination studies of living <i>Ferula</i> species, a tree-ring series from <i>Cupressus dupreziana</i> in south-western Libya, pollen records from the Jebel al-Akhdar and Haua Fteah cave, and published estimates of the population and cropland of ancient Cyrenaica.",
+      "summary": "A 'hypothesis and theory' article that asks whether land-use change in Cyrenaica, rather than overharvesting alone, caused silphium's disappearance. The authors infer silphium's likely germination requirements from candidate relatives and set them against palaeoenvironmental and historical evidence for deforestation and the expansion of cropland after Greek colonization.",
+      "findings": [
+        "The authors argue that silphium probably shared the requirement for prolonged moist cold stratification shown by <i>Ferula drudeana</i>, <i>F. asafoetida</i> and other <i>Ferula</i> species, so that warmer or drier winters would have prevented germination.",
+        "They argue that deforestation and the southward spread of cropland, partly to grow wheat rather than the more productive barley, intruded on silphium's habitat and promoted local desertification, while farmland to the north blocked any shift in range.",
+        "They conclude that anthropogenic environmental change was a major, if not the dominant, cause of the extinction, while stating that no single factor can be solely faulted.",
+        "They propose <i>F. drudeana</i> and <i>F. asafoetida</i> as much more likely than <i>Margotia gummifera</i> or <i>F. tingitana</i> to be among silphium's closest living relatives, but remain skeptical that the closest relative can be determined with absolute confidence."
+      ],
+      "historical_sources": "The argument depends on Theophrastus's and Pliny's statements that silphium resisted cultivation and retreated before farming, and on Pliny's dimensions of the growing area.",
+      "atlas_passages": ["theophrastus", "pliny"],
+      "qualification": "The tree-ring series comes from the central Sahara, not Cyrenaica, and the authors note that it shows rapid drying only long after the reported extinction.",
+      "read": "full text",
+      "evidence": [
+        "Article type 'Hypothesis and Theory'; Frontiers in Conservation Science volume 2 (2021), article 785962, published 24 January 2022. Data availability: 'The original contributions presented in the study are included in the article/supplementary material'; no datasets.",
+        "Cold stratification: Abstract and section Germination Requirements, 'both require an extended period of cold stratification to break dormancy' (F. drudeana, F. asafoetida).",
+        "Cropland and wheat: section Causes and Impacts of Environmental Change, population 'no less than 135,000'; barley 'nearly twice as productive per unit of area' (citing Parejko 2003, Applebaum 1979).",
+        "Pollen: olive pollen dating land-use change after 631 BCE (Hunt et al. 2002); Haua Fteah 37% of pollen introduced by animals, 'preliminary'.",
+        "Tree rings: Cremaschi et al. 2006; decline 'does not demonstrate that this decline occurred rapidly until long after silphium's extinction was recorded'.",
+        "Conclusion: 'a major, if not the dominant, factor in silphium's extinction'; Discussion, 'No single factor can be solely faulted'.",
+        "Relatives: Taxonomic Classification section, 'F. drudeana and F. asafoetida are much more likely to be among silphium's closest living relatives'; 'we remain skeptical that silphium's closest living relative can be determined with absolute confidence'; Margotia rejected (stalk 1 cm diameter).",
+        "Historical passages: Theophrastus 'not admit to cultivation' and 'as the land is brought under cultivation'; Pliny 'desolate and barren' and the growing area 'thirty miles in breadth and 250 in length' (Bostock and Riley). The 'pliny' atlas passage (NH 19.38–40) contains the dimensions; the 'desolate and barren' sentence may fall outside it (not checked)."
+      ]
+    },
+    {
+      "id": "miski-2021-drudeana",
+      "doi": "10.3390/plants10010102",
+      "authors": [
+        "Mahmut Miski"
+      ],
+      "year": 2021,
+      "title": "Next Chapter in the Legend of Silphion: Preliminary Morphological, Chemical, Biological and Pharmacological Evaluations, Initial Conservation Studies, and Reassessment of the Regional Extinction Event",
+      "journal": "Plants",
+      "volume": "10",
+      "issue": "1",
+      "pages": "102",
+      "url": "https://doi.org/10.3390/plants10010102",
+      "open_access": true,
+      "topic": "identification",
+      "material": "Field observations of <i>Ferula drudeana</i> near Hasan Dağı, Cappadocia (Turkey), collected in 1983 and 2019 (vouchers ISTE 50880 and ISTE 116411); comparison of its morphology with silphion images on Cyrenaic coins and with ancient descriptions; about 30 secondary metabolites isolated from its roots; germination trials and reintroduction of seedlings to the collection site in 2014.",
+      "summary": "The author proposes that <i>Ferula drudeana</i>, a rare Anatolian endemic, is the silphion plant. He compares its form with the coin images and ancient descriptions, reports the chemistry of its roots and the known activities of the compounds, and describes an attempt to propagate and reintroduce the plant. The identification is the author's proposal; he states that it cannot be confirmed without comparison with an archaeological silphion sample, and it has been disputed ({briggs-2022-review}, {appendino-2026-phytochemical}).",
+      "findings": [
+        "The author reports that <i>F. drudeana</i> shows opposite branching of the inflorescence, which he identifies as a distinctive feature of silphion on Cyrenaic coins, and argues that the coins' 'heart-shaped' fruit represents two overlapping mericarps like those of <i>F. drudeana</i>.",
+        "The plant is known from small populations at three locations in Anatolia, all near former Greek villages and growing in protected enclaves such as stone-walled orchards; the author suggests that ancient smugglers presumably brought its seeds from Cyrenaica.",
+        "Root extracts yielded about 30 compounds, mainly sesquiterpenoids, coumarins, sesquiterpene coumarins and phenolics, whose reported activities the author considers consistent with the medical uses of silphion in ancient sources.",
+        "Seeds germinated only after cold stratification, and reintroduced plants grew for about eight years without producing a fruiting stem; the author infers that the species is monocarpic and slow-growing and proposes this as the main reason for its extinction in Cyrenaica."
+      ],
+      "historical_sources": "The study compares the plant with Cyrenaic coin images and with descriptions by Theophrastus, Pliny and Dioscorides, and cites Synesius's letters as evidence that silphion was cultivated into the fifth century.",
+      "atlas_passages": ["theophrastus", "pliny"],
+      "qualification": "{briggs-2022-review} argues that <i>F. drudeana</i> is morphologically almost indistinguishable from other <i>Ferula</i> species, and {appendino-2026-phytochemical} prefers <i>Margotia gummifera</i> as the closest living relative. The author reports that published molecular analyses give conflicting placements of <i>F. drudeana</i> within <i>Ferula</i>.",
+      "read": "full text",
+      "evidence": [
+        "Read via Europe PMC full-text XML (PMC7825337). Received 22 November 2020, accepted 4 January 2021; CC BY. Data availability: 'available on request from the corresponding author'; no datasets.",
+        "Vouchers and site: section 2.1, 'found F. drudeana Korovin near Hasan Dağı in the Cappadocia region' (1983, ISTE 50880); recollected May 2019 (ISTE 116411).",
+        "Opposite branching: section 3.1.1, 'opposite arrangement of inflorescence branches (Figure 2), as depicted for the silphion plant on Cyrenaic coins'. Fruit: section 3.1.2, 'heart-shape was actually formed by the overlapping mericarps'.",
+        "Three locations: Introduction / Figure 1 text, 'exist in three locations in Anatolia all associated with the locations of former Greek villages'; 'stone-walled orchards'. Smugglers: Conclusions, 'ancient smugglers who presumably have brought the seeds of the silphion plant to Anatolia'.",
+        "Chemistry: section 3.3, 'yielded about 30 compounds'; compounds 1–31, Figure 7; activities tabulated.",
+        "Germination and monocarpy: section 3.4, cold stratification (Figure 8), replanting May 2014 (Figure 9), 'Over the next eight years ... they did not produce a fruiting stem'; 'monocarpic nature and extremely slow growth ... likely identifies the main reason behind the extinction'.",
+        "Hedging: Conclusions, 'presumably, is the silphion plant' and 'we cannot confirm the identity of F. drudeana as being that of the silphion plant' until compared with an archaeological sample.",
+        "Phylogeny: section 3.2, citing Piwczyński et al. 2018: ITS groups F. drudeana with F. huber-morathii; plastid data near F. anatolica and F. coskunii; best ML ITS tree with F. szowitsiana.",
+        "Historical passages: Theophrastus's 'phyllon' and harvest regulations (Enquiry into Plants 6.3); Pliny on the last stalk sent to Nero (NH 19.39). Synesius letter to Tryphon cited for cultivation; that is not atlas passage 'synesius' (Letter 106), so it is not linked."
+      ]
+    }
+  ]
+}

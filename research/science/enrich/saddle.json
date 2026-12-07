@@ -1,0 +1,60 @@
+{
+  "species_id": "saddle",
+  "headlines": {
+    "kehlmaier-2023-wio": "Ancient mitogenomes suggest the Mascarene tortoises came from Africa by way of now-sunken islands north-east of Madagascar, diverging about 27.5–4.5 million years ago.",
+    "kehlmaier-2019-mitogenomics": "Near-complete mitogenomes show <i>Cylindraspis</i> is an ancient lineage whose radiation began in the mid-Oligocene (mean 27.93 million years ago), before the present Mascarene islands existed.",
+    "le-2017-dispersal": "A reanalysis of available tortoise DNA supports <i>Cylindraspis</i> evolving in the Mascarenes since the early mid-Miocene after long-distance ocean dispersal, not human transport.",
+    "austin-2001-radiation": "Short ancient DNA sequences support five <i>Cylindraspis</i> species, with saddle-backed shells evolving independently on each of the three Mascarene islands.",
+    "burney-2015-karst": "Sediments in south-west Rodrigues accumulated mainly in the early to mid-Holocene, so remains of species lost after human arrival lie near the surface."
+  },
+  "atlas_passages": {},
+  "specimens": [
+    {
+      "id": "nmw-1461-vosmaeri-shell",
+      "name": "Shell with horny scutes",
+      "holder": "Naturhistorisches Museum Wien, Vienna",
+      "catalogue": "NMW 1461",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "austin-2001-radiation: sampled for a short cytochrome b sequence (GenBank AF371258, voucher given as 'NMV 1461, Naturhistorisches Museum, Vienna'); the paper itself was not readable. kehlmaier-2019-mitogenomics: Materials and Methods, 'Studied specimens' ('The historic specimen (NMW 1461), a shell of C. vosmaeri with epidermal scutes, was collected during the late 18th century'); Fig. 1 inset photograph; near-complete mitogenome LR697066 (Supplementary Information, p. 2). The supplement (pp. 7–8) reports that its sequence matched Austin and Arnold's for this specimen, but that its longer cytochrome b sequence placed differently from Austin and Arnold's three other C. vosmaeri sequences."
+    },
+    {
+      "id": "mnhn-ra-0-1991-hatchling",
+      "name": "Hatchling preserved in alcohol",
+      "holder": "Muséum national d'Histoire naturelle, Paris",
+      "catalogue": "MNHN-RA-0.1991",
+      "url": null,
+      "studies": [
+        "kehlmaier-2023-wio"
+      ],
+      "evidence": "kehlmaier-2023-wio: Results ('The mitogenome of a species-undetermined hatchling from Rodrigues (MNHN-RA-0.1991) clustered with C. vosmaeri'), described as one of only two complete alcohol-preserved Cylindraspis hatchlings; the study settles its species identity. Mitogenome ENA OW244304 (voucher MNHN-RA-0.1991). MNHN's GBIF record gives the number as 0.1991 in collection RA; the holder's own page (coldb.mnhn.fr) was behind a bot check and could not be opened."
+    },
+    {
+      "id": "nhmuk-2000-53-peltastes",
+      "name": "Subfossil bone, <i>C. peltastes</i>",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK 2000.53",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "austin-2001-radiation: cytochrome b sequence GenBank AF371255 (voucher 'BMNH 2000.53'). kehlmaier-2019-mitogenomics: the only C. peltastes near-complete mitogenome, LR697064 (Supplementary Information, p. 2; Fig. S5); listed among the ten specimens whose sequences matched Austin and Arnold's (p. 7). NHM's record on GBIF gives the locality as Caverne Bambara, Plaine Corail, Rodrigues; the holder's page (data.nhm.ac.uk) was behind a bot check."
+    },
+    {
+      "id": "nhmuk-2000-51-peltastes",
+      "name": "Subfossil bone, <i>C. peltastes</i>",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK 2000.51",
+      "url": null,
+      "studies": [
+        "austin-2001-radiation",
+        "kehlmaier-2019-mitogenomics"
+      ],
+      "evidence": "austin-2001-radiation: cytochrome b sequence GenBank AF371254 (voucher 'BMNH 2000.51'). kehlmaier-2019-mitogenomics: Supplementary Information, pp. 7–8: their sequence for this specimen had the lowest quality and differed at 15 sites from Austin and Arnold's, so it was discarded and AF371254 used instead (Fig. S6)."
+    }
+  ]
+}

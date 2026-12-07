@@ -1,0 +1,364 @@
+{
+ "species_id": "bluebuck",
+ "drafted": "2026-12-07",
+ "studies": [
+  {
+   "id": "hempel-2024-genome",
+   "doi": "10.1016/j.cub.2024.03.051",
+   "authors": [
+    "Elisabeth Hempel",
+    "J. Tyler Faith",
+    "Michaela Preick",
+    "Deon de Jager",
+    "Scott Barish",
+    "Stefanie Hartmann",
+    "José H. Grau",
+    "Yoshan Moodley",
+    "Gregory Gedman",
+    "Kathleen Morrill Pirovich",
+    "Faysal Bibi",
+    "Daniela C. Kalthoff",
+    "Sven Bocklandt",
+    "Ben Lamm",
+    "Love Dalén",
+    "Michael V. Westbury",
+    "Michael Hofreiter"
+   ],
+   "year": 2024,
+   "title": "Colonial-driven extinction of the blue antelope despite genomic adaptation to low population size",
+   "journal": "Current Biology",
+   "volume": "34",
+   "issue": "9",
+   "pages": "2020–2029.e6",
+   "url": "https://doi.org/10.1016/j.cub.2024.03.051",
+   "open_access": true,
+   "topic": "genetics",
+   "material": "A 40-fold-coverage nuclear genome from the mounted skin NRM 590107 (Swedish Museum of Natural History, Stockholm), a specimen without locality information, mapped to the scimitar-horned oryx genome and compared with genomes of roan and sable antelope.",
+   "summary": "The authors ask whether the blue antelope's population size tracked the expansion and contraction of grassy habitat in the Cape across glacial cycles, and what its genome says about the causes of its extinction. They sequenced a high-coverage genome from one historical specimen and estimated heterozygosity, runs of homozygosity, genetic load, past effective population size (PSMC), gene flow with the other <i>Hippotragus</i> species and candidate coat-colour variants.",
+   "findings": [
+    "Genome-wide heterozygosity was 0.00039, against 0.00165 in the sable and 0.00195 in the roan antelope.",
+    "Effective population size declined steadily for at least 400,000 years and did not track glacial–interglacial cycles; the authors find no sign of inbreeding (0.32% of the genome in runs of homozygosity over 100 kb, none over 1 Mb) and fewer loss-of-function variants than in roan and sable, which they read as purging and adaptation to long-term small population size.",
+    "Because the species survived for millennia at low numbers but became extinct about 150 years after European colonization began in 1652, the authors conclude that colonial-era hunting with firearms and landscape transformation were the decisive factors.",
+    "Gene flow occurred between roan and blue antelope and between roan and sable at about the time the blue and sable lineages diverged (around 1.9 million years ago); variants in LYST and ASIP are proposed as candidates for the bluish coat colour, pending experimental verification."
+   ],
+   "datasets": [
+    {
+     "label": "Sequencing reads (BioProject PRJNA950236; SRA SRR24014091–SRR24014111)",
+     "repository": "NCBI BioProject / Sequence Read Archive",
+     "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950236"
+    },
+    {
+     "label": "Analysis code (Blue_antelope_tools v1.0.0)",
+     "repository": "Zenodo / GitHub",
+     "url": "https://doi.org/10.5281/zenodo.10780377",
+     "doi": "10.5281/zenodo.10780377"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Read from the published version deposited in the Wits WIReDSpace repository (hdl.handle.net/10539/41818). Received 20 December 2023, accepted 25 March 2024; CC BY.",
+    "Material: STAR Methods, 'Experimental model': mounted skin NRM 590107; 'This specimen does not have locality information.' Coverage: Results, 'a 40.12× coverage genome'.",
+    "Heterozygosity: Table 1 (blue 0.00039; sable 0.00165; roan 0.00195).",
+    "Ne and ROH: Results and Figure 1, 'a steady decline in Ne since at least 400,000 years ago'; Table 1 ROH >100 kb 0.32%, >1 Mb 0; realized and masked LoF lower than roan and sable.",
+    "Extinction: Results, 'recent human impacts were the decisive factor'; colonization 'in AD 1652'.",
+    "Gene flow: Figure 2 and Table 2; fossil-calibrated phylogenies give similar ages 'of around 1.9 million years ago'. Colour: LYST (four variants) and ASIP p.Arg10Trp; 'further experimental verification … will be necessary'.",
+    "Datasets: Data and code availability; BioProject PRJNA950236 and SRR24014091–SRR24014111 in key resources table. The paper prints the Zenodo DOI as 10.5281/zenodo.10780, which resolves to an unrelated record; the Zenodo record for Mvwestbury/Blue_antelope_tools v1.0.0 is 10.5281/zenodo.10780377 (checked via Zenodo API). BioProject title 'High coverage blue antelope nuclear genome analyses' confirmed via NCBI."
+   ]
+  },
+  {
+   "id": "plaxton-2023-specimens",
+   "doi": "10.1007/s42991-023-00373-4",
+   "authors": [
+    "Lucy Plaxton",
+    "Elisabeth Hempel",
+    "William A. Marsh",
+    "Roberto Portela Miguez",
+    "Isabelle Waurick",
+    "Andrew C. Kitchener",
+    "Michael Hofreiter",
+    "Adrian M. Lister",
+    "Frank E. Zachos",
+    "Selina Brace"
+   ],
+   "year": 2023,
+   "title": "Assessing the identity of rare historical museum specimens of the extinct blue antelope (<i>Hippotragus leucophaeus</i>) using an ancient DNA approach",
+   "journal": "Mammalian Biology",
+   "volume": "103",
+   "issue": "6",
+   "pages": "549–560",
+   "url": "https://doi.org/10.1007/s42991-023-00373-4",
+   "open_access": true,
+   "topic": "identification",
+   "material": "Five <i>Hippotragus</i> specimens: two frontlets with horns previously identified as blue antelope (NHMUK GERM 636e, Natural History Museum, London; NMS.Z.2004.105, National Museums Scotland) and three London specimens chosen for their Cape locality, early date or labelling (NHMUK ZD 1997.126/GERM 636a, ZD 1888.8.20.3, ZD 1842.4.11.9); plus hybridisation capture of existing libraries from the Vienna mount (NMW ST 715) and the Leiden skull fragments (RMNH.MAM.20681.a).",
+   "summary": "Following {hempel-2021-specimens}, the authors tested five further museum specimens that might be blue antelope, using mitochondrial genomes to assign each to blue, roan or sable antelope. They also recovered complete mitochondrial genomes for two confirmed specimens that had previously yielded only partial sequences.",
+   "findings": [
+    "Only the London frontlet NHMUK GERM 636e is a blue antelope; the other four specimens, including the Edinburgh frontlet that had been identified by comparing its horns with the Leiden mount, are roan antelope.",
+    "This brings the number of DNA-confirmed historical blue antelope specimens to five, and the authors put the total number of historical museum specimens at six or seven if the Paris mount and possibly a second Leiden individual are counted.",
+    "Across the five complete blue antelope mitochondrial genomes there are seven segregating sites and a nucleotide diversity of 0.00025, which the authors take as further evidence of low diversity; NHMUK GERM 636e shares its haplotype with the Vienna specimen."
+   ],
+   "datasets": [
+    {
+     "label": "Sequencing reads (BioProject PRJNA910172; SRA SRR22577643–9, SRR23707135–SRR23707136)",
+     "repository": "NCBI BioProject / Sequence Read Archive",
+     "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA910172"
+    },
+    {
+     "label": "Mitochondrial genomes OQ587911–OQ587915 and OQ590031–OQ590032",
+     "repository": "GenBank",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/OQ587911"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Received 2 May 2023, accepted 4 August 2023; CC BY. Read from the Springer PDF.",
+    "Specimens: Material and methods, 'Specimens', and Table 1 (genetic identifications and accession numbers).",
+    "Identifications: Results, Table 2 and Fig. 2; Discussion: NMS.Z.2004.105 misidentified 'despite a direct comparison of the horns with the mounted specimen in Leiden'.",
+    "Specimen count: Discussion, 'extends the number of DNA-validated historical museum specimens … to five, and the overall number … likely to six … or seven'.",
+    "Diversity: Results, 'seven segregating sites and a nucleotide diversity (pi) of 0.00025'; NHMUK GERM 636e and NMW ST 715 'have identical sequences'.",
+    "Datasets: Data availability statement. Checked PRJNA910172 ('Identification of blue antelope museum specimens using mtDNA at NHMUK and NMS') and OQ587911 (voucher NHMUK:GERM 636e) via NCBI."
+   ]
+  },
+  {
+   "id": "hempel-2022-paleogenome",
+   "doi": "10.1093/molbev/msac241",
+   "authors": [
+    "Elisabeth Hempel",
+    "Faysal Bibi",
+    "J. Tyler Faith",
+    "Klaus-Peter Koepfli",
+    "Achim M. Klittich",
+    "David A. Duchêne",
+    "James S. Brink",
+    "Daniela C. Kalthoff",
+    "Love Dalén",
+    "Michael Hofreiter",
+    "Michael V. Westbury"
+   ],
+   "year": 2022,
+   "title": "Blue Turns to Gray: Paleogenomic Insights into the Evolutionary History and Extinction of the Blue Antelope (<i>Hippotragus leucophaeus</i>)",
+   "journal": "Molecular Biology and Evolution",
+   "volume": "39",
+   "issue": "12",
+   "pages": "msac241",
+   "url": "https://doi.org/10.1093/molbev/msac241",
+   "open_access": true,
+   "topic": "genetics",
+   "material": "Two low-coverage nuclear genomes: the mounted skin NRM 590107 (Stockholm; about 200 years old; 3.44×) and a deciduous premolar, NBC RB4 D3, from Nelson Bay Cave (Iziko Museums of South Africa), dated to 9,800–9,300 cal BP (2.14×); compared with roan, sable and scimitar-horned oryx genomes.",
+   "summary": "The first nuclear genomic study of the species. The authors used one historical and one early Holocene fossil genome to test the relationships of the three <i>Hippotragus</i> species, look for gene flow between them and compare genetic diversity in the blue antelope with that of its living relatives.",
+   "findings": [
+    "Blue and sable antelope are sister species; nuclear data date their split to a median of 1.67 million years ago (95% interval 1.48–1.86) and the split from the roan to 2.86 million years ago, younger than mitochondrial estimates.",
+    "Both blue antelope genomes share more derived alleles with roan than sable does, which the authors interpret as gene flow, most likely from roan into blue antelope, after the blue–sable split.",
+    "Nuclear diversity was much lower than in roan and sable (mitochondrial nucleotide diversity 0.00061 across complete genomes), indicating a low population size since at least the early Holocene.",
+    "The authors attribute the low diversity mainly to habitat loss and fragmentation at the Pleistocene–Holocene transition, and conclude that colonial-era hunting and land transformation were the likely decisive factors in the extinction."
+   ],
+   "datasets": [
+    {
+     "label": "Sequencing reads and fossil mitochondrial genome (BioProject PRJNA776140; GenBank ON101842)",
+     "repository": "NCBI BioProject / GenBank",
+     "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA776140"
+    }
+   ],
+   "qualification": "{hempel-2024-genome}, using a high-coverage genome, found that effective population size had been low and declining for about 400,000 years and argued that changes at the Pleistocene–Holocene transition were unlikely to have played a key role.",
+   "read": "full text",
+   "evidence": [
+    "Read via Europe PMC (PMC9750129).",
+    "Material: Results, 'Sequencing Results' (NRM 590107, 3.44×); fig. 1C (NBC RB4 D3, Nelson Bay Cave, Iziko); abstract (9,800–9,300 cal years BP, 2.1×). Methods: 'Only one sample from Nelson Bay Cave (NBC RB4 D3 …) yielded sufficient endogenous DNA'.",
+    "Dates: Results, 'median posterior age of the split between the blue and sable antelope of 1.67 Ma, with a 95% credibility interval … 1.48 and 1.86 Ma'; roan split 2.86 Ma. Mitochondrial blue–sable split 2.29 Ma.",
+    "Gene flow: Results, 'Gene Flow'; Discussion, both blue antelope specimens 'showed significantly higher levels of gene flow with the roan antelope'.",
+    "Diversity: abstract; Results, mitochondrial 'nucleotide diversity of 0.00061'. Heterozygosity not estimated for blue antelope because of low coverage.",
+    "Extinction: Discussion, low diversity 'most likely the result of climatically induced habitat loss and fragmentation'; 'hunting with firearms and land transformation … might have proved too much'.",
+    "Datasets: Data Availability: BioProject PRJNA776140; fossil mitogenome ON101842; SRA runs listed. Checked PRJNA776140 ('Blue antelope nuclear genomes') and ON101842 (voucher NBC RB4 D3) via NCBI."
+   ]
+  },
+  {
+   "id": "hempel-2021-specimens",
+   "doi": "10.1038/s41598-020-80142-2",
+   "authors": [
+    "Elisabeth Hempel",
+    "Faysal Bibi",
+    "J. Tyler Faith",
+    "James S. Brink",
+    "Daniela C. Kalthoff",
+    "Pepijn Kamminga",
+    "Johanna L. A. Paijmans",
+    "Michael V. Westbury",
+    "Michael Hofreiter",
+    "Frank E. Zachos"
+   ],
+   "year": 2021,
+   "title": "Identifying the true number of specimens of the extinct blue antelope (<i>Hippotragus leucophaeus</i>)",
+   "journal": "Scientific Reports",
+   "volume": "11",
+   "issue": "",
+   "pages": "2100",
+   "url": "https://doi.org/10.1038/s41598-020-80142-2",
+   "open_access": true,
+   "topic": "identification",
+   "material": "Ten of the sixteen museum specimens recorded as possible blue antelopes: mounted skins in Stockholm (NRM 590107) and Vienna (NMW ST 715); skulls or crania in Glasgow, Leiden, Paris and Berlin; skull fragments from Leiden (RMNH.MAM.20681.a); and horns or frontlets in Uppsala, Cape Town and St Andrews. Shotgun sequencing and mitochondrial capture.",
+   "summary": "Most putative blue antelope specimens lack secure provenance and resemble roan or sable antelope. The authors compiled a list of sixteen candidate specimens from museum records and the literature, sampled ten, and identified each from its mitochondrial genome; they also built a revised reference mitochondrial genome from the Stockholm mount.",
+   "findings": [
+    "Only four of the ten specimens are blue antelopes: the Stockholm and Vienna mounts, the Leiden skull fragments (probably from the lectotype) and the Uppsala horns; the Paris, Berlin and St Andrews specimens are roan, and the Glasgow and Leiden skulls and the Cape Town frontlet are sable.",
+    "No complete skull among those tested is a blue antelope, so there is no confirmed skull against which fossil or historical material can be compared.",
+    "The four blue antelope sequences show six segregating sites and a nucleotide diversity of 0.0005, comparable to the American bison; the authors caution that four specimens are too few for firm conclusions about historical diversity.",
+    "The Stockholm and Uppsala specimens, both acquired by C. P. Thunberg, have probably identical mitochondrial genomes, which suggests to the authors that they may have come from the same herd."
+   ],
+   "historical_sources": "Specimen histories are reconstructed from museum catalogues and earlier specimen lists (Mohr, Rookmaaker, Renshaw), including Thunberg's acquisition of the Stockholm and Uppsala material.",
+   "datasets": [
+    {
+     "label": "Mitochondrial genomes MW222233–MW222234 and MW228401–MW228408",
+     "repository": "GenBank",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/MW222233,MW222234"
+    },
+    {
+     "label": "Supplementary Document S1 (specimen histories) and Supplementary Data 1–6 (alignments)",
+     "repository": "Journal supplementary data",
+     "url": "https://doi.org/10.1038/s41598-020-80142-2"
+    }
+   ],
+   "qualification": "{plaxton-2023-specimens} confirmed a fifth historical specimen (NHMUK GERM 636e) and, with complete genomes for five individuals, revised mitochondrial nucleotide diversity to 0.00025.",
+   "read": "full text",
+   "evidence": [
+    "Read from the nature.com HTML.",
+    "Specimen list: Material and methods, 'Samples' and 'Specimens analyzed'; Table 1.",
+    "Identifications: Results, 'Species identity of the museum specimens'; Figs. 2–3 (100% bootstrap support for each clade).",
+    "Skull: Discussion, 'there is currently not a single skull that could be used as a reference'.",
+    "Diversity: Results, 'only six segregating sites … and a nucleotide diversity (pi) of 0.0005'; k = 3.2 'similar to that in the American bison'; Discussion, 'Our sample size is too small to draw well-founded conclusions'.",
+    "Same herd: Discussion, 'suggesting that they might have originated from the same herd'.",
+    "Datasets: Data availability statement. Checked MW222233 (voucher NRM 590107), MW222234 (UPSZMC 78488), MW228401 and MW228408 via NCBI."
+   ]
+  },
+  {
+   "id": "glenn-2020-paris",
+   "doi": "10.5252/zoosystema2020v42a5",
+   "authors": [
+    "Ian Glenn"
+   ],
+   "year": 2020,
+   "title": "The Paris Bloubok (<i>Hippotragus leucophaeus</i> (Pallas, 1766) [Bovidae]) and its provenance",
+   "journal": "Zoosystema",
+   "volume": "42",
+   "issue": "5",
+   "pages": "77–84",
+   "url": "https://doi.org/10.5252/zoosystema2020v42a5",
+   "open_access": true,
+   "topic": "specimens",
+   "material": "The mounted skin in the Muséum national d'Histoire naturelle, Paris, examined in September 2018 (cut marks, height at the withers, horn annulations, body proportions); archival records of the sale of François Levaillant's collection to the museum; illustrations of the animal attributed to Robert Jacob Gordon and to Levaillant.",
+   "summary": "The provenance of the Paris mount had been attributed to Delegorgue and, following Mohr and Rookmaaker, to a specimen sent by Gordon that passed through the Stadholder's collection. Glenn combines archival evidence for the sale of Levaillant's collection, an examination of the specimen and a comparison of its proportions with the Gordon and Levaillant drawings.",
+   "findings": [
+    "Archival records show that Levaillant's collection was sold to the museum and list 'une grande gazelle non décrite' among the mammals, which Glenn identifies with the bluebuck.",
+    "The skin bears cut marks and was prepared in an unusual way, unlike Gordon's careful preparations; Glenn links this to Levaillant's account of a Khoikhoi hunter cutting up the animal after shooting it in 1782.",
+    "The specimen measures about 112 cm at the withers and has 28 horn rings, matching the Leiden University illustration of Levaillant's animal (27 or 28) better than Gordon's drawing (about 23 and 25); Glenn concludes that the Paris specimen is Levaillant's."
+   ],
+   "historical_sources": "Uses Levaillant's account of the 1782 hunt in the Soetmelks River valley, the Gordon and Levaillant drawings, and Delegorgue's writings and letters.",
+   "atlas_passages": [
+    "levaillant-1781-soetemelk"
+   ],
+   "datasets": [],
+   "read": "full text",
+   "evidence": [
+    "Read from the MNHN Science Press PDF.",
+    "Archival sale: 'New evidence for Levaillant': Archives nationales F/17/1241; list includes 'une grande gazelle non décrite' (citing Rookmaaker et al. 2004: 451).",
+    "Cut marks and preparation: Fig. 2; text, 'A recent examination of the specimen in Paris in September 2018 shows that it was skinned in a way that is quite different'.",
+    "Measurements: 'Physical details': 'my own measurement, excluding the hoofs, was 112 cm'; Gordon illustration 'about 23 on the left horn and 25 on the right'; Leiden illustration '27 or 28'; 'The Paris museum specimen has 28'.",
+    "Conclusion: 'the Paris Bloubok is indeed Levaillant's'.",
+    "Atlas passage: Glenn quotes Le Vaillant (1790: 82) on the hunt and skinning; the atlas passage levaillant-1781-soetemelk cites a different 1790 edition at p. 113. Same episode; edition pagination differs.",
+    "Scope note: a provenance study, included because it reports a new physical examination of the specimen."
+   ]
+  },
+  {
+   "id": "espregueira-themudo-2018-mitogenome",
+   "doi": "10.1093/zoolinnean/zlx034",
+   "authors": [
+    "Gonçalo Espregueira Themudo",
+    "Paula F. Campos"
+   ],
+   "year": 2018,
+   "title": "Phylogenetic position of the extinct blue antelope, <i>Hippotragus leucophaeus</i> (Pallas, 1766) (Bovidae: Hippotraginae), based on complete mitochondrial genomes",
+   "journal": "Zoological Journal of the Linnean Society",
+   "volume": "182",
+   "issue": "1",
+   "pages": "225–235",
+   "url": "https://doi.org/10.1093/zoolinnean/zlx034",
+   "open_access": false,
+   "topic": "relationships",
+   "material": "The complete mitochondrial genome sequenced from a museum-preserved horn; {hempel-2021-specimens} identify the specimen as the Uppsala horns, UPSZMC 78488.",
+   "summary": "The authors sequenced the first complete mitochondrial genome of the blue antelope to settle its place within <i>Hippotragus</i>, which earlier studies had left unresolved.",
+   "findings": [
+    "The blue antelope is the sister species of the sable antelope, with a divergence time of 2.8 million years.",
+    "The roan antelope is sister to the blue–sable clade, contradicting some earlier findings."
+   ],
+   "datasets": [],
+   "qualification": "{hempel-2022-paleogenome} confirmed the blue–sable sister relationship with nuclear genomes but dated the split to about 1.67 million years ago.",
+   "read": "abstract only",
+   "evidence": [
+    "Abstract via OpenAlex: 'sequence the complete mitochondrial genome of the blue buck from a museum-preserved horn'; 'sister species to the sable antelope … with a divergence time of 2.8 Myr'; roan 'sister taxon to this clade, contradicting some earlier findings'.",
+    "Specimen identity from Hempel et al. 2021, 'Specimens analyzed': the Uppsala horns 'had already been used earlier to generate a mitochondrial genome'.",
+    "Year: published online 26 July 2017; volume 182(1) dated January 2018 (Crossref). GenBank accession not checked (full text paywalled)."
+   ]
+  },
+  {
+   "id": "faith-2013-migration",
+   "doi": "10.1111/jbi.12154",
+   "authors": [
+    "J. Tyler Faith",
+    "Jessica C. Thompson"
+   ],
+   "year": 2013,
+   "title": "Fossil evidence for seasonal calving and migration of extinct blue antelope (<i>Hippotragus leucophaeus</i>) in southern Africa",
+   "journal": "Journal of Biogeography",
+   "volume": "40",
+   "issue": "11",
+   "pages": "2108–2118",
+   "url": "https://doi.org/10.1111/jbi.12154",
+   "open_access": false,
+   "topic": "ecology",
+   "material": "Blue antelope dental remains from late Quaternary fossil assemblages in the winter- and year-round-rainfall zones of the Cape Floristic Region, spanning the last c. 200,000 years.",
+   "summary": "The authors reconstructed mortality patterns from fossil teeth to test whether blue antelope calved seasonally and migrated. They compared the proportions of juveniles to adults and of neonates to older juveniles along a west–east gradient from winter to summer rainfall.",
+   "findings": [
+    "Juveniles and neonates decline in frequency from west to east, which the authors take to mean that calving occurred mainly in the winter-rainfall zone, probably in winter.",
+    "They infer that blue antelope were probably migratory, moving east in summer as C4 grasses became available, along routes that depended partly on low glacial sea levels.",
+    "Rising Holocene sea levels would have disrupted migration and fragmented populations, and early colonial agricultural expansion may have disrupted migration routes further; because the species had survived earlier marine transgressions, the authors argue that other factors also contributed to its extinction."
+   ],
+   "datasets": [],
+   "qualification": "{hempel-2024-genome} found no genomic signal of population change across glacial cycles and considered it unlikely that changes across the Pleistocene–Holocene transition played a key role in the extinction.",
+   "read": "abstract only",
+   "evidence": [
+    "Abstract via OpenAlex: Methods ('dental remains from fossil assemblages spanning the last c. 200,000 years'); Results ('juveniles and neonates declining in frequency from west to east'); Main conclusions ('Blue antelope were probably migratory'; 'Agricultural expansion early in the colonial era may have further disrupted migration routes').",
+    "Qualification: Hempel et al. 2024, Results, cite this paper (ref. 47) for the view that Pleistocene–Holocene changes set the stage for extinction and judge it 'unlikely'."
+   ]
+  },
+  {
+   "id": "kerley-2009-extinction",
+   "doi": "10.1007/s10531-009-9639-x",
+   "authors": [
+    "Graham I. H. Kerley",
+    "Rebecca Sims-Castley",
+    "André F. Boshoff",
+    "Richard M. Cowling"
+   ],
+   "year": 2009,
+   "title": "Extinction of the blue antelope <i>Hippotragus leucophaeus</i>: modeling predicts non-viable global population size as the primary driver",
+   "journal": "Biodiversity and Conservation",
+   "volume": "18",
+   "issue": "12",
+   "pages": "3235–3242",
+   "url": "https://doi.org/10.1007/s10531-009-9639-x",
+   "open_access": false,
+   "topic": "extinction",
+   "material": "A model of the distribution and abundance of the blue antelope in the Cape before European settlement.",
+   "summary": "The extinction around 1800 had been ascribed to habitat loss and hunting by European colonists. The authors modelled the species' pre-colonial distribution and population size to examine how vulnerable it already was.",
+   "findings": [
+    "Before European colonists arrived the species was restricted to about 4,300 km² with an estimated population of only 370 individuals (effective population size about 100).",
+    "The authors describe this as functionally an island population, without metapopulation processes, vulnerable to stochastic effects and probably trapped in an extinction vortex.",
+    "They conclude that hunting by colonists merely delivered the final blow to a species already on the brink of extinction."
+   ],
+   "datasets": [],
+   "qualification": "{hempel-2024-genome} found no genomic sign of inbreeding and evidence of purging after hundreds of thousands of years at low population size, and concluded that colonial-era human impacts were the decisive factor.",
+   "read": "abstract only",
+   "evidence": [
+    "Abstract read on the Springer article page: 'restricted to a small area (c. 4,300 km2), with an estimated population of only 370 individuals'; 'effective population size ~100 individuals'; 'probably trapped in an extinction vortex'; 'Hunting pressure by European colonists merely provided the coup de grace'.",
+    "Modelling method beyond 'We modeled the distribution and abundance' not seen (full text paywalled)."
+   ]
+  }
+ ]
+}

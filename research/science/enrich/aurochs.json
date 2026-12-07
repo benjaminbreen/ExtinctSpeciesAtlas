@@ -1,0 +1,44 @@
+{
+  "species_id": "aurochs",
+  "headlines": {
+    "cubric-curik-2026-adriatic": "Two Late Pleistocene aurochs from Šandalja cave, Istria, group with Italian aurochs in an Adriatic population that probably left little trace in European cattle.",
+    "rosengren-2026-scandinavia": "Scandinavian aurochs descended from a Franco-Iberian refugium, formed a small, drifted population, and probably survived in southern Sweden until at least 6500 cal BP.",
+    "hou-2024-eastasia": "Genomes from north-east China show East Asian aurochs to be a divergent lineage, proposed as <i>B. p. sinensis</i>, that left 3%–7% ancestry in early cattle.",
+    "rosengren-2024-isotopes": "Collagen isotopes show aurochs, bison, red deer and elk in Early Holocene southern Scandinavia changing diets as forest spread, with aurochs partitioned from the cervids.",
+    "rossi-2024-genomes": "Genomes of 38 aurochs reveal four ancestries, a severe Last Glacial Maximum bottleneck in Europe, and early, widespread, male-biased introgression from aurochs into domestic cattle.",
+    "kosintsev-2023-kazakhstan": "A large lower molar from the Late Holocene site of Abylay is attributed to aurochs, which the authors suggest survived longest in Asia in the Kazakh Uplands.",
+    "boev-2021-bulgaria": "A horn-core from a late 17th- to early 18th-century layer in central Sofia leads the author to argue that aurochs survived there about a century after 1627.",
+    "hofman-kaminska-2019-isotopes": "Holocene isotopes show moose, bison and aurochs in Central and Eastern Europe shifting towards forested habitats, least so in aurochs, with forests serving as refugia.",
+    "bro-jorgensen-2018-horns": "Three medieval drinking horns carry aurochs haplogroup P, but the horn of the last aurochs bull (died 1620) carries domestic haplogroup T, suggesting admixture with cattle.",
+    "crees-2016-range": "Zooarchaeological records show the European aurochs range declining significantly from the Iron Age, with total extinction of wild aurochs and bison taking about 3000 years.",
+    "park-2015-genome": "A genome from a 6,738-year-old British aurochs falls outside all modern taurine cattle and suggests local gene flow into British and Irish breeds.",
+    "bejenaru-2013-romania": "Records from 190 Romanian archaeological sites show hunted aurochs mattered little to local economies and that the species persisted into the 14th–15th centuries.",
+    "zeyland-2013-mitogenome": "A complete mitochondrial genome from a bone found near Pisz, Poland, dated to about 1500 years ago, belongs to aurochs haplogroup P, with nine unique differences.",
+    "mona-2010-mtdna": "Italian and northern-central European aurochs were strongly differentiated in mitochondrial DNA (Φst = 0.727), and neither group shows signs of expansion after the last glaciation."
+  },
+  "atlas_passages": {},
+  "specimens": [
+    {
+      "id": "last-bull-horn",
+      "name": "Hunting horn, by its inscription made from the horn of the last aurochs bull, shot in Poland in 1620",
+      "holder": "Livrustkammaren (Royal Armoury), Stockholm",
+      "catalogue": "11570_LRK",
+      "url": "https://samlingar.shm.se/object/4BC2F48F-F166-44E5-84D1-938405E9C2C9",
+      "studies": [
+        "bro-jorgensen-2018-horns"
+      ],
+      "evidence": "bro-jorgensen-2018-horns: abstract ('the horn of the last aurochs bull (died in 1620)'; carries haplogroup T). The paper was read in abstract only, which does not name the holder; the Livrustkammaren record for 11570_LRK cites Bro-Jørgensen, Carø et al., Journal of Archaeological Science 99 (2018) as the DNA analysis that found domestic-cattle DNA in the horn. The attribution to the last bull rests on the horn's inscription. rossi-2024-genomes mentions the last bull's horns in its introduction but did not analyse them."
+    },
+    {
+      "id": "sofia-horn-core",
+      "name": "Proximal third of a horn-core with axe cut-marks, from Exarch Joseph Street 35, Sofia",
+      "holder": "National Museum of Natural History, Bulgarian Academy of Sciences, Sofia",
+      "catalogue": null,
+      "url": null,
+      "studies": [
+        "boev-2021-bulgaria"
+      ],
+      "evidence": "boev-2021-bulgaria: p. 139 ('The specimen is kept in the collection of the Department of Paleontology and Mineralogy, National Museum of Natural History, Bulgarian Academy of Sciences, Sofia') and Fig. 1; the single object on which the late-survival claim rests. No catalogue number is given."
+    }
+  ]
+}

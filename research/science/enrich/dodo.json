@@ -1,0 +1,127 @@
+{
+  "species_id": "dodo",
+  "headlines": {
+    "citron-2026-sensory": "The dodo had unexpectedly small optic lobes and large orbits, suggesting it was not exclusively diurnal; its olfactory results are inconclusive.",
+    "parish-2025-phylogeny": "A morphological analysis of 32 pigeon taxa places the dodo and solitaire close to the crowned pigeons, broadly matching the molecular results.",
+    "cheke-2020-redhen": "The undescribed <i>dodaarsen</i> of the 1670s–1680s were probably red hens; the last definite dodo record is Evertsz's 1662 sighting on an offshore islet.",
+    "warnett-2020-oxford": "Micro-CT of the Oxford Dodo's head reveals 115 lead shot pellets, making its identification with L'Estrange's live London bird uncertain.",
+    "horn-2019-proteomics": "Collagen sequences recovered from 4200-year-old dodo bones group the dodo with the rock dove, consistent with its placement among pigeons.",
+    "angst-2017-histology": "Bone growth marks indicate that dodo chicks grew fast but adults took years to mature, with breeding around August and moult from March to July.",
+    "vanheteren-2017-mass": "Femoral circumferences of 174 dodo femora give a mean body mass of about 12.4 kg (95% CI 12.1–12.6), with wide individual variation.",
+    "brassey-2016-mass": "Convex hulls fitted around three composite skeletons give tentative live masses of 10.6–14.3 kg, supporting a relatively slim dodo.",
+    "gold-2016-endocast": "The first virtual dodo endocast shows a brain size in line with other pigeons, enlarged olfactory bulbs and distinctive semicircular canals.",
+    "soares-2016-mitogenomes": "A complete dodo mitochondrial genome dates the dodo–solitaire split to about 13.1 million years ago (95% CI 9.5–17.3), later than earlier estimates.",
+    "claessens-2015-morphology": "The Thirioux skeletons, including a near-complete single bird, give the first dodo skeletal proportions and several previously undescribed bones.",
+    "claessens-2015-provenance": "Archival records show the Port Louis Thirioux skeleton is essentially one bird and the Durban skeleton comes from very few, though both find-sites remain unknown.",
+    "rijsdijk-2015-ecosystem": "Dodos and thousands of other animals died around a shrinking lake at Mare aux Songes about 4200 years ago during extreme droughts.",
+    "cheke-2014-extinction": "Cheke argues that the case for a late extinction date does not alter a mainland extinction in the 1640s and an offshore record in 1662.",
+    "heupink-2014-pigeon": "Feather DNA shows the spotted green pigeon is a distinct extinct taxon, closest to the Nicobar pigeon and then to the dodo and solitaire.",
+    "hume-2014-excavations": "The old and new Mare aux Songes collections come from two deposits: one about 4200 years old, the other about 1600 years old to sub-recent.",
+    "jackson-2013-harry": "Jackson argues that Benjamin Harry's scientific credentials lend credence to his 1681 dodo report and so to a late extinction date.",
+    "roberts-2013-refuge": "Ile d'Ambre was probably not a refuge for the dodo, since the 1662 sighting was neither temporally nor spatially isolated from the mainland record.",
+    "meijer-2012-insitu": "The in situ Mare aux Songes dodo bones, from at least 17 adults, were probably preserved after birds became mired while seeking water.",
+    "angst-2011-mass": "Hind-limb bone lengths give a mean dodo mass of 10.2 kg, below earlier estimates; the authors argue that seventeenth-century images of very fat dodos were exaggerated or showed overfed captives.",
+    "rijsdijk-2011-mortality": "Radiocarbon dates place the Mare aux Songes mass mortality between 4235 and 4100 cal. yr BP, during a megadrought that the island's species survived.",
+    "rijsdijk-2009-lagerstatte": "The Mare aux Songes bonebed, about 4200 years old, holds 22 Mauritian vertebrate species; isotopes suggest dodos and giant tortoises fed mainly on C3 plants.",
+    "roberts-2003-extinction": "A statistical analysis of the sighting record estimates that the dodo became extinct around 1690, almost 30 years after its last confirmed sighting."
+  },
+  "atlas_passages": {
+    "cheke-2020-redhen": {
+      "add": [
+        "herbert"
+      ],
+      "evidence": "Appendix Table A1 lists the 1629 Thomas Herbert record (dodo described, 'Y (good)'; red hen 'minimal'), citing ref. 71: Herbert, A Relation of Some Yeares Travaile, Begunne Anno 1626 (London: William Stansby, 1634), 'p. 225'. Same author, work and edition as the atlas passage; note that the paper cites p. 225, while the atlas passage is pp. 211–212."
+    },
+    "warnett-2020-oxford": {
+      "add": [
+        "herbert",
+        "clusius"
+      ],
+      "evidence": "Herbert: the provenance discussion quotes Herbert's dodo description ending 'which description, will better be conceiued in her representation (Herbert 1634, p. 211)'; reference list: Herbert T. 1634, A relation of some yeares travaile. Clusius: the introduction notes 'documentary evidence of a Dodo leg having once been present in the collection of Petrus Pawius in Leiden (Clusius 1605)'; reference list: Clusius C. 1605, Exoticorum libri decem. Read in the WRAP accepted/published PDF."
+    }
+  },
+  "specimens": [
+    {
+      "id": "oxford-dodo",
+      "name": "Head with skin and sclerotic ring (the Oxford Dodo)",
+      "holder": "Oxford University Museum of Natural History, Oxford",
+      "catalogue": "OUMNH.ZC.11605",
+      "url": "https://oumnh.ox.ac.uk/node/315156",
+      "studies": [
+        "warnett-2020-oxford",
+        "citron-2026-sensory"
+      ],
+      "evidence": "warnett-2020-oxford: the whole paper; specimen named as OUMNH.ZC.11605 in the Provenance section and scanned by micro-CT (Materials and methods). citron-2026-sensory: Materials and methods lists OUMNH-ZC-11605 among three dodo skulls; its intact right scleral ring is used for eye size. The URL is the museum's own page on the object, not a catalogue database entry."
+    },
+    {
+      "id": "nhmuk-a9040",
+      "name": "Composite mounted skeleton (Owen's British Museum mount)",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK PV A 9040",
+      "url": "https://data.nhm.ac.uk/object/cd5425f9-3164-4c20-b3d6-d28d2e3cb92b",
+      "studies": [
+        "brassey-2016-mass",
+        "citron-2026-sensory"
+      ],
+      "evidence": "brassey-2016-mass: Abstract and Methods, 'NHMUK A.9040', the South Kensington skeleton, digitised by photogrammetry; Table 3 gives its mass estimate. citron-2026-sensory: Materials and methods lists the skull 'NHMUK-PV-A-9040' and Results give its endocast and olfactory bulb volumes. The NHM record describes PV A 9040 as a 'Composite skeleton mounted in the BM by Richard Owen'; Citron et al. scanned its skull. Record confirmed through the NHM Data Portal API; the object page returns 403 to scripted requests."
+    },
+    {
+      "id": "nhmuk-s1988-50-1",
+      "name": "Composite mounted skeleton (Tring)",
+      "holder": "Natural History Museum, Tring",
+      "catalogue": "S/1988.50.1",
+      "url": "https://data.nhm.ac.uk/object/6926b48d-1fd6-4b88-abb3-5da551eb8a18",
+      "studies": [
+        "brassey-2016-mass"
+      ],
+      "evidence": "brassey-2016-mass: one of the three skeletons that make up the study's whole sample; Abstract and Methods (accession S/1988.50.1, photogrammetry), Table 3 (8.0 kg, eviscerated-pigeon equation). The NHM Data Portal record (confirmed through its API; the page returns 403 to scripted requests) is a skeleton from Mare aux Songes."
+    },
+    {
+      "id": "nms-z-1993-13",
+      "name": "Composite mounted skeleton (Edinburgh)",
+      "holder": "National Museums Scotland, Edinburgh",
+      "catalogue": "NMS.Z.1993.13",
+      "url": null,
+      "studies": [
+        "brassey-2016-mass"
+      ],
+      "evidence": "brassey-2016-mass: Abstract and Methods (digitised by LiDAR), Table 3 (10.8 kg); the Discussion notes that only this skeleton's prediction interval reaches Herbert's 22 kg."
+    },
+    {
+      "id": "copenhagen-skull",
+      "name": "Skull (the Gottorp or Copenhagen dodo)",
+      "holder": "Natural History Museum of Denmark, Copenhagen",
+      "catalogue": "ZMUC AVES-105485 (Soares et al.); NHMD 129015 (Citron et al.)",
+      "url": null,
+      "studies": [
+        "soares-2016-mitogenomes",
+        "citron-2026-sensory"
+      ],
+      "evidence": "soares-2016-mitogenomes: Methods, bone powder drilled through the foramen magnum 'from the inside of the braincase of the \"Gottorp\" Dodo Specimen (ZMUC AVES-105485)'; Table 1, source of the complete mitogenome KX902236. citron-2026-sensory: Materials and methods, skull 'NHMD 129015', rostral braincase damaged so olfactory bulbs could not be reconstructed. The two papers give different numbers; press coverage of Citron et al. describes the scanned skull as the Copenhagen skull, but I could not confirm from a holder record that the two numbers refer to the same object."
+    },
+    {
+      "id": "thirioux-port-louis",
+      "name": "Associated skeleton of a single bird (Thirioux specimen)",
+      "holder": "Mauritius Institute, Port Louis",
+      "catalogue": null,
+      "url": null,
+      "studies": [
+        "claessens-2015-provenance",
+        "claessens-2015-morphology"
+      ],
+      "evidence": "claessens-2015-provenance: abstract, the Port Louis specimen is essentially one bird apart from an extra pair of lacrimals. claessens-2015-morphology: abstract, the Port Louis specimen gives the first relative skeletal proportions. Both Claessens papers read as abstracts only, so the catalogue number was not seen."
+    },
+    {
+      "id": "thirioux-durban",
+      "name": "Partial composite skeleton (Thirioux specimen)",
+      "holder": "Durban Natural Science Museum, Durban",
+      "catalogue": null,
+      "url": null,
+      "studies": [
+        "claessens-2015-provenance",
+        "claessens-2015-morphology"
+      ],
+      "evidence": "claessens-2015-provenance: abstract, from very few birds, possibly two, and partly reconstructed (a cervical vertebra discarded). claessens-2015-morphology: abstract, described with the Port Louis skeleton. Abstracts only; catalogue number not seen."
+    }
+  ]
+}

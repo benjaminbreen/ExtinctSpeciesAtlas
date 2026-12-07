@@ -1,0 +1,39 @@
+{
+ "species_id": "silphium",
+ "headlines": {
+  "appendino-2026-phytochemical": "The author treats silphion's identity as unresolved, proposes <i>Margotia gummifera</i> as its closest living relative, and finds no early evidence for contraceptive use.",
+  "briggs-2022-review": "The authors dispute the identification of silphium with <i>Ferula drudeana</i>, leave the causes of its disappearance open, and look to Apollonia's harbour for remains.",
+  "miski-2021-drudeana": "The author proposes, pending comparison with an ancient sample, that the Anatolian <i>Ferula drudeana</i> is silphion, and links the extinction to slow, monocarpic growth.",
+  "pollaro-2021-climate": "The authors argue that land-use change in Cyrenaica, through deforestation, expanding cropland and local drying, was a major, if not the dominant, cause of silphium's extinction."
+ },
+ "atlas_passages": {
+  "briggs-2022-review": {
+   "add": [
+    "herodotus",
+    "silphium-hippocratic",
+    "theophrastus",
+    "silphium-catullus",
+    "silphium-dioscorides",
+    "pliny",
+    "pliny-medicine"
+   ],
+   "evidence": "Appendix Table A1 lists 'Herodotus ... Histories, 4.169, Description of Cyrenaica' (ref. 9, Loeb Herodotus); 'Hippocrates ... Book 7, p. 547, Refers to how silphium can only be grown in Libya' (no edition named; the content matches Diseases IV.34, and Littré vol. 7 is the likely edition); 'Catullus ... Poem 7 (about Lesbia), Refers to silphium-rich Libya'; 'Dioscorides ... Materia Medica, Book 3, The root is surrounded by a black membrane' (also section 4.4 on preserving the resin with flour, refs 45–46, Osbaldeston translation). Section 2 cites Theophrastus, Historia Plantarum (ref. 16) for the leaves fattening sheep and the growing area. Section 1 and 2 quote Pliny (ref. 7, Bostock and Riley) on a 'very remarkable plant' sold 'at the same rate as silver' and the single stalk sent to Nero (NH 19.38–40); section 3.2 quotes Bostock and Riley's version of NH 22.100–101 ('As already observed, the silphium of Cyrenæ no longer exists ... an expellent of the dead fœtus')."
+  },
+  "miski-2021-drudeana": {
+   "add": [
+    "herodotus",
+    "silphium-dioscorides",
+    "pliny-medicine"
+   ],
+   "evidence": "Section 3.6: 'Herodotus described the limits of the “country of silphion” as starting from the island of Platea to the entrance of the Gulf of Syrtis [170]' (Godley's translation; Histories 4.169). Introduction and section 3.3: Dioscorides' description of the plant and its juice, refs 14 (Gunther, The Greek Herbal of Dioscorides, pp. 323, 328–332) and 15 (Osbaldeston, De Materia Medica '3-94. Silphion', the chapter numbered 3.80 in the atlas). Introduction: Pliny's 'thirty-nine remedies made with silphion [3, 13]', ref. 3 being Bostock and Riley, Book XXII, chapter 49, 'Laser: Thirty-nine Remedies', which begins with the atlas passage NH 22.100–101."
+  },
+  "pollaro-2021-climate": {
+   "add": [
+    "silphium-dioscorides",
+    "pliny-medicine"
+   ],
+   "evidence": "Introduction: Pliny 'famously declared that ... silphium ... “no longer exists” (Bostock and Riley, 1855)', the wording of Bostock and Riley's NH 22.49 (= 22.100); 'Taxonomic Classification' section: 'the extensive list of silphium's medicinal and culinary applications, provided to us primarily by Pliny (Bostock and Riley, 1855), and reiterated by later authors (e.g., Goodyer, 1655)'. The same section names Dioscorides among 'four of our ancient sources' that indicate a close relation between F. asafoetida and silphium (Goodyer, 1655, The Greek Herbal of Dioscorides), a comparison made in Dioscorides' silphion chapter."
+  }
+ },
+ "specimens": []
+}

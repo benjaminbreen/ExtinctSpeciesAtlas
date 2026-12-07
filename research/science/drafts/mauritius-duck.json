@@ -1,0 +1,43 @@
+{
+  "species_id": "mauritius-duck",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "mourerchauvire-1999-reunion",
+      "doi": "10.5479/si.00810266.89.1",
+      "authors": [
+        "Cécile Mourer-Chauviré",
+        "Roger Bour",
+        "Sonia Ribes",
+        "François Moutou"
+      ],
+      "year": 1999,
+      "title": "The avifauna of Réunion Island (Mascarene Islands) at the time of the arrival of the first Europeans",
+      "journal": "Smithsonian Contributions to Paleobiology",
+      "volume": "89",
+      "issue": "",
+      "pages": "1–38",
+      "url": "https://doi.org/10.5479/si.00810266.89.1",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "Fossil birds from five localities on Réunion; for <i>Anas theodori</i>, an anterior sternum, a left ulna and a left tibiotarsus from the Marais de l’Ermitage, compared with the Mauritian material in the Muséum national d’Histoire naturelle, Paris (cast of the sternum, coracoid, four humeri, carpometacarpus, tibiotarsus and two tarsometatarsi), with Newton and Gadow's published measurements, and with living <i>Anas</i> in the Smithsonian collections.",
+      "summary": "A survey of the extinct and surviving birds found as fossils on Réunion. The authors identify teal bones from a Réunion marsh deposit as the species described from Mauritius in 1893, and compare its skeleton with living teals to judge its relationships and flying ability.",
+      "findings": [
+        "The Réunion tibiotarsus is identical in shape and size to that from Mauritius, so the authors refer the Réunion teal to <i>A. theodori</i>.",
+        "<i>A. theodori</i> is larger than Bernier's teal (<i>A. bernieri</i>) of Madagascar and smaller than Meller's duck (<i>A. melleri</i>); of the species compared, it most resembles <i>A. gibberifrons</i>, in which the authors include populations from the Andaman Islands to Indonesia and Australia.",
+        "Its limb proportions are close to those of <i>A. gibberifrons</i> and give no sign of reduced flight, unlike flightless island teals; the authors suggest it could fly between Mauritius and Réunion, which would explain its presence on both islands."
+      ],
+      "historical_sources": "The authors cite Dubois's description of small river ducks on Réunion, “feathered like teals”, as the only early mention of small ducks on the island.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Read in the scan of the full volume (Olson, S. L., ed., Avian Paleontology at the Close of the 20th Century, Smithsonian Contributions to Paleobiology 89, 1999), Internet Archive item avianpaleontolo89soci. The DOI is for the volume; the paper is pp. 1–38. Teal account pp. 16–20; Table 7.",
+        "Material: p. 16: 'Marais de l'Ermitage: Sternum, anterior part, 1895; l. ulna, 1810; l. tibiotarsus, 1894'; MNHN holdings listed in the same paragraph; comparisons 'in the USNM with various species of Anas'.",
+        "Finding 1: pp. 16–17: 'The Reunion tibiotarsus ... is absolutely identical in shape and dimensions to that from Mauritius and therefore must belong to the same species'.",
+        "Finding 2: p. 17: 'larger than A. bernieri ... and smaller than A. melleri'; 'The one it resembles most is Anas gibberifrons', range given as 'from the Andaman Islands to Indonesia and Australia'.",
+        "Finding 3: pp. 18–20 and Figure 6: proportions 'very close to those of A. gibberifrons'; 'These proportions do not indicate a reduction in flying ability'; 'it is possible that A. theodori had normal flying ability and could fly between Mauritius and Reunion'.",
+        "Historical source: p. 20, quoting Dubois via Barré and Barau (1982: 30): 'River ducks, smaller than European ones, feathered like teals'."
+      ]
+    }
+  ]
+}

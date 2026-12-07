@@ -1,0 +1,39 @@
+{
+  "species_id": "bluepigeon",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "hume-2011-columbidae",
+      "doi": "10.11646/zootaxa.3124.1.1",
+      "authors": [
+        "Julian Pender Hume"
+      ],
+      "year": 2011,
+      "title": "Systematics, morphology, and ecology of pigeons and doves (Aves: Columbidae) of the Mascarene Islands, with three new species",
+      "journal": "Zootaxa",
+      "volume": "3124",
+      "issue": "1",
+      "pages": "1–62",
+      "url": "https://doi.org/10.11646/zootaxa.3124.1.1",
+      "open_access": false,
+      "topic": "relationships",
+      "material": "Historical accounts, the museum skins of Mascarene pigeons (three in the case of the Mauritius blue pigeon), and subfossil columbid bones from Mauritius, Réunion and Rodrigues, including newly collected material, compared using osteological measurements.",
+      "summary": "A monograph re-examining all the smaller pigeons and doves of the Mascarenes, most of which are known only from travellers' accounts and bones. The author combines historical observations, museum specimens and recently collected subfossil material to sort out how many species existed and where they came from.",
+      "findings": [
+        "The paper reports new morphological and historical information on the Mauritius blue pigeon (here <i>Alectroenas nitidissima</i>).",
+        "The author places the Mascarene blue pigeons in a lineage that reached the islands from Indo-Australia, and describes a new species of <i>Alectroenas</i> from Rodrigues.",
+        "He concludes that pigeons colonised the Mascarenes at least four times, from Madagascar and South-East Asia, probably during periods of low sea level."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read the abstract and the publisher's free preview (pp. 1–3: title pages, contents, abstract and first part of the Introduction; https://www.mapress.com/zootaxa/2011/f/z03124p062f.pdf). Published 8 Dec. 2011; 62 pp.",
+        "Material: Introduction, p. 3: 'synthesizes all available sources of data ... historical observations and accounts, all available museum specimens, and recently collected palaeontological material'; abstract: 'based partly on newly discovered subfossil remains'. Introduction, p. 3: the blue pigeon is 'represented by three skins, the last having been taken in 1826'.",
+        "Finding 1: Abstract: 'documentation of new morphological and historical information concerning ... the extinct Mauritius Blue Pigeon Alectroenas nitidissima'. The content of that information was not read.",
+        "Finding 2: Introduction, p. 3: one clade 'in Indo-Australia (blue pigeons of the genus Alectroenas)'; abstract: 'a new species of Alectroenas from Rodrigues'.",
+        "Finding 3: Abstract, last sentence: 'probably colonised the islands at least four times from Madagascar and SE Asia during low sea level stands'.",
+        "Atlas passages: whether the paper uses the Cauche, Bernardin, Milbert, Desjardins or Newton accounts could not be checked from the preview."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "species_id": "seacow",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "husmann-2026-tooth-loss",
+      "doi": null,
+      "authors": [
+        "James Husmann"
+      ],
+      "year": 2026,
+      "title": "Hard to digest: genomic insights into the evolutionary tooth loss and cryptic digestive strategy of the extinct Steller’s sea cow (<i>Hydrodamalis gigas</i>)",
+      "journal": "BSc (Honours) thesis, Department of Biological Sciences, University of Manitoba",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "http://hdl.handle.net/1993/40200",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "Published Steller’s sea cow genome data searched in NCBI whole-genome and Sequence Read Archive databases; 21 tooth-related genes plus digestive genes (LYZ and the RNase A superfamily) compared with 16 related afrotherian taxa.",
+      "summary": "An undergraduate honours thesis that asks how tooth loss proceeded in the Steller’s sea cow lineage and whether the species digested kelp by foregut fermentation. The author annotated genes from existing genome data, tested them for inactivating mutations and selection, and dated the inactivations.",
+      "findings": [
+        "Eight tooth-related genes (AMELX, AMTN, IBSP, SPP1, AMBN, ODAM, ENAM and ACPT) show signatures of neutral selection, and four of them (AMBN, ODAM, ENAM, ACPT) carry inactivating mutations.",
+        "The four pseudogenes are dated to between 28.59 and 8.42 million years ago, before the origin of the genus <i>Hydrodamalis</i> and hence before complete tooth loss.",
+        "LYZ and pancreatic RNASE1 are single-copy genes without modifications for acidic digestion, so the analysis gives no support for foregut fermentation.",
+        "The author found no evidence for the MMP20 exon 8 deletion that Hautier et al. (2023) proposed as a possible polymorphism."
+      ],
+      "historical_sources": "Quotes Steller (1751), who first took the animal for a ruminant, as background to the foregut-fermentation question.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Genes and neutral selection: abstract, p. ii.",
+        "Dating: Results, ‘Pseudogene Dating’ and Fig. 14: ‘AMBN and ODAM … (28.59 Mya for both genes)’, ENAM 21.77–19.75 Mya, ACPT 10.68–8.42 Mya.",
+        "LYZ/RNASE1: abstract, final sentence.",
+        "MMP20: Discussion, ‘Tooth Genes’: ‘I found no evidence for this exon eight polymorphism’.",
+        "Methods: BLAST searches against NCBI WGS and SRA (Methods section); no new data deposited.",
+        "Venue: MSpace record lists it under ‘Biological Sciences Undergraduate Works’, dated 2026-04; no DOI found."
+      ]
+    },
+    {
+      "id": "hautier-2023-teeth-to-pad",
+      "doi": "10.1098/rspb.2023.1932",
+      "authors": [
+        "Lionel Hautier",
+        "Helder Gomes Rodrigues",
+        "Sérgio Ferreira-Cardoso",
+        "Christopher A. Emerling",
+        "Marie-Lou Porcher",
+        "Robert J. Asher",
+        "Roberto Portela Miguez",
+        "Frédéric Delsuc"
+      ],
+      "year": 2023,
+      "title": "From teeth to pad: tooth loss and development of keratinous structures in sirenians",
+      "journal": "Proceedings of the Royal Society B: Biological Sciences",
+      "volume": "290",
+      "issue": "2011",
+      "pages": "20231932",
+      "url": "https://doi.org/10.1098/rspb.2023.1932",
+      "open_access": true,
+      "topic": "anatomy",
+      "material": "Micro-CT scans of 47 sirenian mandibles from collections in London (NHMUK), Paris, Toulouse, Cambridge (UMZC), Brussels and Montpellier, including <i>H. gigas</i> (UMZC C1021 is figured); nine dental genes from the published <i>H. gigas</i> genome assembly (Sharko et al. 2021).",
+      "summary": "The authors asked how the nerve and blood-vessel canals that supply teeth changed as sirenians reduced and, in Steller’s sea cow, lost their teeth and developed keratinous chewing pads. They reconstructed the canals inside living and fossil sirenian jaws from CT scans and checked nine tooth genes for loss of function.",
+      "findings": [
+        "The toothless <i>H. gigas</i> mandible keeps an innervation pattern resembling that of toothed sirenians, with thick anterior canals reaching the dental pad, which the authors take to mean that the developmental program for teeth was not entirely lost.",
+        "ACP4, AMBN, ENAM and ODAM show evidence of pseudogenization in <i>H. gigas</i>; MMP20 is ambiguous and may have had both functional and inactive alleles.",
+        "The dentin gene DSPP and ODAPH show no evidence of pseudogenization, suggesting the genetic potential for dentin may have been retained.",
+        "Compared with other toothless mammals, the sea cow’s tooth genes are relatively intact, which the authors relate to the recent loss of teeth in this lineage and slow sirenian molecular evolution."
+      ],
+      "datasets": [
+        {
+          "label": "3D models of sirenian mandibles, including <i>H. gigas</i>",
+          "repository": "MorphoMuseuM",
+          "url": "https://doi.org/10.18563/journal.m3.218",
+          "doi": "10.18563/journal.m3.218"
+        },
+        {
+          "label": "Supplementary material",
+          "repository": "Royal Society figshare",
+          "url": "https://doi.org/10.6084/m9.figshare.c.6927574",
+          "doi": "10.6084/m9.figshare.c.6927574"
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Innervation: Discussion 3(b): ‘This suggests that the developmental program for tooth development is not lost in Steller's sea cows’.",
+        "Pseudogenes: Results 2(c): ‘ACP4, AMBN, ENAM, MMP20 and ODAM show evidence suggestive of pseudogenization’; MMP20 discussed in the following paragraph.",
+        "DSPP/ODAPH: Discussion 3(b), paragraph on dental genes.",
+        "Relative intactness and timing: Discussion 3(b), final two paragraphs.",
+        "Material: Methods 5(a), 5(b); Fig. 2c (UMZC C1021). The MorphoMuseuM deposit lists <i>H. gigas</i> models labelled 1947.10.21.1, C1021 and 2023.67.",
+        "Data accessibility: ‘All 3D reconstructions were deposited in MorphoMuseuM [70]’; ref. 70 = 10.18563/journal.m3.218; Data Citations give the figshare collection."
+      ]
+    },
+    {
+      "id": "signore-2023-hemoglobin",
+      "doi": "10.7554/eLife.85414",
+      "authors": [
+        "Anthony V. Signore",
+        "Phillip R. Morrison",
+        "Colin J. Brauner",
+        "Angela Fago",
+        "Roy E. Weber",
+        "Kevin L. Campbell"
+      ],
+      "year": 2023,
+      "title": "Evolution of an extreme hemoglobin phenotype contributed to the sub-Arctic specialization of extinct Steller’s sea cows",
+      "journal": "eLife",
+      "volume": "12",
+      "issue": "",
+      "pages": "e85414",
+      "url": "https://doi.org/10.7554/eLife.85414",
+      "open_access": true,
+      "topic": "physiology",
+      "material": "Recombinant hemoglobins made from previously determined globin sequences of Steller’s sea cow, dugong, Florida manatee and their reconstructed common dugongid ancestor, plus a mutant sea cow protein; published genome reads of 13 further sea cows (PRJNA484555, PRJEB43951) screened for the key substitution.",
+      "summary": "The study tested how one unusual amino acid replacement (β/δ82Lys→Asn) changed the oxygen-binding properties of Steller’s sea cow hemoglobin. The authors expressed adult, embryonic and fetal sea cow hemoglobins in the laboratory and compared them with those of living sirenians and a reconstructed ancestor.",
+      "findings": [
+        "The β/δ82Asn replacement was fixed in the last population, and without allosteric effectors sea cow hemoglobin has a P50 of 8.8 mm Hg, about twice that of dugong (3.5), ancestral dugongid (4.3) and manatee (5.4) hemoglobin, meaning a lower oxygen affinity.",
+        "The replacement makes the protein unresponsive to 2,3-diphosphoglycerate, which the authors describe as the first documented case of this phenotype among mammals.",
+        "Oxygen binding by sea cow hemoglobin was less affected by temperature than in living sirenians (overall ΔH′ of –18.8 kJ mol⁻¹ O₂, close to the woolly mammoth’s –17.2), which the authors interpret as protecting oxygen delivery to cool peripheral tissues.",
+        "Sea cow hemoglobin is more soluble than that of other sirenians, and its fetal hemoglobin has a higher oxygen affinity than dugong fetal hemoglobin (P50 0.56 versus 1.2 mm Hg)."
+      ],
+      "historical_sources": "Interprets the results against Steller’s 1751 account (feeding with heads under water, surfacing every four to five minutes, bleeding of wounded animals) and Müller’s 1761 note that calves weighed ‘1200 pounds and upwards’.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Fixation: Introduction, final paragraph and Fig. 1B; Methods, ‘Sequence collection and analyses’ (13 additional genomes).",
+        "P50 values: Results, ‘O2 affinity of sirenian Hbs’, first paragraph.",
+        "DPG: abstract: ‘the first documented example of this phenotype among mammals’.",
+        "Thermal sensitivity: Results, ‘Thermal sensitivity’; Fig. 2B.",
+        "Solubility: ‘Hb solubility’; Fig. 2F. Fetal Hb: ‘Paleophysiology of Steller’s sea cows’, Fig. 4A.",
+        "Data availability: source data as Excel files with the article; no repository deposit."
+      ],
+      "atlas_passages": [
+        "steller-seacow-habits"
+      ]
+    },
+    {
+      "id": "le-duc-2022-skin-genomes",
+      "doi": "10.1126/sciadv.abl6496",
+      "authors": [
+        "Diana Le Duc",
+        "Akhil Velluva",
+        "Molly Cassatt-Johnstone",
+        "Remi-Andre Olsen",
+        "Sina Baleka",
+        "Chen-Ching Lin",
+        "Johannes R. Lemke",
+        "John R. Southon",
+        "Alexander Burdin",
+        "Ming-Shan Wang",
+        "Sonja Grunewald",
+        "Wilfried Rosendahl",
+        "Ulrich Joger",
+        "Sereina Rutschmann",
+        "Thomas B. Hildebrandt",
+        "Guido Fritsch",
+        "James A. Estes",
+        "Janet Kelso",
+        "Love Dalén",
+        "Michael Hofreiter",
+        "Beth Shapiro",
+        "Torsten Schöneberg"
+      ],
+      "year": 2022,
+      "title": "Genomic basis for skin phenotype and cold adaptation in the extinct Steller’s sea cow",
+      "journal": "Science Advances",
+      "volume": "8",
+      "issue": "5",
+      "pages": "eabl6496",
+      "url": "https://doi.org/10.1126/sciadv.abl6496",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "Bone from 25 individuals collected on Bering Island beaches and one museum specimen (SNMB N51667, Braunschweig); 12 yielded nuclear genomes, radiocarbon dated to 2205–1155 BP. Two were sequenced to about 15.9× and 15.6× coverage, ten to an average of 2.78×. A new dugong genome assembly served as reference.",
+      "summary": "The authors sequenced genomes from 12 Steller’s sea cows to look for the genetic basis of traits Steller described, especially the thick, bark-like skin, and to reconstruct population history. They compared genes with those of living sirenians and other marine mammals and modelled past population size.",
+      "findings": [
+        "Two skin lipoxygenase genes (ALOX12B and ALOXE3) are inactivated by premature stop codons in all 12 individuals; in humans, loss of these genes causes ichthyosis, a thickened, scaly skin.",
+        "The same genes are also inactivated in cetaceans but active in living sirenians, which the authors take as convergent evolution possibly linked to cold water; NPFFR2, linked to thermogenesis, is likewise inactivated in both lineages.",
+        "Effective population size declined for at least the last 500,000 years, and genetic diversity was already falling 900–800 years before Steller’s description; the authors note all samples come from one location.",
+        "Extrapolating Steller’s count of about a thousand animals on Bering Island to other kelp habitat gives a possible peak abundance of roughly 200,000 animals."
+      ],
+      "historical_sources": "Compares the genetic result with Steller’s description of skin like ‘the bark of an old oak tree’ and uses his estimate of about 1,000 animals on Bering Island in 1741–1742.",
+      "datasets": [
+        {
+          "label": "Steller’s sea cow sequencing reads",
+          "repository": "European Nucleotide Archive",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB43951",
+          "doi": null
+        },
+        {
+          "label": "Analysis workflow and scripts",
+          "repository": "Dryad",
+          "url": "https://doi.org/10.5061/dryad.cc2fqz673",
+          "doi": "10.5061/dryad.cc2fqz673"
+        }
+      ],
+      "qualification": "{campos-2022-ecological-context} argues that genomes from the Commander Islands alone cannot show the demographic history of the whole species.",
+      "read": "full text",
+      "evidence": [
+        "Material: Results, first paragraph; Methods, ‘Sampling, DNA extraction…’ (25 individuals plus SNMB N51667).",
+        "ALOX genes: Results, paragraphs 1–2; Fig. 1B–C; allele frequency credible interval 0.9–1.",
+        "Convergence and NPFFR2: Results, Fig. 2 and following paragraphs.",
+        "Decline: Fig. 3A–B; ‘declining for at least the last 500,000 years’; ‘already declining some 900 to 800 years before their discovery’.",
+        "200,000: Results: ‘a potential peak abundance of roughly 200,000 animals’ (section SM4).",
+        "Data: ‘Data and materials availability’: ENA PRJEB43951 (sea cow reads), PRJEB43952 (dugong assembly); scripts on Dryad. Both URLs checked."
+      ]
+    },
+    {
+      "id": "campos-2022-ecological-context",
+      "doi": "10.1038/s41467-022-31381-6",
+      "authors": [
+        "Alberto A. Campos",
+        "Cameron D. Bullen",
+        "Edward J. Gregr",
+        "Iain McKechnie",
+        "Kai M. A. Chan"
+      ],
+      "year": 2022,
+      "title": "Steller’s sea cow uncertain history illustrates importance of ecological context when interpreting demographic histories from genomes",
+      "journal": "Nature Communications",
+      "volume": "13",
+      "issue": "1",
+      "pages": "3674",
+      "url": "https://doi.org/10.1038/s41467-022-31381-6",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "An annotated compilation of fossil, subfossil and recent sea cow records, both disputed and undisputed, used with kelp and sea otter range data and Last Glacial Maximum shorelines to draw preliminary interglacial and glacial range maps.",
+      "summary": "A published comment (Matters Arising) on Sharko et al. (2021). The authors argue from range reconstructions that the Commander Islands population was probably isolated from other sea cow populations, which affects how its genome-based population history should be read.",
+      "findings": [
+        "Preliminary range maps indicate that the Commander Islands were always separated by deep channels from Kamchatka (about 180 km, or about 120 km at glacial maxima) and from Attu in the Aleutians (330 km from Medny).",
+        "The authors argue that the decline inferred by Sharko et al. more likely reflects time since this remnant population became isolated than a species-wide contraction, and that the same limitation applies to Le Duc et al. (2022).",
+        "They call for genetic analysis of specimens from California, Alaska and Japan."
+      ],
+      "historical_sources": "Cites Krasheninnikov’s and Steller’s inquiries in Kamchatka and the Kurile Islands, which found no evidence of living sea cows outside the Commander Islands apart from reports of stranded carcasses.",
+      "datasets": [
+        {
+          "label": "Annotated list of fossil, subfossil and recent sea cow records",
+          "repository": "Figshare",
+          "url": "https://doi.org/10.6084/m9.figshare.19891039.v1",
+          "doi": "10.6084/m9.figshare.19891039.v1"
+        }
+      ],
+      "qualification": "In their reply (Sharko et al. 2022, 10.1038/s41467-022-31382-5) the original authors maintained their conclusion, arguing that currents could have carried gene flow between the Aleutian and Commander Islands.",
+      "read": "full text",
+      "evidence": [
+        "Isolation and distances: main text, paragraphs 5 and 8; Fig. 1.",
+        "Reinterpretation: abstract paragraph: ‘more likely indicative of the time since the isolation of this remnant population’.",
+        "Le Duc et al.: penultimate paragraph. Future sampling: final paragraph.",
+        "Krasheninnikov and Steller: paragraph beginning ‘The assessments conducted by Krasheninnikov and Steller’.",
+        "Data availability: Figshare 10.6084/m9.figshare.19891039.v1; DataCite record describes ‘fossil, sub-fossil, and recent records’."
+      ]
+    },
+    {
+      "id": "roopnarine-2022-kelp-resilience",
+      "doi": "10.3389/fevo.2022.983558",
+      "authors": [
+        "Peter D. Roopnarine",
+        "Roxanne M. W. Banker",
+        "Scott D. Sampson"
+      ],
+      "year": 2022,
+      "title": "Impact of the extinct megaherbivore Steller’s sea cow (<i>Hydrodamalis gigas</i>) on kelp forest resilience",
+      "journal": "Frontiers in Ecology and Evolution",
+      "volume": "10",
+      "issue": "",
+      "pages": "983558",
+      "url": "https://doi.org/10.3389/fevo.2022.983558",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "No specimens. A mathematical model of a central Californian giant kelp community with and without sea cows (‘Historical’ and ‘Modern’), run 100 times for each of 16 model and perturbation combinations (1,600 simulations).",
+      "summary": "The authors hypothesised that sea cow browsing on the kelp canopy made kelp forests more resilient. They tested this with a model comparing communities with and without sea cows under marine heat waves and sea star wasting disease.",
+      "findings": [
+        "Modelled kelp forests were highly resistant to marine heat waves but susceptible to sea star wasting disease, alone or combined with warming.",
+        "The model with sea cows was significantly more resistant to disease alone than the models without them (χ² = 12.66 and 12.78; p = 0.0004 and 0.0003).",
+        "With sea cows present, sea otters delayed the onset of transitions to urchin barrens; the model with both had the lowest relative abundance of giant kelp compared with understory algae.",
+        "The authors suggest that mimicking sea cow browsing could enhance kelp forest resilience today."
+      ],
+      "historical_sources": "Draws on Steller (1751) for the observation that sea cows could not submerge and so browsed the surface canopy; the authors note there are no recorded observations of the species beyond the Aleutian Islands, so the Californian setting rests on the fossil range of the genus.",
+      "datasets": [
+        {
+          "label": "Simulation code and data",
+          "repository": "Open Science Framework",
+          "url": "https://osf.io/zvnw9/",
+          "doi": null
+        }
+      ],
+      "read": "full text",
+      "evidence": [
+        "Heat waves and disease: abstract; Results 3.2.2 and Fig. 7.",
+        "Historical vs Modern resistance: 3.2.2: ‘significantly more resistant than the Modern models (… χ2 = 12.66 and 12.78; p = 0.0004 and 0.0003)’.",
+        "Otters and onset; kelp abundance: 3.2.3 and 3.1.1, Fig. 5.",
+        "Model setup: Methods 2.1 (central Californian kelp forest); 1,600 simulations in Methods.",
+        "Steller and range: Introduction 1.2.",
+        "Data: Methods (‘osf.io/zvnw9’) and Data availability statement; OSF project titled ‘Giant kelp forest conservation paleobiology’."
+      ],
+      "atlas_passages": [
+        "steller-seacow-habits"
+      ]
+    },
+    {
+      "id": "sharko-2021-genome",
+      "doi": "10.1038/s41467-021-22567-5",
+      "authors": [
+        "Fedor S. Sharko",
+        "Eugenia S. Boulygina",
+        "Svetlana V. Tsygankova",
+        "Natalia V. Slobodova",
+        "Dmitry A. Alekseev",
+        "Anna A. Krasivskaya",
+        "Sergey M. Rastorguev",
+        "Alexei N. Tikhonov",
+        "Artem V. Nedoluzhko"
+      ],
+      "year": 2021,
+      "title": "Steller’s sea cow genome suggests this species began going extinct before the arrival of Paleolithic humans",
+      "journal": "Nature Communications",
+      "volume": "12",
+      "issue": "1",
+      "pages": "2215",
+      "url": "https://doi.org/10.1038/s41467-021-22567-5",
+      "open_access": true,
+      "topic": "genetics",
+      "material": "One petrous bone (field number Ber/07/Yk-1) collected on Bering Island for the Museum of the World Ocean, Kaliningrad; not radiocarbon dated, but judged from preservation to come from the last years of the population. Nuclear genome assembled at 25.4× coverage.",
+      "summary": "The authors sequenced a nuclear genome from a single Bering Island sea cow to measure genetic diversity and reconstruct long-term population history. They compared it with genomes of the dugong, woolly mammoths, the Lena horse and modern Arctic marine mammals.",
+      "findings": [
+        "Average heterozygosity was 1.19 heterozygous sites per 1,000 nucleotides (CI 1.18–1.19), between values for the last Wrangel Island mammoths (1.00) and a Siberian mammoth (1.25), and lower than the dugong (2.19).",
+        "Population modelling shows a single severe decline that bottomed out around 400,000 years ago, a trajectory shared with the dugong.",
+        "Genes under positive selection include leptin, also under selection in cetaceans and pinnipeds.",
+        "The authors conclude that the Commander Islands population, despite numbering around 2,000, was probably on the verge of extinction when Bering’s expedition arrived."
+      ],
+      "historical_sources": "Cites Steller’s body-size figures and estimates the specimen’s date from preservation rather than radiocarbon dating.",
+      "datasets": [
+        {
+          "label": "Raw reads and mitochondrial and nuclear genome assemblies",
+          "repository": "NCBI BioProject",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA484555",
+          "doi": null
+        },
+        {
+          "label": "Mitochondrial genome",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/MT495612",
+          "doi": null
+        }
+      ],
+      "qualification": "{campos-2022-ecological-context} argues that the decline may reflect the isolation of the Commander Islands population rather than the species as a whole.",
+      "read": "full text",
+      "evidence": [
+        "Specimen: Methods, ‘Steller’s sea cow specimen description’; sex: female (‘Sex determination’).",
+        "Heterozygosity: Results: ‘1.19 heterozygous sites per 1000 nucleotides (confidence interval (CI) 1.18–1.19)’.",
+        "Bottleneck: Introduction, final paragraph: ‘bottomed out around 400 thousand years ago’; Fig. 1D.",
+        "Leptin: ‘Positive selection analysis’.",
+        "Verge of extinction: Discussion, final paragraph.",
+        "Data availability: BioProject PRJNA484555; MT495612 named in Results. Both checked in NCBI."
+      ]
+    },
+    {
+      "id": "bullen-2021-ghost-of-a-giant",
+      "doi": "10.1111/geb.13370",
+      "authors": [
+        "Cameron D. Bullen",
+        "Alberto A. Campos",
+        "Edward J. Gregr",
+        "Iain McKechnie",
+        "Kai M. A. Chan"
+      ],
+      "year": 2021,
+      "title": "The ghost of a giant – Six hypotheses for how an extinct megaherbivore structured kelp forests across the North Pacific Rim",
+      "journal": "Global Ecology and Biogeography",
+      "volume": "30",
+      "issue": "10",
+      "pages": "2101–2118",
+      "url": "https://doi.org/10.1111/geb.13370",
+      "open_access": true,
+      "topic": "ecology",
+      "material": "A review of historical accounts, archaeological records, sea cow biology, kelp forest ecology and the ecology of living sirenians; no new specimens or data.",
+      "summary": "A review article that asks how Steller’s sea cows may have affected North Pacific kelp forests before their extinction. The authors combine historical, biological and ecological evidence into six testable hypotheses.",
+      "findings": [
+        "Grazing confined to roughly the upper metre of the canopy and intertidal algae likely reduced surface algae and may have increased understory algae (hypothesis 1).",
+        "Sea cows may have stimulated compensatory kelp growth and productivity (2), accelerated nutrient cycling (3), altered predator–prey interactions such as sea otter predation (4), changed the amount and seasonality of kelp export (5) and aided kelp dispersal (6).",
+        "The authors conclude that kelp forest dynamics were already significantly altered before industrial fishing and climate change, while noting that the magnitude of the sea cow’s effects remains uncertain."
+      ],
+      "historical_sources": "Relies heavily on Steller’s 1751 account of behaviour, winter emaciation and his dissection of an adult female, and notes that later reports from Attu (L. M. Turner) and western Canada (Meares 1790, Jewitt 1807) have not been substantiated.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Grazing depth and hypothesis 1: section 3, and Table 1 row 1.",
+        "Hypotheses 2–6: Table 1; sections 4.2–4.6.",
+        "Conclusion and uncertainty: abstract; section 4 opening (‘the magnitude of their impact … remain uncertain’).",
+        "Historical sources: section 3, paragraph on Steller and later reports.",
+        "Read from the published version in the University of Victoria repository (hdl.handle.net/1828/13817). Article type: Review."
+      ],
+      "atlas_passages": [
+        "steller-seacow-habits"
+      ]
+    },
+    {
+      "id": "signore-2019-globin",
+      "doi": "10.1093/molbev/msz044",
+      "authors": [
+        "Anthony V. Signore",
+        "Johanna L. A. Paijmans",
+        "Michael Hofreiter",
+        "Angela Fago",
+        "Roy E. Weber",
+        "Mark S. Springer",
+        "Kevin L. Campbell"
+      ],
+      "year": 2019,
+      "title": "Emergence of a chimeric globin pseudogene and increased hemoglobin oxygen affinity underlie the evolution of aquatic specializations in Sirenia",
+      "journal": "Molecular Biology and Evolution",
+      "volume": "36",
+      "issue": "6",
+      "pages": "1134–1147",
+      "url": "https://doi.org/10.1093/molbev/msz044",
+      "open_access": true,
+      "topic": "physiology",
+      "material": "Complete globin gene sequences from three Steller’s sea cow specimens about 1,000 years old and two dugongs, obtained by hybridization capture; recombinant hemoglobins of the sea cow, dugong, manatee and the reconstructed sea cow–dugong ancestor.",
+      "summary": "The study traced how the oxygen-carrying globin genes of sirenians evolved as the group became fully aquatic. It combined selection analyses of sea cow, dugong and manatee genes with laboratory measurements of resurrected hemoglobin proteins.",
+      "findings": [
+        "High hemoglobin–oxygen affinity evolved in early sirenians, coinciding with the emergence of a chimeric pseudogene that contributed to an adult α-globin gene through gene conversion.",
+        "Under physiological conditions sea cow hemoglobin had a P50 of 13.9 mm Hg, higher (lower affinity) than dugong (9.7) and manatee (10.4) hemoglobin and the ancestral dugongid protein (9.5).",
+        "The authors attribute this secondary reduction mainly to the replacement β/δ82Lys→Asn and suggest it supported higher heat production in sub-Arctic waters."
+      ],
+      "historical_sources": "Interprets the result using Steller’s 1751 observations that sea cows fed in shallows and raised their noses to breathe every four or five minutes.",
+      "datasets": [
+        {
+          "label": "Globin gene sequences of <i>H. gigas</i> and dugong (MK547529–MK547535, MK550610–MK550614, MK559326–MK559329, MK559338–MK559344, MK562072–MK562085)",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore?LinkName=pubmed_nuccore&from_uid=30828717",
+          "doi": null
+        }
+      ],
+      "qualification": "{signore-2023-hemoglobin} found that sea cow hemoglobin was less, not more, temperature-sensitive than that of living sirenians, contrary to the expectation stated here.",
+      "read": "full text",
+      "evidence": [
+        "Chimeric pseudogene and early affinity increase: abstract; Conclusions.",
+        "P50 values: ‘Oxygen Affinity of Sirenian Hbs’, first paragraph; Fig. 5.",
+        "β/δ82Lys→Asn and thermogenesis: same section, paragraph beginning ‘A second notable finding’.",
+        "Thermal-sensitivity expectation: same paragraph: ‘expected to increase the thermal sensitivity of the protein’.",
+        "Material: Methods, ‘Globin Sequencing’: ‘three ∼1,000 year old Steller’s sea cow specimens’.",
+        "Accessions listed in Results; PubMed-linked GenBank records checked (e.g. MK562081 is <i>H. gigas</i> HBB/HBD)."
+      ],
+      "atlas_passages": [
+        "steller-seacow-habits"
+      ]
+    },
+    {
+      "id": "sharko-2019-mitogenome",
+      "doi": "10.1016/j.ygeno.2018.10.012",
+      "authors": [
+        "Fedor S. Sharko",
+        "Sergey M. Rastorguev",
+        "Eugenia S. Boulygina",
+        "Svetlana V. Tsygankova",
+        "Amina S. Ibragimova",
+        "Alexey N. Tikhonov",
+        "Artem V. Nedoluzhko"
+      ],
+      "year": 2019,
+      "title": "Molecular phylogeny of the extinct Steller’s sea cow and other Sirenia species based on their complete mitochondrial genomes",
+      "journal": "Genomics",
+      "volume": "111",
+      "issue": "6",
+      "pages": "1543–1546",
+      "url": "https://doi.org/10.1016/j.ygeno.2018.10.012",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "A complete mitochondrial genome from one Steller’s sea cow; according to Sharko et al. (2021) the source was a humerus (museum specimen 14574) collected on the Commander Islands in the mid-to-late 1800s.",
+      "summary": "The authors sequenced the first complete mitochondrial genome of Steller’s sea cow and used it to compare sirenian mitochondrial genomes.",
+      "findings": [
+        "The mitochondrial genome is 16,872 base pairs long and contains the set of genes typical of mammals.",
+        "Phylogenetic analysis of complete sirenian mitochondrial genomes is used to assess their diversification."
+      ],
+      "datasets": [
+        {
+          "label": "Complete mitochondrial genome",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/MH718932",
+          "doi": null
+        }
+      ],
+      "read": "abstract only",
+      "evidence": [
+        "Length and gene content: abstract (PubMed 30352279).",
+        "Specimen: Sharko et al. 2021, Results, ‘De novo assembly’ paragraph.",
+        "GenBank MH718932 (16,872 bp) cites this article; RefSeq copy NC_040161.",
+        "Published online 2018; volume 111 is dated December 2019."
+      ]
+    },
+    {
+      "id": "crerar-2017-mermaid-ivory",
+      "doi": "10.3389/fmars.2016.00272",
+      "authors": [
+        "Lorelei D. Crerar",
+        "Elizabeth W. Freeman",
+        "Daryl P. Domning",
+        "E. Christien Michael Parsons"
+      ],
+      "year": 2017,
+      "title": "Illegal trade of marine mammal bone exposed: simple test identifies bones of “mermaid ivory” or Steller’s sea cow (<i>Hydrodamalis gigas</i>)",
+      "journal": "Frontiers in Marine Science",
+      "volume": "3",
+      "issue": "",
+      "pages": "272",
+      "url": "https://doi.org/10.3389/fmars.2016.00272",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "Over 150 bones and bone pieces sold as sea cow bone, mostly bought from dealers who obtained them at Gambell, St Lawrence Island (including 11 carved pieces); a verified rib (USNM 593920) and 24 shards from National Museum of Natural History specimens; mitochondrial DNA.",
+      "summary": "The authors developed a DNA test to check whether bone sold legally as Steller’s sea cow ‘mermaid ivory’ really comes from the extinct species. They amplified and sequenced mitochondrial DNA from traded pieces and museum controls.",
+      "findings": [
+        "A segment of the mitochondrial D-loop gave a positive result only for sea cow and its relatives (sirenians, elephants), so it can exclude other bone.",
+        "Of the samples identified, 146 were <i>H. gigas</i>.",
+        "Pieces sold as sea cow bone included gray whale, pantropical spotted dolphin and white-beaked dolphin bone, which the authors treat as evidence of illegal trade in protected species."
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Test: Results, first paragraph: ‘Samples that were not sirenian did not produce a positive result’.",
+        "146 samples: Table 1.",
+        "Other species: abstract; Results; Figs. 3, 5.",
+        "Samples and sources: Methods, ‘Sample Acquisition’.",
+        "Volume 3 (2016) but published 6 January 2017. No data deposit stated."
+      ]
+    },
+    {
+      "id": "warner-2017-microsatellites",
+      "doi": "10.1007/978-1-4939-6990-6_14",
+      "authors": [
+        "Jeffery F. Warner",
+        "Michael G. Harpole",
+        "Lorelei D. Crerar"
+      ],
+      "year": 2017,
+      "title": "Microsatellite analysis for identification of individuals using bone from the extinct Steller’s sea cow (<i>Hydrodamalis gigas</i>)",
+      "journal": "Methods in Molecular Biology (Molecular Profiling)",
+      "volume": "1606",
+      "issue": "",
+      "pages": "205–217",
+      "url": "https://doi.org/10.1007/978-1-4939-6990-6_14",
+      "open_access": false,
+      "topic": "genetics",
+      "material": "DNA from sea cow bone collected on Bering Island or St Lawrence Island.",
+      "summary": "A methods chapter describing how to recover microsatellite DNA from old bone, using Steller’s sea cow as the example. Microsatellites can distinguish individuals and give more population information than the mitochondrial DNA usually studied.",
+      "findings": [
+        "Four published manatee and dugong primer pairs (DduC05, Tmakb60, TmaSC5, TmaE11) amplified microsatellites from <i>H. gigas</i>.",
+        "The authors state that this is the first isolation of <i>H. gigas</i> microsatellite loci and propose the method for estimating the size of the St Lawrence Island population."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Both findings and material: abstract (PubMed 28502003). Chapter is paywalled."
+      ]
+    },
+    {
+      "id": "estes-2016-sea-otters",
+      "doi": "10.1073/pnas.1502552112",
+      "authors": [
+        "James A. Estes",
+        "Alexander Burdin",
+        "Daniel F. Doak"
+      ],
+      "year": 2016,
+      "title": "Sea otters, kelp forests, and the extinction of Steller’s sea cow",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "113",
+      "issue": "4",
+      "pages": "880–885",
+      "url": "https://doi.org/10.1073/pnas.1502552112",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Historical records of sea otter harvests in the Commander Islands after 1743; survey data on sea otters, urchins and kelp from Adak and Amchitka in the western Aleutians (1987–2000s); dugong responses to food loss used in age-structured population models.",
+      "summary": "The authors asked whether the Commander Islands sea cows would have died out even without hunting, because fur hunters removed sea otters, which keep sea urchins from destroying kelp. They used a modern Aleutian sea otter collapse as a proxy for the 1740s and modelled sea cow starvation using dugong data.",
+      "findings": [
+        "Only 25 of 8,226 sea otters reported taken in the Commander Islands were killed after 1753; by analogy with the Aleutians, kelp forests probably collapsed around 1750.",
+        "Starting from 1,500 sea cows in 1750, the models predict a mean of one survivor by 1768, a median of zero and a maximum of six.",
+        "An annual starvation mortality of 31% would be enough to leave a median of one survivor in 1768, lower than any estimate derived from dugong data.",
+        "The authors conclude that hunting may have been largely responsible but that extinction was also a nearly inevitable consequence of losing sea otters and kelp."
+      ],
+      "historical_sources": "Uses 18th-century fur-trade records of sea otter harvests, Steller’s observation that sea cows became emaciated in winter, and L. M. Turner’s notes of Aleut oral tradition on Attu.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Otter harvest and timing: ‘Sea Otters and Kelp Forests in the Commander Islands’; Fig. 1.",
+        "Model results: ‘Modeling the Sea Cow’s Response’: ‘mean of one surviving animal by 1768 … maximum is six’.",
+        "31%: same section, second paragraph.",
+        "Conclusion: Conclusions, first paragraph.",
+        "Published online October 2015; issue date 26 January 2016."
+      ],
+      "atlas_passages": [
+        "steller-seacow-habits"
+      ]
+    },
+    {
+      "id": "pyenson-2016-trade-samples",
+      "doi": "10.1098/rsbl.2015.0149",
+      "authors": [
+        "Nicholas D. Pyenson",
+        "James F. Parham",
+        "Jorge Velez-Juarbe"
+      ],
+      "year": 2016,
+      "title": "The dilemma of trade samples and the importance of museum vouchers—caveats from a study on the extinction of Steller’s sea cow: a comment on Crerar <i>et al.</i> (2014)",
+      "journal": "Biology Letters",
+      "volume": "12",
+      "issue": "2",
+      "pages": "20150149",
+      "url": "https://doi.org/10.1098/rsbl.2015.0149",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "No new material; a critique of the samples and documentation in Crerar et al. (2014).",
+      "summary": "A published comment questioning the evidence for a medieval sea cow population on St Lawrence Island. The authors examine how the bone samples were obtained and documented.",
+      "findings": [
+        "The St Lawrence Island samples were not deposited as museum vouchers at publication, were not illustrated, and their identification lacked documented diagnostic characters.",
+        "Their provenance rested on traders’ testimony that cannot be verified, so the authors judge the evidence insufficient for the conclusions.",
+        "They acknowledge the value of the isotopic, radiocarbon and DNA data and suggest that sea cow material may already exist, unidentified, in museum collections from St Lawrence Island middens."
+      ],
+      "datasets": [],
+      "qualification": "In their reply (10.1098/rsbl.2015.0670) Crerar, Parsons and Domning deposited the fragments in the George Mason University collection (GMU 00001–00005) and defended the provenance.",
+      "read": "full text",
+      "evidence": [
+        "Vouchers and documentation: section 2.",
+        "Provenance: section 3: ‘provided insufficient evidence for their conclusions’.",
+        "Acknowledgement and midden collections: section 3, final paragraph.",
+        "Reply: Biol. Lett. 12: 20150670, Table 1."
+      ]
+    },
+    {
+      "id": "springer-2015-gene-capture",
+      "doi": "10.1016/j.ympev.2015.05.022",
+      "authors": [
+        "Mark S. Springer",
+        "Anthony V. Signore",
+        "Johanna L. A. Paijmans",
+        "Jorge Vélez-Juarbe",
+        "Daryl P. Domning",
+        "Cameron E. Bauer",
+        "Kai He",
+        "Lorelei Crerar",
+        "Paula F. Campos",
+        "William J. Murphy",
+        "Robert W. Meredith",
+        "John Gatesy",
+        "Eske Willerslev",
+        "Ross D. E. MacPhee",
+        "Michael Hofreiter",
+        "Kevin L. Campbell"
+      ],
+      "year": 2015,
+      "title": "Interordinal gene capture, the phylogenetic position of Steller’s sea cow based on molecular and morphological data, and the macroevolutionary history of Sirenia",
+      "journal": "Molecular Phylogenetics and Evolution",
+      "volume": "91",
+      "issue": "",
+      "pages": "178–193",
+      "url": "https://doi.org/10.1016/j.ympev.2015.05.022",
+      "open_access": false,
+      "topic": "relationships",
+      "material": "More than 30 kb of exon sequence from 26 nuclear genes, plus the complete coding sequence of ENAM, from <i>H. gigas</i> and dugong, obtained by hybridization capture (GenBank isolates ZI6852, ZI6853 and ZI17170); an expanded morphological matrix of living and fossil sirenians.",
+      "summary": "The study tested where Steller’s sea cow belongs in the sirenian family tree, using DNA captured from sea cow bone and an enlarged set of skeletal characters. It also examined a tooth-enamel gene in this toothless species.",
+      "findings": [
+        "Molecular data robustly group <i>H. gigas</i> with the dugong, excluding the manatees, and skeletal characters also place it in Dugongidae.",
+        "Timetree analyses suggest that <i>H. gigas</i> and the dugong diverged in the Oligocene.",
+        "The sea cow’s ENAM gene has no frameshifts or stop codons but carries a mutation in the acceptor splice site of intron 2, consistent with tooth loss; ENAM evolved under positive selection on the stem dugongid branch and neutrally on the <i>Hydrodamalis</i> branch."
+      ],
+      "datasets": [
+        {
+          "label": "Nuclear gene sequences of <i>H. gigas</i> and dugong",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore?LinkName=pubmed_nuccore&from_uid=26050523",
+          "doi": null
+        }
+      ],
+      "read": "abstract only",
+      "evidence": [
+        "All findings: abstract (PubMed 26050523).",
+        "Isolate labels from GenBank records KR827245–KR827359, which cite this article; PubMed–GenBank link returns 117 records.",
+        "Full text not reachable (Elsevier accepted manuscript blocked)."
+      ]
+    },
+    {
+      "id": "crerar-2014-st-lawrence",
+      "doi": "10.1098/rsbl.2014.0878",
+      "authors": [
+        "Lorelei D. Crerar",
+        "Andrew P. Crerar",
+        "Daryl P. Domning",
+        "E. C. M. Parsons"
+      ],
+      "year": 2014,
+      "title": "Rewriting the history of an extinction—was a population of Steller’s sea cows (<i>Hydrodamalis gigas</i>) at St Lawrence Island also driven to extinction?",
+      "journal": "Biology Letters",
+      "volume": "10",
+      "issue": "11",
+      "pages": "20140878",
+      "url": "https://doi.org/10.1098/rsbl.2014.0878",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Five rib fragments bought from bone dealers who said they came from middens near Gambell, St Lawrence Island, and one Bering Island rib from the Smithsonian; mitochondrial DNA, AMS radiocarbon dates and carbon and nitrogen isotopes, compared with ten Bering Island samples published by Clementz et al. (2009).",
+      "summary": "The authors examined bone traded as Steller’s sea cow from St Lawrence Island, far north of the Commander Islands, to test whether it came from the species and from a separate population. They used DNA for identification, radiocarbon for age and stable isotopes for feeding location.",
+      "findings": [
+        "DNA matched <i>H. gigas</i> at better than 99%, and the St Lawrence Island bones gave conventional radiocarbon ages of 1030 to 1150 ± 30 years BP (about 800–920 CE).",
+        "Mean δ¹⁵N was 15.5 ± 0.6‰ at St Lawrence Island and 11.0 ± 0.5‰ at Bering Island (p = 1.963 × 10⁻³), with no significant difference in δ¹³C, which the authors read as a second population.",
+        "The authors suggest this population may have been extirpated by climate change at the start of the Medieval Warm Period, Inuit expansion, or both."
+      ],
+      "historical_sources": "Cites Stejneger (1887) for the 1768 extinction and Steller’s statement that Indigenous people did not live on Bering Island.",
+      "datasets": [
+        {
+          "label": "Mitochondrial sequences (KP134338–KP134342)",
+          "repository": "GenBank",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/KP134338,KP134339,KP134340,KP134341,KP134342",
+          "doi": null
+        },
+        {
+          "label": "Data from the article",
+          "repository": "Dryad",
+          "url": "https://doi.org/10.5061/dryad.vf86p",
+          "doi": "10.5061/dryad.vf86p"
+        }
+      ],
+      "qualification": "{pyenson-2016-trade-samples} questioned the provenance and documentation of the purchased samples.",
+      "read": "full text",
+      "evidence": [
+        "DNA and dates: Results; Table 1.",
+        "Isotopes: Results: ‘W = 59; p = 1.963 × 10−3’; Table 2 (sample CRERAR 004 is listed as ‘Unknown’ species).",
+        "Causes: Discussion, final paragraphs.",
+        "Provenance: Material and methods, first paragraph.",
+        "Data accessibility: GenBank KP134338–KP134342 and Dryad 10.5061/dryad.vf86p. GenBank records cite this article but are labelled D-loop, whereas the Methods describe cytochrome b primers."
+      ]
+    },
+    {
+      "id": "turvey-2006-modelling-extinction",
+      "doi": "10.1098/rsbl.2005.0415",
+      "authors": [
+        "S. T. Turvey",
+        "C. L. Risley"
+      ],
+      "year": 2006,
+      "title": "Modelling the extinction of Steller’s sea cow",
+      "journal": "Biology Letters",
+      "volume": "2",
+      "issue": "1",
+      "pages": "94–97",
+      "url": "https://doi.org/10.1098/rsbl.2005.0415",
+      "open_access": true,
+      "topic": "extinction",
+      "material": "Stejneger’s (1887) compilation of 19 hunting and trading expeditions that wintered on Bering Island in 1743–1762 (crew numbers and length of stay); life-history values extrapolated from the dugong; population viability analysis in Vortex with 10,000 iterations per scenario.",
+      "summary": "The authors modelled whether recorded 18th-century hunting alone could explain the extinction of the Bering Island sea cows. They converted expedition records into estimated kills and simulated the population under real and counterfactual hunting regimes.",
+      "findings": [
+        "The maximum sustainable catch was 17 animals per year, while an estimated mean of 123.30 per year were killed in 1743–1763, 7.25 times the sustainable limit.",
+        "With a starting population of 1,500, median extinction falls in 1756 (95% CI 1754–1757); with 2,000, in 1760 (95% CI 1756–1763); a population of 2,900 is needed to persist until 1768.",
+        "The authors conclude that hunting was sufficient and that environmental change from sea otter declines is unlikely to have contributed."
+      ],
+      "historical_sources": "Built on Stejneger’s 1887 compilation of Russian expedition records, which also suggest that about five times as many animals were killed as were used, and on an 18th-century report (reproduced by Domning 1978) that one sea cow fed 33 men for a month.",
+      "datasets": [],
+      "qualification": "{estes-2016-sea-otters} argues that the loss of sea otters and kelp would have made extinction nearly inevitable even without hunting.",
+      "read": "full text",
+      "evidence": [
+        "Sustainable catch and hunting rate: Results, first paragraph.",
+        "Extinction dates: Results, second paragraph; Fig. 2.",
+        "Sea otters: abstract; Discussion, first paragraph.",
+        "Expedition data: Table 1 (from Stejneger 1887); Introduction.",
+        "Published online December 2005; volume 2 is dated 2006."
+      ]
+    },
+    {
+      "id": "mattioli-2006-skeletal-material",
+      "doi": "10.1578/AM.32.3.2006.273",
+      "authors": [
+        "Stefano Mattioli",
+        "Daryl P. Domning"
+      ],
+      "year": 2006,
+      "title": "An annotated list of extant skeletal material of Steller’s sea cow (<i>Hydrodamalis gigas</i>) (Sirenia: Dugongidae) from the Commander Islands",
+      "journal": "Aquatic Mammals",
+      "volume": "32",
+      "issue": "3",
+      "pages": "273–288",
+      "url": "https://doi.org/10.1578/AM.32.3.2006.273",
+      "open_access": false,
+      "topic": "specimens",
+      "material": "A survey of Steller’s sea cow skeletal material from the Commander Islands held in museums worldwide.",
+      "summary": "A census of surviving Steller’s sea cow bones in museum collections, with notes on when and by whom they were collected.",
+      "findings": [
+        "At least 27 skeletons, 62 additional skulls and more than 550 bones from the Commander Islands are held in 51 museums in 42 localities.",
+        "Possibly only two to four skeletons come from a single individual; the others combine bones of two to 16 animals.",
+        "The first bones were probably retrieved shortly before 1840, the first partial skull in 1844 and the first skeleton in 1855, mostly under N. A. Grebnitskiy, A. E. Nordenskiöld, B. Dybowski and L. H. Stejneger; one skeleton and several bones were collected in recent decades."
+      ],
+      "historical_sources": "Traces the 19th-century collecting history of the specimens after the extinction of about 1768.",
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "All findings: abstract (via OpenAlex). Journal PDF archive returned HTTP 403."
+      ]
+    },
+    {
+      "id": "jousse-2006-lyon",
+      "doi": "10.3406/mhnly.2006.1344",
+      "authors": [
+        "Hélène Jousse",
+        "Claude Guérin",
+        "Michel Philippe"
+      ],
+      "year": 2006,
+      "title": "Les rhytines de Steller (Mammalia, Sirenia, Dugongidae) du Muséum d’Histoire naturelle de Lyon",
+      "journal": "Cahiers scientifiques du Muséum d’histoire naturelle de Lyon",
+      "volume": "10",
+      "issue": "",
+      "pages": "5–49",
+      "url": "https://doi.org/10.3406/mhnly.2006.1344",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "The Lyon museum’s Steller’s sea cow material: a nearly complete, partly composite adult skeleton, two skulls and two mandibles.",
+      "summary": "A detailed description of previously unpublished Steller’s sea cow bones in the Lyon natural history museum, prompted by dismantling the mounted skeleton when the collections moved in 2002.",
+      "findings": [
+        "The collection holds a nearly complete, partly composite skeleton, two skulls and two mandibles, acquired in the 19th century (towards its end, per the French abstract).",
+        "The skeleton had been exhibited since the late 19th century but was mentioned only in passing, in 1920 by Depéret and Roman and in 1930 by Pales for fused vertebrae and ribs."
+      ],
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Material and acquisition: French and English abstracts (HAL hal-00151367; Persée).",
+        "Earlier mentions: Introduction, p. 5 (first page shown on Persée). Full PDF on Persée returned HTTP 403; HAL blocked by a bot check."
+      ]
+    }
+  ]
+}

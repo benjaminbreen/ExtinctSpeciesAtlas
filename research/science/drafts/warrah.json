@@ -1,0 +1,241 @@
+{
+ "species_id": "warrah",
+ "drafted": "2026-12-07",
+ "studies": [
+  {
+   "id": "hamley-2021-prehistoric",
+   "doi": "10.1126/sciadv.abh3803",
+   "authors": [
+    "Kit M. Hamley",
+    "Jacquelyn L. Gill",
+    "Kathryn E. Krasinski",
+    "Dulcinea V. Groff",
+    "Brenda L. Hall",
+    "Daniel H. Sandweiss",
+    "John R. Southon",
+    "Paul Brickle",
+    "Thomas V. Lowell"
+   ],
+   "year": 2021,
+   "title": "Evidence of prehistoric human activity in the Falkland Islands",
+   "journal": "Science Advances",
+   "volume": "7",
+   "issue": "44",
+   "pages": "eabh3803",
+   "url": "https://doi.org/10.1126/sciadv.abh3803",
+   "open_access": true,
+   "topic": "ecology",
+   "material": "Six <i>D. australis</i> bones and teeth from a seasonal pond at Spring Point Farm, West Falkland, of which three yielded collagen for radiocarbon dating and carbon and nitrogen isotope analysis; peat charcoal records from New Island, Bleaker Island and Mount Usborne; two excavated deposits of sea lion and penguin bones on New Island (ten radiocarbon dates); a quartzite projectile point found on New Island in 1979.",
+   "summary": "The authors look for signs that people reached the Falklands before Europeans, which would reopen the possibility that the warrah was brought by humans. They combine charcoal records of fire, dated deposits of marine animal bones and a stone point with radiocarbon dates and isotope measurements on warrah remains. The case for pre-European human presence, and its bearing on the warrah's arrival, is disputed (see qualification).",
+   "findings": [
+    "A lower first molar dated to 3396–3752 cal BP is the oldest known warrah date and a minimum date for its arrival in the islands; the other two dated bones fall between about 236 and 511 cal BP.",
+    "The three warrah samples have δ15N values of 22, 17.3 and 17.7‰ and δ13C values of −9.6, −12.3 and −12.2‰, indicating a marine diet at high trophic levels comparable to sea lions and fur seals; the authors say this could reflect coastal scavenging or a commensal relationship with humans.",
+    "On New Island, a sharp rise in charcoal from 550 to 400 cal BP coincides with sea lion and penguin bone deposits dated to 1275–1420 CE, which the authors interpret as evidence of human visits centuries before European landings.",
+    "The authors conclude that the isotopes neither prove nor rule out human introduction, and that pre-European visits reopen the possibility that people brought the warrah."
+   ],
+   "historical_sources": "Starts from Darwin's account of the warrah's lack of fear and his prediction of its extinction, and uses his report of canoes on Bleaker Island in 1833; Yaghan practice is drawn from ethnographic accounts.",
+   "atlas_passages": [
+    "darwin-1839-tameness"
+   ],
+   "datasets": [
+    {
+     "label": "Supplementary Tables S1–S3 (radiocarbon dates, isotope values, bone counts)",
+     "repository": "Journal supplementary data",
+     "url": "https://doi.org/10.1126/sciadv.abh3803"
+    }
+   ],
+   "qualification": "The hair isotope study {clark-2021-replacement}, which includes these three bone values, found that most nineteenth-century specimens also had a marine, high-trophic signature; in a 2022 comment Clark, Newton and Wakefield argued that the isotopes therefore neither support nor refute human introduction, and a 2022 review by Zangrando and Borrero judged the evidence for pre-European human presence still insecure.",
+   "read": "full text",
+   "evidence": [
+    "Read via Europe PMC (PMC8550247).",
+    "Warrah material and dates: Results, paragraph on Spring Point Farm: 'only three yielded sufficient collagen'; 'a lower M1 tooth yielded the oldest known age for D. australis, 3396–3752 BP (3790 ± 25 14C BP)'; other dates 236–500 BP and 264–511 BP.",
+    "Isotopes: same paragraph and Fig. 5: 'δ13C values were −9.6, −12.3, and −12.2'; 'δ15N values were 22, 17.3, and17.7'; 'could also indicate a commensal relationship with humans'.",
+    "New Island: Results, charcoal 'From 550 to 400 BP, CHAR abruptly increased by two orders of magnitude'; bone piles 'between 675 and 530 BP (1275 to 1420 CE)'.",
+    "Conclusion: Discussion, 'do not unequivocally prove human introduction, neither do they rule out a mutualism with people'.",
+    "Darwin: Introduction quotes 'this fox will be classed with the dodo', citing the 1860 edition of the Journal of Researches; the atlas passage darwin-1839-tameness is the 1839 edition of the same account, where the prediction appears on the same page (p. 250) per the atlas note.",
+    "Qualification sources: Clark et al. 2021, Discussion and Fig. 1 (Hamley values plotted); Clark, Newton & Wakefield, Sci. Adv. 8, eabo0928 (2022), abstract: 'These data therefore neither support nor refute human-mediated introduction'; Zangrando & Borrero 2022, J. Island Coastal Archaeol. 19: 433–447, abstract: 'the evidence for a pre-European human presence in the islands is still insecure'. Hamley et al. replied (Sci. Adv. 8, eabo6765) that the combined data suggest a dietary shift in the historic period consistent with their hypothesis.",
+    "Data availability: data 'are present in the paper, the Supplementary Materials, and the Neotoma Paleoecology Database'; the Neotoma records were not located, so only the supplement is listed."
+   ]
+  },
+  {
+   "id": "clark-2021-replacement",
+   "doi": "10.1111/conl.12791",
+   "authors": [
+    "T. J. Clark",
+    "Bugge Vick",
+    "Jason Newton",
+    "Ilaria Marengo",
+    "Ewan D. Wakefield"
+   ],
+   "year": 2021,
+   "title": "A wolf in fox's clothing? Using stable isotopes to quantify ecological replacement",
+   "journal": "Conservation Letters",
+   "volume": "14",
+   "issue": "3",
+   "pages": "e12791",
+   "url": "https://doi.org/10.1111/conl.12791",
+   "open_access": true,
+   "topic": "ecology",
+   "material": "Tail guard hairs from eight of the nine known warrah skins in museum collections (Naturalis, Otago Museum, Swedish Museum of Natural History, Academy of Natural Sciences of Philadelphia, Natural History Museum London), collected on East and West Falkland about 1837–1877; hair from 32 introduced South American grey foxes on Weddell Island (2018); isotope values of potential foods; the three prehistoric warrah bone values from {hamley-2021-prehistoric}.",
+   "summary": "South American grey foxes were introduced to the Falklands for fur farming in 1923–1933. The authors ask whether these foxes now fill the ecological role of the extinct warrah, comparing the carbon and nitrogen isotope niches of historical warrah hair and modern fox hair.",
+   "findings": [
+    "Warrah isotope values indicate a more marine, higher-trophic-level diet than that of modern foxes, and the warrah's isotopic niche was smaller.",
+    "The probability that a warrah falls within the fox niche was 0.79 (95% CI 0.52–0.97), but that of a fox falling within the warrah niche only 0.23 (0.12–0.55); the authors conclude that the foxes may play similar roles but probably also perform additional ones.",
+    "Nineteenth-century warrah hair had lower δ13C and δ15N than prehistoric warrah bone and tooth, consistent with a shift towards a more terrestrial, lower-trophic diet as the islands were colonized, though the authors note the difference could also reflect the different growth periods of hair and collagen."
+   ],
+   "historical_sources": "Cites Darwin's observation that upland geese bred only on small outlying islands, which he attributed to predation by the warrah.",
+   "datasets": [
+    {
+     "label": "Stable isotope values (Supporting Information Tables S1–S2)",
+     "repository": "Journal supplementary data",
+     "url": "https://doi.org/10.1111/conl.12791"
+    },
+    {
+     "label": "Code and data (teejclark/Ecological_Replacement)",
+     "repository": "Zenodo / GitHub",
+     "url": "https://doi.org/10.5281/zenodo.4415840",
+     "doi": "10.5281/zenodo.4415840"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Read from the University of Glasgow repository copy (eprints.gla.ac.uk/227846), in published layout; CC BY.",
+    "Material: Methods ('East and West Falkland (∼1837–1877)'); Results, 'hair samples from eight of the nine extant FIW skins held in museum collections'; Acknowledgments list the five lending museums (catalogue numbers in Table S1, not seen).",
+    "Diet and niche size: Results, FIW locations 'suggested a relatively more marine, higher trophic level diet'; 'FIW NR volume was less than that of SAGFs'.",
+    "Overlap: Results, 'probability of a FIW occurring in the SAGF niche region was 0.79 (95% CI 0.52–0.97)'; SAGF in FIW niche 0.23 (0.12–0.55).",
+    "Diet shift: Discussion, 'δ13C and δ15N in FIW hair was lower than in prehuman era FIW bone and tooth remains'; 'these differences could also reflect seasonal shifts'.",
+    "Darwin: Discussion, 'Darwin (1838) noted that upland geese (Chloephaga picta) bred only on small outlying islands'.",
+    "Datasets: Data availability statement. Zenodo 4415840 checked via Zenodo API: 'teejclark/Ecological_Replacement: release of data and code'.",
+    "Note: Fig. 1 caption gives calibrated ages for the Hamley et al. bones (tooth 2212–2108 BCE; pelvis 1162–1221 CE; scapula 1148–1214 CE) that differ from those published by Hamley et al.; not used in the record."
+   ]
+  },
+  {
+   "id": "meloro-2017-ecomorphology",
+   "doi": "10.1111/mam.12085",
+   "authors": [
+    "Carlo Meloro",
+    "Jonathan Hunter",
+    "Louise Tomsett",
+    "Roberto Portela Miguez",
+    "Francisco J. Prevosti",
+    "Richard P. Brown"
+   ],
+   "year": 2017,
+   "title": "Evolutionary ecomorphology of the Falkland Islands wolf <i>Dusicyon australis</i>",
+   "journal": "Mammal Review",
+   "volume": "47",
+   "issue": "2",
+   "pages": "159–163",
+   "url": "https://doi.org/10.1111/mam.12085",
+   "open_access": true,
+   "topic": "anatomy",
+   "material": "Photographs of crania (ventral view) and mandibles (lateral view) of 130 specimens of 25 wild canid species, including <i>D. australis</i> and the extinct mainland <i>D. avus</i>, from museum collections in London, Glasgow, Edinburgh, Liverpool and Tervuren; 15 cranial and 21 mandibular landmarks.",
+   "summary": "Earlier anatomists had compared the warrah's skull with coyotes, foxes and dogs. The authors used geometric morphometrics on the cranium and mandible together, set against a dated canid phylogeny, to test whether the two <i>Dusicyon</i> species resemble Old World canids and whether any resemblance amounts to convergence.",
+   "findings": [
+    "Both <i>Dusicyon</i> species cluster with the Old World jackals in skull shape and show a more carnivorous feeding morphology than other South American foxes.",
+    "Distance-based metrics support convergence between <i>Dusicyon</i> and jackals in the skull and mandible datasets but not the cranium alone, and the convergence is weak compared with that of hypercarnivorous and hypocarnivorous canids.",
+    "The clade containing the maned wolf, bush dog and <i>Dusicyon</i> had the fastest rate of skull-shape evolution among canid clades; the authors suggest a scavenging adaptation may explain the departure from other South American foxes."
+   ],
+   "datasets": [
+    {
+     "label": "Appendices S1–S9 (specimen list, landmarks, phylogeny, rates)",
+     "repository": "Journal supplementary data",
+     "url": "https://doi.org/10.1111/mam.12085"
+    }
+   ],
+   "read": "full text",
+   "evidence": [
+    "Read from the accepted manuscript in the Liverpool John Moores University repository (researchonline.ljmu.ac.uk/id/eprint/5265); the published version may differ slightly. Accepted 14 October 2016.",
+    "Material: Methods, '130 specimens belonging to 25 wild canid species (Appendix S1)'; 15 and 21 landmarks; number of D. australis specimens is in Appendix S1, not seen. Museums from Acknowledgements.",
+    "Clustering: Results, UPGMA 'clustering of the Dusicyon spp. with Old World jackals' (cophenetic r = 0.887); abstract, 'more carnivorous feeding morphology than other South American foxes'.",
+    "Convergence: Results, metrics 'supported convergence between Dusicyon and jackals in all datasets except the cranium, however convergence was low'; Table 1.",
+    "Rates: Results, 'Chrysocyon, Speothos, Dusicyon' fastest (σ = 1.52E-05; σ ratio = 2.421, P = 0.025). Scavenging: Discussion, 'Such a scavenging adaptation might have generated the substantial differentiation'."
+   ]
+  },
+  {
+   "id": "austin-2013-origins",
+   "doi": "10.1038/ncomms2570",
+   "authors": [
+    "Jeremy J. Austin",
+    "Julien Soubrier",
+    "Francisco J. Prevosti",
+    "Luciano Prates",
+    "Valentina Trejo",
+    "Francisco Mena",
+    "Alan Cooper"
+   ],
+   "year": 2013,
+   "title": "The origins of the enigmatic Falkland Islands wolf",
+   "journal": "Nature Communications",
+   "volume": "4",
+   "issue": "",
+   "pages": "1552",
+   "url": "https://doi.org/10.1038/ncomms2570",
+   "open_access": true,
+   "topic": "relationships",
+   "material": "1,069 bp of mitochondrial COII and cytochrome b sequence from six of seven teeth of the extinct mainland fox <i>Dusicyon avus</i> (La Marcelina 1 and Loma de los Muertos, Río Negro; Perro 1, Tierra del Fuego; Baño Nuevo-1 Cave, Chile; about 7,800–3,000 years old), analysed with published sequences from five warrah museum specimens and a total-evidence morphological and molecular matrix of canids.",
+   "summary": "The first genetic study ({slater-2009-evolutionary}) had not sampled <i>D. avus</i>, the warrah's likely mainland relative. The authors sequenced ancient DNA from radiocarbon-dated <i>D. avus</i> teeth and used those dates, rather than distant fossil calibrations, to date the separation of the warrah lineage.",
+   "findings": [
+    "<i>D. avus</i> is the closest relative of the warrah, separated from it by only six fixed differences (0.56% sequence divergence); the two are reciprocally monophyletic in dated analyses.",
+    "The warrah lineage diverged from <i>D. avus</i> about 16.3 thousand years ago (95% HPD 7.9–31.1 ka), during the last glacial phase, far later than the 330 ka previously estimated; the sampled warrahs share a common ancestor about 4.5 ka (0.6–10.6 ka).",
+    "The authors find that the data do not support a recent origin by human transport, though human agency cannot be excluded entirely.",
+    "Submarine terraces on the Argentine shelf suggest that at the glacial low stand a strait perhaps only 20 km wide and 10–30 m deep separated the islands from the mainland, and the authors propose that the warrah's ancestor crossed it, possibly when it was frozen over."
+   ],
+   "datasets": [],
+   "qualification": "{hamley-2021-prehistoric} reported evidence of pre-European human visits to the Falklands and argued that this reopens the possibility of human introduction; that evidence is itself disputed.",
+   "read": "full text",
+   "evidence": [
+    "Read from the nature.com HTML. Published 5 March 2013.",
+    "Samples: Methods, 'Samples'; Results, 'A combined 1,069 bp of mtDNA COII and cytochrome b sequence was obtained from six out of seven D. avus specimens'; Introduction, '7,800–3,000 yr BP'.",
+    "Relationship: Results, 'Topology': 'only six fixed transition differences separate the FIW and D. avus … uncorrected sequence divergence=0.56%'.",
+    "Dates: Results, 'Dating': 'around 16.3 ka (95% HPD 7.9–31.1 ka)'; FIW TMRCA '4.5 ka (95% HPD 0.6–10.6 ka)'.",
+    "Human transport: Discussion, 'The data do not support a recent origin for the FIW via human transport'; 'human agency cannot therefore be ruled out'.",
+    "Strait: Fig. 4 legend, 'as little as 20 km wide and only 10–30 m deep'; Discussion on a strait 'periodically frozen over'.",
+    "Datasets: no accession numbers in the main text; sequences may be listed in the Supplementary Information (not opened)."
+   ]
+  },
+  {
+   "id": "slater-2009-evolutionary",
+   "doi": "10.1016/j.cub.2009.09.018",
+   "authors": [
+    "Graham J. Slater",
+    "Olaf Thalmann",
+    "Jennifer A. Leonard",
+    "Rena M. Schweizer",
+    "Klaus-Peter Koepfli",
+    "John P. Pollinger",
+    "Nicolas J. Rawlence",
+    "Jeremy J. Austin",
+    "Alan Cooper",
+    "Robert K. Wayne"
+   ],
+   "year": 2009,
+   "title": "Evolutionary history of the Falklands wolf",
+   "journal": "Current Biology",
+   "volume": "19",
+   "issue": "20",
+   "pages": "R937–R938",
+   "url": "https://doi.org/10.1016/j.cub.2009.09.018",
+   "open_access": true,
+   "topic": "relationships",
+   "material": "The complete mitochondrial COII gene, part of cytochrome b and four nuclear loci from five museum specimens, one of them collected by Darwin; specimens lent by the Academy of Natural Sciences of Philadelphia, the Natural History Museum London, Otago Museum, the Swedish Museum of Natural History and World Museum Liverpool.",
+   "summary": "Morphological studies had allied the warrah with domestic dogs, coyotes or South American foxes. This short correspondence reports the first DNA analysis of the species and a dated phylogeny of South American canids.",
+   "findings": [
+    "The warrah's closest living relative is the South American maned wolf, not the South American foxes or <i>Canis</i>; the authors note that the extinct mainland <i>Dusicyon avus</i> may be closer still.",
+    "They date the split from the maned wolf to 6.7 million years ago (95% HPD 4.2–8.9) and suggest that this and several other South American canid lineages originated in North America before the Panamanian land bridge.",
+    "The five warrah samples share a common ancestor about 330 thousand years ago (95% HPD 70–640), which the authors take to make a human-mediated origin unlikely; they suggest arrival by rafting or over glacial ice."
+   ],
+   "historical_sources": "One of the five specimens sampled was collected by Darwin during the Beagle voyage.",
+   "datasets": [],
+   "qualification": "{austin-2013-origins}, calibrating with radiocarbon-dated <i>D. avus</i> sequences, placed the separation of the warrah lineage at about 16 thousand years ago rather than 330 thousand.",
+   "read": "full text",
+   "evidence": [
+    "Read from the published-version PDF in the CSIC Digital repository (digital.csic.es/handle/10261/58562).",
+    "Material: 'We sequenced the complete cytochrome oxidase II mitochondrial gene and part of the cytochrome b gene from five museum specimens of Falklands wolf, including one specimen collected by Darwin himself'; 'four nuclear loci'. Museums from Acknowledgments.",
+    "Maned wolf: 'a surprising and well-supported sister group relationship to the South American maned wolf'; D. avus 'may have an even closer relationship'.",
+    "Dates: '6.7 million years ago (mya) (Figure 1; 95% highest probability density (HPD) = 4.2–8.9 mya)'; TMRCA '330 thousand years ago (kya) (… 95% HPD = 70–640 kya)'; 'a human-mediated origin of the Falklands wolf is unlikely'.",
+    "Datasets: sequence accessions are in the online Supplemental Data, not opened."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+  "species_id": "saddle",
+  "drafted": "2026-12-07",
+  "studies": [
+    {
+      "id": "kehlmaier-2023-wio",
+      "doi": "10.1126/sciadv.abq2574",
+      "authors": [
+        "Christian Kehlmaier",
+        "Eva Graciá",
+        "Jason R. Ali",
+        "Patrick D. Campbell",
+        "Sandra D. Chapman",
+        "V. Deepak",
+        "Flora Ihlow",
+        "Nour-Eddine Jalil",
+        "Laure Pierre-Huyet",
+        "Karen E. Samonds",
+        "Miguel Vences",
+        "Uwe Fritz"
+      ],
+      "year": 2023,
+      "title": "Ancient DNA elucidates the lost world of western Indian Ocean giant tortoises and reveals a new extinct species from Madagascar",
+      "journal": "Science Advances",
+      "volume": "9",
+      "issue": "2",
+      "pages": "eabq2574",
+      "url": "https://doi.org/10.1126/sciadv.abq2574",
+      "open_access": true,
+      "topic": "identification",
+      "material": "Near-complete mitochondrial genomes from historical and subfossil tortoises of the western Indian Ocean, including two <i>Cylindraspis</i> specimens: an alcohol-preserved hatchling from Rodrigues of undetermined species (MNHN-RA-0.1991, Muséum national d'Histoire naturelle, Paris) and the holotype of <i>Testudo schweigeri</i>; analysed with mitogenomes of most living tortoise lineages in a fossil-calibrated time tree.",
+      "summary": "The study reconstructs the diversity and origins of the extinct giant tortoises of the western Indian Ocean by combining ancient DNA with phylogenetic, ancestral-range and molecular-clock analyses and with radiocarbon and palaeogeographic evidence. It also describes a new extinct species from Madagascar.",
+      "findings": [
+        "The mitogenome of the Rodrigues hatchling clusters with <i>C. vosmaeri</i>, so the authors identify it as that species rather than <i>C. peltastes</i>; it is one of only two complete alcohol-preserved <i>Cylindraspis</i> hatchlings.",
+        "The authors propose that the ancestor of the Mascarene tortoises spread from Africa in the Eocene to now-sunken islands north-east of Madagascar, from which the Mascarenes were colonised repeatedly.",
+        "They date the divergences among the five Mascarene species to between about 27.5 and 4.5 million years ago, and suggest that at least some species did not diverge on the present islands but arrived from the sunken islands to the north."
+      ],
+      "historical_sources": "The hatchling is a museum specimen preserved in alcohol; its collection date is not given in the main text.",
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Full text read from Europe PMC (PMC9833658; CC BY-NC).",
+        "Material: Results: 'Both Cylindraspis specimens yielded near-complete mitogenomes, with a 606- and 2686-fold average coverage'; 'one of the two only Cylindraspis hatchlings known to exist'.",
+        "Finding 1: Results: 'a species-undetermined hatchling from Rodrigues (MNHN-RA-0.1991) clustered with C. vosmaeri'; 'and not the second Cylindraspis species from Rodrigues, C. peltastes'",
+        "Finding 2: Abstract: 'spread from Africa in the Eocene to now-sunken islands northeast of Madagascar'; 'the Mascarenes were repeatedly colonized'",
+        "Finding 3: Discussion: 'our inferred divergence ages of the five Mascarene tortoise species (c. 27.5 to 4.5 Ma ago; Fig. 2)'; 'at least some, if not all, Cylindraspis species did not diverge on the Mascarenes'.",
+        "Datasets: ENA accession numbers for the new mitogenomes are in supplementary table S1, which was not opened; not listed."
+      ]
+    },
+    {
+      "id": "hume-2021-nesting",
+      "doi": null,
+      "authors": [
+        "Julian Pender Hume",
+        "Owen L. Griffiths",
+        "Aurèle Anquetil André",
+        "Arnaud Meunier",
+        "Roger Bour"
+      ],
+      "year": 2021,
+      "title": "Discovery of the first Mascarene giant tortoise nesting site on Rodrigues Island, Indian Ocean (Testudinidae: <i>Cylindraspis</i>)",
+      "journal": "Herpetology Notes",
+      "volume": "14",
+      "issue": "",
+      "pages": "103–116",
+      "url": "https://www.biotaxa.org/hn/article/view/62722",
+      "open_access": true,
+      "topic": "life-history",
+      "material": "A nesting site of extinct giant tortoises found on Rodrigues, with intact nesting chambers, complete egg clutches and fossil remains of a native predator of tortoise eggs.",
+      "summary": "Almost nothing was known about how the Mascarene tortoises nested and laid eggs. The authors describe a nesting site found on Rodrigues, compare it with the nesting of living giant tortoises on Aldabra and the Galápagos, and review the decline and extinction of the Rodrigues tortoises.",
+      "findings": [
+        "The site is the first known nesting site of a Mascarene giant tortoise and contained intact nesting chambers and complete clutches of eggs.",
+        "It also held fossil remains of a known native predator of tortoise eggs.",
+        "The authors attribute the extinction of the Mascarene tortoises in the seventeenth and eighteenth centuries mainly to over-hunting and to introduced pigs and cats eating their eggs and young."
+      ],
+      "historical_sources": "The paper reviews the decline and extinction of the Rodrigues tortoises from historical records, which the authors describe as good for this island.",
+      "datasets": [],
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex). No DOI. The journal's PDF on biotaxa.org is behind a bot check; volume and pages from OpenAlex (14: 103–116).",
+        "Finding 1: abstract: 'the first Mascarene tortoise-nesting site, which contained intact nesting chambers, complete egg clutches'.",
+        "Finding 2: abstract: 'fossil remains of a known native predator of tortoise eggs'. The predator is not named in the abstract.",
+        "Finding 3: abstract: 'They disappeared after colonisation of the island by humans in the 17th and 18th centuries, primarily due to over-hunting and predation of eggs and young by introduced pigs and cats.'",
+        "Not used: search-result snippets attribute a clutch of 13 eggs to C. vosmaeri; not confirmed from the paper.",
+        "Datasets: none located."
+      ]
+    },
+    {
+      "id": "kehlmaier-2019-mitogenomics",
+      "doi": "10.1038/s41598-019-54019-y",
+      "authors": [
+        "Christian Kehlmaier",
+        "Eva Graciá",
+        "Patrick D. Campbell",
+        "Margaretha D. Hofmeyr",
+        "Silke Schweiger",
+        "Albert Martínez-Silvestre",
+        "Walter Joyce",
+        "Uwe Fritz"
+      ],
+      "year": 2019,
+      "title": "Ancient mitogenomics clarifies radiation of extinct Mascarene giant tortoises (<i>Cylindraspis</i> spp.)",
+      "journal": "Scientific Reports",
+      "volume": "9",
+      "issue": "",
+      "pages": "17487",
+      "url": "https://doi.org/10.1038/s41598-019-54019-y",
+      "open_access": true,
+      "topic": "relationships",
+      "datasets": [
+        {
+          "label": "Data for 'Ancient mitogenomics clarifies radiation of extinct Mascarene giant tortoises'",
+          "repository": "Dryad",
+          "url": "https://doi.org/10.5061/dryad.08kprr4xz",
+          "doi": "10.5061/dryad.08kprr4xz"
+        }
+      ],
+      "read": "full text",
+      "material": "Eighteen subfossil bones and one historic shell of <i>Cylindraspis</i> from the Natural History Museums in London and Vienna, covering all five species, among them a late eighteenth-century <i>C. vosmaeri</i> shell with its horny scutes (NMW 1461, Vienna); near-complete mitochondrial genomes (15,335–15,348 bp) were obtained from eight, one each of <i>C. vosmaeri</i> and <i>C. peltastes</i>, with a complete cytochrome <i>b</i> sequence from a further <i>C. peltastes</i>, and analysed with mitogenomes of all living tortoise genera (45 sequences).",
+      "summary": "An earlier study with short DNA sequences had established the five Mascarene tortoise species but not where the genus came from. The authors sequenced near-complete mitochondrial genomes from subfossil and historic material and built a fossil-calibrated time tree and an ancestral-range analysis of tortoises.",
+      "findings": [
+        "<i>Cylindraspis</i> is a single, deeply divergent lineage that separated from other tortoises in the middle Eocene (mean estimate 39.78 million years ago); no living tortoise is closely related to it.",
+        "The two Rodrigues species, <i>C. vosmaeri</i> and <i>C. peltastes</i>, are sister species that diverged in the early Pliocene (mean 4.35 million years ago); their common ancestor split from that of <i>C. inepta</i> and <i>C. indica</i> in the middle Miocene (mean 15.47 million years ago).",
+        "Because the radiation began long before the Mascarenes emerged, the authors reject arrival in recent geological time or by human transport, and propose that the genus diversified on now-submerged islands of the Réunion hotspot and reached the present islands in several colonisations.",
+        "They suggest that the pairing of two very different species on Mauritius and on Rodrigues involved ecological divergence into browsers with saddle-backed shells and grazers with domed shells."
+      ],
+      "historical_sources": "One sample came from a <i>C. vosmaeri</i> shell collected in the late eighteenth century, before the species became extinct.",
+      "evidence": [
+        "Full text read from Europe PMC (PMC6877638; CC BY 4.0).",
+        "Material: 'Studied specimens': 'NMW 1461, a shell of C. vosmaeri with epidermal scutes'; 'collected during the late 18th century'; Results: 'One mitogenome each was obtained for C. peltastes, C. triserrata, and C. vosmaeri'; 'Three additional samples (C. inepta, C. peltastes, C. triserrata) yielded complete cytochrome b sequences'.",
+        "Finding 1: Results: 'mean estimate of 39.78 Ma'; Discussion: 'There are no other extant tortoise taxa that are closely related to Cylindraspis'.",
+        "Finding 2: Results: 'The two Cylindraspis species from Rodrigues, C. vosmaeri and C. peltastes, were sister taxa'; 'dated to a mean of 15.47 Ma (middle Miocene)'; 'means of 4.42 Ma and 4.35 Ma, respectively'.",
+        "Finding 3: Discussion: 'categorically rules out the possibility of Cylindraspis having colonized the Mascarenes over the course of human history'; Abstract: 'likely originated on now submerged islands of the Réunion Hotspot'.",
+        "Finding 4: Discussion: 'ecological diversification of browsers (saddle-backed species) and grazers (domed species)'.",
+        "Dataset: Dryad record 10.5061/dryad.08kprr4xz names this article as its primary article; no data-availability statement found in the article text read."
+      ]
+    },
+    {
+      "id": "le-2017-dispersal",
+      "doi": "10.1111/jbi.13055",
+      "authors": [
+        "Minh Le",
+        "Christopher J. Raxworthy"
+      ],
+      "year": 2017,
+      "title": "Human-mediated dispersals do not explain tortoise distribution on the Indian Ocean's islands",
+      "journal": "Journal of Biogeography",
+      "volume": "44",
+      "issue": "10",
+      "pages": "2421–2424",
+      "url": "https://doi.org/10.1111/jbi.13055",
+      "open_access": true,
+      "topic": "relationships",
+      "material": "All molecular sequences then available for extinct and living giant tortoises of the Indian Ocean islands, including the short ancient mitochondrial DNA sequences of the five <i>Cylindraspis</i> species, analysed with sequences from the major clades of the tortoise family Testudinidae.",
+      "summary": "Wilmé and colleagues had proposed that early Austronesian voyagers carried giant tortoises to the western Indian Ocean islands. The authors tested this with Bayesian and maximum-likelihood phylogenies of all available tortoise sequences and a relaxed molecular clock.",
+      "findings": [
+        "The analyses most strongly support <i>Cylindraspis</i> having evolved in situ in the Mascarene Islands since the early mid-Miocene.",
+        "The authors conclude that the time-scale of these speciation events and the island endemism of each lineage do not support human translocation, and instead show that giant tortoises dispersed long distances across oceans."
+      ],
+      "datasets": [],
+      "qualification": "{kehlmaier-2019-mitogenomics}, using near-complete mitogenomes, dates the start of the <i>Cylindraspis</i> radiation to the mid-Oligocene, and reports that the short <i>C. triserrata</i> sequence used in earlier analyses groups with South American tortoises, which casts doubt on its authenticity.",
+      "read": "abstract only",
+      "evidence": [
+        "Read from the abstract (OpenAlex). Unpaywall lists a free publisher PDF, but the Wiley PDF and article pages returned 403 to automated requests.",
+        "Material: abstract: 'we analyse all available molecular sequences from extinct and extant Indian Ocean's giant tortoises'.",
+        "Finding 1: abstract: 'Cylindraspis evolving in situ in the Mascarene Islands since the early mid‐Miocence' [sic].",
+        "Finding 2: abstract: 'do not support human translocation, but rather demonstrate the impressive ability of giant tortoises to disperse long distances'.",
+        "Qualification: Kehlmaier et al. 2019, Introduction: 'the authenticity of the aDNA sequences for one species (C. triserrata) was doubted as it clustered in a re-analysis with South American tortoise species', citing Le & Raxworthy 2017 (ref. 9).",
+        "Datasets: none located; not checked against the full text."
+      ]
+    },
+    {
+      "id": "burney-2015-karst",
+      "doi": "10.4311/2013PA0132",
+      "authors": [
+        "David A. Burney",
+        "Julian P. Hume",
+        "Gregory J. Middleton",
+        "Lorna Steel",
+        "Lida Pigott Burney",
+        "Nick Porch"
+      ],
+      "year": 2015,
+      "title": "Stratigraphy and chronology of karst features on Rodrigues Island, southwestern Indian Ocean",
+      "journal": "Journal of Cave and Karst Studies",
+      "volume": "77",
+      "issue": "1",
+      "pages": "37–51",
+      "url": "https://doi.org/10.4311/2013PA0132",
+      "open_access": true,
+      "topic": "specimens",
+      "material": "Sediment cores up to 10 m long from Canyon Tiyel and caves of the Plaine Caverne and Plaine Corail, south-west Rodrigues; bones excavated from nearby caves and a test pit at Grotte Fougère; radiocarbon dates on sediment and bone.",
+      "summary": "Little was known about the age and layering of the cave deposits that hold the bones of Rodrigues' extinct fauna. The authors cored and excavated caves and a collapsed cave in the south-west of the island, dated the sediments and compiled a provisional list of the vertebrates found, including both tortoise species.",
+      "findings": [
+        "Sediments in Canyon Tiyel accumulated mainly in the early and middle Holocene and have built up slowly in recent millennia, so bones of animals that died out after human arrival lie on or near the surface.",
+        "<i>Cylindraspis</i> bone fragments at 70–80 cm depth in a Canyon Tiyel core suggest that the near-surface sediments predate the tortoises' extinction in the late eighteenth century, though the authors cannot rule out redeposition; the tortoise bone had too little collagen to be dated.",
+        "Remains recovered include horny carapace scutes of <i>C. peltastes</i> from the caves and a tibial epiphysis of <i>C. vosmaeri</i> at the surface of a test pit at Grotte Fougère."
+      ],
+      "datasets": [],
+      "read": "full text",
+      "evidence": [
+        "Full text read from the PDF in the Deakin University repository (figshare 20904169).",
+        "Finding 1: Abstract: 'sediments in Canyon Tiyel ... primarily accumulated during the early and middle Holocene'; 'many bones of fauna that went extinct after human arrival in recent centuries are on or near the surface'.",
+        "Finding 2: Canyon Tiyel section: core RCT-3 bone fragments 'from the extinct giant tortoise Cylindraspis sp. at 70–80 cm'; 'sediments near the surface predate the late eighteenth century'; 'we cannot rule out the possibility of redeposition'; Table 2: 'Cylindraspis sp., Canyon Tiyel 70–80 cm in core RCT-3 ... insufficient collagen'.",
+        "Finding 3: caves section and Table 4: 'keratinous scutes from the carapace of the extinct tortoise Cylindraspis peltastes'; Grotte Fougère test pit RGF-4: 'a tibial epiphysis of the extinct giant saddle-backed tortoise Cylindraspis vosmaeri'.",
+        "The extinction date in finding 2 is the authors' citation of Cheke and Hume (2008).",
+        "Datasets: no data-availability statement or supplementary data found."
+      ]
+    },
+    {
+      "id": "austin-2001-radiation",
+      "doi": "10.1098/rspb.2001.1825",
+      "authors": [
+        "Jeremy J. Austin",
+        "E. Nicholas Arnold"
+      ],
+      "year": 2001,
+      "title": "Ancient mitochondrial DNA and morphology elucidate an extinct island radiation of Indian Ocean giant tortoises (<i>Cylindraspis</i>)",
+      "journal": "Proceedings of the Royal Society of London B: Biological Sciences",
+      "volume": "268",
+      "issue": "1485",
+      "pages": "2515–2523",
+      "url": "https://doi.org/10.1098/rspb.2001.1825",
+      "open_access": true,
+      "topic": "relationships",
+      "datasets": [],
+      "read": "abstract only",
+      "material": "Short ancient mitochondrial DNA sequences from all five <i>Cylindraspis</i> species, analysed together with morphological evidence from shells and skulls.",
+      "summary": "The study used ancient DNA from the extinct Mascarene tortoises to test the species recognised from morphology and to reconstruct how the genus spread across Mauritius, Rodrigues and Réunion.",
+      "findings": [
+        "Mitochondrial DNA supports five species related as <i>C. triserrata</i> ((<i>C. vosmaeri</i>, <i>C. peltastes</i>) (<i>C. inepta</i>, <i>C. indica</i>)).",
+        "The authors infer that a propagule from the Mauritian lineage colonised Rodrigues, 590 km to the east, where a second speciation within one island produced the two coexisting species <i>C. vosmaeri</i> and <i>C. peltastes</i>.",
+        "With almost no predators, the shells' defensive features were largely lost in two stages; saddle-backed shells with high fronts evolved independently on all three islands and, with a derived jaw structure and small body size, may reflect niche differences between species living together."
+      ],
+      "qualification": "{kehlmaier-2019-mitogenomics} recovers the same species relationships but dates the start of the radiation to before the islands existed and proposes that the genus diversified on now-submerged islands before reaching Mauritius and Rodrigues.",
+      "evidence": [
+        "Read from the abstract (OpenAlex); the PMC copy (PMC1088909) and the publisher PDF returned bot-check or 403 pages. Included as the study later ancient-DNA work responds to.",
+        "Material: abstract: 'Ancient mitochondrial DNA sequences were used'; 'Mitochondrial DNA corroborates morphological evidence'.",
+        "Finding 1: abstract: 'Cylindraspis triserrata ((Cylindraspis vosmaeri and Cylindraspis peltastes) (Cylindraspis inepta and Cylindraspis indica))'.",
+        "Finding 2: abstract: 'A propagule derived from this lineage colonized Rodrigues 590 km to the east'; 'a second within-island speciation'",
+        "Finding 3: abstract: 'largely dismantled, apparently in two stages'; ''Saddlebacked' shells with high fronts evolved independently on all three islands'; 'may be associated with niche differentiation in sympatric species'.",
+        "Datasets: GenBank accessions not checked."
+      ]
+    }
+  ]
+}

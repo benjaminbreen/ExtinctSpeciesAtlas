@@ -1,0 +1,88 @@
+{
+  "species_id": "great-auk",
+  "headlines": {
+    "snyderman-2026-extinction-dates": "Historical sightings date range-wide extinction to 1860 CE (95% CI 1846–1867); radiocarbon dates proved too imprecise to time a historical extinction.",
+    "montgomerie-2025-mass": "Adult great auks probably weighed about 3561 g (95% prediction limits 2037–4751 g), 25–40% below earlier estimates, and laid eggs of about 351 g.",
+    "hufthammer-2023-norway": "Bones from 53 Norwegian localities show the great auk vanished from southern Norway before about 4000 years ago and from the whole coast 1000 years ago.",
+    "birkhead-2022-brood-patches": "All eight mounted specimens examined have two lateral brood patches, implying that the great auk incubated lying horizontally like the razorbill rather than upright.",
+    "watanabe-2021-wing-muscles": "Reconstructed wing muscles suggest a powerful underwater upstroke, but individual muscles and ligaments of flightless auks resemble those of flying auks rather than penguins.",
+    "birkhead-2020-eggs": "Great auk eggs matched Brünnich’s guillemot eggs in shape and had thick shells, which the authors took to suggest upright incubation on open ground.",
+    "langeveld-2020-netherlands": "Ninety-one bones from Dutch beaches, dated 1425–1300 BC to beyond 48,000 cal BP, suggest the great auk regularly wintered in the southern North Sea.",
+    "horn-2019-proteomics": "Collagen survived in three Dutch great auk bones, including a Late Pleistocene humerus, and the protein data grouped the great auk with the razorbill.",
+    "thomas-2019-ancient-dna": "Mitogenomes of 41 great auks show high diversity and no sign of decline before intensive hunting, and simulations suggest hunting alone could have caused extinction.",
+    "thomas-2017-last-auks": "Mitogenomes show the Brussels Auk is the skin of the last male killed on Eldey in 1844; none of five candidate skins matched the female.",
+    "smith-2014-bone-histology": "Great auk wing bones are osteosclerotic as in penguins, but its femora are relatively thin-walled, and the sampled specimen contains medullary bone.",
+    "houston-2010-chick-rearing": "An energy budget model and phylogenetic comparison suggest the great auk probably raised its chicks by the intermediate strategy, like the razorbill.",
+    "moum-2002-mtdna": "Mitochondrial DNA from a bird caught in Iceland in 1821 shows the great auk and razorbill are sister species, with the dovekie as their closest relative.",
+    "serjeantson-2001-gannet": "Archaeological finds suggest the great auk bred more widely in the eastern Atlantic than historical records show; the author argues exploitation and the bird's biology together led to its extinction.",
+    "hobson-1991-isotopes": "Nitrogen isotopes place great auks between crustacean-eating and fish-eating trophic levels, with chicks and juveniles probably feeding lower, on euphausiids."
+  },
+  "atlas_passages": {
+    "thomas-2019-ancient-dna": {
+      "add": [
+        "newton"
+      ],
+      "evidence": "Introduction: 'The last reliably recorded breeding pair were killed in June 1844 on Eldey Island ... (Bengtson, 1984; Fuller, 1999; Gaskell, 2000; Grieve, 1885; Newton, 1861; ...)'. Newton 1861 (Ibis 3: 374–399) is in the reference list and is also cited for later records in 1848 and 1852."
+    }
+  },
+  "specimens": [
+    {
+      "id": "nhmd-153069",
+      "name": "Oesophagus of the last male, Eldey 1844",
+      "holder": "Natural History Museum of Denmark, Copenhagen",
+      "catalogue": "NHMD 153069",
+      "url": null,
+      "studies": [
+        "thomas-2017-last-auks",
+        "thomas-2019-ancient-dna"
+      ],
+      "evidence": "thomas-2017-last-auks: Methods and Fig. 3 (sample MK131); Table 3, identical to the Brussels skin over 15,790 positions. thomas-2019-ancient-dna: Supplementary file 1a lists MK131 (NHMD 153069) among the samples from Thomas et al. (2017), included as previously published mitogenomes (Results, 'Mitogenome sequence data')."
+    },
+    {
+      "id": "nhmd-153070",
+      "name": "Oesophagus and heart of the last female, Eldey 1844",
+      "holder": "Natural History Museum of Denmark, Copenhagen",
+      "catalogue": "NHMD 153070",
+      "url": null,
+      "studies": [
+        "thomas-2017-last-auks",
+        "thomas-2019-ancient-dna"
+      ],
+      "evidence": "thomas-2017-last-auks: Methods and Fig. 3 (MK132, oesophagus, gave low coverage; the heart, LastGA2_Heart, was used instead); Results: no candidate skin matched. thomas-2019-ancient-dna: Supplementary file 1a lists MK132 and LastGA2_Heart under NHMD 153070 among the Thomas et al. (2017) samples; which of the two sequences was used is not stated in the main text."
+    },
+    {
+      "id": "rbins-5355",
+      "name": "Mounted skin (the Brussels Auk)",
+      "holder": "Royal Belgian Institute of Natural Sciences, Brussels",
+      "catalogue": "RBINS 5355",
+      "url": null,
+      "studies": [
+        "thomas-2017-last-auks",
+        "thomas-2019-ancient-dna"
+      ],
+      "evidence": "thomas-2017-last-auks: Methods (MK135, RBINS 5355), Table 3 and Discussion; the study identifies it as the skin of the last male killed on Eldey. thomas-2019-ancient-dna: Supplementary file 1a lists MK135 (RBINS 5355) among the Thomas et al. (2017) samples."
+    },
+    {
+      "id": "nhmuk-1972-1-156",
+      "name": "Dried partial skeleton with remnants of wing muscles",
+      "holder": "Natural History Museum, London",
+      "catalogue": "NHMUK 1972.1.156",
+      "url": null,
+      "studies": [
+        "watanabe-2021-wing-muscles"
+      ],
+      "evidence": "watanabe-2021-wing-muscles: Methods, '(Sub)fossil specimens' (became available after the reconstruction); Results and Fig. 40, where the preserved soft tissue confirmed the reconstructed muscle positions. The NHM Data Portal API lists a Pinguinus impennis skeleton under 'S1972.1.156', probably this object; the portal page returned HTTP 403, so no URL is given. Holder location taken as Tring (NHM bird collections); the paper's wording on location not checked."
+    },
+    {
+      "id": "iceland-1821",
+      "name": "Mounted skin, bird caught in Iceland in 1821",
+      "holder": "Icelandic Institute of Natural History, Reykjavík",
+      "catalogue": null,
+      "url": null,
+      "studies": [
+        "moum-2002-mtdna"
+      ],
+      "evidence": "moum-2002-mtdna: Materials and Methods: bird 'caught in Iceland in 1821', 'in the possession of the Icelandic Natural History Museum in Reykjavik'; tail contour feather and abdominal skin sampled; the study's only great auk. No catalogue number given (read through a summarising fetch only)."
+    }
+  ]
+}

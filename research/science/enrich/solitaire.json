@@ -1,0 +1,24 @@
+{
+ "species_id": "solitaire",
+ "headlines": {
+  "citron-2026-sensory": "Apart from its unusual skull, the solitaire's brain and senses were largely those of a scaled-up pigeon, though it may have used lower-frequency calls.",
+  "parish-2025-phylogeny": "A morphological analysis of 32 pigeon taxa places the solitaire and dodo close to the crowned pigeons, broadly matching the molecular results.",
+  "rijsdijk-2024-aggression": "Healed fractures in 21 of 250 solitaire wing bones and models of rapid island shrinkage suggest sea-level rise may have favoured aggression on Rodrigues.",
+  "soares-2016-mitogenomes": "A partial solitaire mitochondrial genome dates the solitaire–dodo split to about 13.1 million years ago (95% CI 9.5–17.3), later than earlier estimates.",
+  "burney-2015-karst": "Rodrigues cave sediments accumulated mainly in the early and middle Holocene, so bones of recently extinct animals such as the solitaire lie near the surface.",
+  "hume-2013-fightclub": "The solitaire's carpal knob, a wing weapon unique among birds, formed after skeletal maturity and was largest in adult males.",
+  "shapiro-2002-flight": "Ancient DNA shows the solitaire and dodo are sister taxa within the pigeon family, with the Nicobar pigeon as their closest living relative.",
+  "janoo-2000-rooting": "A cladistic analysis of skeletal characters finds the dodo and solitaire to be a monophyletic group, supporting a family Raphidae.",
+  "livezey-1993-ecomorphology": "Solitaire sexual size dimorphism may be the greatest of any carinate bird, with estimated masses of 28 kg for males and 17 kg for females."
+ },
+ "atlas_passages": {
+  "rijsdijk-2024-aggression": {
+   "add": [
+    "tafforet-solitaire",
+    "leguat-solitaire-nesting"
+   ],
+   "evidence": "Anatomy section: the carpal knob 'was described as a “musket ball” by observers who saw the bird alive', citing refs 23 and 28; and 'historical reports indicate that the carpal knobs were knocked together or drummed on the body to audibly delimit a breeding territory and to deter rival birds, and both sexes were reported to have fought opponents with violent wing claps', citing refs 22, 23, 28. Ref. 23 is Leguat, A new voyage to the East-Indies (1708), whose pp. 72–74 (leguat-solitaire-nesting) describe both sexes driving intruders from the nest area; ref. 28 is Tafforet, c. 1726, Relation de l'isle Rodrigue, which describes the wing 'bullet' used in defence and the noise of the wings when angry. Read in the PMC full text (PMC11574790)."
+  }
+ },
+ "specimens": []
+}
