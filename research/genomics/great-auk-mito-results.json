@@ -1,0 +1,294 @@
+{
+ "sequences": 42,
+ "alignment_length": 16641,
+ "complete_sites": 9986,
+ "segregating_sites": 115,
+ "haplotypes": 40,
+ "shared_haplotypes": [
+  [
+   "MK131_LastGA1",
+   "MK135_Brussels"
+  ],
+  [
+   "MK76_FunkIsland",
+   "MK82_FunkIsland"
+  ]
+ ],
+ "nucleotide_diversity": 0.0010840961317970595,
+ "by_region": {
+  "Bremen": {
+   "n": 1,
+   "pi": null
+  },
+  "Brussels": {
+   "n": 1,
+   "pi": null
+  },
+  "England": {
+   "n": 1,
+   "pi": null
+  },
+  "Funk Island": {
+   "n": 14,
+   "pi": 0.0012159880976223855
+  },
+  "Greenland": {
+   "n": 1,
+   "pi": null
+  },
+  "Holland": {
+   "n": 2,
+   "pi": 0.0009012617664730623
+  },
+  "Iceland": {
+   "n": 1,
+   "pi": null
+  },
+  "Iceland (Eldey 1844)": {
+   "n": 2,
+   "pi": 0.001001401962747847
+  },
+  "Kiel": {
+   "n": 1,
+   "pi": null
+  },
+  "LA": {
+   "n": 1,
+   "pi": null
+  },
+  "Norway": {
+   "n": 6,
+   "pi": 0.0008745577141331196
+  },
+  "Oldenburg": {
+   "n": 1,
+   "pi": null
+  },
+  "Scotland": {
+   "n": 4,
+   "pi": 0.001285132518859737
+  },
+  "Spain": {
+   "n": 2,
+   "pi": 0.0019026637292209093
+  },
+  "Sweden": {
+   "n": 4,
+   "pi": 0.0006842913412110288
+  }
+ },
+ "funk_vs_east": {
+  "n_funk": 14,
+  "n_east": 20,
+  "hudson_fst": 0.01010307870844418,
+  "permutation_p": 0.24437781109445278
+ },
+ "last_pair_nearest": {
+  "MK131_LastGA1": [
+   [
+    0,
+    "MK135_Brussels"
+   ],
+   [
+    3,
+    "MK83_FunkIsland"
+   ],
+   [
+    4,
+    "MK28_England"
+   ],
+   [
+    4,
+    "MK73_Holland"
+   ]
+  ],
+  "LastGA2_Heart": [
+   [
+    6,
+    "MK28_England"
+   ],
+   [
+    7,
+    "MK104_Sweden"
+   ],
+   [
+    7,
+    "MK121_Norway"
+   ],
+   [
+    8,
+    "MK108_Sweden"
+   ]
+  ]
+ },
+ "labels": {
+  "MF776875.1": {
+   "isolate": "MK91_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776874.1": {
+   "isolate": "MK86_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776873.1": {
+   "isolate": "MK84_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776872.1": {
+   "isolate": "MK83_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776871.1": {
+   "isolate": "MK82_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776870.1": {
+   "isolate": "MK78_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776869.1": {
+   "isolate": "MK76_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776868.1": {
+   "isolate": "MK75_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776867.1": {
+   "isolate": "MK74_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776866.1": {
+   "isolate": "MK73_Holland",
+   "region": "Holland"
+  },
+  "MF776865.1": {
+   "isolate": "MK72_Holland",
+   "region": "Holland"
+  },
+  "MF776864.1": {
+   "isolate": "MK51_Greenland",
+   "region": "Greenland"
+  },
+  "MF776863.1": {
+   "isolate": "MK50_Iceland",
+   "region": "Iceland"
+  },
+  "MF776862.1": {
+   "isolate": "MK49_Norway",
+   "region": "Norway"
+  },
+  "MF776861.1": {
+   "isolate": "MK48_Norway",
+   "region": "Norway"
+  },
+  "MF776860.1": {
+   "isolate": "MK47_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776859.1": {
+   "isolate": "MK46_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776858.1": {
+   "isolate": "MK40_Spain",
+   "region": "Spain"
+  },
+  "MF776857.1": {
+   "isolate": "MK38_Spain",
+   "region": "Spain"
+  },
+  "MF776856.1": {
+   "isolate": "MK28_England",
+   "region": "England"
+  },
+  "MF776855.1": {
+   "isolate": "MK25_Scotland",
+   "region": "Scotland"
+  },
+  "MF776854.1": {
+   "isolate": "MK21_Scotland",
+   "region": "Scotland"
+  },
+  "MF776853.1": {
+   "isolate": "MK15_Scotland",
+   "region": "Scotland"
+  },
+  "MF776852.1": {
+   "isolate": "MK130_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776851.1": {
+   "isolate": "MK125_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF776850.1": {
+   "isolate": "MK122_Norway",
+   "region": "Norway"
+  },
+  "MF776849.1": {
+   "isolate": "MK121_Norway",
+   "region": "Norway"
+  },
+  "MF776848.1": {
+   "isolate": "MK116_Norway",
+   "region": "Norway"
+  },
+  "MF776847.1": {
+   "isolate": "MK115_Norway",
+   "region": "Norway"
+  },
+  "MF776846.1": {
+   "isolate": "MK110_Sweden",
+   "region": "Sweden"
+  },
+  "MF776845.1": {
+   "isolate": "MK10_Scotland",
+   "region": "Scotland"
+  },
+  "MF776844.1": {
+   "isolate": "MK108_Sweden",
+   "region": "Sweden"
+  },
+  "MF776843.1": {
+   "isolate": "MK106_Sweden",
+   "region": "Sweden"
+  },
+  "MF776842.1": {
+   "isolate": "MK104_Sweden",
+   "region": "Sweden"
+  },
+  "MF776841.1": {
+   "isolate": "MK103_FunkIsland",
+   "region": "Funk Island"
+  },
+  "MF188889.1": {
+   "isolate": "LastGA2_Heart",
+   "region": "Iceland (Eldey 1844)"
+  },
+  "MF188888.1": {
+   "isolate": "MK138_Kiel",
+   "region": "Kiel"
+  },
+  "MF188887.1": {
+   "isolate": "MK136_LA",
+   "region": "LA"
+  },
+  "MF188886.1": {
+   "isolate": "MK135_Brussels",
+   "region": "Brussels"
+  },
+  "MF188885.1": {
+   "isolate": "MK134_Bremen",
+   "region": "Bremen"
+  },
+  "MF188884.1": {
+   "isolate": "MK133_Oldenburg",
+   "region": "Oldenburg"
+  },
+  "MF188883.1": {
+   "isolate": "MK131_LastGA1",
+   "region": "Iceland (Eldey 1844)"
+  }
+ }
+}

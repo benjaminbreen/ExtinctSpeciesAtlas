@@ -1,0 +1,68 @@
+{
+  "study": {
+    "id": "cavill-2025-cincinnati",
+    "doi": "10.1093/zoolinnean/zlaf097",
+    "authors": [
+      "Emily L. Cavill",
+      "Germán Hernández Alonso",
+      "Emily Imhoff",
+      "Heather Farrington",
+      "Michael Knapp",
+      "M. Thomas P. Gilbert",
+      "Jessica E. Thomas"
+    ],
+    "year": 2025,
+    "title": "The hunt for the last great auks: ancient DNA resolves a 180-year-old mystery",
+    "journal": "Zoological Journal of the Linnean Society",
+    "volume": "205",
+    "issue": "1",
+    "pages": "zlaf097",
+    "url": "https://doi.org/10.1093/zoolinnean/zlaf097",
+    "open_access": true,
+    "topic": "specimens",
+    "material": "Toe-pad tissue from the mounted skin known as Dawson Rowley's Cincinnati Auk (Museum of Natural History and Science, Cincinnati Museum Center, B34449), shotgun-sequenced; compared with the existing sequencing data of {thomas-2017-last-auks} for seven specimens: the heart of the last female (NHMD 153070), the oesophagus of the last male (NHMD 153069), and the Oldenburg (AVE 8086), Bremen (RKNr. 2392), Brussels (RBINS 5355), Los Angeles (LACM 76476) and Kiel (A0585) skins; and with published great auk mitogenomes. Auction records, purchase receipts and correspondence held by the Cincinnati museum.",
+    "summary": "{thomas-2017-last-auks} matched the last male killed on Eldey in June 1844 to a skin in Brussels but found no skin for the female, and suggested that the histories of two skins once owned by George Dawson Rowley, now in Los Angeles and Cincinnati, had been confused. The authors sequenced the mitochondrial genome of the Cincinnati skin and compared it with the female's heart and the other candidates, and re-examined the sale records of the two Rowley skins.",
+    "headline": "The Cincinnati skin (B34449) has a mitogenome identical to the heart of the last female killed on Eldey in 1844; the authors conclude it is her skin.",
+    "findings": [
+      "The toe-pad sample gave a mitochondrial genome at 47× coverage (14,869 mapped reads from 60,396,472 raw reads).",
+      "Across 15,790 sites shared by all eight samples, the Cincinnati sequence was identical to that of the female's heart (GenBank MF188889) and differed from every other specimen by at least 11 bases.",
+      "No published great auk mitogenome matched the female; the authors allow that the skin could conceivably come from another bird with the same haplotype, but given high haplotype diversity and the specimen histories they conclude that the skin and the organs are the same individual.",
+      "The 1934 Stevens's auction brochure and a 1993 letter from W. R. P. Bourne indicate that Fuller (1999) had switched the histories of the Cincinnati and Los Angeles skins; the history traced back to 'Israel of Copenhagen' in 1845, which matches the Eldey birds, belongs to the Cincinnati skin."
+    ],
+    "historical_sources": "The capture is described from Newton (1861) and Fuller (1999), and the skin's provenance is reconstructed from the 1934 Stevens's Auction Rooms brochure, Vivian Hewitt's purchase receipt, the museum's 1974 Spink & Son receipt, Hahn (1963) and Bourne's 1993 letter.",
+    "atlas_passages": [
+      "newton"
+    ],
+    "datasets": [
+      {
+        "label": "Raw sequencing reads, BioProject PRJNA1226911",
+        "repository": "NCBI Sequence Read Archive",
+        "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1226911"
+      }
+    ],
+    "read": "full text",
+    "evidence": [
+      "Read from the published version of record deposited in OUR Archive, University of Otago (CC BY-NC-ND 4.0). Received 24 February 2025; accepted 11 June 2025; Otago record gives publication date 19 September 2025. Citation line: 'Zoological Journal of the Linnean Society, 2025, 205(1), zlaf097'. Supporting Information (Tables S1–S2, Fig. S1) was not seen.",
+      "Material: Material and Methods, 'Sample information': specimen 'under catalogue number B34449'; 'Toepad tissue was collected from the foot'; Fig. 3. 'Read processing': B34449 and 'existing genomic auk sequencing data for seven other specimens (from Thomas et al. 2017)'. Catalogue numbers of the other skins: Introduction, final paragraph. Archival documents: Figs 5–9.",
+      "Coverage: Results, 'DNA sequencing': 'From 60 396 472 raw reads, 14 869 mapped', 'coverage of 47×'.",
+      "Match: Results, 'DNA sequence differences': consensus 'identical to the sequence obtained from the heart of the last female (GenBank: MF188889)'; 'a minimum of 11 differences'; Table 1; Fig. 4. Sites: Methods, 'a total of 15790 sites covered by the consensus sequences of all eight samples'. Note: Table 1 and the Fig. 4 caption label the female as NHMD153069 and the male as NHMD153070, the reverse of the main text and Fig. 2; the main text is followed here.",
+      "Uncertainty: Discussion: 'it could conceivably derive from another individual with an identical mitogenome haplotype'; 'No published great auk mitochondrial genomes matched either the female organs or the Cincinnati Auk (Supporting Information, Fig. S1, Table S2)'; 'the results are consistent with the hypothesis that the female organs and the Cincinnati Auk are the same individual'.",
+      "Provenance: Discussion: brochure lists a male and a female; 'this history matches the specimen recorded as female'; female bought by Rowley from Frank in 1869, earlier from Lintz, who had it from 'Israel of Copenhagen' in 1845; Bourne letter (Fig. 9) identifies the Cincinnati bird with Hahn's no. 5, 'the female sold by Stevens in 1934'; 'the histories of these specimens outlined by Fuller (1999) were switched'.",
+      "Historical sources: Introduction cites Newton (1861), Ibis 3: 374–399, for the capture on Eldey ('caught with ease and strangled; their egg broken and discarded').",
+      "Dataset: Data Availability: 'Raw sequencing data has been deposited to the Sequencing Read Archive and can be retrieved through BioProject ID PRJNA1226911.' NCBI record PRJNA1226911 is titled 'The hunt for the last Great Auks: Ancient DNA resolves 180-year-old mystery.' (registered 22 February 2025, submitter GLOBE Institute); its BioSample SAMN46966665 ('cincinnati_great_auk', specimen voucher B34449, toepad, Cincinnati Museum Center) links to it."
+    ]
+  },
+  "thomas_2017_qualification": "{cavill-2025-cincinnati} found that the Cincinnati skin (B34449), not among the five tested here, has a mitogenome identical to the female's heart, and concluded that it is the skin of the last female.",
+  "later_work": "confirmed",
+  "specimen": {
+    "id": "cmc-b34449",
+    "name": "Mounted skin of the last female, Eldey 1844 (Dawson Rowley's Cincinnati Auk)",
+    "holder": "Museum of Natural History and Science, Cincinnati Museum Center, Cincinnati",
+    "catalogue": "B34449",
+    "url": null,
+    "studies": [
+      "cavill-2025-cincinnati"
+    ],
+    "evidence": "cavill-2025-cincinnati: Material and Methods, 'Sample information' ('under catalogue number B34449'), Fig. 3 (toe-pad sampling), Table 1 and Fig. 4 (zero differences from the female's heart). The catalogue number is given by the paper, whose authors include two Cincinnati Museum Center staff, and as the specimen voucher in NCBI BioSample SAMN46966665; the museum's press release does not give it, and no online collection record was found. thomas-2017-last-auks names the Cincinnati skin only as a likely candidate (Discussion, Summary) and did not sample it."
+  }
+}

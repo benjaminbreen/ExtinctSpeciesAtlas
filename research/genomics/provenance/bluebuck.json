@@ -1,0 +1,851 @@
+{
+ "species": "bluebuck",
+ "built": "2026-12-07",
+ "note": "Internal research record. See bluebuck.md for discussion and the list of sources read and not read. Mohr 1967, Lindroth 1788, Robinson et al. 1996, Espregueira Themudo & Campos 2018, Jentink 1887/1892, Allamand 1778/1781, Van Marum 1803/1812, Lichtenstein 1814 and the museum registers were not read directly; links citing them are second-hand. 'Own alignment' results are a scratch MAFFT check, not a published analysis.",
+ "specimens": [
+  {
+   "id": "nrm-590107",
+   "status": "confirmed bluebuck",
+   "holder": "Swedish Museum of Natural History, Stockholm",
+   "catalogue": "NRM 590107",
+   "object": "Mounted skin, subadult male",
+   "custody": [
+    {
+     "date": "unknown",
+     "event": "Killed; collector, date and locality not recorded",
+     "actor": null,
+     "place": "Cape (unspecified)",
+     "source": "Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2)",
+     "confidence": "none documented"
+    },
+    {
+     "date": "before 1788",
+     "event": "Passed from C. P. Thunberg to Adolf Ulric Grill (1752-1797)",
+     "actor": "C. P. Thunberg; A. U. Grill",
+     "place": "Sweden",
+     "source": "Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2), citing Lindroth 1788 Museum Naturalium Grillianum (could not read); contrast Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 300 and Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 132 (provenance unknown beyond Grill)",
+     "confidence": "low-medium"
+    },
+    {
+     "date": "1955 (claim)",
+     "event": "Sparrman origin proposed by Brinck 1955; rejected by Mohr 1967 for lack of any record",
+     "actor": null,
+     "place": null,
+     "source": "Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa), Sparrman section and p. 300",
+     "confidence": "medium (that it is not Sparrman's)"
+    },
+    {
+     "date": "1829",
+     "event": "Donated by Grill's heirs to the Naturhistoriska riksmuseet",
+     "actor": "heirs of A. U. Grill",
+     "place": "Stockholm",
+     "source": "Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 300 (citing Mohr 1967: 29); Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2)",
+     "confidence": "high"
+    },
+    {
+     "date": "c.1840",
+     "event": "Sundevall catalogue entry: female, skull inside ('cr fix'); Sundevall later called it a juvenile male",
+     "actor": "C. J. Sundevall",
+     "place": "Stockholm",
+     "source": "Hempel et al. 2021, Supplementary Document S1 (Fig. S1b)",
+     "confidence": "high"
+    },
+    {
+     "date": "1848",
+     "event": "Examined by Sundevall (Pecora p. 72)",
+     "actor": "C. J. Sundevall",
+     "place": "Stockholm",
+     "source": "Kohl 1886, Ann. k.k. Naturhist. Hofmus. Wien 1: 83-84 (https://www.zobodat.at/pdf/ANNA_1_0075-0086.pdf) quoting Sundevall",
+     "confidence": "medium (Sundevall not read)"
+    },
+    {
+     "date": "2010s",
+     "event": "Inspection finds no bone in head",
+     "actor": null,
+     "place": "Stockholm",
+     "source": "Hempel et al. 2021, Supplementary Document S1",
+     "confidence": "medium"
+    }
+   ],
+   "genetic_result": "Bluebuck. Complete mitogenome MW222233 (104x; reference for the species; Hempel 2021); nuclear genomes 3.44x (Hempel 2022) and c.40x (Hempel 2024; BioProject PRJNA950236). BioSample SAMN22745443 sex male. Mitogenome identical to UPSZMC 78488.",
+   "tensions": [
+    "Thunberg-to-Grill link rests on one secondary citation (Hempel 2021, of Lindroth 1788, unread); Rookmaaker 1989 and 1992 say provenance unknown beyond Grill.",
+    "Hempel 2021 infer a common herd with Uppsala from identical mitogenomes plus Thunberg acquisition; the Uppsala skin was bought from an unnamed Cape Town tradesman (Immelman 1781), so neither specimen has a herd or locality, and only two haplotypes are known among five historical animals.",
+    "Sex: c.1840 catalogue female; later Sundevall, Hempel 2021 and BioSample male. Genetic sexing not reported in the papers read."
+   ],
+   "untested_claims": [
+    "Supply by Thunberg",
+    "Date of death (Hempel 2022: 'about 200 years old', not directly dated)",
+    "Any locality"
+   ],
+   "atlas_passages": [
+    "thunberg-1774-tigerhoek",
+    "sparrman-1776-krakeel-skin"
+   ],
+   "sequence_accessions": [
+    "MW222233",
+    "PRJNA776140",
+    "PRJNA776136",
+    "PRJNA950236"
+   ]
+  },
+  {
+   "id": "nmw-st-715",
+   "status": "confirmed bluebuck",
+   "holder": "Natural History Museum Vienna",
+   "catalogue": "NMW ST 715",
+   "object": "Mounted skin, adult female",
+   "custody": [
+    {
+     "date": "1786-c.1799",
+     "event": "Collected by Georg Scholl during or after the 1786-88 Cape expedition",
+     "actor": "Georg Scholl",
+     "place": "Cape of Good Hope ('Caput bonae spei')",
+     "source": "Hempel et al. 2021, Supplementary Document S1 (no document named); contrast Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 132 ('nothing is known')",
+     "confidence": "low-medium"
+    },
+    {
+     "date": "1806",
+     "event": "First recorded in the museum (acquisition catalogue)",
+     "actor": null,
+     "place": "Vienna",
+     "source": "Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2) main text p. 3 and S1 (catalogue not seen)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1886",
+     "event": "First published description; female; 26 horn rings; no provenance given",
+     "actor": "F. F. Kohl",
+     "place": "Vienna",
+     "source": "Kohl 1886, Ann. k.k. Naturhist. Hofmus. Wien 1: 83-84 (https://www.zobodat.at/pdf/ANNA_1_0075-0086.pdf)",
+     "confidence": "high"
+    },
+    {
+     "date": "1994 (submitted)",
+     "event": "Cytochrome b fragments sequenced, GenBank AH006574, voucher 'NMW-St 715', recorded as male adult",
+     "actor": "T. J. Robinson et al.",
+     "place": "Pretoria",
+     "source": "GenBank AH006574; Robinson et al. 1996 (could not read)",
+     "confidence": "high for the record; see tensions"
+    },
+    {
+     "date": "2017-06",
+     "event": "X-ray: no skull; one phalanx in each foreleg",
+     "actor": null,
+     "place": "Vienna",
+     "source": "Hempel et al. 2021, Supplementary Document S1 (Fig. S2)",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Bluebuck. Partial mitogenome MW228401 (6.2x; Hempel 2021); complete mitogenome OQ587912 (68x; Plaxton 2023). Identical haplotype to NHMUK GERM 636e and (one ambiguous base) RMNH.MAM.20681.a.",
+   "tensions": [
+    "GenBank AH006574 (Robinson et al. 1996) labelled NMW-St 715 gives sex male; the specimen is female (Kohl 1886; Hempel 2021).",
+    "Own alignment check: AH006574 fragments differ from OQ587912 at 22/252 and 25/232 unambiguous bases (c. 9-11%); first fragment is closer to sable NC_020713 (14/252). Complete bluebuck mitogenomes differ at most 15/16,500. The 1996 sequence does not match later DNA from the same specimen; probable contamination or error. Robinson 1996 not read; confirm before citing.",
+    "Scholl attribution appears first in Hempel 2021 without a named document; Rookmaaker 1992 knew no history."
+   ],
+   "untested_claims": [
+    "Collector Scholl",
+    "Collection date window 1786-1800",
+    "Locality finer than 'Cape'",
+    "1806 acquisition entry (not seen)"
+   ],
+   "atlas_passages": [
+    "lichtenstein-1803-leiden-skin",
+    "lichtenstein-1804-inner-valleys",
+    "barrow-bluebuck"
+   ],
+   "sequence_accessions": [
+    "MW228401",
+    "OQ587912",
+    "AH006574 (disputed)",
+    "PRJNA776136",
+    "PRJNA910172"
+   ]
+  },
+  {
+   "id": "rmnh-mam-20681a",
+   "status": "confirmed bluebuck (fragments); mount untested",
+   "holder": "Naturalis Biodiversity Center, Leiden",
+   "catalogue": "RMNH.MAM.20681.a (fragments); RMNH.MAM.20681.b (lectotype mount)",
+   "object": "Premaxilla and anterior mandible fragments, said to come from the lectotype mounted skin (adult male)",
+   "custody": [
+    {
+     "date": "before 1776 (possibly 1764-1766)",
+     "event": "Skin found in a merchant's shop, origin unknown, judged from packing to be from the Cape; mounted",
+     "actor": "J. C. Klöckner",
+     "place": "Amsterdam",
+     "source": "Allamand 1778: 152 (not read) via Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) pp. 149-152",
+     "confidence": "high (as reported by Allamand)"
+    },
+    {
+     "date": "1766",
+     "event": "Pallas names Antilope leucophaea from 'plurimas ... pelles' sent from the Cape, cabinets not named",
+     "actor": "P. S. Pallas",
+     "place": "Netherlands",
+     "source": "Pallas 1766: 4 (atlas passage pallas-1766-skins); Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 152",
+     "confidence": "low (that this skin was among them)"
+    },
+    {
+     "date": "1778",
+     "event": "Figured by Allamand, apparently from the mounted animal",
+     "actor": "J. N. S. Allamand",
+     "place": "Amsterdam/Haarlem",
+     "source": "Mohr 1967: 35 via Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 149",
+     "confidence": "medium"
+    },
+    {
+     "date": "before 17 Dec 1776",
+     "event": "Owned by J. C. Sylvius van Lennep",
+     "actor": "J. C. Sylvius van Lennep",
+     "place": "Haarlem",
+     "source": "Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 150",
+     "confidence": "high"
+    },
+    {
+     "date": "1776-12-17",
+     "event": "Bequeathed to the Hollandsche Maatschappij der Wetenschappen",
+     "actor": "Hollandsche Maatschappij der Wetenschappen",
+     "place": "Haarlem",
+     "source": "Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 150; Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 300",
+     "confidence": "high"
+    },
+    {
+     "date": "c.1800; 1803",
+     "event": "Seen by Rudolphi; listed in Van Marum's 1803 catalogue",
+     "actor": "M. van Marum",
+     "place": "Haarlem",
+     "source": "Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 300; Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 134",
+     "confidence": "high"
+    },
+    {
+     "date": "1805-07-23",
+     "event": "Second bluebuck skin with horns received at Haarlem from J. A. Uytenhage de Mist",
+     "actor": "J. A. Uytenhage de Mist; M. van Marum",
+     "place": "Haarlem",
+     "source": "Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) pp. 136-138 (Van Marum letter via Lefebvre & De Bruyn 1976; Van Marum 1812: 166)",
+     "confidence": "medium-high"
+    },
+    {
+     "date": "1842-04-15/18",
+     "event": "Haarlem auction by A. Engesmet lists one blaauwbok; H. Schlegel buys two lots of mammals for the Leiden museum (f 47.10); slip 'Antilope leucophaea'",
+     "actor": "A. Engesmet; H. Schlegel",
+     "place": "Haarlem to Leiden",
+     "source": "Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 151 (Opregte Haarlemsche Courant 5 Apr 1842; Leiden museum archives)",
+     "confidence": "high (that one bluebuck was bought); medium (which Haarlem skin)"
+    },
+    {
+     "date": "1853",
+     "event": "Temminck calls the Leiden adult male the type of Pallas",
+     "actor": "C. J. Temminck",
+     "place": "Leiden",
+     "source": "Temminck 1853: 192 via Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 148",
+     "confidence": "high"
+    },
+    {
+     "date": "1887",
+     "event": "Jentink osteological catalogue lists skull 'b', 'Crâne d'un individu adulte. Cap' (actually the fragments); board inscription 'Antilope leucophaea / v: sp: A. / Cap'",
+     "actor": "F. A. Jentink",
+     "place": "Leiden",
+     "source": "Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 155 (Jentink 1887: 135 not read)",
+     "confidence": "medium (fragment-to-mount link)"
+    },
+    {
+     "date": "1892",
+     "event": "Jentink skin catalogue lists the mount as specimen 'a'",
+     "actor": "F. A. Jentink",
+     "place": "Leiden",
+     "source": "Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) p. 153",
+     "confidence": "high"
+    },
+    {
+     "date": "1969",
+     "event": "Mount selected as lectotype; type locality restricted to Swellendam District; fragments given the mount's number 20681",
+     "actor": "A. M. Husson; L. B. Holthuis",
+     "place": "Leiden",
+     "source": "Husson & Holthuis 1969, Zool. Meded. 44: 147-157 (https://repository.naturalis.nl/pub/318078) pp. 153-156",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Fragments: bluebuck. Partial mitogenome MW228402 (3.9x; Hempel 2021); complete mitogenome OQ587913 (934x; Plaxton 2023), same haplotype as Vienna and London except one ambiguous control-region base. Mount (.b) not sampled.",
+   "tensions": [
+    "a/b reversal: Jentink 1892 skin 'a' = mount, Jentink 1887 skull 'b' = fragments; current suffixes are .a = fragments, .b = mount (Hempel 2021 main text, Naturalis API). Hempel 2021 S1 contradicts itself between two paragraphs.",
+    "Naturalis API marks both .a and .b as lectotype; Plaxton 2023 say both 'now assigned as lectotype'; Husson & Holthuis 1969 designated the mounted specimen.",
+    "Two bluebuck skins were in Haarlem after 1805 (Van Lennep's and De Mist's; Rookmaaker 1992); only one was sold in 1842. Husson & Holthuis did not consider the De Mist skin. Identification of the Leiden mount with Van Lennep's animal rests on resemblance to Allamand's 1778 figure (Mohr 1967 via Rookmaaker 1992 p. 139). If it were De Mist's skin (killed c.1799-1800), it could not be a Pallas syntype.",
+    "Pallas link is an argument from possibility; Hempel 2021's 'several skins in The Hague' goes beyond Pallas's text (The Hague is the place of publication).",
+    "Lichtenstein 1811: 265 says the skin of an animal shot in 1800 is 'now in Leiden'; the 1834 Leiden University cabinet list has no bluebuck and the present mount was in Haarlem until 1842.",
+    "Naturalis gathering locality 'Swellendam' with coordinates is the 1969 restricted type locality, not a collection record.",
+    "Horn rings: 35 on Leiden horns (Renshaw 1904 p. 49), against 26 Vienna, 28 Paris, 20 London frontlet."
+   ],
+   "untested_claims": [
+    "That the fragments come from the mount (mount unsampled; shared haplotype means a mitochondrial match would not be decisive)",
+    "That the mount is Van Lennep's skin rather than De Mist's",
+    "That the mount was seen by Pallas",
+    "Date of death and locality"
+   ],
+   "atlas_passages": [
+    "pallas-1766-skins",
+    "kolb-1719-troop-1708",
+    "kolb-1719-range",
+    "lichtenstein-1803-leiden-skin",
+    "pennant-bluebuck"
+   ],
+   "sequence_accessions": [
+    "MW228402",
+    "OQ587913",
+    "PRJNA776136",
+    "PRJNA910172"
+   ]
+  },
+  {
+   "id": "upszmc-78488",
+   "status": "confirmed bluebuck",
+   "holder": "Museum of Evolution, Uppsala University",
+   "catalogue": "UPSZMC 78488",
+   "object": "Pair of horns with traces of fur, no frontlet",
+   "custody": [
+    {
+     "date": "before 1781-03-25",
+     "event": "Bluebuck skin bought from 'a reasonable tradesman' for 8 rixdollars; no hunter, date or locality",
+     "actor": "D. F. Immelman",
+     "place": "Cape Town",
+     "source": "Immelman to Thunberg, 25 Mar 1781 (Uppsala University Library) as translated in Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) section 10.9",
+     "confidence": "high"
+    },
+    {
+     "date": "1781",
+     "event": "Shipped to Thunberg in a crate with other skins",
+     "actor": "D. F. Immelman; C. P. Thunberg",
+     "place": "Cape Town to Uppsala",
+     "source": "Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) section 10.9 ('We must assume that Thunberg in fact received this shipment')",
+     "confidence": "medium"
+    },
+    {
+     "date": "1787",
+     "event": "Listed as 'Capra ... leucophea' in the Uppsala museum catalogue",
+     "actor": "C. P. Thunberg (praeses)",
+     "place": "Uppsala",
+     "source": "Museum naturalium Academiae Upsaliensis pars 1 (1787) p. 26, page image checked (archive.org museumnaturalium00upps n29); Rookmaaker cites p. 25",
+     "confidence": "high (listing); medium (that it is Immelman's skin)"
+    },
+    {
+     "date": "1846-1848",
+     "event": "Mounted skin present; examined by Sundevall",
+     "actor": "C. J. Sundevall",
+     "place": "Uppsala",
+     "source": "Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 300 (citing Mohr 1967: 42); Sundevall 1848: 72 quoted in Kohl 1886, Ann. k.k. Naturhist. Hofmus. Wien 1: 83-84 (https://www.zobodat.at/pdf/ANNA_1_0075-0086.pdf)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1886; 1904",
+     "event": "Still listed as a mounted specimen in Uppsala",
+     "actor": "F. F. Kohl; G. Renshaw",
+     "place": "Uppsala",
+     "source": "Kohl 1886, Ann. k.k. Naturhist. Hofmus. Wien 1: 83-84 (https://www.zobodat.at/pdf/ANNA_1_0075-0086.pdf) p. 84; Renshaw 1904, Natural History Essays: 38-58 (archive.org naturalhistoryes00rens) no. 11",
+     "confidence": "medium (may repeat earlier lists)"
+    },
+    {
+     "date": "after 1846 (possibly 1886-1904)",
+     "event": "Skin dismantled; horns kept",
+     "actor": null,
+     "place": "Uppsala",
+     "source": "Hempel et al. 2021, Supplementary Document S1 (no document cited)",
+     "confidence": "low-medium"
+    },
+    {
+     "date": "2017",
+     "event": "Mitogenome sequenced from a horn by Espregueira Themudo & Campos (no voucher in GenBank)",
+     "actor": "G. Espregueira Themudo; P. F. Campos",
+     "place": "Porto",
+     "source": "GenBank MF043256 / NC_035309; BioSample SAMN06237512; attribution to Uppsala by Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2)",
+     "confidence": "medium"
+    }
+   ],
+   "genetic_result": "Bluebuck. Complete mitogenome MW222234 (17.7x, skin and bone; Hempel 2021); identical to NRM 590107. MF043256 (2017) coding region identical to MW222234.",
+   "tensions": [
+    "Own alignment check: MF043256 differs from MW222234 at 47 unambiguous sites, all in the control region (MW222234 positions 15,662-16,495); coding region identical. Consistent with the same animal and a control-region assembly problem in 2017, not a different specimen.",
+    "Sex: BioSample SAMN06237512 (2017) says adult male; Hempel 2021 give sex unknown.",
+    "Hempel 2021 treat Thunberg's acquisition as supporting a common herd with Stockholm; the 1781 letter records only a purchase in the Cape Town trade."
+   ],
+   "untested_claims": [
+    "That the horns come from the 1781 Immelman skin",
+    "Where and when the animal was killed",
+    "Date and record of dismantling"
+   ],
+   "atlas_passages": [
+    "thunberg-1774-tigerhoek",
+    "sparrman-1776-krakeel-skin"
+   ],
+   "sequence_accessions": [
+    "MW222234",
+    "MF043256",
+    "NC_035309",
+    "PRJNA776136"
+   ]
+  },
+  {
+   "id": "nhmuk-germ-636e",
+   "status": "confirmed bluebuck",
+   "holder": "Natural History Museum, London",
+   "catalogue": "NHMUK GERM 636e (also GERM 636c; GMCM 105e)",
+   "object": "Frontlet with horns",
+   "custody": [
+    {
+     "date": "before 1771 (hypothesis a)",
+     "event": "Skin 'bought at Amsterdam, brought from the Cape', horns 20 in. with 20 rings, described by Pennant; proposed as the source of the frontlet by Renshaw 1904; Mohr 1967 called the match inconclusive",
+     "actor": "T. Pennant (describer; purchaser not stated)",
+     "place": "Amsterdam",
+     "source": "Pennant 1771 Synopsis pp. 24-25 (atlas passage pennant-bluebuck); Renshaw 1904, Natural History Essays: 38-58 (archive.org naturalhistoryes00rens) p. 55; Hempel et al. 2021, Supplementary Document S1",
+     "confidence": "low"
+    },
+    {
+     "date": "1819-05-14 (hypothesis b)",
+     "event": "Bullock's Museum sale, 10th day, lot 89 'Blue Antelope, A. Leucophaea', bought by W. E. Leach for the British Museum, GBP 1 1s",
+     "actor": "W. Bullock; W. E. Leach",
+     "place": "London",
+     "source": "Annotated sale catalogue (NHM) via Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 134",
+     "confidence": "low (that lot 89 is this object)"
+    },
+    {
+     "date": "by 1843",
+     "event": "Gray's List: 'e. Horns on base of skull. S. Africa.' under Aegocerus leucophaeus (a taxon including roan); = GMCM 105e",
+     "actor": "J. E. Gray",
+     "place": "British Museum, London",
+     "source": "Gray 1843 List Mamm. BM p. 158 (archive.org listofspecimenso00brit_0, OCR); Plaxton et al. 2023, Supplementary Information (ESM1)",
+     "confidence": "high"
+    },
+    {
+     "date": "1873",
+     "event": "Gray's Hand-list: 636c 'Horns on frontal bone. S. Africa.'",
+     "actor": "J. E. Gray",
+     "place": "British Museum, London",
+     "source": "Gray 1873 Hand-list p. 103 (archive.org handlistofedenta1873brit, OCR partly garbled); Plaxton et al. 2023, Supplementary Information (ESM1)",
+     "confidence": "high"
+    },
+    {
+     "date": "1899",
+     "event": "Referred specifically to the bluebuck; figured; 'long in the Museum', origin unknown",
+     "actor": "P. L. Sclater; O. Thomas",
+     "place": "London",
+     "source": "Sclater & Thomas 1899, Book of Antelopes IV: 5-12 (Project Gutenberg 71276) p. 11, fig. 88",
+     "confidence": "high"
+    },
+    {
+     "date": "1904",
+     "event": "20 rings on each horn; Pennant comparison",
+     "actor": "G. Renshaw",
+     "place": "London",
+     "source": "Renshaw 1904, Natural History Essays: 38-58 (archive.org naturalhistoryes00rens) pp. 54-55",
+     "confidence": "high"
+    },
+    {
+     "date": "1914",
+     "event": "'636, e. Frontlet and horns, provisionally referred ... Old collection—no history.'",
+     "actor": "R. Lydekker",
+     "place": "London",
+     "source": "Lydekker 1914 Cat. Ungulates BM 3: 133 (archive.org catalogueofungul03britrich)",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Bluebuck. Complete mitogenome OQ587911 (180x, bone and horn; Plaxton 2023); identical to NMW ST 715.",
+   "tensions": [
+    "Gray 1843 and 1873 list it under a species that included the roan, so the early registers do not support a bluebuck identification in the modern sense; the specific identification starts with Sclater & Thomas 1899. The DNA confirms it.",
+    "Pennant hypothesis usually dated 'before 1781' (Renshaw 1904; Hempel 2021 S1), but Pennant's account is in the 1771 Synopsis; Pennant does not say who bought the skin or where it went.",
+    "Neither the Pennant nor the Bullock/Leach hypothesis is tied to a register entry; Lydekker 1914 says 'no history'."
+   ],
+   "untested_claims": [
+    "Pennant's Amsterdam skin as source (skin lost; not testable genetically)",
+    "Bullock lot 89 / Leach 1819 as source (testable only in British Museum registers)",
+    "Sloane collection origin (Renshaw 1904; no evidence)"
+   ],
+   "atlas_passages": [
+    "pennant-bluebuck"
+   ],
+   "sequence_accessions": [
+    "OQ587911",
+    "PRJNA910172"
+   ]
+  },
+  {
+   "id": "mnhn-paris-mount",
+   "status": "not sequenced; morphologically accepted as bluebuck",
+   "holder": "Muséum national d'Histoire naturelle, Paris",
+   "catalogue": "MNHN-ZM-MO-1994-1103",
+   "object": "Mounted skin (mannequin), adult male; no bone",
+   "custody": [
+    {
+     "date": "late Dec 1781 or early 1782",
+     "event": "Bluebuck shot by Levaillant's Khoikhoi hunter; Levaillant kept the skin",
+     "actor": "F. Levaillant; unnamed Khoikhoi hunter",
+     "place": "Near Tigerhoek / Soetemelk valley, Overberg",
+     "source": "Levaillant 1790 vol. 1 pp. 112-113 (atlas passage levaillant-1781-soetemelk); Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5) (dates it early 1782); Hempel et al. 2021, Supplementary Document S1 (1781)",
+     "confidence": "high (skin kept)"
+    },
+    {
+     "date": "c.1780 (alternative)",
+     "event": "Gordon sends skins of the 'pasan' and the 'tzeiran' to Allamand",
+     "actor": "R. J. Gordon; J. N. S. Allamand",
+     "place": "Cape to Leiden",
+     "source": "Allamand 1781: 38 footnote (not read) via Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 301 and Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 134",
+     "confidence": "high (that Gordon sent a skin); low (that it is this one)"
+    },
+    {
+     "date": "1795 (alternative)",
+     "event": "Supposed transfer from the cabinet of Willem V to Paris",
+     "actor": "French commissioners",
+     "place": "The Hague to Paris",
+     "source": "Harris 1840 (unsourced) via Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5); Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 301; no seizure list names a bluebuck (Glenn 2020)",
+     "confidence": "low"
+    },
+    {
+     "date": "1790s (Levaillant chain)",
+     "event": "Levaillant collection sold to the Muséum under Mme Denoor/Chénié's name; mammal list includes 'une grande gazelle non décrite'",
+     "actor": "M. S. Denoor (Chénié); F. Levaillant",
+     "place": "Paris",
+     "source": "Archives nationales F/17/1241 carton 4 and Rookmaaker et al. 2004: 451, via Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5) p. 80",
+     "confidence": "medium"
+    },
+    {
+     "date": "1809",
+     "event": "Geoffroy Saint-Hilaire lists three new mammals from 'un cabinet acquis de madame Chénié'",
+     "actor": "É. Geoffroy Saint-Hilaire",
+     "place": "Paris",
+     "source": "Geoffroy 1809 Ann. Mus. 13: 87-88 via Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5) p. 81",
+     "confidence": "low-medium (bluebuck identification is Glenn's)"
+    },
+    {
+     "date": "before 1840",
+     "event": "Known in Paris; seen by Harris's informants, Sundevall and Gray",
+     "actor": null,
+     "place": "Paris",
+     "source": "Kohl 1886, Ann. k.k. Naturhist. Hofmus. Wien 1: 83-84 (https://www.zobodat.at/pdf/ANNA_1_0075-0086.pdf) p. 84; Renshaw 1904, Natural History Essays: 38-58 (archive.org naturalhistoryes00rens) pp. 52-53",
+     "confidence": "high"
+    },
+    {
+     "date": "20th century",
+     "event": "Label attributes it to 'Delgorgue. Afrique Australe' (rejected; Delegorgue travelled 1838-44); Dorst 1952 'sans provenance'",
+     "actor": null,
+     "place": "Paris",
+     "source": "Renshaw 1904, Natural History Essays: 38-58 (archive.org naturalhistoryes00rens) p. 53; Rookmaaker 1989, Zoological Exploration of Southern Africa (archive.org 1989-zoological-exploration-southern-africa) p. 301; Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5)",
+     "confidence": "high (that the label is wrong)"
+    },
+    {
+     "date": "2018-09",
+     "event": "Examined: cut marks, unusual skinning, 28 horn rings, c.112 cm at withers; better match to Levaillant's Leiden drawing than Gordon's",
+     "actor": "I. Glenn",
+     "place": "Paris",
+     "source": "Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5)",
+     "confidence": "medium"
+    }
+   ],
+   "genetic_result": "None. Hempel 2021 and Plaxton 2023 regard it as very likely bluebuck on morphology and recommend sequencing. A. Smith and J. E. Gray had considered it a young roan (Renshaw 1904 p. 53).",
+   "tensions": [
+    "Glenn 2020 suggested the Amsterdam skull ZMA.MAM.18623 might be the remnant of Gordon's skin or of the Amsterdam skin Levaillant saw; Hempel 2021 showed that skull is sable, so it is not the remnant of either if those skins were bluebucks.",
+    "Hunt date given as 1781 (Hempel 2021 S1), late December 1781 or soon after (atlas), early 1782 (Glenn 2020)."
+   ],
+   "untested_claims": [
+    "Species identity (no DNA)",
+    "Levaillant origin",
+    "Gordon/Stadholder origin",
+    "'Grande gazelle non décrite' = this specimen"
+   ],
+   "atlas_passages": [
+    "levaillant-1781-soetemelk"
+   ],
+   "sequence_accessions": []
+  },
+  {
+   "id": "nbc-rb4-d3",
+   "status": "confirmed bluebuck (fossil)",
+   "holder": "Iziko Museums of South Africa (Archaeology Unit), Cape Town",
+   "catalogue": "NBC RB4 D3",
+   "object": "Lower left deciduous fourth premolar",
+   "custody": [
+    {
+     "date": "1971-1972",
+     "event": "Excavated from stratum RB, Nelson Bay Cave",
+     "actor": "R. G. Klein",
+     "place": "Robberg Peninsula, Plettenberg Bay",
+     "source": "Hempel et al. 2022, Mol. Biol. Evol. 39: msac241 (PMC9750129) (citing Klein 1972)",
+     "confidence": "high"
+    },
+    {
+     "date": "after 1972",
+     "event": "Curated at Iziko Museums of South Africa",
+     "actor": "Iziko Archaeology Unit",
+     "place": "Cape Town",
+     "source": "Hempel et al. 2022, Mol. Biol. Evol. 39: msac241 (PMC9750129)",
+     "confidence": "high"
+    },
+    {
+     "date": "1974; 2012",
+     "event": "Morphological attribution to H. leucophaeus (size, pinched lingual lobes, basal pillars)",
+     "actor": "R. G. Klein; J. T. Faith",
+     "place": "Cape Town",
+     "source": "Hempel et al. 2022, Mol. Biol. Evol. 39: msac241 (PMC9750129) (citing Klein 1974; Faith 2012)",
+     "confidence": "high"
+    },
+    {
+     "date": "2016",
+     "event": "Stratum RB dated by AMS on associated material (8,447 +/- 39 and 8,550 +/- 39 14C BP; model 9,800-9,300 cal BP)",
+     "actor": "E. Loftus et al.",
+     "place": "Nelson Bay Cave",
+     "source": "Loftus et al. 2016 via Hempel et al. 2022, Mol. Biol. Evol. 39: msac241 (PMC9750129)",
+     "confidence": "medium (tooth not directly dated)"
+    }
+   ],
+   "genetic_result": "Bluebuck. Nuclear genome 2.14x; mitogenome ON101842 (234.67x); 13-15 differences from historical mitogenomes (own alignment). BioProject PRJNA776140.",
+   "tensions": [],
+   "untested_claims": [
+    "Direct radiocarbon age of the tooth"
+   ],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "ON101842",
+    "PRJNA776140"
+   ]
+  },
+  {
+   "id": "bpm-2234",
+   "status": "not bluebuck",
+   "holder": "Bell Pettigrew Museum, University of St Andrews",
+   "catalogue": "BPM 2234",
+   "object": "Frontlet with horns",
+   "custody": [
+    {
+     "date": null,
+     "event": "Label 'Blaubok? Ozanna leucophaeus (Pall.) South Africa, now extinct'; no history",
+     "actor": null,
+     "place": null,
+     "source": "Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2)",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan (MW228403)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "MW228403"
+   ]
+  },
+  {
+   "id": "mnhn-zm-ac-1896-100",
+   "status": "not bluebuck",
+   "holder": "Muséum national d'Histoire naturelle, Paris",
+   "catalogue": "MNHN-ZM-AC-1896-100",
+   "object": "Cranium with horns",
+   "custody": [
+    {
+     "date": null,
+     "event": "Catalogue: Senegal, donor 'Houdelot(?)'; late-19th-century catalogue",
+     "actor": null,
+     "place": null,
+     "source": "Hempel et al. 2021, Sci. Rep. 11: 2100 (https://doi.org/10.1038/s41598-020-80142-2)",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan (MW228404)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "MW228404"
+   ]
+  },
+  {
+   "id": "zmb-mam-8859",
+   "status": "not bluebuck",
+   "holder": "Museum für Naturkunde, Berlin",
+   "catalogue": "ZMB MAM 8859",
+   "object": "Cranium with horns",
+   "custody": [
+    {
+     "date": null,
+     "event": "Formerly bluebuck, relabelled roan possibly after Mohr 1967; no date, locality or sex",
+     "actor": null,
+     "place": null,
+     "source": "Hempel et al. 2021, Supplementary Document S1",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan (MW228405)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "MW228405"
+   ]
+  },
+  {
+   "id": "glahm-z4884",
+   "status": "not bluebuck",
+   "holder": "The Hunterian, University of Glasgow",
+   "catalogue": "GLAHM:Z4884",
+   "object": "Cranium and mandible, no horn sheaths",
+   "custody": [
+    {
+     "date": null,
+     "event": "In museum before 1923, probably before 1902; called bluebuck by Broom 1949, Mohr 1967, Groves & Westwood 1995; Klein 1974 thought sable",
+     "actor": null,
+     "place": null,
+     "source": "Hempel et al. 2021, Supplementary Document S1",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Sable (MW228406)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "MW228406"
+   ]
+  },
+  {
+   "id": "sam-zm-40759",
+   "status": "not bluebuck",
+   "holder": "Iziko Museums of South Africa, Cape Town",
+   "catalogue": "SAM ZM 40759",
+   "object": "Frontlet with horns",
+   "custody": [
+    {
+     "date": null,
+     "event": "J. Piek family collection (Observatory), donated 1989; Ozinsky 1989; Rookmaaker 1992 'likely' bluebuck",
+     "actor": null,
+     "place": null,
+     "source": "Hempel et al. 2021, Supplementary Document S1; Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 135",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Sable (MW228407)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "MW228407"
+   ]
+  },
+  {
+   "id": "zma-mam-18623",
+   "status": "not bluebuck",
+   "holder": "Naturalis Biodiversity Center, Leiden",
+   "catalogue": "ZMA.MAM.18623 (Leiden 2)",
+   "object": "Skull with horns and mandible",
+   "custody": [
+    {
+     "date": null,
+     "event": "Found in Amsterdam Zoological Museum by P. J. H. van Bree; Erdbrink 1988 'cf. leucophaeus'; Rookmaaker 1992 suggested Haarlem cabinet remains (possibly De Mist skin); Glenn 2020 suggested Gordon's or Levaillant's Amsterdam skin; Naturalis date 'Before 1800'",
+     "actor": null,
+     "place": null,
+     "source": "Hempel et al. 2021, Supplementary Document S1; Rookmaaker 1992, Ann. S. Afr. Mus. 102: 131-141 (archive.org annalsofsoutha102199sout) p. 136; Glenn 2020, Zoosystema 42: 77-84 (https://doi.org/10.5252/zoosystema2020v42a5); Naturalis specimen API (api.biodiversitydata.nl), queried 2026-12-07",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Sable (MW228408)",
+   "tensions": [
+    "Refutes, as a remnant, the De Mist (Rookmaaker 1992), Gordon and Amsterdam-skin (Glenn 2020) hypotheses if those skins were bluebucks.",
+    "Naturalis API still carries the old bluebuck determination as non-preferred."
+   ],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "MW228408"
+   ]
+  },
+  {
+   "id": "nms-z-2004-105",
+   "status": "not bluebuck",
+   "holder": "National Museums Scotland, Edinburgh",
+   "catalogue": "NMS.Z.2004.105",
+   "object": "Frontlet with horns",
+   "custody": [
+    {
+     "date": null,
+     "event": "Ex Anatomy Museum, University of Edinburgh Medical School, listed as 'Hippotragus Leucophaeus or Roan Antelope (Bastard Eland)'; horn cast compared with Leiden mount by Groves and Smeenk; early 19th century; registered South Africa",
+     "actor": null,
+     "place": null,
+     "source": "Plaxton et al. 2023, Mamm. Biol. 103: 549-560 (https://doi.org/10.1007/s42991-023-00373-4); Plaxton et al. 2023, Supplementary Information (ESM1)",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan, East-central lineage (OQ590031)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "OQ590031"
+   ]
+  },
+  {
+   "id": "nhmuk-zd-1997-126",
+   "status": "not bluebuck",
+   "holder": "Natural History Museum, London",
+   "catalogue": "NHMUK ZD 1997.126 / GERM 636a",
+   "object": "Right horn with frontlet",
+   "custody": [
+    {
+     "date": null,
+     "event": "Labelled roan; South Africa; collected before 1817; listed beside 636e in Lydekker 1914",
+     "actor": null,
+     "place": null,
+     "source": "Plaxton et al. 2023, Mamm. Biol. 103: 549-560 (https://doi.org/10.1007/s42991-023-00373-4); Plaxton et al. 2023, Supplementary Information (ESM1)",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan, outside Gonçalves et al. 2021 lineages (OQ587914)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "OQ587914"
+   ]
+  },
+  {
+   "id": "nhmuk-zd-1888-8-20-3",
+   "status": "not bluebuck",
+   "holder": "Natural History Museum, London",
+   "catalogue": "NHMUK ZD 1888.8.20.3 (formerly 636.K)",
+   "object": "Skull with horns (head skin of same animal labelled H. equinus gambianus)",
+   "custody": [
+    {
+     "date": null,
+     "event": "Skull labelled H. leucophaeus; male; upper Gambia River",
+     "actor": null,
+     "place": null,
+     "source": "Plaxton et al. 2023, Supplementary Information (ESM1)",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan, outside Gonçalves et al. 2021 lineages (OQ587915)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "OQ587915"
+   ]
+  },
+  {
+   "id": "nhmuk-zd-1842-4-11-9",
+   "status": "not bluebuck",
+   "holder": "Natural History Museum, London",
+   "catalogue": "NHMUK ZD 1842.4.11.9",
+   "object": "Flat skin (skull also held)",
+   "custody": [
+    {
+     "date": null,
+     "event": "Labelled roan; male; Cape Colony; pale sandy coat. Gray 1873 p. 103 lists a stuffed male 'S. Africa. 42.4.11.9. Smith' under the combined Aegocerus leucophaeus",
+     "actor": null,
+     "place": null,
+     "source": "Plaxton et al. 2023, Supplementary Information (ESM1); Gray 1873 Hand-list p. 103",
+     "confidence": "as stated in source"
+    }
+   ],
+   "genetic_result": "Roan, Southern lineage (OQ590032)",
+   "tensions": [],
+   "untested_claims": [],
+   "atlas_passages": [],
+   "sequence_accessions": [
+    "OQ590032"
+   ]
+  }
+ ]
+}

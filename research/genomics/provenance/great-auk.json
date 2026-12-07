@@ -1,0 +1,557 @@
+{
+ "species": "great-auk",
+ "built": "2026-12-07",
+ "note": "Internal research record. See great-auk.md for discussion. Fuller 1999, Wolley's Gare-fowl Books manuscript, Newton's Cambridge notes, the 1934 Stevens catalogue and the 1993 Bourne letter were not read directly; links citing them are second-hand.",
+ "eldey_1844": {
+  "birds_killed": 2,
+  "eggs": "One egg found broken and left on the rock; whether there was a second egg is uncertain (Newton 1861, p. 391)",
+  "organs_route": "Vilhjalmur Hákonarson sold both birds to Christian Hansen for 80 rigsbank-dollars; Hansen passed them to Möller in Reykjavík, who had them skinned; the bodies/organs in spirit reached the University Museum, Copenhagen (Newton 1861, citing Steenstrup 1855 p. 78); Eschricht as purchaser is reported only second-hand (Reinhardt in Newton's 1861 notes via Fuller via Thomas 2017).",
+  "sources": [
+   "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit)",
+   "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), pp. 21, 87, 91"
+  ]
+ },
+ "specimens": [
+  {
+   "id": "nhmd-153069",
+   "holder": "Natural History Museum of Denmark, Copenhagen",
+   "catalogue": "NHMD 153069",
+   "object": "Organs of the male (oesophagus sequenced; heart also survives)",
+   "custody": [
+    {
+     "date": "1844-06 (between 2 and 5 June departure)",
+     "event": "Captured and strangled on Eldey; broken egg left on the rock",
+     "actor": "Jón Brandsson and Sigurðr Ísleifsson (captors), Ketill Ketilsson; party of 14 under Vilhjalmur Hákonarson; expedition at the instance of Carl F. Siemsen",
+     "place": "Eldey, Iceland",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), pp. 391-392",
+     "confidence": "high (interviews with 12 surviving party members, 1858). Which captor took which bird is not recorded"
+    },
+    {
+     "date": "1844-06",
+     "event": "Sold on the road to Reykjavík for 80 rigsbank-dollars (about £9 for the pair per Grieve)",
+     "actor": "Vilhjalmur Hákonarson to Christian Hansen",
+     "place": "Between Kirkjuvogr and Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 392; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), pp. 21, 91",
+     "confidence": "high"
+    },
+    {
+     "date": "1844",
+     "event": "Passed to the Reykjavík 'apothecary', who had one dead bird painted by Vivien and then had the birds skinned",
+     "actor": "Christian Hansen to Möller (Newton: 'Müller'; corrected by Steenstrup)",
+     "place": "Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 390; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), p. 21 n. 47",
+     "confidence": "high for the transfer; skinning location per Newton"
+    },
+    {
+     "date": "1844 (by 1855)",
+     "event": "Bodies/organs preserved in spirit reached the University Museum, Copenhagen",
+     "actor": "Möller (sender); possibly bought by Prof. D. F. Eschricht",
+     "place": "Copenhagen",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 392, citing Steenstrup 1855 p. 78; Eschricht purchase: Reinhardt in Newton's 1861 notes, via Fuller 1999 (could not read; cited via Thomas 2017)",
+     "confidence": "high that they arrived; low on buyer and route"
+    },
+    {
+     "date": "1883-1884",
+     "event": "Steenstrup states the remains are male and female and that the skins were sold",
+     "actor": "J. J. S. Steenstrup",
+     "place": "Copenhagen",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), p. 87 (letters of 25 Aug 1883 and 11 Sep 1884)",
+     "confidence": "medium (sex from labels/tradition, not stated how determined)"
+    },
+    {
+     "date": "present",
+     "event": "Held as physiological preparations (oesophagus, heart and other organs)",
+     "actor": "Natural History Museum of Denmark",
+     "place": "Copenhagen",
+     "source": "Thomas et al. 2017, Genes 8:164 (https://doi.org/10.3390/genes8060164); Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Fig. 2",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Mitogenome MK131_LastGA1 (GenBank MF188883), oesophagus, 74x. Identical to the Brussels skin RBINS 5355 (0 differences over 15,790 sites, Thomas 2017 Table 3; 0 over 15,984 in my own MAFFT re-alignment of GenBank consensus). Thomas 2017 Table 1 and Fig. 3a confirm MK131 = NHMD 153069 'Oesophagus (male)', so the provisional alias in link_specimens.py is confirmed. Male heart not sequenced.",
+   "tensions": [
+    "Sex rests on the jar label and Steenstrup's 1883 letter; Thomas 2017 calls it 'the individual labelled male'. No genetic sexing published.",
+    "Cavill 2025 Table 1 row labels and Fig. 4 caption give the male as NHMD153070; text, Fig. 2, GenBank and Thomas 2017 give 153069. Treat as a typo in Cavill 2025."
+   ],
+   "untested_claims": [
+    "The male's heart (Cavill 2025 Fig. 2B) has not been sequenced.",
+    "Eschricht as purchaser of the organs is second-hand (Reinhardt via Newton's notes via Fuller via Thomas 2017)."
+   ]
+  },
+  {
+   "id": "nhmd-153070",
+   "holder": "Natural History Museum of Denmark, Copenhagen",
+   "catalogue": "NHMD 153070",
+   "object": "Organs of the female (oesophagus and heart sequenced)",
+   "custody": [
+    {
+     "date": "1844-06 (between 2 and 5 June departure)",
+     "event": "Captured and strangled on Eldey; broken egg left on the rock",
+     "actor": "Jón Brandsson and Sigurðr Ísleifsson (captors), Ketill Ketilsson; party of 14 under Vilhjalmur Hákonarson; expedition at the instance of Carl F. Siemsen",
+     "place": "Eldey, Iceland",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), pp. 391-392",
+     "confidence": "high (interviews with 12 surviving party members, 1858). Which captor took which bird is not recorded"
+    },
+    {
+     "date": "1844-06",
+     "event": "Sold on the road to Reykjavík for 80 rigsbank-dollars (about £9 for the pair per Grieve)",
+     "actor": "Vilhjalmur Hákonarson to Christian Hansen",
+     "place": "Between Kirkjuvogr and Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 392; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), pp. 21, 91",
+     "confidence": "high"
+    },
+    {
+     "date": "1844",
+     "event": "Passed to the Reykjavík 'apothecary', who had one dead bird painted by Vivien and then had the birds skinned",
+     "actor": "Christian Hansen to Möller (Newton: 'Müller'; corrected by Steenstrup)",
+     "place": "Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 390; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), p. 21 n. 47",
+     "confidence": "high for the transfer; skinning location per Newton"
+    },
+    {
+     "date": "1844 (by 1855)",
+     "event": "Bodies/organs preserved in spirit reached the University Museum, Copenhagen",
+     "actor": "Möller (sender); possibly bought by Prof. D. F. Eschricht",
+     "place": "Copenhagen",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 392, citing Steenstrup 1855 p. 78; Eschricht purchase: Reinhardt in Newton's 1861 notes, via Fuller 1999 (could not read; cited via Thomas 2017)",
+     "confidence": "high that they arrived; low on buyer and route"
+    },
+    {
+     "date": "1883-1884",
+     "event": "Steenstrup states the remains are male and female and that the skins were sold",
+     "actor": "J. J. S. Steenstrup",
+     "place": "Copenhagen",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), p. 87 (letters of 25 Aug 1883 and 11 Sep 1884)",
+     "confidence": "medium (sex from labels/tradition, not stated how determined)"
+    },
+    {
+     "date": "present",
+     "event": "Held as physiological preparations (oesophagus, heart and other organs)",
+     "actor": "Natural History Museum of Denmark",
+     "place": "Copenhagen",
+     "source": "Thomas et al. 2017, Genes 8:164 (https://doi.org/10.3390/genes8060164); Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Fig. 2",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Oesophagus MK132 gave only 6x and was not deposited. Heart LastGA2_Heart (GenBank MF188889), 430x, used as the female reference. Matches Cincinnati B34449 (0 differences over 15,790 sites, Cavill 2025 Table 1); no match among Bremen, Brussels, Kiel, Los Angeles, Oldenburg (16-23 differences). Heart re-sequenced as a nuclear genome in 2025 (BioSample SAMN47047800, PRJNA1228327, released 2026-01-01; unpublished; BioSample sex 'female').",
+   "tensions": [
+    "Sex rests on labels (Steenstrup 1883); no published genetic sexing although the PRJNA1228327 nuclear data could test for the W chromosome.",
+    "Cavill 2025 Table 1 and Fig. 4 caption label the female heart NHMD153069, contradicting its own text, GenBank and the BioSample (NHMD153070)."
+   ],
+   "untested_claims": []
+  },
+  {
+   "id": "rbins-5355",
+   "holder": "Royal Belgian Institute of Natural Sciences, Brussels",
+   "catalogue": "RBINS 5355",
+   "object": "Mounted skin ('The Brussels Auk'; Fuller no. 3, Grieve no. 15, Hahn no. 6)",
+   "custody": [
+    {
+     "date": "1844-06 (between 2 and 5 June departure)",
+     "event": "Captured and strangled on Eldey; broken egg left on the rock",
+     "actor": "Jón Brandsson and Sigurðr Ísleifsson (captors), Ketill Ketilsson; party of 14 under Vilhjalmur Hákonarson; expedition at the instance of Carl F. Siemsen",
+     "place": "Eldey, Iceland",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), pp. 391-392",
+     "confidence": "high (interviews with 12 surviving party members, 1858). Which captor took which bird is not recorded"
+    },
+    {
+     "date": "1844-06",
+     "event": "Sold on the road to Reykjavík for 80 rigsbank-dollars (about £9 for the pair per Grieve)",
+     "actor": "Vilhjalmur Hákonarson to Christian Hansen",
+     "place": "Between Kirkjuvogr and Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 392; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), pp. 21, 91",
+     "confidence": "high"
+    },
+    {
+     "date": "1844",
+     "event": "Passed to the Reykjavík 'apothecary', who had one dead bird painted by Vivien and then had the birds skinned",
+     "actor": "Christian Hansen to Möller (Newton: 'Müller'; corrected by Steenstrup)",
+     "place": "Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 390; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), p. 21 n. 47",
+     "confidence": "high for the transfer; skinning location per Newton"
+    },
+    {
+     "date": "1845",
+     "event": "In the hands of the dealer Israel of Copenhagen",
+     "actor": "Israel of Copenhagen",
+     "place": "Copenhagen",
+     "source": "Fuller 1999 (could not read; cited via Thomas 2017 and Cavill 2025)",
+     "confidence": "medium; how Israel obtained it is unknown (Fuller suggests direct from Iceland or from Eschricht at Bremen)"
+    },
+    {
+     "date": "1845",
+     "event": "Sold to a Hamburg merchant",
+     "actor": "Israel to Lintz",
+     "place": "Hamburg",
+     "source": "Fuller 1999 (could not read; cited via Thomas 2017); Cavill 2025",
+     "confidence": "medium"
+    },
+    {
+     "date": "1845",
+     "event": "Sold with a second skin to the Amsterdam dealer, who believed the two were the last pair",
+     "actor": "Lintz to G. A. Frank",
+     "place": "Amsterdam",
+     "source": "Fuller 1999 (could not read; cited via Thomas 2017, citing Newton's Cambridge notes)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1847",
+     "event": "Bought for the Brussels museum",
+     "actor": "Frank to Viscount Bernard du Bus de Gisignies",
+     "place": "Brussels",
+     "source": "Fuller 1999 (could not read; cited via Thomas 2017); Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8 (purchase under du Bus, no date or source)",
+     "confidence": "medium; Grieve gives no link to 1844"
+    },
+    {
+     "date": "1870",
+     "event": "First published mention",
+     "actor": "Alfred Newton",
+     "place": "",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8, citing Ibis 1870 p. 259",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "MK135 (GenBank MF188886), toe pad, 89x. Identical to the male oesophagus MK131 (0 differences over 15,790 sites; Thomas 2017). No other published mitogenome matches.",
+   "tensions": [
+    "The documentary link to 1844 (Israel-Lintz-Frank) comes from Fuller's reading of Newton's notes; the 19th-century printed sources I read (Grieve 1885) do not connect this skin to Eldey 1844."
+   ],
+   "untested_claims": []
+  },
+  {
+   "id": "cmc-b34449",
+   "holder": "Museum of Natural History and Science, Cincinnati Museum Center",
+   "catalogue": "B34449",
+   "object": "Mounted skin ('Dawson Rowley's Cincinnati Auk')",
+   "custody": [
+    {
+     "date": "1844-06 (between 2 and 5 June departure)",
+     "event": "Captured and strangled on Eldey; broken egg left on the rock",
+     "actor": "Jón Brandsson and Sigurðr Ísleifsson (captors), Ketill Ketilsson; party of 14 under Vilhjalmur Hákonarson; expedition at the instance of Carl F. Siemsen",
+     "place": "Eldey, Iceland",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), pp. 391-392",
+     "confidence": "high (interviews with 12 surviving party members, 1858). Which captor took which bird is not recorded"
+    },
+    {
+     "date": "1844-06",
+     "event": "Sold on the road to Reykjavík for 80 rigsbank-dollars (about £9 for the pair per Grieve)",
+     "actor": "Vilhjalmur Hákonarson to Christian Hansen",
+     "place": "Between Kirkjuvogr and Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 392; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), pp. 21, 91",
+     "confidence": "high"
+    },
+    {
+     "date": "1844",
+     "event": "Passed to the Reykjavík 'apothecary', who had one dead bird painted by Vivien and then had the birds skinned",
+     "actor": "Christian Hansen to Möller (Newton: 'Müller'; corrected by Steenstrup)",
+     "place": "Reykjavík",
+     "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 390; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), p. 21 n. 47",
+     "confidence": "high for the transfer; skinning location per Newton"
+    },
+    {
+     "date": "1845",
+     "event": "Israel of Copenhagen to Lintz (Hamburg) to G. A. Frank (Amsterdam), with the Brussels skin",
+     "actor": "Israel; Lintz; G. A. Frank",
+     "place": "Copenhagen; Hamburg; Amsterdam",
+     "source": "1934 Stevens's catalogue via Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097); Fuller 1999 (could not read; cited via Thomas 2017)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1846",
+     "event": "Sold by Frank to Count von Westerholt-Glikenberg",
+     "actor": "G. A. Frank to Count Westerholt-Glikenberg",
+     "place": "Westerholt, near Münster",
+     "source": "1934 Stevens's catalogue via Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1863",
+     "event": "Recorded in the Westerholt collection",
+     "actor": "B. Altum (J. f. Orn. 1863 p. 115)",
+     "place": "Westerholt",
+     "source": "Blasius in Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8",
+     "confidence": "high"
+    },
+    {
+     "date": "1869",
+     "event": "Bought back from the Westerholt collection for 10 louis d'or, then sold on",
+     "actor": "Count Westerholt-Glikenberg to G. A. Frank to George Dawson Rowley",
+     "place": "Amsterdam; Brighton",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8 and p. 92 (Frank's business books)",
+     "confidence": "high"
+    },
+    {
+     "date": "1878-11-21",
+     "event": "Rowley died; skin inherited by his son",
+     "actor": "G. Fydell Rowley",
+     "place": "Brighton",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624); Parkin 1911 (https://archive.org/details/greataukrecordof00park)",
+     "confidence": "high"
+    },
+    {
+     "date": "1934-11-14",
+     "event": "Sold at Stevens's Auction Rooms as the female of Rowley's pair for 480 guineas",
+     "actor": "Fydell Rowley to Capt. Vivian Hewitt",
+     "place": "London",
+     "source": "Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Figs 5-6 (catalogue and receipt)",
+     "confidence": "high"
+    },
+    {
+     "date": "1974-11",
+     "event": "After Hewitt's death the collection passed to Jack Parry and was sold by Spink & Son; one skin and one egg bought for $25,000",
+     "actor": "Spink & Son to Cincinnati Museum of Natural History (CMC says a donor bought and donated it)",
+     "place": "London; Cincinnati",
+     "source": "Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Fig. 7; Cincinnati Museum Center press release, 9 Oct 2025 (https://www.cincymuseum.org/press/great-auk-paper/)",
+     "confidence": "high for sale; medium on who paid"
+    },
+    {
+     "date": "1974",
+     "event": "Buyer believed the skin was Rowley's male",
+     "actor": "Cincinnati buyer/donor",
+     "place": "Cincinnati",
+     "source": "Cincinnati Museum Center press release, 9 Oct 2025 (https://www.cincymuseum.org/press/great-auk-paper/); Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097)",
+     "confidence": "high"
+    },
+    {
+     "date": "1976",
+     "event": "Displayed in a diorama painted by John Ruthven",
+     "actor": "Cincinnati Museum of Natural History",
+     "place": "Cincinnati",
+     "source": "Cincinnati Museum Center press release, 9 Oct 2025 (https://www.cincymuseum.org/press/great-auk-paper/); Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Fig. 8",
+     "confidence": "high"
+    },
+    {
+     "date": "1993",
+     "event": "Seabird expert presumed it to be Hahn 1963 no. 5, the female sold by Stevens in 1934",
+     "actor": "W. R. P. Bourne (letter to R. S. Kennedy)",
+     "place": "",
+     "source": "Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Fig. 9",
+     "confidence": "high"
+    },
+    {
+     "date": "2020",
+     "event": "Toe-pad sample taken for DNA",
+     "actor": "Emily Imhoff, Heather Farrington",
+     "place": "Cincinnati",
+     "source": "CMC blog 13 Oct 2025; BioSample SAMN46966665",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Mitogenome from toe pad, 47x (BioSample SAMN46966665, run SRR32453835, PRJNA1226911). Identical to the female heart MF188889 over 15,790 sites; at least 11 differences from all other tested specimens (Cavill 2025). No consensus sequence in GenBank, so not independently re-checked here.",
+   "tensions": [
+    "Fuller 1999 attached this skin's Israel-Lintz-Frank-Westerholt history to the Los Angeles skin, after the Hewitt-estate mix-up, using Rowley's 1871 photographs; the 1934 catalogue and Bourne 1993 show the histories were switched (Cavill 2025).",
+    "Sex labels: female in 1934, believed male by the 1974 buyer, presumed female by Bourne 1993. All are paperwork labels; the DNA match is to organs whose sex is itself from labels.",
+    "CMC press release implies Rowley's 'male and female' were the Eldey pair and that the female 'traded hands multiple times in Denmark'; the documented trades were Copenhagen, Hamburg, Amsterdam, Westphalia, and Rowley's 'male' is not the Eldey male.",
+    "CMC release: a donor bought it at auction and donated it; Cavill 2025 Fig. 7 receipt: purchase by the Cincinnati Museum of Natural History for $25,000 with an egg.",
+    "BioSample gives tissue 'skin' and sample_type 'toepad'; its sex 'female' follows from the match, not an independent test."
+   ],
+   "untested_claims": [
+    "Identity rests on a mitochondrial match only; Cavill 2025 concede an identical haplotype in an untested bird is conceivable."
+   ]
+  },
+  {
+   "id": "lacm-76476",
+   "holder": "Natural History Museum of Los Angeles County",
+   "catalogue": "LACM 76476",
+   "object": "Mounted skin ('Dawson Rowley's Los Angeles Auk'; Fuller no. 73, Grieve no. 13, Hahn no. 5 per Thomas 2017)",
+   "custody": [
+    {
+     "date": "before 1848",
+     "event": "Held by a Paris dealer; earlier history unknown",
+     "actor": "Lefèvre",
+     "place": "Paris",
+     "source": "1934 Stevens's catalogue via Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097); Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8",
+     "confidence": "medium"
+    },
+    {
+     "date": "1848",
+     "event": "Acquired by a London dealer",
+     "actor": "Lefèvre to Gardner",
+     "place": "London",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8; Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1868",
+     "event": "Bought by Rowley",
+     "actor": "Gardner to George Dawson Rowley",
+     "place": "London; Brighton",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 8; Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097)",
+     "confidence": "high"
+    },
+    {
+     "date": "1878",
+     "event": "Inherited",
+     "actor": "G. Fydell Rowley",
+     "place": "Brighton",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624)",
+     "confidence": "high"
+    },
+    {
+     "date": "1934-11-14",
+     "event": "Sold at Stevens's as Rowley's male for 500 guineas",
+     "actor": "Fydell Rowley to Capt. Vivian Hewitt",
+     "place": "London",
+     "source": "Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Figs 5-6",
+     "confidence": "high"
+    },
+    {
+     "date": "1974-11",
+     "event": "Sold by Spink & Son from Hewitt's estate; route to Los Angeles not documented in what I read",
+     "actor": "Jack Parry / Spink & Son",
+     "place": "London",
+     "source": "Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097)",
+     "confidence": "medium"
+    }
+   ],
+   "genetic_result": "MK136 (GenBank MF188887), feathers, 68x. Not a match: 18 differences from the female heart, 16 from the male oesophagus (Thomas 2017).",
+   "tensions": [
+    "Fuller 1999 assigned this skin the Israel-Lintz-Frank-Westerholt history (making it a prime candidate for the female); Thomas 2017 Table 1 records it as 'said to be female'. Cavill 2025 shows that history belongs to the Cincinnati skin and this one is the Lefèvre-Gardner bird sold as the male in 1934.",
+    "Thomas 2017 also gives it Hahn no. 5, but Bourne (1993, via Cavill 2025) identifies Hahn no. 5 with the Cincinnati bird."
+   ],
+   "untested_claims": []
+  },
+  {
+   "id": "uemb-2392",
+   "holder": "Übersee-Museum Bremen",
+   "catalogue": "RKNr. 2392",
+   "object": "Mounted skin ('The Bremen Auk'; Fuller no. 36, Grieve no. 10, Hahn no. 71)",
+   "custody": [
+    {
+     "date": "1840 or 1841 (attributed)",
+     "event": "Perhaps one of three skins taken on Eldey in 1840/41",
+     "actor": "",
+     "place": "Eldey",
+     "source": "Blasius in Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 7",
+     "confidence": "low"
+    },
+    {
+     "date": "1844 (autumn)",
+     "event": "Bought at the Bremen Congress of German Naturalists for £6",
+     "actor": "Salmin (Hamburg dealer) to Dr G. Hartlaub",
+     "place": "Bremen",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 7 and p. 91",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "MK134 (GenBank MF188885), toe pad, 289x. Not a match: 20 differences from the female, 18 from the male (Thomas 2017). Closest published sequence in my re-alignment: MK50_Iceland (2 differences).",
+   "tensions": [
+    "Steenstrup (letter 15 Mar 1885 in Grieve, App. p. 7 n.) preferred a Copenhagen tradition that the skin sold to Bremen in 1844 was one of the last two birds; DNA excludes it.",
+    "Reinhardt's account (via Newton's notes, via Fuller/Thomas 2017) has Eschricht taking the 1844 skins to the Bremen congress, but this skin came from Salmin, not Eschricht."
+   ],
+   "untested_claims": []
+  },
+  {
+   "id": "lmo-8086",
+   "holder": "Landesmuseum Natur und Mensch Oldenburg",
+   "catalogue": "AVE 8086",
+   "object": "Mounted skin with egg ('The Oldenburg Auk'; Fuller no. 47, Grieve no. 57, Hahn no. 77)",
+   "custody": [
+    {
+     "date": "about 1840-1841",
+     "event": "Bought from a Hamburg dealer for the Grand-Ducal museum; perhaps one of the 1840/41 Eldey lot via factor C. Thaae",
+     "actor": "Salmin to the Grand-Ducal Museum",
+     "place": "Oldenburg",
+     "source": "Director C. F. Wiepken via Blasius in Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 19",
+     "confidence": "medium"
+    },
+    {
+     "date": "1862",
+     "event": "First published mention",
+     "actor": "J. Cabanis (J. f. Orn. 1862 p. 78)",
+     "place": "",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 19",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "MK133 (GenBank MF188884), body tissue, 23x. Not a match: 23 differences from the female, 17 from the male (Thomas 2017).",
+   "tensions": [
+    "Thomas 2017 (citing Fuller) says 19th-century scholars regarded it as one of the last birds; Blasius in Grieve 1885 instead assigns it to the 1840/41 find. I did not find the 1844 claim itself."
+   ],
+   "untested_claims": []
+  },
+  {
+   "id": "zmk-a0585",
+   "holder": "Zoologisches Museum der Christian-Albrechts-Universität zu Kiel",
+   "catalogue": "A0585",
+   "object": "Mounted skin ('The Schleswig-Holstein Auk'; Fuller no. 42, Grieve no. 31, Hahn no. 74)",
+   "custody": [
+    {
+     "date": "1844 (probable)",
+     "event": "Bought for the Kiel museum with funds voted by the Prelates and Proprietors of Schleswig-Holstein; source perhaps Mechlenburg of Flensburg or Salmin",
+     "actor": "Prof. W. F. G. Behn",
+     "place": "Kiel",
+     "source": "Blasius in Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 13",
+     "confidence": "low-medium"
+    }
+   ],
+   "genetic_result": "MK138 (GenBank MF188888), toe pad, 9.8x; failed strict filtering, compared under relaxed settings only. Not a match: 20 differences from the female, 14 from the male (Thomas 2017).",
+   "tensions": [
+    "Steenstrup (Grieve, App. p. 13): if really bought in 1844 it might be the second 1844 bird, 'but traditionally I never heard that mentioned'. DNA supports his doubt, though on low-coverage data."
+   ],
+   "untested_claims": []
+  },
+  {
+   "id": "nhmo-bi-77944",
+   "holder": "Natural History Museum, University of Oslo",
+   "catalogue": "NHMO-BI-77944",
+   "object": "Mounted skin (ex Nicolai Benjamin Aall collection, Næs near Arendal)",
+   "custody": [
+    {
+     "date": "1831 (museum date)",
+     "event": "Dated 1831, locality Eldey, in the museum record; basis not seen",
+     "actor": "",
+     "place": "Eldey (per museum record)",
+     "source": "GBIF occurrence 1208944705 (https://www.gbif.org/occurrence/1208944705)",
+     "confidence": "low (basis of date and locality not seen)"
+    },
+    {
+     "date": "1845 (Steenstrup) or 1840-1850 (Collett)",
+     "event": "Sent from the Copenhagen museum to Aall, in exchange for a bear skin",
+     "actor": "J. Reinhardt to Nicolai Aall",
+     "place": "Copenhagen to Næs, Norway",
+     "source": "Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 17 n. (Collett 1884 via Blasius; Steenstrup letter 16 Mar 1885)",
+     "confidence": "medium"
+    },
+    {
+     "date": "1884",
+     "event": "Identified/described by Robert Collett",
+     "actor": "Robert Collett",
+     "place": "Norway",
+     "source": "GBIF record; Grieve 1885, The Great Auk, or Garefowl (https://archive.org/details/cihm_06624), App. p. 17 n.",
+     "confidence": "high"
+    }
+   ],
+   "genetic_result": "Toe pad shotgun-sequenced (SRR3178397, BioSample SAMN04500724); source of reference mitogenome KU158188 / NC_031347 (Anmarkrud and Lifjeld 2017). My MAFFT re-alignment of GenBank sequences: 12 differences from the male oesophagus, 18 from the female heart, so neither 1844 bird (my check, not published; Cavill 2025 also report no published mitogenome matches the female).",
+   "tensions": [
+    "Left the Copenhagen museum in 1845, the year after the 1844 remains arrived, while the museum record dates the bird to 1831; neither date's basis was seen."
+   ],
+   "untested_claims": []
+  }
+ ],
+ "untested_leads": [
+  {
+   "item": "Vivien's painting of one dead 1844 bird, made for Möller before skinning; in Randrup's house, Reykjavík, c. 1858-61",
+   "source": "Newton 1861, Ibis 3: 390-392 (https://archive.org/details/ibis03brit), p. 390",
+   "status": "whereabouts unknown; not compared with the Brussels or Cincinnati mounts"
+  },
+  {
+   "item": "Heart of the male, NHMD 153069",
+   "source": "Cavill et al. 2025, Zool. J. Linn. Soc. 205: zlaf097 (https://doi.org/10.1093/zoolinnean/zlaf097), Fig. 2B",
+   "status": "not sequenced"
+  },
+  {
+   "item": "Genetic sex of the organs and skins",
+   "source": "BioProject PRJNA1228327 (female heart nuclear genome)",
+   "status": "no published sex test"
+  },
+  {
+   "item": "Royal Scottish Museum (ex Milner) skin, sold by A. D. Bartlett to Shaw of Shrewsbury in September 1844; Newton believed it came from Eldey",
+   "source": "Parkin 1911, pp. 16-17 (https://archive.org/details/greataukrecordof00park)",
+   "status": "not claimed as one of the pair in what I read; not compared with the organs so far as found"
+  },
+  {
+   "item": "Other candidates in Fuller 1999 ('several ... notably' Kiel, Bremen, Oldenburg)",
+   "source": "Fuller 1999 (could not read; cited via Thomas 2017)",
+   "status": "could not read Fuller; further named candidates, if any, untested"
+  }
+ ]
+}

@@ -1,0 +1,1263 @@
+{
+ "dodo": {
+  "atlas_specimens": [
+   {
+    "specimen": "oxford-dodo",
+    "name": "Head with skin and sclerotic ring (the Oxford Dodo)",
+    "catalogue": "OUMNH.ZC.11605",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "AF483338.1",
+      "voucher": "OUMNH 11605",
+      "length": 801,
+      "study": "Flight of the dodo",
+      "matched_by": "OUMNH.ZC.11605 without the ZC prefix"
+     },
+     {
+      "kind": "sequence",
+      "id": "AF483301.1",
+      "voucher": "OUMNH 11605",
+      "length": 233,
+      "study": "Flight of the dodo",
+      "matched_by": "OUMNH.ZC.11605 without the ZC prefix"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-a9040",
+    "name": "Composite mounted skeleton (Owen's British Museum mount)",
+    "catalogue": "NHMUK PV A 9040",
+    "sequence_data": []
+   },
+   {
+    "specimen": "nhmuk-s1988-50-1",
+    "name": "Composite mounted skeleton (Tring)",
+    "catalogue": "S/1988.50.1",
+    "sequence_data": []
+   },
+   {
+    "specimen": "nms-z-1993-13",
+    "name": "Composite mounted skeleton (Edinburgh)",
+    "catalogue": "NMS.Z.1993.13",
+    "sequence_data": []
+   },
+   {
+    "specimen": "copenhagen-skull",
+    "name": "Skull (the Gottorp or Copenhagen dodo)",
+    "catalogue": "ZMUC AVES-105485 (Soares et al.); NHMD 129015 (Citron et al.)",
+    "sequence_data": []
+   },
+   {
+    "specimen": "thirioux-port-louis",
+    "name": "Associated skeleton of a single bird (Thirioux specimen)",
+    "catalogue": null,
+    "sequence_data": []
+   },
+   {
+    "specimen": "thirioux-durban",
+    "name": "Partial composite skeleton (Thirioux specimen)",
+    "catalogue": null,
+    "sequence_data": []
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": []
+ },
+ "seacow": {
+  "atlas_specimens": [
+   {
+    "specimen": "ber-07-yk-1",
+    "name": "Petrous bone",
+    "catalogue": "Ber/07/Yk-1 (field number)",
+    "sequence_data": []
+   },
+   {
+    "specimen": "snmb-n51667",
+    "name": "Petrous bone",
+    "catalogue": "SNMB N51667",
+    "sequence_data": []
+   },
+   {
+    "specimen": "usnm-593920",
+    "name": "Rib",
+    "catalogue": "USNM 593920",
+    "sequence_data": []
+   },
+   {
+    "specimen": "lyon-skeleton",
+    "name": "Mounted skeleton, partly composite",
+    "catalogue": null,
+    "sequence_data": []
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "17170",
+   "6583",
+   "6852",
+   "Bering Rib",
+   "Bill",
+   "HG17170",
+   "HG6852",
+   "HGIGA-B-2019",
+   "Rib",
+   "SSC3",
+   "ZI17170",
+   "ZI6852",
+   "ZI6853",
+   "Zeph"
+  ]
+ },
+ "macaw": {
+  "atlas_specimens": [
+   {
+    "specimen": "zmb-24886-skin",
+    "name": "Skin",
+    "catalogue": "ZMB 24886",
+    "sequence_data": []
+   },
+   {
+    "specimen": "smtd-3466-mount",
+    "name": "Mounted skin",
+    "catalogue": "SMTD 3466",
+    "sequence_data": []
+   },
+   {
+    "specimen": "nrm-569592-mount",
+    "name": "Mounted skin",
+    "catalogue": "NRM 569592",
+    "sequence_data": [
+     {
+      "kind": "run",
+      "id": "SRR6237615",
+      "voucher": "NRM569592",
+      "bioproject": "PRJNA415927",
+      "size_mb": 26179,
+      "strategy": "WGS"
+     }
+    ]
+   },
+   {
+    "specimen": "nrm-523094-mount",
+    "name": "Mounted skin",
+    "catalogue": "NRM 523094",
+    "sequence_data": [
+     {
+      "kind": "run",
+      "id": "SRR6237616",
+      "voucher": "NRM523094",
+      "bioproject": "PRJNA415927",
+      "size_mb": 22484,
+      "strategy": "WGS"
+     }
+    ]
+   },
+   {
+    "specimen": "pin-5781-39-carpometacarpus",
+    "name": "Left carpometacarpus (fragment)",
+    "catalogue": "PIN 5781/39",
+    "sequence_data": []
+   },
+   {
+    "specimen": "cazga-265-tibiotarsus",
+    "name": "Right tibiotarsus (distal fragment)",
+    "catalogue": "CAZGA-265",
+    "sequence_data": []
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "Atri523094",
+   "Atri569592"
+  ]
+ },
+ "great-auk": {
+  "atlas_specimens": [
+   {
+    "specimen": "nhmd-153069",
+    "name": "Oesophagus of the last male, Eldey 1844",
+    "catalogue": "NHMD 153069",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "MF188883.1",
+      "voucher": "MK131_LastGA1",
+      "length": 16640,
+      "study": "An Aukward' Tale: A Genetic Approach to Discover the Whereabouts of the Last Great Auks",
+      "matched_by": "Thomas et al. 2017, Table 1 and Fig. 3a: MK131 is the male oesophagus NHMD 153069"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmd-153070",
+    "name": "Oesophagus and heart of the last female, Eldey 1844",
+    "catalogue": "NHMD 153070",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "MF188889.1",
+      "voucher": "LastGA2_Heart",
+      "length": 16641,
+      "study": "An Aukward' Tale: A Genetic Approach to Discover the Whereabouts of the Last Great Auks",
+      "matched_by": "isolate name for the female heart; NHMD 153070 holds the female organs"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500058",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 3611,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500059",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 8711,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500060",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 5519,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500061",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 1324,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500062",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 2027,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500063",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 6306,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500064",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 2885,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500065",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 4462,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500066",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 21014,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500067",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 2075,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500068",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 3159,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500069",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 8245,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR32500070",
+      "voucher": "NHMD153070",
+      "bioproject": "PRJNA1228327",
+      "size_mb": 7034,
+      "strategy": "WGS"
+     }
+    ]
+   },
+   {
+    "specimen": "rbins-5355",
+    "name": "Mounted skin (the Brussels Auk)",
+    "catalogue": "RBINS 5355",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "MF188886.1",
+      "voucher": "MK135_Brussels",
+      "length": 16637,
+      "study": "An Aukward' Tale: A Genetic Approach to Discover the Whereabouts of the Last Great Auks",
+      "matched_by": "Thomas et al. 2017 isolate name for the Brussels skin"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-1972-1-156",
+    "name": "Dried partial skeleton with remnants of wing muscles",
+    "catalogue": "NHMUK 1972.1.156",
+    "sequence_data": []
+   },
+   {
+    "specimen": "iceland-1821",
+    "name": "Mounted skin, bird caught in Iceland in 1821",
+    "catalogue": null,
+    "sequence_data": []
+   },
+   {
+    "specimen": "cmc-b34449",
+    "name": "Mounted skin (Dawson Rowley's Cincinnati Auk), identified as the last female killed on Eldey in 1844",
+    "catalogue": "B34449",
+    "sequence_data": [
+     {
+      "kind": "run",
+      "id": "SRR32453835",
+      "voucher": "B34449",
+      "bioproject": "PRJNA1226911",
+      "size_mb": 4501,
+      "strategy": "WGS"
+     }
+    ]
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "MK103_FunkIsland",
+   "MK104_Sweden",
+   "MK106_Sweden",
+   "MK108_Sweden",
+   "MK10_Scotland",
+   "MK110_Sweden",
+   "MK115_Norway",
+   "MK116_Norway",
+   "MK121_Norway",
+   "MK122_Norway",
+   "MK125_FunkIsland",
+   "MK130_FunkIsland",
+   "MK133_Oldenburg",
+   "MK134_Bremen",
+   "MK136_LA",
+   "MK138_Kiel",
+   "MK15_Scotland",
+   "MK21_Scotland",
+   "MK25_Scotland",
+   "MK28_England",
+   "MK38_Spain",
+   "MK40_Spain",
+   "MK46_FunkIsland",
+   "MK47_FunkIsland",
+   "MK48_Norway",
+   "MK49_Norway",
+   "MK50_Iceland",
+   "MK51_Greenland",
+   "MK72_Holland",
+   "MK73_Holland",
+   "MK74_FunkIsland",
+   "MK75_FunkIsland",
+   "MK76_FunkIsland",
+   "MK78_FunkIsland",
+   "MK82_FunkIsland",
+   "MK83_FunkIsland",
+   "MK84_FunkIsland",
+   "MK86_FunkIsland",
+   "MK91_FunkIsland",
+   "NHMO-BI-77944"
+  ]
+ },
+ "aurochs": {
+  "atlas_specimens": [
+   {
+    "specimen": "last-bull-horn",
+    "name": "Hunting horn, by its inscription made from the horn of the last aurochs bull, shot in Poland in 1620",
+    "catalogue": "11570_LRK",
+    "sequence_data": []
+   },
+   {
+    "specimen": "sofia-horn-core",
+    "name": "Proximal third of a horn-core with axe cut-marks, from Exarch Joseph Street 35, Sofia",
+    "catalogue": null,
+    "sequence_data": []
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "9095-F4459",
+   "AG031",
+   "ALB2",
+   "ALB4",
+   "ALL1",
+   "AUR1_CHWF",
+   "AUR2_TP65",
+   "AUR3_NORF",
+   "AUR4_CPC98",
+   "Au-It1",
+   "Au-It10",
+   "Au-It11",
+   "Au-It12",
+   "Au-It13",
+   "Au-It14",
+   "Au-It15",
+   "Au-It16",
+   "Au-It17",
+   "Au-It18",
+   "Au-It19",
+   "Au-It2",
+   "Au-It3",
+   "Au-It4",
+   "Au-It5",
+   "Au-It6",
+   "Au-It7",
+   "Au-It8",
+   "Au-It9",
+   "BICHM1",
+   "BICHM2",
+   "Bal343",
+   "Bp_CL_9100BP_1",
+   "Bp_CL_9100BP_2",
+   "Bp_CL_9100BP_3",
+   "CADG442",
+   "CADG444",
+   "CADG445",
+   "CADG446",
+   "CADG599",
+   "CADG603",
+   "CADG607",
+   "CADG609",
+   "CADG613",
+   "CADG634",
+   "CADG635",
+   "CADG681",
+   "CADG731",
+   "CAT1",
+   "CHWF",
+   "CPC-02",
+   "CPC-03",
+   "CPC-04",
+   "CPC-05",
+   "CPC-06",
+   "CPC-07",
+   "CPC-08",
+   "CPC-10",
+   "CPC-11",
+   "CPC-12",
+   "CPC-13",
+   "CPC-14",
+   "CPC03",
+   "CPC05",
+   "CPC06",
+   "CPC07",
+   "CPC08",
+   "CPC11",
+   "CPC12",
+   "CPC13",
+   "CPC14",
+   "CPC98",
+   "ChM32",
+   "D740",
+   "DK31",
+   "EIL04",
+   "EIL05",
+   "EIL06",
+   "EIL14",
+   "EIL4",
+   "EIL6",
+   "ETI1",
+   "GL411",
+   "GL412",
+   "GL413",
+   "GL418",
+   "H1",
+   "H3",
+   "H5",
+   "HAL1",
+   "HH01C",
+   "HH02C",
+   "HH03C",
+   "HH04C",
+   "HH05C",
+   "HH08C",
+   "HH09C",
+   "HH10C",
+   "HH15C",
+   "HH16C",
+   "HT01",
+   "HT02",
+   "HT03",
+   "HT04",
+   "HT06",
+   "HT07",
+   "HT08",
+   "HT09",
+   "HT10",
+   "HT11",
+   "HT12",
+   "HT13",
+   "HT14",
+   "HT15",
+   "HT16",
+   "HT17",
+   "HT20",
+   "HT22",
+   "HT23",
+   "HT24",
+   "HT27",
+   "HT28",
+   "HT30",
+   "Horn_10537",
+   "Horn_10543",
+   "Horn_CMLIX",
+   "Hun-BPr",
+   "IRN02",
+   "LJU3",
+   "MP2",
+   "MP341",
+   "MP342",
+   "MP344",
+   "NES1",
+   "NES2",
+   "NORF",
+   "Nes3",
+   "Nes7",
+   "PAR1",
+   "PVL04",
+   "Pre33",
+   "ROS01",
+   "ROS02",
+   "ROS03",
+   "ROS04",
+   "ROS05",
+   "ROS07",
+   "ROS10",
+   "ROS11",
+   "ROS12",
+   "ROU6",
+   "RUF4",
+   "SCEN006",
+   "SCEN008",
+   "SCEN011",
+   "SVO3",
+   "SZE2",
+   "Syria17",
+   "TP65",
+   "missing"
+  ]
+ },
+ "bluebuck": {
+  "atlas_specimens": [
+   {
+    "specimen": "nrm-590107",
+    "name": "Mounted skin (subadult male)",
+    "catalogue": "NRM 590107",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "MW222233.1",
+      "voucher": "NRM 590107",
+      "length": 16514,
+      "study": "Identifying the true number of specimens of the extinct blue antelope (Hippotragus leucophaeus)"
+     },
+     {
+      "kind": "run",
+      "id": "SRR18753915",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA776140",
+      "size_mb": 54541,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR18936629",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA776140",
+      "size_mb": 10398,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR18936630",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA776140",
+      "size_mb": 11813,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR18936631",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA776140",
+      "size_mb": 5935,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324702",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA776136",
+      "size_mb": 420,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324703",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA776136",
+      "size_mb": 79,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014091",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 1209,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014092",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 73736,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014093",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 9174,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014094",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 33313,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014095",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 3635,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014096",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 74120,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014097",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 8293,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014098",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 331,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014099",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 74449,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014100",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 67909,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014101",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 7129,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014102",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 408,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014103",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 0,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014104",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 8547,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014105",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 438,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014106",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 63461,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014107",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 6470,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014108",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 0,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014109",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 8251,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014110",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 7368,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR24014111",
+      "voucher": "NRM590107",
+      "bioproject": "PRJNA950236",
+      "size_mb": 10303,
+      "strategy": "WGS"
+     }
+    ]
+   },
+   {
+    "specimen": "nmw-st-715",
+    "name": "Mounted skin (the only known female)",
+    "catalogue": "NMW ST 715",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "OQ587912.1",
+      "voucher": "NMW ST 715",
+      "length": 16515,
+      "study": "Assessing the identity of rare historical museum specimens of the extinct blue antelope (Hippotragus leucophaeus) using an ancient DNA approach"
+     },
+     {
+      "kind": "sequence",
+      "id": "MW228401.1",
+      "voucher": "NMW ST 715",
+      "length": 16515,
+      "study": "Identifying the true number of specimens of the extinct blue antelope (Hippotragus leucophaeus)"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324682",
+      "voucher": "NMW ST 715",
+      "bioproject": "PRJNA776136",
+      "size_mb": 497,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324683",
+      "voucher": "NMW ST 715",
+      "bioproject": "PRJNA776136",
+      "size_mb": 201,
+      "strategy": "Targeted-Capture"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324684",
+      "voucher": "NMW ST 715",
+      "bioproject": "PRJNA776136",
+      "size_mb": 57,
+      "strategy": "Targeted-Capture"
+     },
+     {
+      "kind": "run",
+      "id": "SRR23707136",
+      "voucher": "NMW ST 715",
+      "bioproject": "PRJNA910172",
+      "size_mb": 110,
+      "strategy": "Targeted-Capture"
+     }
+    ]
+   },
+   {
+    "specimen": "rmnh-mam-20681a",
+    "name": "Premaxilla and mandible fragments",
+    "catalogue": "RMNH.MAM.20681.a",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "OQ587913.1",
+      "voucher": "RMNH.MAM.20681.a",
+      "length": 16515,
+      "study": "Assessing the identity of rare historical museum specimens of the extinct blue antelope (Hippotragus leucophaeus) using an ancient DNA approach"
+     },
+     {
+      "kind": "sequence",
+      "id": "MW228402.1",
+      "voucher": "RMNH.MAM.20681.a",
+      "length": 16514,
+      "study": "Identifying the true number of specimens of the extinct blue antelope (Hippotragus leucophaeus)"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324681",
+      "voucher": "RMNH.MAM.20681.a",
+      "bioproject": "PRJNA776136",
+      "size_mb": 178,
+      "strategy": "Targeted-Capture"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324701",
+      "voucher": "RMNH.MAM.20681.a",
+      "bioproject": "PRJNA776136",
+      "size_mb": 280,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR23707135",
+      "voucher": "RMNH.MAM.20681.a",
+      "bioproject": "PRJNA910172",
+      "size_mb": 106,
+      "strategy": "Targeted-Capture"
+     }
+    ]
+   },
+   {
+    "specimen": "upszmc-78488",
+    "name": "Pair of horns with traces of fur",
+    "catalogue": "UPSZMC 78488",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "MW222234.1",
+      "voucher": "UPSZMC 78488",
+      "length": 16514,
+      "study": "Identifying the true number of specimens of the extinct blue antelope (Hippotragus leucophaeus)"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324685",
+      "voucher": "UPSZMC78488",
+      "bioproject": "PRJNA776136",
+      "size_mb": 80,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324686",
+      "voucher": "UPSZMC78488",
+      "bioproject": "PRJNA776136",
+      "size_mb": 77,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324687",
+      "voucher": "UPSZMC78488",
+      "bioproject": "PRJNA776136",
+      "size_mb": 13,
+      "strategy": "Targeted-Capture"
+     },
+     {
+      "kind": "run",
+      "id": "SRR20324691",
+      "voucher": "UPSZMC78488",
+      "bioproject": "PRJNA776136",
+      "size_mb": 69,
+      "strategy": "Targeted-Capture"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-germ-636e",
+    "name": "Frontlet with horns",
+    "catalogue": "NHMUK GERM 636e",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "OQ587911.1",
+      "voucher": "NHMUK:GERM 636e",
+      "length": 16515,
+      "study": "Assessing the identity of rare historical museum specimens of the extinct blue antelope (Hippotragus leucophaeus) using an ancient DNA approach"
+     },
+     {
+      "kind": "run",
+      "id": "SRR22577645",
+      "voucher": "NHMUK GERM 636e",
+      "bioproject": "PRJNA910172",
+      "size_mb": 226,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR22577646",
+      "voucher": "NHMUK GERM 636e",
+      "bioproject": "PRJNA910172",
+      "size_mb": 182,
+      "strategy": "WGS"
+     }
+    ]
+   },
+   {
+    "specimen": "mnhn-paris-mount",
+    "name": "Mounted skin",
+    "catalogue": "MNHN-ZM-MO-1994-1103",
+    "sequence_data": []
+   },
+   {
+    "specimen": "nbc-rb4-d3",
+    "name": "Deciduous premolar from Nelson Bay Cave",
+    "catalogue": "NBC RB4 D3",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "ON101842.1",
+      "voucher": "NBC RB4 D3",
+      "length": 16514,
+      "study": "Blue turns to grey - Palaeogenomic insights into the evolutionary history and extinction of the blue antelope (Hippotragus leucophaeus)"
+     },
+     {
+      "kind": "run",
+      "id": "SRR18912172",
+      "voucher": "NBC RB4 D3",
+      "bioproject": "PRJNA776140",
+      "size_mb": 996,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR18968074",
+      "voucher": "NBC RB4 D3",
+      "bioproject": "PRJNA776140",
+      "size_mb": 46125,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR19086815",
+      "voucher": "NBC RB4 D3",
+      "bioproject": "PRJNA776140",
+      "size_mb": 46130,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR19086850",
+      "voucher": "NBC RB4 D3",
+      "bioproject": "PRJNA776140",
+      "size_mb": 46130,
+      "strategy": "WGS"
+     },
+     {
+      "kind": "run",
+      "id": "SRR19087237",
+      "voucher": "NBC RB4 D3",
+      "bioproject": "PRJNA776140",
+      "size_mb": 45885,
+      "strategy": "WGS"
+     }
+    ]
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "NMW-St 715 (Natural History Museum, Vienna: specimen number)"
+  ]
+ },
+ "warrah": {
+  "atlas_specimens": [
+   {
+    "specimen": "nhmuk-1837-3-15-47",
+    "name": "Specimen collected by Darwin on East Falkland",
+    "catalogue": "NHMUK 1837.3.15.47",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "GQ485608.1",
+      "voucher": "DAU_NHM_37.3.15.47",
+      "length": 684,
+      "study": "Evolutionary history of the Falklands wolf",
+      "matched_by": "NHM register number with a two-digit year"
+     },
+     {
+      "kind": "sequence",
+      "id": "GQ485612.1",
+      "voucher": "DAU_NHM_37.3.15.47",
+      "length": 1082,
+      "study": "Evolutionary history of the Falklands wolf",
+      "matched_by": "NHM register number with a two-digit year"
+     }
+    ]
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "DAU_ANSP588",
+   "DAU_D.557",
+   "DAU_NHM_69.2.24.3",
+   "Otago Museum: VT2369"
+  ]
+ },
+ "solitaire": {
+  "atlas_specimens": [],
+  "ncbi_vouchers_not_in_atlas": []
+ },
+ "saddle": {
+  "atlas_specimens": [
+   {
+    "specimen": "nmw-1461-vosmaeri-shell",
+    "name": "Shell with horny scutes",
+    "catalogue": "NMW 1461",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "LR697066.1",
+      "voucher": "NMW 1461",
+      "length": 15344,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "mnhn-ra-0-1991-hatchling",
+    "name": "Hatchling preserved in alcohol",
+    "catalogue": "MNHN-RA-0.1991",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "OW244304.1",
+      "voucher": "MNHN-RA-0.1991",
+      "length": 15390,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-2000-53-peltastes",
+    "name": "Subfossil bone, <i>C. peltastes</i>",
+    "catalogue": "NHMUK 2000.53",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "LR697064.1",
+      "voucher": "BMNH 2000.53",
+      "length": 15346,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-2000-51-peltastes",
+    "name": "Subfossil bone, <i>C. peltastes</i>",
+    "catalogue": "NHMUK 2000.51",
+    "sequence_data": []
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "BMNH 1947.3.5.5 Type specimen, The Natural History Museum, London",
+   "BMNH 2000.47",
+   "BMNH 2000.47, The Natural History Museum, London",
+   "BMNH 2000.48",
+   "BMNH 2000.48, The Natural History Museum, London",
+   "BMNH 2000.49",
+   "BMNH 2000.49, The Natural History Museum, London",
+   "BMNH 2000.50, The Natural History Museum, London",
+   "BMNH 2000.51, The Natural History Museum, London",
+   "BMNH 2000.52",
+   "BMNH 2000.52, The Natural History Museum, London",
+   "BMNH 2000.53, The Natural History Museum, London",
+   "BMNH 2000.54",
+   "BMNH 2000.54, The Natural History Museum, London",
+   "BMNH 2000.55",
+   "BMNH 2000.55, The Natural History Museum, London",
+   "BMNH R3991",
+   "BMNH R3992",
+   "BMNH R3992, The Natural History Museum, London",
+   "BMNH R4021",
+   "BMNH R4021, The Natural History Museum, London",
+   "MNHN 1883.558 Museum National d'Histoire Naturelle, Paris",
+   "MNHN 7819 Type specimen, Museum National d'Histoire Naturelle, Paris",
+   "MNHN 7831 Type specimen, Museum National d'Histoire Naturelle, Paris",
+   "MNHN 9374 Type specimen, Museum National d'Histoire Naturelle, Paris",
+   "NHMUK 1876.10.28.4",
+   "NMV 1461, Naturhistorisches Museum, Vienna",
+   "RMNH 6001 Type specimen, Nationaal Natuurhistorisch Museum, Leiden (formerly Rijksmuseum van der Natuurlijke Historie)"
+  ]
+ },
+ "mauritius-tortoises": {
+  "atlas_specimens": [
+   {
+    "specimen": "testudo-schweigeri-holotype",
+    "name": "Holotype shell of <i>Testudo schweigeri</i> (juvenile, with horny scutes)",
+    "catalogue": "NHMUK 1876.10.28.4; BMNH 1947.3.5.5 in the 2001 GenBank record",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "OW244303.1",
+      "voucher": "NHMUK 1876.10.28.4",
+      "length": 15382,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-r3992-triserrata",
+    "name": "Subfossil bone, <i>C. triserrata</i>",
+    "catalogue": "NHMUK R3992",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "LR697065.1",
+      "voucher": "BMNH R3992",
+      "length": 15335,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-r3991",
+    "name": "Subfossil bone catalogued as <i>C. inepta</i>, identified as <i>C. triserrata</i> by Kehlmaier et al. 2019",
+    "catalogue": "NHMUK R3991",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "LR694550.1",
+      "voucher": "BMNH R3991",
+      "length": 1144,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-r4021-inepta",
+    "name": "Subfossil bone, <i>C. inepta</i>",
+    "catalogue": "NHMUK R4021",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "LR697062.1",
+      "voucher": "BMNH R4021",
+      "length": 15348,
+      "study": "Direct Submission"
+     }
+    ]
+   },
+   {
+    "specimen": "nhmuk-2000-55-inepta",
+    "name": "Subfossil bone, <i>C. inepta</i>",
+    "catalogue": "NHMUK 2000.55",
+    "sequence_data": [
+     {
+      "kind": "sequence",
+      "id": "LR697063.1",
+      "voucher": "BMNH 2000.55",
+      "length": 15348,
+      "study": "Direct Submission"
+     }
+    ]
+   }
+  ],
+  "ncbi_vouchers_not_in_atlas": [
+   "BMNH 1947.3.5.5 Type specimen, The Natural History Museum, London",
+   "BMNH 2000.47",
+   "BMNH 2000.47, The Natural History Museum, London",
+   "BMNH 2000.48",
+   "BMNH 2000.48, The Natural History Museum, London",
+   "BMNH 2000.49",
+   "BMNH 2000.49, The Natural History Museum, London",
+   "BMNH 2000.50, The Natural History Museum, London",
+   "BMNH 2000.51, The Natural History Museum, London",
+   "BMNH 2000.52",
+   "BMNH 2000.52, The Natural History Museum, London",
+   "BMNH 2000.53",
+   "BMNH 2000.53, The Natural History Museum, London",
+   "BMNH 2000.54",
+   "BMNH 2000.54, The Natural History Museum, London",
+   "BMNH 2000.55, The Natural History Museum, London",
+   "BMNH R3992, The Natural History Museum, London",
+   "BMNH R4021, The Natural History Museum, London",
+   "MNHN 1883.558 Museum National d'Histoire Naturelle, Paris",
+   "MNHN 7819 Type specimen, Museum National d'Histoire Naturelle, Paris",
+   "MNHN 7831 Type specimen, Museum National d'Histoire Naturelle, Paris",
+   "MNHN 9374 Type specimen, Museum National d'Histoire Naturelle, Paris",
+   "MNHN-RA-0.1991",
+   "NMV 1461, Naturhistorisches Museum, Vienna",
+   "NMW 1461",
+   "RMNH 6001 Type specimen, Nationaal Natuurhistorisch Museum, Leiden (formerly Rijksmuseum van der Natuurlijke Historie)"
+  ]
+ }
+}

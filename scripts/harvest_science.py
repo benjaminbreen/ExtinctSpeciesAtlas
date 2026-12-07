@@ -4,7 +4,8 @@ python3 scripts/harvest_science.py [SPECIES_ID ...] [--since YYYY-MM-DD]
 
 Writes research/science/candidates/<species>.json for triage. Nothing here is published:
 a study reaches the site only when an edited record is added to data/science.json.
-Works are found through OpenAlex (title and abstract search) and datasets through DataCite.
+Works are found through OpenAlex (title and abstract search) and Crossref (bibliographic
+search, which catches works missing from OpenAlex's search index), and datasets through DataCite.
 Set OPENALEX_API_KEY to use a personal OpenAlex key instead of the shared anonymous budget.
 """
 import argparse
@@ -28,6 +29,8 @@ SKIP_TYPES = {'paratext', 'erratum', 'retraction', 'editorial', 'letter', 'peer-
 # GBIF occurrence downloads are per-user query exports; DiSSCo issues one DOI per specimen.
 NOISE_PREFIXES = ('10.15468/dl.',)
 SPECIMEN_PREFIXES = ('10.3535/',)
+# ResearchHub posts that advertise downloads of other works.
+SPAM_PREFIXES = ('10.55277/researchhub',)
 
 
 def get(url):
@@ -88,6 +91,47 @@ def openalex(term, since, max_pages=5):
         params['page'] += 1
 
 
+# Crossref record types that are research publications.
+CROSSREF_TYPES = {'journal-article', 'posted-content', 'book-chapter', 'proceedings-article', 'monograph', 'report'}
+
+
+def crossref(term, since, rows=200):
+    """Crossref title search, kept only when every word of the term appears in the title or
+    abstract, since Crossref ranks loosely related records. Crossref does not stem, so a
+    common name is also searched in the plural ('great auks')."""
+    phrase = term.strip('"')
+    words = re.findall(r'\w+', phrase.lower())
+    seen = set()
+    for query in dict.fromkeys((phrase, phrase + 's')):
+        params = {'query.title': query, 'filter': f'from-pub-date:{since}', 'rows': rows,
+                  'select': 'DOI,title,type,issued,container-title,author,abstract'}
+        page = get('https://api.crossref.org/works?' + urllib.parse.urlencode(params))
+        for item in page['message']['items']:
+            doi = doi_key(item.get('DOI'))
+            if item.get('type') not in CROSSREF_TYPES or doi in seen or (doi or '').startswith(SPAM_PREFIXES):
+                continue
+            seen.add(doi)
+            title = re.sub(r'<[^>]+>', '', ' '.join(item.get('title') or []))
+            summary = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', item.get('abstract') or '')).strip()
+            if not all(re.search(r'\b' + re.escape(w), (title + ' ' + summary).lower()) for w in words):
+                continue
+            parts = (item.get('issued') or {}).get('date-parts') or [[None]]
+            yield {
+                'doi': doi,
+                'openalex': None,
+                'title': title,
+                'year': parts[0][0],
+                'date': '-'.join(str(x) for x in parts[0] if x),
+                'type': item.get('type'),
+                'venue': ' '.join(item.get('container-title') or []) or None,
+                'authors': [' '.join(filter(None, (a.get('given'), a.get('family')))) for a in item.get('author', [])],
+                'open_access_url': None,
+                'cited_by': None,
+                'abstract': summary,
+                'found_by': [f'crossref: {term}'],
+            }
+
+
 def datacite(term, since):
     params = {'query': term, 'resource-type-id': 'dataset', 'page[size]': 100,
               'query-fields': 'titles.title,descriptions.description,subjects.subject'}
@@ -118,6 +162,9 @@ def merge(rows):
         key = re.sub(r'\.v\d+$', '', row['doi'] or '') or row.get('openalex') or row['title'].lower()
         if key in merged:
             merged[key]['found_by'] = sorted(set(merged[key]['found_by']) | set(row['found_by']))
+            for field, value in row.items():  # fill gaps in a Crossref row from OpenAlex, and the reverse
+                if not merged[key].get(field) and value:
+                    merged[key][field] = value
         else:
             merged[key] = row
     return merged
@@ -135,6 +182,7 @@ def harvest(species_id, config, since):
     for term in config['terms']:
         print(f'{species_id}: {term}', file=sys.stderr)
         works.extend(openalex(term, since, config.get('max_pages', 5)))
+        works.extend(crossref(term, since))
         datasets.extend(datacite(term, since))
 
     def status(row):

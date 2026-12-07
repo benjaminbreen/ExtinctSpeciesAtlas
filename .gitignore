@@ -20,3 +20,6 @@ __pycache__/
 
 # Literature-search output; regenerate with scripts/harvest_science.py
 research/science/candidates/
+
+# Downloaded sequence data and metadata; regenerate with research/genomics/fetch_ncbi.py
+research/genomics/data/
