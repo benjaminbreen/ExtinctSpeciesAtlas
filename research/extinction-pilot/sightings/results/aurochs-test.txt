@@ -1,0 +1,5 @@
+Known end: the last cow died about 1627 (1630 lustration: three years earlier); first year gone about 1627-28.
+
+All Jaktorow records, with the 1630 inspection: occasion model 1635 (1621-1698), P(alive after 1630) 0.52; OLE 1635 (1621-1703); Solow 1993 upper 1666
+All Jaktorow records, without 1630: occasion model 1663 (1623-1699), P(alive after 1630) 0.89; OLE 1635 (1621-1703); Solow 1993 upper 1666
+Inspections only (1564, 1599, 1602, 1620), with 1630: occasion model 1660 (1622-1699), P(alive after 1630) 0.77; OLE 1644 (1622-2573); Solow 1993 upper 1716

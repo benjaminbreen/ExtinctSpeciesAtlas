@@ -1,0 +1,106 @@
+[
+ {
+  "reading": "G1. all regions; certain and probable finds",
+  "searches": 40,
+  "detections": 43,
+  "last_certain": 1844,
+  "occasion_model": {
+   "median": 1853,
+   "lower": 1845,
+   "upper": 1890,
+   "mode": 1849,
+   "b_weights": {
+    "0.0": 0.0108,
+    "0.5": 0.8396,
+    "1.0": 0.1489,
+    "2.0": 0.0006,
+    "4.0": 0.0
+   }
+  },
+  "p_extant_1662": 0.9999999999999997,
+  "p_extant_1680": 0.9999999999999997,
+  "ole": {
+   "estimate": 1845.5,
+   "lower": 1844.1,
+   "upper": 1851.6
+  }
+ },
+ {
+  "reading": "G2. G1 + the seven contested claims after 1844, each genuine w.p. 0.5",
+  "searches": 37,
+  "detections": 43,
+  "last_certain": 1844,
+  "occasion_model": {
+   "median": 1855,
+   "lower": 1846,
+   "upper": 1894,
+   "mode": 1854,
+   "b_weights": {
+    "0.0": 0.0094,
+    "0.5": 0.7977,
+    "1.0": 0.1924,
+    "2.0": 0.0005,
+    "4.0": 0.0
+   }
+  },
+  "p_extant_1662": 0.9999999999999999,
+  "p_extant_1680": 0.9999999999999999,
+  "ole": {
+   "estimate": 1845.5,
+   "lower": 1844.1,
+   "upper": 1851.6
+  }
+ },
+ {
+  "reading": "G3. G1 + the 1852 Grand Banks sighting as genuine (as in Thomas et al. 2019)",
+  "searches": 39,
+  "detections": 44,
+  "last_certain": 1852,
+  "occasion_model": {
+   "median": 1860,
+   "lower": 1853,
+   "upper": 1897,
+   "mode": 1855,
+   "b_weights": {
+    "0.0": 0.0013,
+    "0.5": 0.6636,
+    "1.0": 0.3344,
+    "2.0": 0.0007,
+    "4.0": 0.0
+   }
+  },
+  "p_extant_1662": 1.0,
+  "p_extant_1680": 1.0,
+  "ole": {
+   "estimate": 1859.1,
+   "lower": 1853.6,
+   "upper": 1886.8
+  }
+ },
+ {
+  "reading": "G4. Iceland only; certain and probable finds",
+  "searches": 11,
+  "detections": 24,
+  "last_certain": 1844,
+  "occasion_model": {
+   "median": 1857,
+   "lower": 1845,
+   "upper": 1898,
+   "mode": 1846,
+   "b_weights": {
+    "0.0": 0.5406,
+    "0.5": 0.4186,
+    "1.0": 0.0408,
+    "2.0": 0.0,
+    "4.0": 0.0
+   }
+  },
+  "p_extant_1662": 1.0,
+  "p_extant_1680": 1.0,
+  "ole": {
+   "estimate": 1846.1,
+   "lower": 1844.1,
+   "upper": 1854.5
+  }
+ }
+]

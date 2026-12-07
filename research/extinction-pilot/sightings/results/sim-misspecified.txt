@@ -1,0 +1,40 @@
+
+constant  b_true=1 {'hetero': 0.5, 'shape': 'step'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.69  median error   +3.4  upper bound before truth 0.04
+  Solow 1993                   coverage 0.64  median error   -1.9  upper bound before truth 0.36
+  Occasion model, b averaged   coverage 0.94  median error   +0.5  upper bound before truth 0.06
+
+constant  b_true=1 {'hetero': 0.5, 'shape': 'power'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.85  median error   -1.7  upper bound before truth 0.08
+  Solow 1993                   coverage 0.38  median error   -8.0  upper bound before truth 0.62
+  Occasion model, b averaged   coverage 0.94  median error   +7.5  upper bound before truth 0.00
+
+falling   b_true=1 {'hetero': 0.5, 'shape': 'step'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.57  median error   +3.4  upper bound before truth 0.12
+  Solow 1993                   coverage 0.46  median error   -4.0  upper bound before truth 0.54
+  Occasion model, b averaged   coverage 0.82  median error   +2.5  upper bound before truth 0.16
+
+falling   b_true=1 {'hetero': 0.5, 'shape': 'power'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.81  median error   -2.5  upper bound before truth 0.09
+  Solow 1993                   coverage 0.19  median error  -10.1  upper bound before truth 0.81
+  Occasion model, b averaged   coverage 0.96  median error  +15.5  upper bound before truth 0.00
+
+rising    b_true=1 {'hetero': 0.5, 'shape': 'step'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.78  median error   +2.6  upper bound before truth 0.02
+  Solow 1993                   coverage 0.85  median error   -0.5  upper bound before truth 0.15
+  Occasion model, b averaged   coverage 0.95  median error   +1.5  upper bound before truth 0.05
+
+rising    b_true=1 {'hetero': 0.5, 'shape': 'power'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.86  median error   -1.2  upper bound before truth 0.06
+  Solow 1993                   coverage 0.58  median error   -5.3  upper bound before truth 0.41
+  Occasion model, b averaged   coverage 0.98  median error   +4.5  upper bound before truth 0.00
+
+gap       b_true=1 {'hetero': 0.5, 'shape': 'step'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.42  median error   +8.2  upper bound before truth 0.11
+  Solow 1993                   coverage 0.68  median error   -1.6  upper bound before truth 0.33
+  Occasion model, b averaged   coverage 0.88  median error   +0.5  upper bound before truth 0.12
+
+gap       b_true=1 {'hetero': 0.5, 'shape': 'power'}  (records with >=5 sightings: 200)
+  OLE                          coverage 0.31  median error  -17.9  upper bound before truth 0.42
+  Solow 1993                   coverage 0.40  median error  -23.0  upper bound before truth 0.60
+  Occasion model, b averaged   coverage 0.96  median error   -0.5  upper bound before truth 0.01

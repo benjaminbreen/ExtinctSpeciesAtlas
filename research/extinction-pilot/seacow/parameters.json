@@ -1,0 +1,919 @@
+{
+ "_about": {
+  "compiled": "2026-12-07",
+  "notes": "Values quoted from the cited sources unless 'derived' or 'inference' is set. Pages are journal pagination. See findings/verification/seacow-literature.md for context.",
+  "raw_copies": "research/extinction-pilot/data/raw/scholarship/seacow/"
+ },
+ "turvey_risley_2006": {
+  "source": "Turvey & Risley 2006, Biol. Lett. 2: 94-97, doi:10.1098/rsbl.2005.0415",
+  "read_status": "main text read; electronic supplementary material (sensitivity analysis, remaining parameters) could not be read",
+  "software": {
+   "value": "VORTEX 9.42",
+   "page": 95
+  },
+  "iterations": {
+   "value": 10000,
+   "page": 95
+  },
+  "initial_population": {
+   "base": 1500,
+   "alternatives": [
+    2000,
+    2900
+   ],
+   "page": "94-96",
+   "note": "1500 attributed to Stejneger 1887 (<=1500); 2000 to Domning 1978 and Anderson & Domning 2002; 2900 is the minimum the model needs to persist to 1768"
+  },
+  "life_expectancy_years": {
+   "value": 90,
+   "page": 95
+  },
+  "annual_mortality_by_age": {
+   "page": 95,
+   "sd": "half the rate",
+   "values": [
+    {
+     "ages": "0-1",
+     "mortality": 0.1
+    },
+    {
+     "ages": "1-2",
+     "mortality": 0.05
+    },
+    {
+     "ages": "2-10",
+     "mortality": 0.03
+    },
+    {
+     "ages": "10-16",
+     "mortality": 0.025
+    },
+    {
+     "ages": "17+",
+     "mortality": 0.0137
+    }
+   ]
+  },
+  "calves_per_birth": {
+   "value": 1,
+   "page": 95
+  },
+  "life_history_source": {
+   "value": "Anderson 2002, J. Mammal. Evol. 9: 55-98, range mid-points",
+   "page": 95
+  },
+  "parameters_in_unread_supplement": [
+   "age at first reproduction",
+   "interbirth interval (gamma)",
+   "density-dependence adjustment alpha",
+   "carrying capacity K",
+   "sex ratio / mating system",
+   "environmental variation and catastrophes other than hunting"
+  ],
+  "density_dependence": {
+   "formula": "B = 100/gamma - (100/gamma - alpha)*(N/K)^2",
+   "page": 95,
+   "note": "B percent breeding per year; alpha chosen so unhunted population equilibrates at K"
+  },
+  "hunting_implementation": {
+   "value": "survival-only catastrophe per scenario; after historical data, mean rate continued until extinction",
+   "page": 95
+  },
+  "kill_estimation": {
+   "stated_basics": {
+    "men_per_sea_cow_per_month": 33,
+    "wastage_factor": 5,
+    "provisioning": "meat stored for onward voyages 'of at least 12 months'",
+    "page": 94
+   },
+   "reconstructed_rule": "estimated_hunted = ceil(5 * men * (months + 24*provisioning) / 33)",
+   "reconstructed_rule_status": "derived: reproduces all 19 rows of Table 1 exactly and the 47.15 and 24.95 means; implies 24 months of provisioning, not 12",
+   "nature": "modelled consumption from crew size and stay, not counted kills",
+   "table1_page": 95,
+   "table1_source": "Stejneger 1887 as tabulated by Turvey & Risley",
+   "voyages": [
+    {
+     "year": 1743,
+     "men": 30,
+     "months": 8,
+     "provisioning": false,
+     "estimated_hunted": 37,
+     "no_wastage": 8,
+     "no_provisioning_wasteful": 37
+    },
+    {
+     "year": 1745,
+     "men": 30,
+     "months": 12,
+     "provisioning": true,
+     "estimated_hunted": 164,
+     "no_wastage": 33,
+     "no_provisioning_wasteful": 55
+    },
+    {
+     "year": 1747,
+     "men": 50,
+     "months": 9,
+     "provisioning": true,
+     "estimated_hunted": 250,
+     "no_wastage": 50,
+     "no_provisioning_wasteful": 69
+    },
+    {
+     "year": 1748,
+     "men": 30,
+     "months": 11,
+     "provisioning": false,
+     "estimated_hunted": 50,
+     "no_wastage": 10,
+     "no_provisioning_wasteful": 50
+    },
+    {
+     "year": 1749,
+     "men": 50,
+     "months": 8.5,
+     "provisioning": true,
+     "estimated_hunted": 247,
+     "no_wastage": 50,
+     "no_provisioning_wasteful": 65
+    },
+    {
+     "year": 1751,
+     "men": 26,
+     "months": 16,
+     "provisioning": true,
+     "estimated_hunted": 158,
+     "no_wastage": 32,
+     "no_provisioning_wasteful": 64
+    },
+    {
+     "year": 1753,
+     "men": 34,
+     "months": 10,
+     "provisioning": false,
+     "estimated_hunted": 52,
+     "no_wastage": 11,
+     "no_provisioning_wasteful": 52
+    },
+    {
+     "year": 1754,
+     "men": 30,
+     "months": 8,
+     "provisioning": true,
+     "estimated_hunted": 146,
+     "no_wastage": 30,
+     "no_provisioning_wasteful": 37
+    },
+    {
+     "year": 1754,
+     "men": 40,
+     "months": 8,
+     "provisioning": true,
+     "estimated_hunted": 194,
+     "no_wastage": 39,
+     "no_provisioning_wasteful": 49
+    },
+    {
+     "year": 1754,
+     "men": 30,
+     "months": 9.5,
+     "provisioning": false,
+     "estimated_hunted": 44,
+     "no_wastage": 9,
+     "no_provisioning_wasteful": 44
+    },
+    {
+     "year": 1754,
+     "men": 33,
+     "months": 6,
+     "provisioning": true,
+     "estimated_hunted": 150,
+     "no_wastage": 30,
+     "no_provisioning_wasteful": 30
+    },
+    {
+     "year": 1755,
+     "men": 4,
+     "months": 12,
+     "provisioning": false,
+     "estimated_hunted": 8,
+     "no_wastage": 2,
+     "no_provisioning_wasteful": 8
+    },
+    {
+     "year": 1756,
+     "men": 34,
+     "months": 8,
+     "provisioning": false,
+     "estimated_hunted": 42,
+     "no_wastage": 9,
+     "no_provisioning_wasteful": 42
+    },
+    {
+     "year": 1756,
+     "men": 38,
+     "months": 9,
+     "provisioning": true,
+     "estimated_hunted": 190,
+     "no_wastage": 38,
+     "no_provisioning_wasteful": 52
+    },
+    {
+     "year": 1757,
+     "men": 39,
+     "months": 8,
+     "provisioning": true,
+     "estimated_hunted": 190,
+     "no_wastage": 38,
+     "no_provisioning_wasteful": 48
+    },
+    {
+     "year": 1758,
+     "men": 45,
+     "months": 9.5,
+     "provisioning": false,
+     "estimated_hunted": 65,
+     "no_wastage": 13,
+     "no_provisioning_wasteful": 65
+    },
+    {
+     "year": 1760,
+     "men": 38,
+     "months": 8.5,
+     "provisioning": true,
+     "estimated_hunted": 188,
+     "no_wastage": 38,
+     "no_provisioning_wasteful": 49
+    },
+    {
+     "year": 1762,
+     "men": 45,
+     "months": 9.5,
+     "provisioning": true,
+     "estimated_hunted": 229,
+     "no_wastage": 46,
+     "no_provisioning_wasteful": 65
+    },
+    {
+     "year": 1762,
+     "men": 45,
+     "months": 9,
+     "provisioning": false,
+     "estimated_hunted": 62,
+     "no_wastage": 13,
+     "no_provisioning_wasteful": 62
+    }
+   ],
+   "total_estimated_hunted": 2466,
+   "years_averaged": 20
+  },
+  "results": {
+   "r_max": {
+    "value": 0.0135,
+    "page": 95
+   },
+   "dugong_r_max_scaled_range": {
+    "value": [
+     0.0053,
+     0.034
+    ],
+    "page": 95
+   },
+   "max_sustainable_catch_per_year": {
+    "value": 17,
+    "criterion": "P(extinction after 100 yr) <= 0.1",
+    "page": 95
+   },
+   "mean_annual_hunt": {
+    "historical": 123.3,
+    "no_provisioning": 47.15,
+    "no_wastage": 24.95,
+    "page": 95
+   },
+   "multiple_of_sustainable": {
+    "historical": 7.25,
+    "no_provisioning": 2.77,
+    "no_wastage": 1.47,
+    "page": 95
+   },
+   "median_extinction_year": [
+    {
+     "N0": 1500,
+     "regime": "historical",
+     "median": 1756,
+     "ci95": [
+      1754,
+      1757
+     ]
+    },
+    {
+     "N0": 1500,
+     "regime": "no provisioning",
+     "median": 1778,
+     "ci95": [
+      1770,
+      1786
+     ]
+    },
+    {
+     "N0": 1500,
+     "regime": "no wastage",
+     "median": 1817,
+     "ci95": [
+      1799,
+      1841
+     ]
+    },
+    {
+     "N0": 2000,
+     "regime": "historical",
+     "median": 1760,
+     "ci95": [
+      1756,
+      1763
+     ]
+    },
+    {
+     "N0": 2900,
+     "regime": "historical",
+     "note": "minimum N0 to persist until 1768"
+    }
+   ],
+   "pages": "95-96",
+   "sensitivity": "most variation in extinction date explained by initial population (as summarized in main text, p. 96)"
+  }
+ },
+ "estes_burdin_doak_2016": {
+  "source": "Estes, Burdin & Doak 2016, PNAS 113: 880-885, doi:10.1073/pnas.1502552112 (eScholarship copy)",
+  "sea_otters_harvested_commander_islands": {
+   "value": 8226,
+   "after_1753": 25,
+   "page": 882
+  },
+  "sea_otter_decline_assumption": {
+   "value": "exponential from maximum density 1743 to extinction 1753",
+   "page": 882
+  },
+  "kelp_phase_shift_lag_years_analogue": {
+   "value": [
+    5,
+    8
+   ],
+   "place": "Adak/Amchitka 1990s",
+   "page": 882
+  },
+  "estimated_kelp_collapse_year": {
+   "value": 1750,
+   "page": 882
+  },
+  "starting_population": {
+   "value": 1500,
+   "year": 1750,
+   "page": 883
+  },
+  "life_histories": {
+   "value": "100 random Turvey & Risley versions + 36 Heinsohn et al. 2004 combinations; interbirth interval adjusted to lambda = 1; text says 236 descriptions",
+   "page": 885
+  },
+  "starvation_annual_survival": {
+   "base": [
+    0.041,
+    0.147,
+    0.501,
+    0.274
+   ],
+   "half_mortality": [
+    0.52,
+    0.573,
+    0.751,
+    0.637
+   ],
+   "reproduction": "stopped",
+   "page": 885,
+   "derivation": "dugong counts after seagrass loss (Preen & Marsh): 1753 -> 71 and 257; 2206 -> 1106 and 604"
+  },
+  "results": {
+   "mean_survivors_1768": 1,
+   "median_survivors_1768": 0,
+   "max_survivors_1768": 6,
+   "starvation_mortality_for_median_1_survivor": 0.31,
+   "emigration": "not modelled",
+   "page": 883
+  }
+ },
+ "genomics": {
+  "sharko_2021": {
+   "source": "Sharko et al. 2021, Nat. Commun. 12: 2215, doi:10.1038/s41467-021-22567-5",
+   "specimen": {
+    "id": "Ber/07/Yk-1 petrous bone",
+    "place": "Bering Island",
+    "holder": "Museum of the World Ocean, Kaliningrad",
+    "date": "not dated; assumed 1760s from preservation; no radiocarbon date",
+    "sex": "female (chrX/chr8 = 1.03); peer-review response says male"
+   },
+   "coverage": {
+    "de_novo_assembly": 25.4,
+    "mapped_to_manatee": 10.8,
+    "note": "10.8x from peer review file"
+   },
+   "accessions": [
+    "PRJNA484555",
+    "MT495612"
+   ],
+   "heterozygosity_per_kb": {
+    "value": 1.19,
+    "ci": [
+     1.18,
+     1.19
+    ],
+    "method": "mlRho theta",
+    "table": "Supplementary Table 4"
+   },
+   "comparators_heterozygosity_per_kb": {
+    "wrangel_mammoth": 1.03,
+    "oimyakon_mammoth": 1.25,
+    "dugong": 2.19,
+    "narwhal": 0.49,
+    "polar_bear": 0.435,
+    "walrus": 0.634,
+    "beluga": 0.962
+   },
+   "roh": null,
+   "inbreeding_F": null,
+   "genetic_load": null,
+   "variants_vs_manatee": {
+    "high_impact": 8514,
+    "moderate_impact": 30956
+   },
+   "psmc": {
+    "generation_time_years": 27,
+    "mutation_rate": "1.19e-09 (Supp. Table 10; numerically equal to heterozygosity value; possible error)",
+    "output_units": "scaled only (4*mu*Ne*1e3 vs 2*mu*T), Fig. 1D",
+    "bottleneck_bottom": "~400 kya",
+    "recent_resolution": "none for past millennia (authors' statement)"
+   },
+   "ne_or_census_near_1741": {
+    "value": null,
+    "text_census": "around 2000 animals (cited to Steller in Jordan 1899)"
+   },
+   "claim": "began going extinct before Paleolithic humans arrived (>=25,000-30,000 years ago); population 'possibly ... on the verge of extinction' in 1741"
+  },
+  "le_duc_2022": {
+   "source": "Le Duc et al. 2022, Sci. Adv. 8: eabl6496, doi:10.1126/sciadv.abl6496",
+   "accessions": [
+    "PRJEB43951",
+    "PRJEB43952 (dugong)"
+   ],
+   "individuals": [
+    {
+     "id": "SC16.JK043",
+     "c14_bp": "1380+-20",
+     "coverage": 2.28
+    },
+    {
+     "id": "SC16.JK044",
+     "c14_bp": "1250+-15",
+     "coverage": 1.97
+    },
+    {
+     "id": "SC16.JK052",
+     "c14_bp": "1245+-15",
+     "coverage": 2.14
+    },
+    {
+     "id": "SC16.JK057",
+     "c14_bp": "1300+-15",
+     "coverage": 2.28
+    },
+    {
+     "id": "SC16.JK061",
+     "c14_bp": null,
+     "coverage": 3.78
+    },
+    {
+     "id": "SC16.JK064",
+     "c14_bp": "1565+-15",
+     "coverage": 3.38
+    },
+    {
+     "id": "SC16.JK066",
+     "c14_bp": "2205+-15",
+     "coverage": 3.95
+    },
+    {
+     "id": "SC16.JK069",
+     "c14_bp": "1155+-20",
+     "coverage": 2.58
+    },
+    {
+     "id": "SC16.JK070",
+     "c14_bp": "1250+-15",
+     "coverage": 2.69
+    },
+    {
+     "id": "SC16.JK076",
+     "c14_bp": "1300+-15",
+     "coverage": 2.77
+    },
+    {
+     "id": "SNMB N51667",
+     "c14_bp": "1267+-19",
+     "coverage": 15.86,
+     "sex": "female",
+     "note": "Braunschweig museum, donated 1910 by A. Dattan"
+    },
+    {
+     "id": "SC16.JK045",
+     "c14_bp": "1260+-15/1255+-15/1270+-20",
+     "coverage": 15.63,
+     "sex": "female"
+    }
+   ],
+   "provenance": "beach-collected ribs, Commander Islands (2006-2007, A. Burdin); Table S1 and SM1",
+   "dates_note": "uncalibrated 14C years BP; no marine reservoir correction reported; none from 1741-1768",
+   "per_individual_heterozygosity": null,
+   "roh": null,
+   "inbreeding_F": null,
+   "genetic_load": null,
+   "pairwise_differences_per_10kb": {
+    "~15x pair (~1250 BP)": 17,
+    "fig3b_medians_approx": {
+     "1245_vs_1155": 10.5,
+     "1270_vs_1267": 16,
+     "1300_vs_1300": 21,
+     "2205_vs_1565": 22
+    },
+    "note": "Fig. 3B medians read by eye"
+   },
+   "mutation_rate_per_site_per_year": {
+    "value": 2.25e-10,
+    "components": {
+     "dugong_28.6Myr": 2.315e-10,
+     "manatee_41.6Myr": 2.186e-10
+    },
+    "section": "SM4"
+   },
+   "generation_times_tried": [
+    3,
+    5,
+    6,
+    10
+   ],
+   "psmc_ne_approx": {
+    "2_3_Myr": "6-7e4",
+    "~100_kyr": "~1e4",
+    "note": "read from Fig. 3A; resolution lost 10-30 kya"
+   },
+   "census_1741": {
+    "value": 1000,
+    "note": "'general range of a thousand animals', cited to Turvey & Risley 2006"
+   },
+   "habitat_extrapolation": {
+    "bering_habitat_km2": 429,
+    "alaska": 99600,
+    "north_america": 133760,
+    "na_kamchatka_kuriles": 204150,
+    "section": "SM4"
+   },
+   "claims": [
+    "decline for at least 500,000 years",
+    "diversity declining 900-800 years before Steller",
+    "final demise caused directly or indirectly by humans",
+    "population small for many thousands of years"
+   ]
+  },
+  "tian_2024_dugong": {
+   "source": "Tian et al. 2024, Nat. Commun., doi:10.1038/s41467-024-49769-x",
+   "dugong_mean_heterozygosity": 0.00088,
+   "dugong_pi": 0.000879,
+   "moreton_bay_heterozygosity": 0.0014,
+   "okinawa_heterozygosity": 0.000565,
+   "okinawa_roh_gt_1Mb": {
+    "n": 389,
+    "Mb": 934.4,
+    "share": "about one third of genome"
+   },
+   "psmc": "mid-Pleistocene Ne decline to ~400-500 kya in all dugongs, also seen in sea cow"
+  }
+ },
+ "genetics_to_vital_rates": [
+  {
+   "source": "Ralls, Ballou & Templeton 1988, Conserv. Biol. 2: 185-193",
+   "status": "abstract",
+   "parameter": "lethal equivalents, juvenile survival, 40 captive mammal populations",
+   "value": {
+    "mean": 4.6,
+    "median": 3.1,
+    "range": [
+     -1.4,
+     30.3
+    ]
+   },
+   "note": "full-sib or parent-offspring mating raised juvenile mortality by 33%"
+  },
+  {
+   "source": "Kyriazis, Robinson & Lohmueller 2025, TREE 40: 874-884",
+   "status": "read",
+   "parameter": "ID_risk = F_ROH (ROH>=2 Mb) x heterozygosity outside ROH (het/kb)",
+   "value": {
+    "florida_panther": 0.86,
+    "black_robin": 0.6,
+    "isle_royale_wolf": 0.58
+   }
+  },
+  {
+   "source": "Kyriazis, Wayne & Lohmueller 2021, Evol. Lett. 5: 33-47",
+   "status": "read",
+   "parameter": "qualitative",
+   "value": "historically small populations purge strongly deleterious recessives; contraction of large populations raises extinction risk"
+  },
+  {
+   "source": "Robinson et al. 2022, Science 376: 635-639",
+   "status": "abstract",
+   "parameter": "qualitative",
+   "value": "vaquita (~10 left): historical rarity, low segregating deleterious load; recovery possible if bycatch stops"
+  },
+  {
+   "source": "Dehasque et al. 2024, Cell",
+   "status": "abstract",
+   "parameter": "persistence at low diversity",
+   "value": "Wrangel mammoths persisted >200 generations (~6000 yr) after isolation ~10,000 ya"
+  },
+  {
+   "source": "Teixeira & Huber 2021, PNAS 118: e2015096118",
+   "status": "read",
+   "parameter": "qualitative",
+   "value": "no simple general relationship between neutral diversity and extinction risk"
+  },
+  {
+   "source": "O'Grady et al. 2006, Biol. Conserv. 133: 42-51",
+   "status": "could not read",
+   "parameter": "diploid lethal equivalents across life history",
+   "value": null,
+   "note": "commonly cited ~12; unverified"
+  }
+ ],
+ "population_estimates_1741": [
+  {
+   "value": "<=1500",
+   "attributed_to": "Stejneger 1887",
+   "cited_in": "Turvey & Risley 2006, p. 94"
+  },
+  {
+   "value": 2000,
+   "attributed_to": "Domning 1978; Anderson & Domning 2002",
+   "cited_in": "Turvey & Risley 2006, p. 96"
+  },
+  {
+   "value": "around 2000",
+   "attributed_to": "Steller in Jordan 1899",
+   "cited_in": "Sharko et al. 2021, Discussion"
+  },
+  {
+   "value": "general range of a thousand",
+   "attributed_to": "Steller (via Turvey & Risley 2006)",
+   "cited_in": "Le Duc et al. 2022, main text"
+  },
+  {
+   "value": 2900,
+   "attributed_to": "Turvey & Risley 2006 model",
+   "note": "minimum for persistence to 1768 under their hunt estimates"
+  }
+ ],
+ "sirenian_life_history": [
+  {
+   "species": "Hydrodamalis gigas (assumed)",
+   "parameter": "annual mortality by age",
+   "value": "0.10/0.05/0.03/0.025/0.0137 for 0-1/1-2/2-10/10-16/17+",
+   "range": null,
+   "source": "Turvey & Risley 2006, Biol. Lett. 2: 94-97, doi:10.1098/rsbl.2005.0415",
+   "page": "95"
+  },
+  {
+   "species": "Hydrodamalis gigas (assumed)",
+   "parameter": "life expectancy (yr)",
+   "value": 90,
+   "range": null,
+   "source": "Turvey & Risley 2006, Biol. Lett. 2: 94-97, doi:10.1098/rsbl.2005.0415",
+   "page": "95"
+  },
+  {
+   "species": "Hydrodamalis gigas (model output)",
+   "parameter": "r_max",
+   "value": 0.0135,
+   "range": [
+    0.0053,
+    0.034
+   ],
+   "source": "Turvey & Risley 2006, Biol. Lett. 2: 94-97, doi:10.1098/rsbl.2005.0415",
+   "page": "95"
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "pre-reproductive period (yr)",
+   "value": "minimum 9-10",
+   "range": null,
+   "source": "Marsh, Heinsohn & Marsh 1984, Aust. J. Zool. 32: 767-788 (abstract)",
+   "page": "abstract"
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "calving interval (yr)",
+   "value": null,
+   "range": [
+    3,
+    7
+   ],
+   "source": "Marsh, Heinsohn & Marsh 1984 (abstract)",
+   "page": "abstract"
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "gestation (yr)",
+   "value": 1,
+   "range": null,
+   "source": "Marsh, Heinsohn & Marsh 1984 (abstract)",
+   "page": "abstract"
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "lactation (yr)",
+   "value": ">=1.5",
+   "range": null,
+   "source": "Marsh, Heinsohn & Marsh 1984 (abstract)",
+   "page": "abstract"
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "adult survival needed for stationary population",
+   "value": 0.9,
+   "range": null,
+   "source": "Marsh, Heinsohn & Marsh 1984 (abstract)",
+   "page": "abstract"
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "longevity (yr)",
+   "value": 70,
+   "range": null,
+   "source": "Marsh & Sobtzick 2019 (IUCN), cited in Ecol. Evol. 2025 PMC12434184 (secondary)",
+   "page": null
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "generation time (yr)",
+   "value": null,
+   "range": [
+    20,
+    25
+   ],
+   "source": "Marsh & Sobtzick 2019 (~20); Brownell et al. 2019 (22-25), cited in PMC12434184 (secondary)",
+   "page": null
+  },
+  {
+   "species": "Dugong dugon",
+   "parameter": "annual survival after catastrophic seagrass loss",
+   "value": null,
+   "range": [
+    0.041,
+    0.501
+   ],
+   "source": "Preen & Marsh via Estes et al. 2016",
+   "page": "885"
+  },
+  {
+   "species": "Trichechus manatus latirostris",
+   "parameter": "adult survival",
+   "value": null,
+   "range": [
+    0.9729,
+    0.979
+   ],
+   "source": "Runge et al. 2017, USGS SIR 2017-5030, Table 1",
+   "page": "17"
+  },
+  {
+   "species": "Trichechus manatus latirostris",
+   "parameter": "annual breeding probability (females not breeding previous year)",
+   "value": null,
+   "range": [
+    0.307,
+    0.384
+   ],
+   "source": "Runge et al. 2017, Table 1",
+   "page": "17"
+  },
+  {
+   "species": "Trichechus manatus latirostris",
+   "parameter": "density-dependence alpha; beta",
+   "value": {
+    "alpha": 0.25,
+    "beta": 2
+   },
+   "range": {
+    "alpha": [
+     0.15,
+     0.5
+    ],
+    "beta": [
+     1,
+     4
+    ]
+   },
+   "source": "Runge et al. 2017",
+   "page": "9"
+  },
+  {
+   "species": "Trichechus manatus latirostris",
+   "parameter": "PVA growth rate 1976-1991",
+   "value": -0.003,
+   "range": null,
+   "source": "Marmontel, Humphrey & O'Shea 1997, Conserv. Biol. 11: 467-481 (abstract)",
+   "page": "abstract"
+  },
+  {
+   "species": "Sirenia",
+   "parameter": "age at sexual maturity (yr)",
+   "value": null,
+   "range": [
+    3,
+    10
+   ],
+   "source": "Animal Diversity Web, cited in Le Duc et al. 2022 SM4 (secondary)",
+   "page": "SM4"
+  }
+ ],
+ "suggested_model_ranges": {
+  "_status": "inference for use with seacow/model.py; not from any single source",
+  "N0_1741": {
+   "range": [
+    1000,
+    2900
+   ],
+   "basis": "published estimates and Turvey & Risley's persistence threshold"
+  },
+  "s_calf": {
+   "range": [
+    0.85,
+    0.95
+   ],
+   "basis": "Turvey & Risley 0.90; manatee calf survival lower than adult"
+  },
+  "s_adult": {
+   "range": [
+    0.95,
+    0.986
+   ],
+   "basis": "Turvey & Risley 0.97-0.986; Florida manatee 0.973-0.979"
+  },
+  "maturity_years": {
+   "range": [
+    6,
+    10
+   ],
+   "basis": "dugong minimum 9-10; sirenian 3-10; Turvey value unread"
+  },
+  "calving_interval_years": {
+   "range": [
+    2.5,
+    7
+   ],
+   "basis": "manatee ~2.6-3.3 (derived from breeding probability); dugong 3-7"
+  },
+  "max_age": {
+   "range": [
+    60,
+    90
+   ],
+   "basis": "dugong ~70; Turvey & Risley 90"
+  },
+  "struck_and_lost_or_wastage": {
+   "range": [
+    1,
+    5
+   ],
+   "basis": "Turvey & Risley 5 (from Stejneger/Domning report); 1 = no wastage"
+  },
+  "inbreeding_cost": {
+   "range": [
+    0,
+    0.33
+   ],
+   "basis": "0 if purged (Kyriazis 2021; Robinson 2022); 0.33 = full-sib juvenile mortality cost (Ralls 1988). No sea cow F available"
+  }
+ },
+ "joint_kill_genomic_model_exists": {
+  "value": false,
+  "searched": [
+   "Europe PMC (incl. full text)",
+   "Crossref",
+   "Semantic Scholar citations of 4 core papers (151 records)"
+  ],
+  "not_searched": [
+   "OpenAlex (rate-limited)",
+   "Google Scholar",
+   "Russian-language literature",
+   "theses"
+  ]
+ }
+}

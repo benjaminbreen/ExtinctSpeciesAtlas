@@ -1,0 +1,1839 @@
+{
+  "species": "seacow",
+  "area": "Commander Islands (Bering and Copper Islands)",
+  "compiled": "2026-12-07",
+  "scope": "Every party documented in the open sources read as wintering on, visiting, passing, or reporting on Bering or Copper Island from the Bering shipwreck (1741) to 1801, plus later claimed sightings and resident observers to 1883. Voyages that only passed without landing are included with duration 0. Fur-trade summaries that give only fur cargoes (Berkh, Coxe) are recorded as recorded_fauna 'unknown', because sea cows had no fur value and these texts do not describe the islands' animals; 'yes' is used where a source names food animals or lists the islands' animals. No primary source read gives a number of sea cows killed by any party; counts in Stejneger 1887 and Turvey & Risley 2006 are modelled, and are listed as secondary with their row values, never in count.killed. Not covered: Makarova's 1968 voyage list, Polonskii's list, the English Berkh of 1974, Iakovlev's diary and petition, Brandt's Symbolae Sirenologicae, Waxell's full narrative, and the possible Commander calls of fur-seal-heavy voyages of 1774-86 that the sources do not place on the islands. The permanent settlement of Bering Island in the nineteenth century is not entered as occasions.",
+  "occasions": [
+    {
+      "id": "1741-st-peter",
+      "year": 1741,
+      "year_to": 1742,
+      "place": "Bering Island",
+      "party": "Second Kamchatka Expedition, packet boat Sv. Petr, wrecked; Sven Waxell in command after Bering's death (8 Dec 1741); G. W. Steller naturalist",
+      "kind": "wintering",
+      "duration_months": 9,
+      "party_size": 46,
+      "recorded_fauna": "yes",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "No source read gives a number killed or a herd size. Steller: 'tanta ... multitudo', 'in großer Menge und heerdenweise'. First failed attempt with a hook 21 May 1742; successful harpooning from mid-June (Yushin) or late June (Steller); a female killed 12 July; departure 13 August. Provisions on departure: five barrels of salted sea-cow meat (Steller's journal) plus dried sea-cow meat. Weight per animal: about 200 pud (Steller, Khitrov, Waxell); 50-60 pud of meat and more fat (Yushin). Nordenskiöld (1881, II, p. 273) estimated that 'only two animals were required' for the period; this is his inference."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Steller, De bestiis marinis, Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae 2, 1751",
+          "page": "p. 329",
+          "url": "https://archive.org/details/novicommentarii12sssrgoog/page/n363/mode/1up",
+          "quote": "Tanta autem est multitudo horum animalium circa hanc vnicam insulam, quae Kamtschatkae incolis alendis constanter sufficit.",
+          "translation": "So great is the number of these animals around this one island that it suffices continually to feed the inhabitants of Kamchatka. (trans. Claude; the 1899 Miller translation, p. 201, renders the verb as 'would suffice')",
+          "kind": "primary"
+        },
+        {
+          "citation": "Steller, Topographische und physikalische Beschreibung der Beringsinsel, in Pallas (ed.), Neue Nordische Beyträge 2, 1781",
+          "page": "p. 291",
+          "url": "https://archive.org/details/cihm_38272/page/n308/mode/1up",
+          "quote": "Man besserte zu dem Ende gegen Ausgang des Junius das Jollbot ... setzte einen Harpunirer, nebst Steuermann und vier Ruderern darauf ... von welchem das andere Ende am Strande von den übrigen vierzig Mann gehalten wurde.",
+          "translation": "To that end, towards the end of June, they repaired the yawl ... and put in it a harpooner with a steersman and four oarsmen ... the other end [of the line] being held on the beach by the remaining forty men. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Steller, Reise von Kamtschatka nach Amerika, 1793",
+          "page": "p. 129",
+          "url": "https://archive.org/details/11449548bsb/page/n130/mode/1up",
+          "quote": "Unser Seeproviant bestand aus 25 Pud Rockenmehl, fünf Fässern eingesalzenes See-Kuh oder Manati-Fleisch, 2 Pud Erbsen, und ein Faß gesalzen Rindfleisch",
+          "translation": "Our sea provisions consisted of 25 pud of rye flour, five barrels of salted sea-cow or manati meat, 2 pud of peas, and a barrel of salt beef. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Golder, Bering's Voyages, vol. 1, 1922: log book of the St. Peter (Khitrov), with Yushin's journal in the notes",
+          "page": "p. 237 n. 130; p. 238",
+          "url": "https://archive.org/details/beringsvoyagesac01gold/page/n266/mode/1up",
+          "quote": "From the middle of June we began to hunt the sea cow ... each giving from 50 to 60 poods of meat and even a greater amount of fat.",
+          "translation": "Golder's English translation from Russian (Yushin's journal)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Golder, Bering's Voyages, vol. 1, 1922: Waxell's report to the Admiralty College",
+          "page": "pp. 279-280",
+          "url": "https://archive.org/details/beringsvoyagesac01gold/page/n308/mode/1up",
+          "quote": "If we could not find live animals to kill we had to content ourselves with dead ones that were washed ashore, such as sea cows and whales.",
+          "translation": "Golder's English translation from Russian",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Steller watched the herds daily for ten months (De bestiis marinis p. 323). Escapes: animals ran off with the hook and rope in May (NNB 2 p. 291); calves tore free 'non semel' and herd members several times freed a hooked animal (DBM p. 326); Khitrov's log says the rope was sometimes broken. None of these is counted. During the winter the crew ate carcasses washed ashore, including sea cows (Khitrov, Waxell), undated and uncounted. Steller records natural deaths: animals suffocated by ice in winter and thrown up dead (DBM p. 324). Copper Island was seen from Bering Island only; no source of this party reports sea cows there. Shore party size differs between sources (30, 40 or 20 men). Waxell's 1952 English edition was not readable."
+    },
+    {
+      "id": "1743-basov",
+      "year": 1743,
+      "year_to": 1744,
+      "place": "Bering Island (disputed)",
+      "party": "shitik Kapiton; Sergeant Emel'ian Basov; owner Serebrennikov",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Stejneger 1887 estimated 30 men and 8 months; Turvey & Risley modelled 37 sea cows killed (not a source count)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 3",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n16/mode/1up",
+          "quote": "по запискамъ Большерѣцкой Канцеляріи видно, что онъ доходилъ только до Берингова острова, и проведя тамъ зиму, возвратился на слѣдующій годъ въ Камчатку.",
+          "translation": "from the records of the Bol'sheretsk chancery it appears that he went only as far as Bering Island and, having spent the winter there, returned to Kamchatka the next year. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989",
+          "page": "pp. 31-33, doc. 2 (Bol'sheretsk chancery, 1746)",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=31",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1743-1744 Basoff (30) (8)"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1743, 30 men, 8 months, provisioning no, 37 sea cows"
+        }
+      ],
+      "notes": "The 1746 chancery note (REITO-2 doc. 2) says that in 1743 Basov saw two islands without landing and came back; Berkh says he wintered on Bering Island. The sources conflict, so this wintering is uncertain."
+    },
+    {
+      "id": "1745-basov",
+      "year": 1745,
+      "year_to": 1746,
+      "place": "Bering Island; second island (probably Copper Island) 7 Jun-25 Jul 1746",
+      "party": "Sv. Petr; Sergeant Emel'ian Basov; owner Trapeznikov",
+      "kind": "wintering",
+      "duration_months": 11.5,
+      "party_size": 32,
+      "recorded_fauna": "yes",
+      "target": "seen",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "'a very great multitude of sea cows' around the wintering island. No kill stated. Whole-voyage catch (Berkh p. 3): 1,600 sea otters, 2,000 fur seals, 2,000 blue foxes."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989 (doc. 2, report of the Bol'sheretsk chancery, 13 Sep 1746)",
+          "page": "p. 33",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=33",
+          "quote": "а кругом того острова в море имеется зверей морских: бобров, кошлоков, котов, нерп, сивучей довольно и коров морских премножество, ежели де оных промышлять, то де уповательно множество народа прокормить можно.",
+          "translation": "and in the sea around that island there are sea animals: sea otters, otter yearlings, fur seals, hair seals and sea lions in sufficient numbers, and a very great multitude of sea cows; if these were hunted, he said, one may hope that a great many people could be fed. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 3",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n16/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1745-1746 Basoff (30) 12"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1745, 30 men, 12 months, provisioning yes, 164 sea cows"
+        }
+      ],
+      "notes": "Left Bol'sheretsk 16 July 1745 with 32 men; landed on a first island 30 July; reached the wintering island 6 August. The wintering island had a lake and the wreck site of Bering's packet boat, so it is Bering Island (inference). On the second island, about 100 versts long, the note says there was 'every kind of animal' as on the first; Gibson (1999) assigns the sea-cow passage to Copper Island. Returned 31 July 1746. Stejneger (1887, p. 1051) says the records show sea cows on Copper Island when it was first visited in 1745-46; his source is not named. The chancery note does not say sea cows were killed."
+    },
+    {
+      "id": "1746-vsevidov-copper",
+      "year": 1746,
+      "year_to": 1749,
+      "place": "Copper Island (inferred)",
+      "party": "Andrei Vsevidov's ship",
+      "kind": "hunting_expedition",
+      "duration_months": null,
+      "party_size": 54,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Whole voyage: 1,040 sea otters, 2,000 foxes (Coxe). Crew 46 + 8 Cossacks (Coxe) or 48 + 8 (Berkh)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Pallas (ed.), Neue Nordische Beyträge 2, 1781: Kurze Beschreibung der sogenannten Kupferinsel (after P. Iakovlev's survey of 1755)",
+          "page": "p. 305",
+          "url": "https://archive.org/details/cihm_38272/page/n322/mode/1up",
+          "quote": "beym wsewidofschen Hafen errichtete Kreuze, welche durch ihre Aufschriften bezeugen, daß ... ein Kamtschadal von Wsewidofs Schiffe durch den Einsturz einer Felsenwand den 2. März 1747 daselbst erschlagen worden.",
+          "translation": "crosses set up at Vsevidov's harbour, whose inscriptions attest that ... a Kamchadal of Vsevidov's ship was killed there by the fall of a rock face on 2 March 1747. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 13-14",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n26/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "c. p. 39",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/39/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Berkh says two men died on Copper Island on 7 March 1747. A party was therefore on Copper Island in late winter 1746-47 (inference). Not in Stejneger's or Turvey & Risley's tables, which cover Bering Island only."
+    },
+    {
+      "id": "1747-basov-copper",
+      "year": 1747,
+      "year_to": 1748,
+      "place": "probably Copper Island",
+      "party": "Sv. Petr; Emel'ian Basov",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "970 sea otters, 1,520 blue foxes and 50 lb of copper (Berkh)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 4-6",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n17/mode/1up",
+          "quote": "(вѣроятно на Мѣдный)",
+          "translation": "(probably to Copper) (trans. Claude; Berkh's gloss on 'the second small island')",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Island identified by Berkh's gloss only. Berkh, citing Spasskii (Sibirskii vestnik 1822), also has Basov winter on Copper Island in 1749; see 1749-copper."
+    },
+    {
+      "id": "1747-kholodilov-ioann",
+      "year": 1747,
+      "year_to": 1748,
+      "place": "Bering Island",
+      "party": "shitik Ioann; peredovshchik Andreian Tolstykh; owners Kholodilov, Trapeznikov and others",
+      "kind": "wintering",
+      "duration_months": 7,
+      "party_size": 47,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Catch on Bering Island: 250 old and over 100 young sea otters, 148 arctic foxes (Coxe); 300 otters and 1,600 foxes (Berkh)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 37-38",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/37/mode/1up",
+          "quote": "a cargo of 250 old sea-otter-skins, above 100 young ones, 148 pesti or arctic fox-skins, which were all slain upon Beering's Island.",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 12-13",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n25/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1747-1748 Kholodiloff 50 9"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1747, 50 men, 9 months, provisioning yes, 250 sea cows"
+        }
+      ],
+      "notes": "Sailed 20 Oct 1747 with 41 men and 6 Cossacks (Coxe; Berkh has 46 + 6); wintered on Bering Island 'by stress of weather'; sailed 31 May 1748. So about 7 months, not Stejneger's 9. Turvey & Risley count this as a provisioning party; the sources say only that it was forced to winter."
+    },
+    {
+      "id": "1748-bakhov-novikov",
+      "year": 1748,
+      "year_to": 1749,
+      "place": "Bering Island; Copper Island briefly in 1749",
+      "party": "vessel from Anadyr, wrecked; Nikita Shalaurov's agents Bakhov and Novikov (Coxe: agents of Shilkin); built the Kapiton from wreck timber",
+      "kind": "wintering",
+      "duration_months": 11,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 43-44",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/43/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 15-16",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n28/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1748-1749 Bakhoff (30) 11"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1748, 30 men, 11 months, provisioning no, 50 sea cows"
+        }
+      ],
+      "notes": "At anchor off Bering Island from 15 Sept 1748, wrecked 30 Oct; wintered; built a new vessel; stopped at Copper Island and reached Kamchatka in August 1749. Crew size not given."
+    },
+    {
+      "id": "1749-tolstykh",
+      "year": 1749,
+      "year_to": 1750,
+      "place": "Bering Island",
+      "party": "Andreian Tolstykh's vessel",
+      "kind": "wintering",
+      "duration_months": 8.5,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "47 sea otters caught at Bering Island (Coxe)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 40-41",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/40/mode/1up",
+          "quote": "lay at anchor from the 9th of September, 1749, to the 20th of May, 1750, before Beering's Island, where they caught only 47 sea-otters",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 18",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n31/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1749-1750 Tolstykh 50 8½"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1749, 50 men, 8.5 months, provisioning yes, 247 sea cows"
+        }
+      ],
+      "notes": "Crew size not given in Coxe; Stejneger has 50."
+    },
+    {
+      "id": "1749-copper",
+      "year": 1749,
+      "year_to": 1750,
+      "place": "Copper Island",
+      "party": "Basov (Berkh, after Spasskii) or Bakhov's people (Pallas)",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Pallas (ed.), Neue Nordische Beyträge 2, 1781: Kurze Beschreibung der sogenannten Kupferinsel",
+          "page": "p. 305",
+          "url": "https://archive.org/details/cihm_38272/page/n322/mode/1up",
+          "quote": "am erstern Ort den 7. April 1750 ein Kamtschadal von Bachofs Leuten durch einen Schneefall ... erschlagen worden",
+          "translation": "at the first place, on 7 April 1750, a Kamchadal of Bakhov's people was killed by a snowfall (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 4-6",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n17/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Two sources put a party on Copper Island in spring 1750 but disagree on whose. Possibly the same as Basov's fourth voyage. Inference that it wintered there."
+    },
+    {
+      "id": "1750-vorobiev",
+      "year": 1750,
+      "year_to": 1752,
+      "place": "small island near Bering Island (unidentified)",
+      "party": "Simeon i Anna, wrecked; Vorobiev; owner Rybinskii; returned in the Ieremiia built from the wreck",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": 44,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "700 old and 120 young otters, 1,900 blue foxes, 5,700 'black sea-bears', 1,310 kotiki (Coxe); 1,980 otters (Berkh)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 41",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/41/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 24",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n37/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "14 Russians and 30 Kamchadals; bound for Copper Island. Coxe says the island was 'probably one of those that lie near Beering's Island'. Not in Stejneger's table."
+    },
+    {
+      "id": "1751-iugov",
+      "year": 1751,
+      "year_to": 1754,
+      "place": "Bering and Copper Islands",
+      "party": "Sv. Ioann; Emel'ian Iugov (died on the islands), holder of a Senate monopoly on Bering and Copper Islands",
+      "kind": "hunting_expedition",
+      "duration_months": 32,
+      "party_size": 27,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "790 otters, 755 tails, 7,044 blue foxes, 2,222 fur seals (Berkh p. 21); Coxe: furs 'procured upon Beering's and Copper Island'."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 38-39",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/38/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 20-21",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n33/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1751-1753 Yugoff 26 (16): 'It is not probable that he spent less than half of this time on Bering Island.'"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1751, 26 men, 16 months, provisioning yes, 158 sea cows"
+        }
+      ],
+      "notes": "25 Russians and Kamchadals plus 2 Cossacks (Coxe). Sailed October 1751, returned 22 July 1754. Berkh places Iugov's death on Bering Island, Coxe on Copper Island. The split of time between islands is Stejneger's guess."
+    },
+    {
+      "id": "1753-kholodilov",
+      "year": 1753,
+      "year_to": 1754,
+      "place": "Bering Island",
+      "party": "Kholodilov's vessel",
+      "kind": "wintering",
+      "duration_months": 10,
+      "party_size": 34,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "1,600 otters for the whole voyage (Berkh). Provisions laid in at Bering Island; species not named."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 48",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/48/mode/1up",
+          "quote": "anchored the 28th before Beering's Island, where they proposed to winter, in order to lay-in a stock of provisions",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 27-28",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n40/mode/1up",
+          "quote": "слѣдуя правилу прежнихъ путешественниковъ",
+          "translation": "following the rule of earlier voyagers (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1753-1754 Kholodiloff 34 10"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1753, 34 men, 10 months, provisioning no, 52 sea cows"
+        }
+      ],
+      "notes": "Sailed 10 Aug 1753; nine men drowned while landing; sailed 30 June 1754. The source says the purpose of the wintering was to lay in provisions, yet Turvey & Risley mark it 'no' for provisioning. That the provisions were sea cow is likely but not stated (target unknown under the schema rule)."
+    },
+    {
+      "id": "1754-druzhinin",
+      "year": 1754,
+      "year_to": 1755,
+      "place": "Bering Island",
+      "party": "Boris i Gleb, wrecked; Druzhinin; owner Trapeznikov; crew taken off by Trapeznikov's Nikolai",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "5 sea otters, 1,222 foxes, 2,500 sea-bears killed on Bering Island (Coxe)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 24-25",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n37/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "c. pp. 49-50",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/49/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1754-1755 Drushinin (30) (8)"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1754, 30 men, 8 months, provisioning yes, 146 sea cows"
+        }
+      ],
+      "notes": "Dating uncertain: Berkh narrates the voyage under 1752; Stejneger dates the wintering 1754-55. Four of the crew were left on Bering Island with the small vessel Abraham (see 1755-abraham)."
+    },
+    {
+      "id": "1754-durnev",
+      "year": 1754,
+      "year_to": 1755,
+      "place": "Bering Island",
+      "party": "Durnev's vessel (known only from Stejneger's table)",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1754-1755 Durneff (40) (8)"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1754, 40 men, 8 months, provisioning yes, 194 sea cows"
+        }
+      ],
+      "notes": "Not found in Berkh, Coxe or J. L. S. by this search. Crew and stay are Stejneger's assumptions."
+    },
+    {
+      "id": "1754-krasilnikov",
+      "year": 1754,
+      "year_to": 1755,
+      "place": "Bering Island",
+      "party": "Krasil'nikov's vessel (Coxe: owned by Krasil'nikov; skipper not named)",
+      "kind": "wintering",
+      "duration_months": 9.5,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "named",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "General statement that ships wintered at Bering Island to lay in sea-cow meat; no kill or count for this party."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "p. 38",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n43/mode/1up",
+          "quote": "kam den achten October auf Beringseiland an, wo es schon vor alle auf den Seebiberfang nach den entlegneren Insuln auslaufende Schiffe zur Gewohnheit geworden war den ersten Winter zuzubringen, um sich mit hinlänglichem Vorrath von dem Fleisch der Seeküh (Manati) zu versorgen.",
+          "translation": "arrived at Bering Island on 8 October, where it had already become the custom for all ships setting out to hunt sea otters on the more distant islands to spend the first winter, in order to supply themselves with a sufficient store of the flesh of the sea cows (Manati). (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 52",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/52/mode/1up",
+          "quote": "where all the ships which make to the New Discovered Islands are accustomed to winter, in order to procure a stock of salted provisions from the sea-cows and other amphibious animals",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 29",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n42/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1754-1755 Krassilnikoff (30) 9½"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1754, 30 men, 9.5 months, provisioning no, 44 sea cows"
+        }
+      ],
+      "notes": "Arrived 8 Oct 1754, sailed 1 Aug 1755 (J. L. S.; Coxe misdates both). This is the passage Stejneger quotes for customary provisioning, but Turvey & Risley mark this row 'no'. Continued at 1755-krasilnikov-copper."
+    },
+    {
+      "id": "1754-iakovlev-bering",
+      "year": 1754,
+      "year_to": 1755,
+      "place": "Bering Island",
+      "party": "government party of the Hüttenverwalter (mining official) Petr Iakovlev, sent to survey copper on Copper Island",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Stejneger reports from Iakovlev's diary that one sea cow fed 33 men for a month, and describes harpooning for ship's stores and wasteful stabbing by fox hunters. No number killed is given. The primary diary was not read."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "pp. 1051-1052",
+          "url": "https://archive.org/details/jstor-2451162",
+          "quote": "From Jakovleff's diary we learn that the hunters were scattered all over the northern (i.e., northern and eastern) shore of the island by twos and threes for the sake of catching foxes and other fur-animals, while sea-cow meat was the only food available.",
+          "kind": "secondary"
+        },
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989 (doc. 35, Krenitsyn, 27 June 1768)",
+          "page": "p. 120",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=120",
+          "quote": "Басин под командою гитенфолвалтера Яковлева — на казенном судах",
+          "translation": "Basin, under the command of the Hüttenverwalter Iakovlev, on government vessels (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1754-1755 Jakovleff 33 (6)"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1754, 33 men, 6 months, provisioning yes, 150 sea cows"
+        }
+      ],
+      "notes": "Secondary stands in for the primary: Iakovlev's diary and his petition of 27 Nov 1755 (Nordenskiöld 1881, II, p. 275, citing Brandt, Symbolae Sirenologicae, p. 295, and extracts published by Pekarskii in 1867) were not read. Stejneger dates the wintering 1754-55; Pallas (NNB 2) says Iakovlev was sent in 1755. Stejneger's figure of 'hardly less than one hundred and thirty-three men' wintering in 1754-55 sums his table rows and is partly estimated. Stejneger's note says Iakovlev may refer to a 'more or less regular population of hunters' in addition to ship crews."
+    },
+    {
+      "id": "1755-iakovlev-copper",
+      "year": 1755,
+      "year_to": null,
+      "place": "Copper Island",
+      "party": "Petr Iakovlev's copper survey (government)",
+      "kind": "inspection",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "absent_stated",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Pallas's description from Iakovlev's survey lists sea otters, sea lions, fur seals, arctic foxes and birds, and no sea cow. Stejneger and Nordenskiöld report, from Iakovlev's journal and petition (not read), that sea cows had been driven away or extirpated on Copper Island."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Pallas (ed.), Neue Nordische Beyträge 2, 1781: Kurze Beschreibung der sogenannten Kupferinsel",
+          "page": "p. 305",
+          "url": "https://archive.org/details/cihm_38272/page/n322/mode/1up",
+          "quote": "Weil es hier noch mehr Seebiber als an der Beringsinsel, und außerdem Seelöwen, Seebären und auf dem Lande Steinfüchse, auch Vögel genug giebt, so legen sich die nach den Inseln ausgerüsteten Schiffe zuweilen hier ein, überwintern auch wohl",
+          "translation": "Because there are even more sea otters here than at Bering Island, and in addition sea lions, fur seals and on land arctic foxes, and birds enough, the ships fitted out for the islands sometimes put in here, and sometimes even winter (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1052",
+          "url": "https://archive.org/details/jstor-2451162",
+          "quote": "in order that Bering Island may not be devastated in the same manner as Copper Island.",
+          "kind": "secondary"
+        },
+        {
+          "citation": "Nordenskiöld, The Voyage of the Vega, vol. 2, trans. Leslie, 1881",
+          "page": "p. 275",
+          "url": "https://archive.org/details/voyageofvegaroun21881nord/page/275/mode/1up",
+          "quote": "In the account of this voyage which he gave to Pallas there is not indeed one word about the sea-cow, but in 1867 Pekarski published ... some extracts from Jakovlev's journal, from which it appears that the sea-cow already in his time was driven away from Copper Island.",
+          "kind": "secondary"
+        }
+      ],
+      "notes": "'absent_stated' rests on Stejneger's and Nordenskiöld's reports of Iakovlev's journal and petition, which were not read. Stejneger's wording is that Iakovlev had to winter on Bering Island 'because ... the sea-cows had been extirpated on Copper Island by man'; Nordenskiöld says 'driven away'. The Pallas text may be Pallas's own compilation from Iakovlev's papers. Conflicts with the 1758-59 report that the Iulian's crew hunted sea cows on Copper Island (1758-iulian-copper)."
+    },
+    {
+      "id": "1755-krasilnikov-copper",
+      "year": 1755,
+      "year_to": 1756,
+      "place": "Copper Island",
+      "party": "Krasil'nikov's vessel, wrecked at Copper Island",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "103 sea otters and 1,390 blue foxes caught on Copper Island (J. L. S.; Coxe); Berkh gives 160 otters and 2,000 foxes."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "p. 38",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n43/mode/1up",
+          "quote": "das dazumal denen Seefahrern verbotne Kupfereiland",
+          "translation": "Copper Island, at that time forbidden to seafarers (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 52-53",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/52/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 29",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n42/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Sailed from Bering Island 1 Aug 1755 and was wrecked on Copper Island. In spring 1756 the crew crossed to Bering Island in baidaras (see 1756-krasilnikov-remnant). Copper Island was closed to others by Iugov's monopoly."
+    },
+    {
+      "id": "1755-abraham",
+      "year": 1755,
+      "year_to": 1756,
+      "place": "Bering Island",
+      "party": "four men of Druzhinin's (Trapeznikov's) crew left with the small vessel Abraham",
+      "kind": "residence",
+      "duration_months": null,
+      "party_size": 4,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "p. 40",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n45/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1755-1756, 4 men, months blank: 'These four men belonging to Drushinin's crew were left behind.'"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1755, 4 men, 12 months, provisioning no, 8 sea cows"
+        }
+      ],
+      "notes": "Turvey & Risley give 12 months where Stejneger left the cell blank."
+    },
+    {
+      "id": "1756-krasilnikov-remnant",
+      "year": 1756,
+      "year_to": 1758,
+      "place": "Bering Island",
+      "party": "remnant of Krasil'nikov's crew (twelve men stayed), with the four men of the Abraham",
+      "kind": "residence",
+      "duration_months": null,
+      "party_size": 12,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "'a great many arctic foxes'; six Russians and three Kamchadals who joined Tolstykh in 1757 had killed over 700 blue foxes (Coxe p. 54)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "p. 40",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n45/mode/1up",
+          "quote": "zwölf Mann aber blieben auf Beringsinsel zurück, schlugen eine Menge Steinfüchse",
+          "translation": "but twelve men stayed behind on Bering Island and killed a great many arctic foxes (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1756-1757 Krassilnikoff (34) (8): 'Krassilnikoff's crew and four of Drushinin's.'"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1756, 34 men, 8 months, provisioning no, 42 sea cows"
+        }
+      ],
+      "notes": "Two of Krasil'nikov's men were still on Bering Island when the Kapiton called in August 1758. Stejneger's 34 men are estimated; J. L. S. gives 12 men staying."
+    },
+    {
+      "id": "1756-tolstykh",
+      "year": 1756,
+      "year_to": 1757,
+      "place": "Bering Island",
+      "party": "Adrian i Nataliia; Andreian Tolstykh",
+      "kind": "wintering",
+      "duration_months": 9,
+      "party_size": 38,
+      "recorded_fauna": "yes",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Killed sea cows, sea lions and seals; no numbers. No sea otters that winter. Whole voyage: 5,360 otters, 1,190 foxes (Berkh)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "pp. 40-41",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n45/mode/1up",
+          "quote": "wo sie den Winter über, bis zum 13ten Junius 1757. außer Seekühen, Seelöwen und großen Nerpen (Seehunden) deren Fleisch sie zur Speise, die Felle aber zu Baidarenhäuten in Vorrath nutzten, nichts bekamen, weil sich in diesem Jahr keine Biber einfanden.",
+          "translation": "where over the winter, until 13 June 1757, they obtained nothing but sea cows, sea lions and large Nerpy (seals), whose flesh they used for food and whose skins they kept in store for baidar coverings, because no sea otters appeared that year. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 54",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/54/mode/1up",
+          "quote": "they killed nothing but seals, sea-lions, and sea-cows; whose flesh served them for provision, and their skins for the coverings of baidars.",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 31-32",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n44/mode/1up",
+          "quote": "какъ для запаса провизіи, такъ равно и для промысла",
+          "translation": "both to lay in provisions and to hunt (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1756-1757 Tolstykh 38 9"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1756, 38 men, 9 months, provisioning yes, 190 sea cows"
+        }
+      ],
+      "notes": "Sailed 17 Sept 1756. J. L. S. says the purpose of calling was to lay in provisions."
+    },
+    {
+      "id": "1758-kapiton-studentsov",
+      "year": 1758,
+      "year_to": null,
+      "place": "Bering Island",
+      "party": "Sv. Kapiton; Cossack Ignatii Studentsov; owner Shilkin (Zhilkin)",
+      "kind": "visit",
+      "duration_months": 0.6,
+      "party_size": 39,
+      "recorded_fauna": "yes",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "'enough' sea cows taken in 2-3 weeks; no number."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989 (doc. 14, Bol'sheretsk report, 16 July 1761)",
+          "page": "pp. 55-56",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=55",
+          "quote": "на коем, быв не более двух или трех недель, чинили промысел морских коров, а не других каких зверей, указами ея и.в. запрещенных. И было тех коров упромышлено без недостатку.",
+          "translation": "where, being not more than two or three weeks, they hunted sea cows and no other animals, [these being] forbidden by Her Imperial Majesty's ukazes. And of those cows enough were taken. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "p. 45",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n50/mode/1up",
+          "quote": "Sie landeten diesesmal auf dem Beringseiland, um Seekühe in Vorrath zu tödten, wie alle Fahrzeuge zu thun pflegen.",
+          "translation": "This time they landed on Bering Island to kill sea cows for provisions, as all vessels are accustomed to do. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 33",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n46/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1757-1758 Shilkin 39 (8)"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1757, 39 men, 8 months, provisioning yes, 190 sea cows"
+        }
+      ],
+      "notes": "The vessel sailed 26 Sept 1757, was driven back and wintered in Kamchatka (J. L. S. pp. 45-46; Coxe pp. 57-58). In 1758 it stopped at Bering Island for two or three weeks and sailed in August 1758. Stejneger and Turvey & Risley treat it as an eight-month wintering on Bering Island in 1757-58; the sources describe a summer stop."
+    },
+    {
+      "id": "1758-iulian-copper",
+      "year": 1758,
+      "year_to": 1759,
+      "place": "Copper Island (contemporary report); Bering Island (Berkh)",
+      "party": "Iulian; peredovshchik Stepan Glotov with Ponomarev; owner Nikiforov",
+      "kind": "wintering",
+      "duration_months": 11,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Hunted sea cows, hair seals and sea lions for food and dried the meat; no numbers. Catch: 83 sea otters and 1,263 blue foxes."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989 (doc. 16, report of Glotov and Ponomarev, 12 Sep 1762)",
+          "page": "pp. 60-61",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=60",
+          "quote": "И по перезимовке на оном Медном острову и по промысле на пропитание морских коров, нерп и сиучей, мяса сушенова наготовля",
+          "translation": "And after wintering on that Copper Island and hunting sea cows, hair seals and sea lions for food, having prepared dried meat (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 36-37",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n49/mode/1up",
+          "quote": "рѣшился Глотовъ плыть къ Берингову острову и расположился тамъ зимовать",
+          "translation": "Glotov decided to sail to Bering Island and settled to winter there (trans. Claude)",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Sailed from Nizhnekamchatsk 2 Sept 1758 (REITO-2 p. 60) and was driven to Copper Island on the ninth day; took 15 pud of iron from Bering's wreck on 'the Commander Island'; sailed 1 Aug 1759. The 1762 report is contemporary and places the wintering and the sea-cow hunt on Copper Island; Berkh places the wintering on Bering Island. If the report is right this is the latest stated sea-cow kill on Copper Island, after Iakovlev's reported extirpation there. Not in Stejneger's or Turvey & Risley's tables."
+    },
+    {
+      "id": "1758-paikov",
+      "year": 1758,
+      "year_to": 1759,
+      "place": "Bering Island",
+      "party": "Sv. Vladimir; Paikov; owners Krasil'nikov and Trapeznikov",
+      "kind": "wintering",
+      "duration_months": 9.5,
+      "party_size": 45,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 61",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/61/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 37",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n50/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1758-1759 Paikoff 45 9½"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1758, 45 men, 9.5 months, provisioning no, 65 sea cows"
+        }
+      ],
+      "notes": "Sailed 28 Sept 1758, reached Bering Island in 24 hours, sailed 16 July 1759. Neither source names any animal."
+    },
+    {
+      "id": "1759-cherepanov",
+      "year": 1759,
+      "year_to": 1760,
+      "place": "Bering Island",
+      "party": "Zakharii i Elisaveta; peredovshchik Stepan Cherepanov; owners Postnikov, Krasil'nikov, Kul'kov and Tiurin",
+      "kind": "wintering",
+      "duration_months": 8,
+      "party_size": 43,
+      "recorded_fauna": "yes",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Sea cows hunted for food all winter; sea cows, sea lions and whales 'sufficient', sea otters 'very few'. Yield per animal: about 150 pud of meat, about 60 pud of fat, kidneys 7 pud. No number killed."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Andreev (ed.), Russkie otkrytiia v Tikhom okeane i Severnoi Amerike v XVIII veke, 1948 (doc. 8, Cherepanov's statement, 3 Aug 1762)",
+          "page": "p. 113",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/78/text.pdf#page=111",
+          "quote": "Из морских зверей: коров, сивучей и китов доволно, а бобров очень мало имеетца и редко видают, и ис тех зверей ловят однех морских коров для пропитания своего.",
+          "translation": "Of sea animals: cows, sea lions and whales in sufficient numbers, but sea otters are very few and rarely seen; and of those animals they catch only sea cows, for their food. (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Andreev (ed.), Russkie otkrytiia v Tikhom okeane i Severnoi Amerike v XVIII veke, 1948 (doc. 8)",
+          "page": "p. 114",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/78/text.pdf#page=112",
+          "quote": "а мяса бывает весом, кроме жиру, ста по полтора, жиру пудов с шездесят, почки две, как у скотинных, весом семь пуд обе",
+          "translation": "and the meat weighs, apart from the fat, about a hundred and a half [pud], the fat about sixty pud, two kidneys, as in cattle, both weighing seven pud (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989 (doc. 15, summary)",
+          "page": "",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=56",
+          "kind": "primary"
+        }
+      ],
+      "notes": "42 men and a boy left 29 Sept 1759 and were carried to the Commander (Bering) Island, where they wintered; sailed 2 June 1760 with dried sea-cow meat and fat. The statement describes the hunting method: a ten-man skin baidara, a lance (pokoliuga) thrust near the forelimbs, the wounded animal followed and struck with detachable iron heads on a line until exhausted, then hauled ashore. This is the method Stejneger, from Iakovlev, calls wasteful. Not in Stejneger's or Turvey & Risley's tables. The Andreev PDF page = printed page minus 2."
+    },
+    {
+      "id": "1760-tolstykh",
+      "year": 1760,
+      "year_to": 1761,
+      "place": "Bering Island",
+      "party": "Adrian i Nataliia; Andreian Tolstykh",
+      "kind": "wintering",
+      "duration_months": 9,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 71",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/71/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 53",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n66/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1760-1761 Tolstykh (38) 8½"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1760, 38 men, 8.5 months, provisioning yes, 188 sea cows"
+        }
+      ],
+      "notes": "Sailed 27 Sept 1760, reached Bering Island 29 Sept, sailed 24 June 1761, passing Copper Island. No animals named."
+    },
+    {
+      "id": "1762-korovin",
+      "year": 1762,
+      "year_to": 1763,
+      "place": "Bering Island (south side)",
+      "party": "Sv. Troitsa; Ivan Korovin; owner Trapeznikov",
+      "kind": "wintering",
+      "duration_months": 10,
+      "party_size": 44,
+      "recorded_fauna": "yes",
+      "target": "killed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Sea-cow meat, fat and hides taken; baidaras made from sea-cow hides. No number. Catch: about 500 blue foxes and 20 sea otters; otters scarce 'because of the frequent disturbance' (J. L. S.)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Andreev (ed.), Russkie otkrytiia v Tikhom okeane i Severnoi Amerike v XVIII veke, 1948 (doc. 9, Korovin's report, 26 July 1766)",
+          "page": "p. 121",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/78/text.pdf#page=119",
+          "quote": "пропитанию своему заготовя доволное число морскаго зверя — коровья, сивучья и китоваго из мяс корму, а из кож употребя на обувь",
+          "translation": "having laid in for their food a sufficient quantity of sea animal — provisions of cow, sea-lion and whale meat — and using the hides for footwear (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Andreev (ed.), Russkie otkrytiia v Tikhom okeane i Severnoi Amerike v XVIII veke, 1948 (doc. 9)",
+          "page": "p. 124",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/78/text.pdf#page=122",
+          "quote": "из лафтаков упромышляемых на Командорском острову морских коров",
+          "translation": "from hides of sea cows taken on the Commander Island (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "J. L. S., Neue Nachrichten von denen neuentdekten Insuln, 1776",
+          "page": "p. 82",
+          "url": "https://archive.org/details/neuenachrichtenv00schu/page/n87/mode/1up",
+          "quote": "Nachdem sich Korowin mit hinlänglichen Fleischvorrath und Seekuhhäuten zu Kähnen auch einigen Eisenwerk von den zurückgebliebnen Beringschen Schiffmaterialien versehen",
+          "translation": "After Korovin had supplied himself with a sufficient store of meat and sea-cow hides for boats, and also with some ironwork from the materials of Bering's ship left behind (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 90",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/90/mode/1up",
+          "quote": "a sufficient store of provision, several skins of sea-cows",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1762-1763 Korovin 45 9½"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1762, 45 men, 9.5 months, provisioning yes, 229 sea cows"
+        }
+      ],
+      "notes": "38 Russians and 6 Kamchadals; reached Bering Island 8 Oct 1762; sailed 1 Aug 1763. In October 1763 on Umnak/Unalaska the crew still had 'коровья мясо и жиру' (sea-cow meat and fat) laid in on the Commander Island (Andreev p. 127). This is the latest first-hand report of sea cows being killed found in this search."
+    },
+    {
+      "id": "1762-medvedev",
+      "year": 1762,
+      "year_to": 1763,
+      "place": "Bering Island",
+      "party": "Medvedev's vessel; owner Protasov",
+      "kind": "wintering",
+      "duration_months": 9,
+      "party_size": 49,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 90",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/90/mode/1up",
+          "kind": "primary"
+        },
+        {
+          "citation": "Andreev (ed.), Russkie otkrytiia v Tikhom okeane i Severnoi Amerike v XVIII veke, 1948 (doc. 9)",
+          "page": "pp. 120-127",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/78/text.pdf#page=119",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1050",
+          "url": "https://archive.org/details/jstor-2451162",
+          "kind": "secondary",
+          "note": "1762-1763 Medvedeff 45 (9)"
+        },
+        {
+          "citation": "Turvey & Risley, Modelling the extinction of Steller's sea cow, Biology Letters 2, 2006, Table 1",
+          "page": "p. 95, Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197/",
+          "kind": "secondary",
+          "note": "1762, 45 men, 9 months, provisioning no, 62 sea cows"
+        }
+      ],
+      "notes": "Wintered at Bering Island alongside Korovin and exchanged men with him; sailed with 49 men. No source read describes Medvedev's own provisions. Probably also ate sea cows (inference, not stated)."
+    },
+    {
+      "id": "1762-glotov-copper",
+      "year": 1762,
+      "year_to": 1763,
+      "place": "Copper Island; a 14-man party to Bering Island in May 1763",
+      "party": "Adrian i Nataliia; Stepan Glotov",
+      "kind": "wintering",
+      "duration_months": 10,
+      "party_size": 46,
+      "recorded_fauna": "unknown",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "'a quantity of ice-foxes, and a considerable number of sea-otters'; provisions not named."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 106-107",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/106/mode/1up",
+          "quote": "Their first care was to supply themselves with provisions; and they killed afterwards a quantity of ice-foxes, and a considerable number of sea-otters",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 64",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n77/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "38 Russians and 8 Kamchadals; sailed 1 Oct 1762; wintered on Copper Island; on 27 May 1763 a baidara went to Bering Island for iron; sailed 26 July 1763. The species used for provisions is not stated."
+    },
+    {
+      "id": "1764-soloviev-passing",
+      "year": 1764,
+      "year_to": null,
+      "place": "Bering Island (passed)",
+      "party": "Sv. Petr i Pavel; Ivan Solov'ev; 55 men",
+      "kind": "visit",
+      "duration_months": 0,
+      "party_size": 55,
+      "recorded_fauna": "no",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "pp. 130-131",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/130/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Passed Bering Island on 31 Aug 1764 without stopping. Negligible observation effort."
+    },
+    {
+      "id": "1767-admiralty-college",
+      "year": 1767,
+      "year_to": null,
+      "place": "Bering Island",
+      "party": "Admiralty College opinion of 23 Feb 1767, based on V. Shilov's explanation of 5 Feb 1767",
+      "kind": "document",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "relayed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Present-tense statement that sea cows occur only at Bering Island."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Andreev (ed.), Russkie otkrytiia v Tikhom okeane i Severnoi Amerike v XVIII veke, 1948 (doc. 11)",
+          "page": "p. 174",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/78/text.pdf#page=172",
+          "quote": "примечания достойно, что при одном только Беринговом острове водятся так называемые морские коровы, которые для человеческого пропитания лутче всех прочих зверей",
+          "translation": "it is worth noting that only at Bering Island are the so-called sea cows found, which are better than all other animals for human food (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Russkie ekspeditsii po izucheniiu severnoi chasti Tikhogo okeana vo vtoroi polovine XVIII v., 1989",
+          "page": "p. 114",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/79/text.pdf#page=114",
+          "kind": "primary"
+        }
+      ],
+      "notes": "The statement rests on Shilov's report, which draws on voyages of the early 1760s; it is not a dated observation of 1767. It does say the animal was then thought to occur at Bering Island only, not Copper Island."
+    },
+    {
+      "id": "1767-popov-vessel",
+      "year": 1767,
+      "year_to": 1768,
+      "place": "Bering Island",
+      "party": "a vessel of the merchant Popov",
+      "kind": "wintering",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "p. 161",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/161/mode/1up",
+          "quote": "July the 30th a vessel belonging to the same Popoff arrived from Beering's Island",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, How the great northern sea-cow (Rytina) became exterminated, American Naturalist 21, 1887",
+          "page": "p. 1053",
+          "url": "https://archive.org/details/jstor-2451162",
+          "quote": "it was probably by a party who went out to Bering Island in 1767 or 1768—possibly on one of Popoff's vessels—in order to catch blue foxes that the last sea-cow was mercilessly killed.",
+          "kind": "secondary"
+        }
+      ],
+      "notes": "The arrival at Umnak was probably 30 July 1768 (from the sequence of the narrative). That the vessel wintered on Bering Island in 1767-68 is an inference. Stejneger's link of this voyage to the last kill is his conjecture. Possibly Berkh's Ioann Ustiuzhskii of 1767 (not checked)."
+    },
+    {
+      "id": "1768-sauer-last-kill",
+      "year": 1768,
+      "year_to": null,
+      "place": "Bering Island",
+      "party": "report of the last kill, given at second hand by Martin Sauer (Billings expedition), written of 1790",
+      "kind": "document",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "relayed",
+      "count": {
+        "killed": 1,
+        "seen": null,
+        "note": "'the last of this species was killed in 1768' — a single reported kill, informant and party not named."
+      },
+      "identification": "probable",
+      "sources": [
+        {
+          "citation": "Sauer, An Account of a Geographical and Astronomical Expedition ... by Commodore Joseph Billings, 1802",
+          "page": "p. 181",
+          "url": "https://archive.org/details/accountofgeograp00saue/page/n226/mode/1up",
+          "quote": "Sea cows were very numerous about the coast of Kamtshatka, and the Aleutan islands, at the time when they were first discovered; but the last of this species was killed in 1768 on Bering's island, and none have been ever seen since.",
+          "kind": "primary"
+        },
+        {
+          "citation": "Stejneger, On the extermination of the great northern sea-cow, Bulletin of the American Geographical Society 18, 1886",
+          "page": "pp. 324-327",
+          "url": "https://archive.org/details/jstor-196797",
+          "kind": "secondary"
+        }
+      ],
+      "notes": "Sauer did not land on Bering Island (the Slava Rossii passed it 27-29 May 1791; Sauer pp. 216-218). The passage sits in his Kodiak observations of 1790 and names no source. Stejneger (1886) suggests the informant was Evstrat Delarov, who wintered on Bering Island in 1781-82. No primary voyage text naming a 1768 kill was found. Identification 'probable' because the claim of a kill is second-hand and its date undocumented, not because the species is in doubt."
+    },
+    {
+      "id": "1768-krenitsyn-passing",
+      "year": 1768,
+      "year_to": null,
+      "place": "Bering and Copper Islands (passed)",
+      "party": "government expedition, Sv. Ekaterina and Sv. Pavel; P. K. Krenitsyn and M. D. Levashov",
+      "kind": "visit",
+      "duration_months": 0,
+      "party_size": null,
+      "recorded_fauna": "no",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Coxe, Account of the Russian Discoveries between Asia and America, 1780",
+          "page": "appendix on Krenitsyn's voyage, c. pp. 251-253",
+          "url": "https://archive.org/details/accountofrussian00coxe/page/251/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Sighted Bering Island 27 July 1768 and passed Copper Island without landing."
+    },
+    {
+      "id": "1772-burdukovskii-claim",
+      "year": 1772,
+      "year_to": 1780,
+      "place": "Bering Island",
+      "party": "testimony of Pëtr Burdukovskii (1879, 1882-83) about his father Vasilii Burdukovskii, who settled on Bering Island",
+      "kind": "document",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "relayed",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Claim that sea cows were still being killed in the first two or three years after the father's arrival."
+      },
+      "identification": "contested",
+      "sources": [
+        {
+          "citation": "Nordenskiöld, The Voyage of the Vega, vol. 2, trans. Leslie, 1881",
+          "page": "pp. 276-277",
+          "url": "https://archive.org/details/voyageofvegaroun21881nord/page/276/mode/1up",
+          "quote": "He had come from Volhynia, his native place, to Behring Island at the age of eighteen, accordingly in 1777. The two or three first years of his stay there, i.e. till 1779 or 1780, sea-cows were still being killed as they pastured on sea-weed.",
+          "kind": "secondary"
+        },
+        {
+          "citation": "Stejneger, Investigations relating to the date of the extermination of Steller's sea-cow, Proceedings of the U.S. National Museum 7, 1884",
+          "page": "pp. 181-183",
+          "url": "https://archive.org/details/sim_united-states-national-museum-proceedings_1884_7",
+          "kind": "secondary"
+        }
+      ],
+      "notes": "Nordenskiöld dated the father's arrival to 1777 and the last kills to 1779-80. Stejneger re-interviewed the son: the father came from Lal'sk (Vologda), not Volhynia, and died in 1842, not 1847, so he arrived about 1772 (or 1770); the son remembered little and said only the kidneys were eaten. Stejneger judged it hearsay retold as eyewitness. The father's arrival coincides with the 1773-74 wintering, whose animal list omits the sea cow. Year range here is Stejneger's recalculation to Nordenskiöld's date."
+    },
+    {
+      "id": "1773-zaikov-copper",
+      "year": 1773,
+      "year_to": 1774,
+      "place": "Copper Island (north bay)",
+      "party": "Sv. Vladimir; Potap Zaikov",
+      "kind": "wintering",
+      "duration_months": 11.5,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Sea lions, fur seals and hair seals in large herds until November; sea otters all winter; otter meat eaten. Whole voyage cargo included 1,725 fur seals and 1,100 blue foxes."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 88-89",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n101/mode/1up",
+          "quote": "Звѣрей было тамъ въ сіе время еще множество: сивучи, коты морскіе и нерпы приходили съ моря большими табунами, но оставалися здѣсь только до Ноября. Бобры же морскіе проводили здѣсь всю зиму.",
+          "translation": "There were at that time still a great many animals there: sea lions, fur seals and hair seals came from the sea in large herds but stayed here only until November. Sea otters, however, spent the whole winter here. (trans. Claude)",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Anchored 26 July 1773, sailed 7 July 1774. Berkh is paraphrasing Zaikov's journal. An animal list without the sea cow."
+    },
+    {
+      "id": "1773-arkhangel-mikhail",
+      "year": 1773,
+      "year_to": 1774,
+      "place": "Bering Island (south side, near the west point)",
+      "party": "Arkhangel Mikhail (Sv. Mikhail); skipper Polutov, peredovshchik Dmitrii Bragin; owner Kholodilov",
+      "kind": "wintering",
+      "duration_months": 11.5,
+      "party_size": 63,
+      "recorded_fauna": "yes",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Lists sea otters, sea lions, seals, fur seals and blue foxes; food from salmon and char and the flesh of fur seals, sea otters, seals, sea lions and seabirds. No sea cow. Whole-voyage cargo included 1,430 fur seals and 901 foxes (Berkh)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Pallas (ed.), Neue Nordische Beyträge 2, 1781: Bericht von einer im Jahr 1772 angetretenen vierjährigen Seereise ... unter Anführung des Dmitrei Bragin",
+          "page": "p. 310",
+          "url": "https://archive.org/details/cihm_38272/page/n327/mode/1up",
+          "quote": "Von Seethieren giebt es daselbst Biber (Seeottern), Seelöwen (Siutschi), Robben (Nerpy) und Seebären (Koty) ... Auf dem Lande giebt es nur blaue Steinfüchse (Peszi golubye)",
+          "translation": "Of sea animals there are sea otters, sea lions (siuchi), seals (nerpy) and fur seals (koty) ... On land there are only blue arctic foxes (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 95",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n108/mode/1up",
+          "quote": "По описанію его видно, что въ сіе время было тамъ довольно бобровъ, сивучей, котовъ, голубыхъ песцовъ и морскихъ тюленей.",
+          "translation": "From his description it appears that at that time there were enough sea otters, sea lions, fur seals, blue foxes and seals there. (trans. Claude)",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Left Okhotsk September 1772 and wintered 1772-73 in Kamchatka; left Bol'sheretsk 7 July 1773, arrived Bering Island 27 July 1773, sailed 17 July 1774. Stejneger (1884, 1887) and Nordenskiöld (1881) date the Bering Island wintering to 1772; Bragin's own report gives 1773-74. Strongest negative evidence for Bering Island before 1800."
+    },
+    {
+      "id": "1779-zaikov-return",
+      "year": 1779,
+      "year_to": null,
+      "place": "Bering Island",
+      "party": "Sv. Vladimir, homeward; Potap Zaikov",
+      "kind": "visit",
+      "duration_months": 0.2,
+      "party_size": null,
+      "recorded_fauna": "no",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 91",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n104/mode/1up",
+          "quote": "поплылъ 12 іюня къ Командорскому острову. Проведя у онаго нѣсколько дней",
+          "translation": "sailed on 12 June to the Commander Island. Having spent several days there (trans. Claude)",
+          "kind": "primary"
+        }
+      ],
+      "notes": "No animals recorded."
+    },
+    {
+      "id": "1781-delarov",
+      "year": 1781,
+      "year_to": 1782,
+      "place": "Bering Island",
+      "party": "Evstrat Delarov's vessel (Golikov-Shelikhov company)",
+      "kind": "wintering",
+      "duration_months": 8,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Sauer, An Account of a Geographical and Astronomical Expedition ... by Commodore Joseph Billings, 1802",
+          "page": "p. 37; p. 197 n.",
+          "url": "https://archive.org/details/accountofgeograp00saue",
+          "quote": "I sailed from Ochotsk in the month of July 1781; arrived the 10th August at Commandorskii (Bering's) Island, where I wintered.",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Delarov's own words as reported by Sauer. Stejneger (1886) suggests Delarov was Sauer's informant for the 1768 date."
+    },
+    {
+      "id": "1783-shelikhov",
+      "year": 1783,
+      "year_to": 1784,
+      "place": "Bering Island; Copper Island 20-23 June 1784",
+      "party": "galiots Tri Sviatitelia and Sv. Simeon; Grigorii Shelikhov (the third galiot, Sv. Mikhail, with 62 men, did not arrive)",
+      "kind": "wintering",
+      "duration_months": 9,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "'no hunting at all ... except a small number of foxes, because there were no other animals'; food: sea fish, meat of sea lions, fur seals and hair seals, birds, roots."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Shelikhov, Rossiiskogo kuptsa Grigoriia Shelikhova stranstvovaniia, Khabarovsk 1971 (text of 1791)",
+          "page": "p. 35",
+          "url": "https://www.booksite.ru/fulltext/russ_america/pdf/85/text.pdf",
+          "quote": "Всю зиму никакова промысла на сём острову не имели, кроме малого количества песцов, потому что других зверей и не было. Пища, каковую на сем острову употреблять можно, состоит из морской рыбы ... мяса морских зверей, как-то: сивучей, котов и нерп",
+          "translation": "All winter we had no hunting at all on this island, except a small number of foxes, because there were no other animals. The food that can be used on this island consists of sea fish ... the meat of sea animals, namely sea lions, fur seals and hair seals (trans. Claude)",
+          "kind": "primary"
+        },
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "p. 146",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n159/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Arrived 24 Sept 1783; sailed 16 June 1784; at Copper Island 20-23 June for water and fur-seal meat. Two ships; total crew of the three-ship expedition is given in secondary works as about 190, so the wintering party was perhaps about 130 (inference). An explicit food list without the sea cow."
+    },
+    {
+      "id": "1791-billings-passing",
+      "year": 1791,
+      "year_to": null,
+      "place": "Bering and Copper Islands (passed)",
+      "party": "Slava Rossii; Joseph Billings, with G. A. Sarychev and Martin Sauer",
+      "kind": "visit",
+      "duration_months": 0,
+      "party_size": null,
+      "recorded_fauna": "no",
+      "target": "not_mentioned",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Sauer, An Account of a Geographical and Astronomical Expedition, 1802",
+          "page": "pp. 216-218",
+          "url": "https://archive.org/details/accountofgeograp00saue",
+          "kind": "primary"
+        },
+        {
+          "citation": "Sarychev, Account of a Voyage of Discovery to the North-East of Siberia, vol. 2, 1807",
+          "page": "pp. 34-36",
+          "url": "https://archive.org/details/cihm_18649",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Sighted Bering Island 27 May 1791, sailed along the north shore 3.5 miles off, passed Copper Island 29 May; no landing."
+    },
+    {
+      "id": "1798-zosima-savvatii",
+      "year": 1798,
+      "year_to": 1801,
+      "place": "Bering and Copper Islands",
+      "party": "Zosima i Savvatii; owner Kiselev",
+      "kind": "hunting_expedition",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "unknown",
+      "target": "unknown",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": ""
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Berkh, Khronologicheskaia istoriia otkrytiia Aleutskikh ostrovov, 1823",
+          "page": "pp. 119-123",
+          "url": "https://archive.org/details/khronologicheska00berk/page/n132/mode/1up",
+          "quote": "проведя нѣкоторое время на Беринговомъ и Мѣдномъ островахъ",
+          "translation": "having spent some time on Bering and Copper Islands (trans. Claude)",
+          "kind": "primary"
+        }
+      ],
+      "notes": "A promyshlennik's account in Berkh says they lived about three years on the two islands with 'very fortunate hunting'. No animals named."
+    },
+    {
+      "id": "1846-tolstoi-mys-sighting",
+      "year": 1846,
+      "year_to": null,
+      "place": "Bering Island, east side, between Tolstoi Mys and Komandor ('Nepropusk')",
+      "party": "sighting by the Bering Island residents Fedor Merchenin and Nikanor Stepnov",
+      "kind": "document",
+      "duration_months": null,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "seen",
+      "count": {
+        "killed": null,
+        "seen": 1,
+        "note": "One unfamiliar animal, about 15 ft visible, no dorsal fin, lean, 'blew'."
+      },
+      "identification": "contested",
+      "sources": [
+        {
+          "citation": "Nordenskiöld, The Voyage of the Vega, vol. 2, trans. Leslie, 1881",
+          "page": "p. 277",
+          "url": "https://archive.org/details/voyageofvegaroun21881nord/page/277/mode/1up",
+          "quote": "Two creoles, Feodor Mertchenin and Stepnoff, stated, that about twenty-five years ago at Tolstoj-mys, on the east side of the island, they had seen an animal unknown to them",
+          "kind": "secondary"
+        },
+        {
+          "citation": "Stejneger, Investigations relating to the date of the extermination of Steller's sea-cow, Proceedings of the U.S. National Museum 7, 1884",
+          "page": "pp. 183-189",
+          "url": "https://archive.org/details/sim_united-states-national-museum-proceedings_1884_7",
+          "quote": "It may thus be regarded as fairly proved that the unknown cetacean, which in 1846 was observed near the southern end of Bering Island, was a female narwhal.",
+          "kind": "secondary"
+        }
+      ],
+      "notes": "Nordenskiöld dated it about 1854 ('twenty-five years ago' in 1879) and concluded the species survived 'at least to 1854'. Stejneger interviewed both men separately: neither could give the year; Volokitin dated it to 1846 (during Gutkov's agency, which ended 1847). Both described an animal that dived completely, showed its tail and spouted; Stejneger judged it a cetacean, probably a female narwhal. By then plates of Brandt's Symbolae Sirenologicae had been sent to the island."
+    },
+    {
+      "id": "1879-vega",
+      "year": 1879,
+      "year_to": null,
+      "place": "Bering Island (west side)",
+      "party": "Vega expedition; A. E. Nordenskiöld",
+      "kind": "inspection",
+      "duration_months": 0.2,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "absent_stated",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "No living sea cow seen; bones bought from islanders (21 casks); informants' testimony recorded (see 1772-burdukovskii-claim and 1846-tolstoi-mys-sighting)."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Nordenskiöld, The Voyage of the Vega, vol. 2, trans. Leslie, 1881",
+          "page": "pp. 272-280",
+          "url": "https://archive.org/details/voyageofvegaroun21881nord/page/272/mode/1up",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Anchored 14 Aug 1879, a stay of about five days. Nordenskiöld thought the herds might have been 'driven away' rather than exterminated. Osche reported sea-cow bones on the west side of Copper Island (p. 278)."
+    },
+    {
+      "id": "1882-stejneger",
+      "year": 1882,
+      "year_to": 1883,
+      "place": "Bering Island (also called at Copper Island)",
+      "party": "Leonhard Stejneger, U.S. National Museum, resident naturalist",
+      "kind": "residence",
+      "duration_months": 18,
+      "party_size": null,
+      "recorded_fauna": "yes",
+      "target": "absent_stated",
+      "count": {
+        "killed": null,
+        "seen": null,
+        "note": "Bones and a skeleton in a sand bank at Cape Tolstoi (27 Aug 1882); no living animal; residents 'competent to form an opinion' think Nordenskiöld deceived."
+      },
+      "identification": "certain",
+      "sources": [
+        {
+          "citation": "Stejneger, Contributions to the history of the Commander Islands, no. 1, Proceedings of the U.S. National Museum 6, 1883",
+          "page": "pp. 58-89 (sea cow pp. 61-62, 83-84)",
+          "url": "https://archive.org/details/sim_united-states-national-museum-proceedings_1883_6",
+          "quote": "Concerning the year of the final extinction of the sea-cow I have little doubt that von Baer and Brandt, in supposing it to be 1768, are very nearly correct.",
+          "kind": "primary"
+        }
+      ],
+      "notes": "Arrived 7 May 1882. He found remains on Copper Island too and thought the animal 'at least occasionally must have occurred' there (p. 84). Duration approximate."
+    }
+  ]
+}

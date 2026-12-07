@@ -1,0 +1,734 @@
+{
+ "demand": {
+  "by_year": {
+   "1742": 12.5,
+   "1746": 11.2,
+   "1747": 14.7,
+   "1748": 37.4,
+   "1749": 29.4,
+   "1750": 24.0,
+   "1751": 12.0,
+   "1752": 20.7,
+   "1753": 8.7,
+   "1754": 19.0,
+   "1755": 50.7,
+   "1756": 13.8,
+   "1757": 13.6,
+   "1758": 4.0,
+   "1759": 27.6,
+   "1760": 10.4,
+   "1761": 12.0,
+   "1763": 40.6,
+   "1768": 12.7,
+   "1774": 37.3,
+   "1779": 0.3,
+   "1782": 10.7,
+   "1784": 12.0,
+   "1799": 12.0,
+   "1800": 12.0,
+   "1801": 12.0
+  },
+  "parties": [
+   {
+    "id": "1741-st-peter",
+    "men": 46,
+    "months": 9,
+    "imputed": false,
+    "animals_m1": 12.5
+   },
+   {
+    "id": "1745-basov",
+    "men": 32,
+    "months": 11.5,
+    "imputed": false,
+    "animals_m1": 11.2
+   },
+   {
+    "id": "1746-vsevidov-copper",
+    "men": 54,
+    "months": 27.0,
+    "imputed": true,
+    "animals_m1": 44.2
+   },
+   {
+    "id": "1747-basov-copper",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1747-kholodilov-ioann",
+    "men": 47,
+    "months": 7,
+    "imputed": false,
+    "animals_m1": 10.0
+   },
+   {
+    "id": "1748-bakhov-novikov",
+    "men": 44.0,
+    "months": 11,
+    "imputed": true,
+    "animals_m1": 14.7
+   },
+   {
+    "id": "1749-tolstykh",
+    "men": 44.0,
+    "months": 8.5,
+    "imputed": true,
+    "animals_m1": 11.3
+   },
+   {
+    "id": "1749-copper",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1750-vorobiev",
+    "men": 44,
+    "months": 18.0,
+    "imputed": true,
+    "animals_m1": 24.0
+   },
+   {
+    "id": "1751-iugov",
+    "men": 27,
+    "months": 32,
+    "imputed": false,
+    "animals_m1": 26.2
+   },
+   {
+    "id": "1753-kholodilov",
+    "men": 34,
+    "months": 10,
+    "imputed": false,
+    "animals_m1": 10.3
+   },
+   {
+    "id": "1754-druzhinin",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1754-durnev",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1754-krasilnikov",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1754-iakovlev-bering",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1755-krasilnikov-copper",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1755-abraham",
+    "men": 4,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 1.2
+   },
+   {
+    "id": "1756-krasilnikov-remnant",
+    "men": 12,
+    "months": 18.0,
+    "imputed": true,
+    "animals_m1": 6.5
+   },
+   {
+    "id": "1756-tolstykh",
+    "men": 38,
+    "months": 9,
+    "imputed": false,
+    "animals_m1": 10.4
+   },
+   {
+    "id": "1758-kapiton-studentsov",
+    "men": 39,
+    "months": 0.6,
+    "imputed": false,
+    "animals_m1": 0.7
+   },
+   {
+    "id": "1758-iulian-copper",
+    "men": 44.0,
+    "months": 11,
+    "imputed": true,
+    "animals_m1": 14.7
+   },
+   {
+    "id": "1758-paikov",
+    "men": 45,
+    "months": 9.5,
+    "imputed": false,
+    "animals_m1": 13.0
+   },
+   {
+    "id": "1759-cherepanov",
+    "men": 43,
+    "months": 8,
+    "imputed": false,
+    "animals_m1": 10.4
+   },
+   {
+    "id": "1760-tolstykh",
+    "men": 44.0,
+    "months": 9,
+    "imputed": true,
+    "animals_m1": 12.0
+   },
+   {
+    "id": "1762-korovin",
+    "men": 44,
+    "months": 10,
+    "imputed": false,
+    "animals_m1": 13.3
+   },
+   {
+    "id": "1762-medvedev",
+    "men": 49,
+    "months": 9,
+    "imputed": false,
+    "animals_m1": 13.4
+   },
+   {
+    "id": "1762-glotov-copper",
+    "men": 46,
+    "months": 10,
+    "imputed": false,
+    "animals_m1": 13.9
+   },
+   {
+    "id": "1767-popov-vessel",
+    "men": 44.0,
+    "months": 9.5,
+    "imputed": true,
+    "animals_m1": 12.7
+   },
+   {
+    "id": "1773-zaikov-copper",
+    "men": 44.0,
+    "months": 11.5,
+    "imputed": true,
+    "animals_m1": 15.3
+   },
+   {
+    "id": "1773-arkhangel-mikhail",
+    "men": 63,
+    "months": 11.5,
+    "imputed": false,
+    "animals_m1": 22.0
+   },
+   {
+    "id": "1779-zaikov-return",
+    "men": 44.0,
+    "months": 0.2,
+    "imputed": true,
+    "animals_m1": 0.3
+   },
+   {
+    "id": "1781-delarov",
+    "men": 44.0,
+    "months": 8,
+    "imputed": true,
+    "animals_m1": 10.7
+   },
+   {
+    "id": "1783-shelikhov",
+    "men": 44.0,
+    "months": 9,
+    "imputed": true,
+    "animals_m1": 12.0
+   },
+   {
+    "id": "1798-zosima-savvatii",
+    "men": 44.0,
+    "months": 27.0,
+    "imputed": true,
+    "animals_m1": 36.0
+   }
+  ],
+  "imputation": {
+   "median_party": 44.0,
+   "median_wintering_months": 9.5
+  },
+  "eaten_1742_1763_m1": 362.5,
+  "mean_per_year_1742_1763_m1": 16.5
+ },
+ "required_multiplier": [
+  {
+   "N0": 1000,
+   "lam": 0.9973,
+   "m": 2.81,
+   "median_extinction": 1767.0,
+   "p_gone_by_1763": 0.18666666666666668,
+   "p_in_window": 0.7733333333333333,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.0,
+   "m": 2.91,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.2,
+   "p_in_window": 0.7533333333333333,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.0135,
+   "m": 3.44,
+   "median_extinction": 1767.0,
+   "p_gone_by_1763": 0.19333333333333333,
+   "p_in_window": 0.78,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.03,
+   "m": 4.13,
+   "median_extinction": 1765.5,
+   "p_gone_by_1763": 0.22666666666666666,
+   "p_in_window": 0.7266666666666667,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 0.9973,
+   "m": 4.27,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.17333333333333334,
+   "p_in_window": 0.8266666666666667,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.0,
+   "m": 4.41,
+   "median_extinction": 1764.5,
+   "p_gone_by_1763": 0.20666666666666667,
+   "p_in_window": 0.78,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.0135,
+   "m": 5.17,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.2,
+   "p_in_window": 0.7933333333333333,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.03,
+   "m": 6.26,
+   "median_extinction": 1767.0,
+   "p_gone_by_1763": 0.24666666666666667,
+   "p_in_window": 0.74,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 0.9973,
+   "m": 5.71,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.16666666666666666,
+   "p_in_window": 0.8333333333333334,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.0,
+   "m": 5.93,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.21333333333333335,
+   "p_in_window": 0.78,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.0135,
+   "m": 6.96,
+   "median_extinction": 1765.0,
+   "p_gone_by_1763": 0.18,
+   "p_in_window": 0.8133333333333334,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.03,
+   "m": 8.33,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.22,
+   "p_in_window": 0.7733333333333333,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 0.9973,
+   "m": 8.35,
+   "median_extinction": 1765.0,
+   "p_gone_by_1763": 0.16,
+   "p_in_window": 0.84,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.0,
+   "m": 8.67,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.09333333333333334,
+   "p_in_window": 0.9066666666666666,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.0135,
+   "m": 10.12,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.17333333333333334,
+   "p_in_window": 0.8266666666666667,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.03,
+   "m": 12.15,
+   "median_extinction": 1766.0,
+   "p_gone_by_1763": 0.17333333333333334,
+   "p_in_window": 0.8266666666666667,
+   "life": "base (maturity 8, calving every 3.5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.0,
+   "m": 2.88,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.17333333333333334,
+   "p_in_window": 0.8,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.0135,
+   "m": 3.38,
+   "median_extinction": 1764.5,
+   "p_gone_by_1763": 0.24666666666666667,
+   "p_in_window": 0.7266666666666667,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.0,
+   "m": 4.37,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.2733333333333333,
+   "p_in_window": 0.7266666666666667,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.0135,
+   "m": 5.12,
+   "median_extinction": 1767.0,
+   "p_gone_by_1763": 0.24666666666666667,
+   "p_in_window": 0.7266666666666667,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.0,
+   "m": 5.87,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.16,
+   "p_in_window": 0.84,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.0135,
+   "m": 6.87,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.26,
+   "p_in_window": 0.7266666666666667,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.0,
+   "m": 8.56,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.12666666666666668,
+   "p_in_window": 0.8733333333333333,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.0135,
+   "m": 9.99,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.17333333333333334,
+   "p_in_window": 0.8266666666666667,
+   "life": "fast (maturity 6, calving every 2.5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.0,
+   "m": 2.91,
+   "median_extinction": 1767.5,
+   "p_gone_by_1763": 0.18666666666666668,
+   "p_in_window": 0.8,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 1000,
+   "lam": 1.0135,
+   "m": 3.43,
+   "median_extinction": 1766.0,
+   "p_gone_by_1763": 0.21333333333333335,
+   "p_in_window": 0.76,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.0,
+   "m": 4.44,
+   "median_extinction": 1764.5,
+   "p_gone_by_1763": 0.16,
+   "p_in_window": 0.82,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 1500,
+   "lam": 1.0135,
+   "m": 5.23,
+   "median_extinction": 1764.0,
+   "p_gone_by_1763": 0.2,
+   "p_in_window": 0.7933333333333333,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.0,
+   "m": 5.95,
+   "median_extinction": 1767.0,
+   "p_gone_by_1763": 0.16666666666666666,
+   "p_in_window": 0.8333333333333334,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 2000,
+   "lam": 1.0135,
+   "m": 6.99,
+   "median_extinction": 1767.0,
+   "p_gone_by_1763": 0.16,
+   "p_in_window": 0.84,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.0,
+   "m": 8.73,
+   "median_extinction": 1764.5,
+   "p_gone_by_1763": 0.16666666666666666,
+   "p_in_window": 0.8266666666666667,
+   "life": "slow (maturity 10, calving every 5 years)"
+  },
+  {
+   "N0": 2900,
+   "lam": 1.0135,
+   "m": 10.16,
+   "median_extinction": 1768.0,
+   "p_gone_by_1763": 0.13333333333333333,
+   "p_in_window": 0.8666666666666667,
+   "life": "slow (maturity 10, calving every 5 years)"
+  }
+ ],
+ "no_hunting": [
+  {
+   "decline_fold_over_850y": 10,
+   "lam": 0.99729,
+   "N0": 1000,
+   "years_to_one_animal": 2550
+  },
+  {
+   "decline_fold_over_850y": 10,
+   "lam": 0.99729,
+   "N0": 2000,
+   "years_to_one_animal": 2806
+  },
+  {
+   "decline_fold_over_850y": 100,
+   "lam": 0.9946,
+   "N0": 1000,
+   "years_to_one_animal": 1275
+  },
+  {
+   "decline_fold_over_850y": 100,
+   "lam": 0.9946,
+   "N0": 2000,
+   "years_to_one_animal": 1403
+  }
+ ],
+ "occasion_model": [
+  {
+   "reading": "first-hand records only (last 1762-63)",
+   "unknown_weight": 0.0,
+   "searches": 6,
+   "occasion_model": {
+    "median": 1790,
+    "lower": 1764,
+    "upper": 1875,
+    "b_weights": {
+     "0.0": 0.3818,
+     "0.5": 0.2226,
+     "1.0": 0.2003,
+     "2.0": 0.1495,
+     "4.0": 0.0458
+    }
+   },
+   "p_alive_after_1768": 0.8367238432090638,
+   "ole": {
+    "estimate": 1765.1,
+    "lower": 1763.0,
+    "upper": 1776.5
+   }
+  },
+  {
+   "reading": "first-hand records only (last 1762-63)",
+   "unknown_weight": 0.3,
+   "searches": 28,
+   "occasion_model": {
+    "median": 1813,
+    "lower": 1766,
+    "upper": 1876,
+    "b_weights": {
+     "0.0": 0.1643,
+     "0.5": 0.2113,
+     "1.0": 0.2286,
+     "2.0": 0.2328,
+     "4.0": 0.1629
+    }
+   },
+   "p_alive_after_1768": 0.9299814939717564,
+   "ole": {
+    "estimate": 1765.1,
+    "lower": 1763.0,
+    "upper": 1776.5
+   }
+  },
+  {
+   "reading": "+ Sauer 1768 as genuine",
+   "unknown_weight": 0.0,
+   "searches": 6,
+   "occasion_model": {
+    "median": 1798,
+    "lower": 1769,
+    "upper": 1876,
+    "b_weights": {
+     "0.0": 0.378,
+     "0.5": 0.2377,
+     "1.0": 0.2151,
+     "2.0": 0.1397,
+     "4.0": 0.0295
+    }
+   },
+   "p_alive_after_1768": 0.9999999999999996,
+   "ole": {
+    "estimate": 1772.1,
+    "lower": 1768.2,
+    "upper": 1789.1
+   }
+  },
+  {
+   "reading": "+ Sauer 1768 as genuine",
+   "unknown_weight": 0.3,
+   "searches": 28,
+   "occasion_model": {
+    "median": 1819,
+    "lower": 1770,
+    "upper": 1876,
+    "b_weights": {
+     "0.0": 0.1814,
+     "0.5": 0.2287,
+     "1.0": 0.2426,
+     "2.0": 0.2251,
+     "4.0": 0.1222
+    }
+   },
+   "p_alive_after_1768": 1.0,
+   "ole": {
+    "estimate": 1772.1,
+    "lower": 1768.2,
+    "upper": 1789.1
+   }
+  },
+  {
+   "reading": "+ Sauer 1768 genuine, Burdukovskii and 1846 as uncertain (0.5)",
+   "unknown_weight": 0.0,
+   "searches": 6,
+   "occasion_model": {
+    "median": 1798,
+    "lower": 1769,
+    "upper": 1876,
+    "b_weights": {
+     "0.0": 0.378,
+     "0.5": 0.2377,
+     "1.0": 0.2151,
+     "2.0": 0.1397,
+     "4.0": 0.0295
+    }
+   },
+   "p_alive_after_1768": 0.9999999999999998,
+   "ole": {
+    "estimate": 1772.1,
+    "lower": 1768.2,
+    "upper": 1789.1
+   }
+  },
+  {
+   "reading": "+ Sauer 1768 genuine, Burdukovskii and 1846 as uncertain (0.5)",
+   "unknown_weight": 0.3,
+   "searches": 28,
+   "occasion_model": {
+    "median": 1819,
+    "lower": 1770,
+    "upper": 1876,
+    "b_weights": {
+     "0.0": 0.1814,
+     "0.5": 0.2287,
+     "1.0": 0.2426,
+     "2.0": 0.2251,
+     "4.0": 0.1222
+    }
+   },
+   "p_alive_after_1768": 0.9999999999999999,
+   "ole": {
+    "estimate": 1772.1,
+    "lower": 1768.2,
+    "upper": 1789.1
+   }
+  }
+ ]
+}

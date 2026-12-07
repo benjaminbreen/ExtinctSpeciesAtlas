@@ -1,0 +1,512 @@
+{
+ "species": "aurochs",
+ "area": "Jaktorów forest (puszcza jaktorowska, also called the Wiskitki forest), starostwo of Sochaczew, Rawa voivodeship, Masovia; with other Polish and Prussian records after 1500 found in the sources read",
+ "compiled": "2026-12-07",
+ "scope": "Every inspection, judgment, report or description of the Jaktorów herd found in open sources, 1533-1630, and other post-1500 aurochs records met in the same sources (Herberstein, Graziani, Kromer, Mucante, Święcicki) plus one rejected late claim. Herd counts: count.seen holds the figure the inspectors give, and count.basis says whether they saw the animals or were told; count.reported holds hearsay totals. No lustration manuscript was seen. The lustration texts are known from three nineteenth-century transcriptions (Jarocki 1830, Baliński & Lipiński 1843, quoted by Wrześniowski 1878) and one modern edition (Związek et al. 2023, forest lustration of 1566). Not read: Kędzierska's 1959 edition of the 1564 and 1570 lustrations (except one passage quoted by Związek et al.), Łukaszewicz 1952, Heymanowski 1972 and 1974, Szafer 1968, Rokosz 1995 (abstract only), van Vuure 2005, and the AGAD copies of 1510-1627 documents held in the Archiwum Nauki PAN i PAU, Kraków. Records in Lithuania and Ducal Prussia after 1500 were not searched systematically.",
+ "occasions": [
+  {
+   "id": "1533-lustration",
+   "year": 1533,
+   "year_to": null,
+   "place": "Jaktorów village",
+   "party": "Lustration as quoted by Baliński & Lipiński 1843 ('Lustracya 1533 r.'); Wrześniowski 1878 gives the year as 1553",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "No count. Jaktorów (18.5 łany) pays rent and is free of labour services except that its peasants must gather hay from the adjacent meadows for the tury."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "M. Baliński and T. Lipiński, Starożytna Polska, vol. I (Warsaw, 1843)",
+     "page": "p. 584",
+     "url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n584/mode/1up",
+     "quote": "wolni są od wszelkich robocizn, wyjąwszy iż zbierać muszą siano z łąk przyległych dla turów",
+     "translation": "they are free of all labour services, except that they must gather hay from the adjacent meadows for the tury. (trans. Claude; Baliński's paraphrase, not a quotation of the lustration)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Year uncertain: Baliński prints 1533, Wrześniowski (p. 546) 1553, both citing the same page. No archival reference. Not a count."
+  },
+  {
+   "id": "c1549-herberstein",
+   "year": 1549,
+   "year_to": null,
+   "place": "Masovia (preserves not named)",
+   "party": "Sigismund von Herberstein, imperial envoy; Rerum Moscoviticarum commentarii (Vienna, 1549), English trans. Major 1852",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "No count. 'They are not very plentiful ... it is only in some few preserves that they are kept.' Herberstein received a newborn calf from Sigismund Augustus."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Herberstein, Notes upon Russia, trans. R. H. Major, vol. II (Hakluyt Society, 1852)",
+     "page": "pp. 95-97",
+     "url": "https://archive.org/details/notesuponrussiab02herbuoft/page/95/mode/1up",
+     "quote": "Masovia, which borders on Lithuania, is the only province which has in it the kind of buffalo which in the language of the country is called thur ... They are not very plentiful, and there are certain districts which are charged with the care of them; and it is only in some few preserves that they are kept.",
+     "translation": "English translation by R. H. Major (1852)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Major translated a later Latin edition; the date of the calf gift (Herberstein 'ambassador at his court') is not established here. Already in the atlas as herberstein-aurochs."
+  },
+  {
+   "id": "c1560-schneeberger",
+   "year": 1560,
+   "year_to": 1565,
+   "place": "Forest near Sochaczew and the villages of 'Koszkami', Masovia (the Jaktorów-Wiskitki forest)",
+   "party": "Anton Schneeberger, letter to Conrad Gessner, printed in Gessner, Historiae animalium I (Frankfurt, 1602)",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "reported": ">50",
+    "basis": "keepers' estimate reported to Schneeberger",
+    "note": "'nunc verò vltrà quinquaginta esse conijciunt, certus enim eorum numerus celatus' - more than fifty by conjecture; the exact number kept secret. Many died in the hard winter of [15]57."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Schneeberger in Gessner, Historiae animalium liber primus (1602)",
+     "page": "p. 141",
+     "url": "https://archive.org/details/ConradiGesnerimIGessA/page/n186/mode/1up",
+     "quote": "Ferunt quinquagesimo septimo anno plures ob frigoris vehementiam obijsse, nunc verò vltrà quinquaginta esse conijciunt, certus enim eorum numerus celatus",
+     "translation": "It is said that in the year [15]57 many died because of the severity of the cold; now they reckon there are more than fifty, for the exact number is kept secret. (trans. Claude, as in the atlas)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Letter dated c. 1559-1565 in the atlas. The count is hearsay and higher than the 1564 inspection total of 38; either the herd fell after Schneeberger wrote or the keepers' figure was loose. In the atlas as schneeberger-c1560-*."
+  },
+  {
+   "id": "1564-lustration-rawa",
+   "year": 1564,
+   "year_to": 1566,
+   "place": "Jaktorów forest (puszcza jaktorowska), starostwo of Sochaczew, Rawa voivodeship",
+   "party": "Royal lustrators of Rawa voivodeship, general lustration of 1564; the 1566 forest extract presented to the Sejm repeats the count",
+   "kind": "inspection",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 30,
+    "reported": 38,
+    "basis": "inspectors rode through the forest and found one herd of 30; 8 old bulls not found, reported by the huntsmen",
+    "note": "Seen: 22 old cows, 3 young bulls, 5 calves = 30. Reported: 8 old bulls, 'scattered through the forest' in bad weather. Total 38. The 1566 forest extract lists 'Turów starych jest 8, młodych turów 3, krów starych 22, cieląt 5' without distinguishing seen from reported."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "F. P. Jarocki, Pisma rozmaite wierszem i prozą, vol. II (Warsaw, 1830), note (a) to pp. 279-280, printing excerpts from lustrations of Rawa voivodeship lent by Ignacy Paschalski",
+     "page": "p. 280 (note a, beginning p. 279)",
+     "url": "https://polona.pl/item-view/7e31bd09-c8f3-4ff6-b3d4-f68b9616ab1c?page=279",
+     "quote": "W puszczy Jakturowskiéy chowają się Thury, które gdyśmy objeżdżali, naleźliśmy jch w jedném stadzie 30, między któremi krów starych 22, Thurów młodych 3, cieląt 5. — Thurów starych samców nié mogliśmy trafić, bo się były po puszczy rozbiegły, jż była niepogoda; ale nám Łowcy powiadali, jżby tych starych Turów miało bydź 8.",
+     "translation": "In the Jaktorów forest the tury are kept; when we rode through it we found them in one herd of 30, among them 22 old cows, 3 young tury and 5 calves. The old male tury we could not find, because they had scattered through the forest, as the weather was bad; but the huntsmen told us that there were to be 8 of these old tury. (trans. Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "T. Związek, M. Leńczuk and U. Zachara-Związek, 'Lustracja królewskich puszcz, lasów i borów na Mazowszu z 1566 roku', Kwartalnik Historii Kultury Materialnej 71 (2023), doi:10.23858/KHKM71.2023.2.004 (edition of AGAD, Metryka Koronna XVIII 4, k. 108-115v)",
+     "page": "p. 189-190 (MS k. 108v-109)",
+     "url": "https://journals.iaepan.pl/khkm/article/download/3326/3212",
+     "quote": "Jest też stąd wiele w puszczej ziemiańskich i kmiecych, którymi też wypasają trawy, dla czego, jako łowcy powiadają, turowie się mało mnożą. A k temu, iż też na zimę ni mają szopy, kiedy by im dawać siano, przeto też cielęta zdychają",
+     "translation": "There are also many [animals] of the gentry and peasants in the forest, with which they graze off the grass, for which reason, as the huntsmen say, the tury multiply little. And besides, they have no shed for the winter where hay could be given them, so the calves die. (trans. Claude; '[animals]' is my supply for an elliptical phrase)",
+     "kind": "primary"
+    },
+    {
+     "citation": "A. Wrześniowski, Studien zur Geschichte des polnischen Tur, Zeitschrift für wissenschaftliche Zoologie 30 Suppl. (1878)",
+     "page": "p. 546",
+     "url": "https://archive.org/details/zeitschriftfurw3018unse_1/page/546/mode/1up",
+     "quote": "In der Lustration vom Jahre 1564 wird angegeben, dass die königlichen Revisoren im Forst nur noch eine Heerde von 30 Tury, und zwar 22 alte Kühe, 3 junge Turstiere und 5 Kälber gesehen hätten; daneben sollten noch 8 alte Turstiere vorhanden sein",
+     "translation": "",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Jarocki prints the year as 1564 in old-style numerals (the last digit is faint on the Polona scan; Wrześniowski reads 1564). Jarocki says he copied from original lustration papers of Rawa voivodeship lent by Ignacy Paschalski; no archival reference. The same lustration (Kędzierska ed. 1959, p. 63, quoted by Związek et al. 2023, n. 30) records hay made for the tury at Jaktorów: 8 stacks left over in 1563, 13.5 stacks only in dry 1564. Związek et al. date their forest text as a compilation of 1564/65 descriptions updated in 1566; the identical numbers suggest the 1566 count is the 1564 count repeated, so both are one occasion. Causes stated: horses and cattle grazing where the tury go; woodcutting by holders of free-cutting rights and neighbouring villages; violent intrusion; no winter shed, calves dying. One very old, thin cow 'will hardly last the winter'."
+  },
+  {
+   "id": "c1564-graziani-prussia",
+   "year": 1564,
+   "year_to": 1565,
+   "place": "Ducal Prussia (place not named; probably Duke Albert's game enclosure)",
+   "party": "Antonio Maria Graziani, with Commendone's legation",
+   "kind": "visit",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "Calves let out of a stall; number not given."
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Graziani, De vita Commendoni (1669)",
+     "page": "p. 159",
+     "url": "https://archive.org/details/bub_gb_r4Y82L8dvkQC/page/n194/mode/1up",
+     "quote": "In Prussia vitulos vidi, quos stabulo emissos celeri sanè motu concursantes, & lascivientes spectavi.",
+     "translation": "In Prussia I saw calves, which I watched, let out of the stall, running about together with quick movements and frisking. (trans. Claude, as in the atlas)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Kept animals, outside the Jaktorów herd. The passage sits in Graziani's account of the urus, but the text does not name the species of the calves explicitly; 'probable'. Not a wild population record."
+  },
+  {
+   "id": "c1564-graziani-rawa",
+   "year": 1564,
+   "year_to": 1565,
+   "place": "Masovian forests around Rawa",
+   "party": "Antonio Maria Graziani, secretary to the papal legate Commendone in Poland 1563-1565; De vita Commendoni (pr. 1669)",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "No count; herds of uri said to live there; killing them without royal authority a capital offence."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Graziani, De vita Joannis Francisci Commendoni (Paris, 1669)",
+     "page": "p. 159",
+     "url": "https://archive.org/details/bub_gb_r4Y82L8dvkQC/page/n194/mode/1up",
+     "quote": "Ex omnibus maximè differunt à nostris Uri, ac Bissontes, sylvester vterque bos",
+     "translation": "Of all of them, the ones that differ most from ours are the uri and the bisons: each a wild ox. (trans. Claude, as in the atlas)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Report at second hand ('said to live'). In the atlas as graziani-c1564-uri-and-bisons."
+  },
+  {
+   "id": "1570-lustration-rawa",
+   "year": 1570,
+   "year_to": null,
+   "place": "Rawa voivodeship (including starostwo of Sochaczew)",
+   "party": "Royal lustrators, general lustration of 1569-70; ed. Z. Kędzierska, Lustracje województwa rawskiego 1564 i 1570 (Warsaw, 1959)",
+   "kind": "inspection",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "unknown",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "Not read. The 1959 edition is not openly available online as far as I could find."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Z. Kędzierska (ed.), Lustracje województwa rawskiego 1564 i 1570 (Warsaw: PWN, 1959)",
+     "page": "",
+     "url": "",
+     "quote": "",
+     "translation": "",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Listed because it is a documented inspection of the estates; whether its Sochaczew section mentions the tury could not be checked. Should not be scored as a search until read."
+  },
+  {
+   "id": "c1577-kromer",
+   "year": 1577,
+   "year_to": null,
+   "place": "Masovian forests near Wiskitki",
+   "party": "Marcin Kromer, Polonia (Latin chorography; first edition 1577, not checked here)",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "No count."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "M. Baliński and T. Lipiński, Starożytna Polska, vol. I (Warsaw, 1843), quoting Kromer",
+     "page": "p. 583",
+     "url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n583/mode/1up",
+     "quote": "uri, hoc est, boves silvestres, quos Thuros dicimus, in solis Masoviticis silvis apud Vyskitkos extant",
+     "translation": "uri, that is, wild oxen, which we call thuri, exist only in the Masovian forests near Wiskitki. (trans. Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Kromer's own text not read; quoted from Baliński and Lipiński. A general description, not an observation."
+  },
+  {
+   "id": "1596-mucante",
+   "year": 1596,
+   "year_to": null,
+   "place": "King's game park ('Thiergarten') about 2 miles from Warsaw, not Jaktorów",
+   "party": "Giovanni Paolo Mucante, master of ceremonies to Cardinal Enrico Caetani's legation; diary (MS Wilanów library), Polish trans. in J. U. Niemcewicz, Zbiór pamiętników o dawnej Polsce, ed. Bobrowicz, vol. II (Leipzig, 1836), p. 119; German from Pusch 1840, quoted by Wrześniowski",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "30 September 1596: the king sent the cardinal 30 fat oxen and 'ein graues Wild, Tur genannt' from his game park; Mucante ate its meat. At the game park on 7 October the party saw deer, fallow deer and 7 żubry, no tury."
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "A. Wrześniowski, Studien zur Geschichte des polnischen Tur, Zeitschrift für wissenschaftliche Zoologie 30 Suppl. (1878), quoting Mucante via Niemcewicz and Pusch",
+     "page": "pp. 521-523",
+     "url": "https://archive.org/details/zeitschriftfurw3018unse_1/page/521/mode/1up",
+     "quote": "schickte der König dem Cardinal 30 fette Ochsen für seine Küche und überdem ein graues Wild, Tur genannt. Man sagt, dass dieses sehr wild und grimmig sei, und der König hält dies mit vielem andern Wild in seinem Thiergarten.",
+     "translation": "the king sent the cardinal 30 fat oxen for his kitchen and also a grey wild animal called tur. It is said to be very wild and fierce, and the king keeps it with much other game in his game park. (trans. Claude, from Pusch's German)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Two removes from the Italian manuscript (Wilanów library). Wrześniowski (pp. 522-523, OCR read, scan not fully checked) argues that the 'tur' probably came from the same park in which Mucante saw only żubry, so the animal may have been a wisent. Not part of the Jaktorów series."
+  },
+  {
+   "id": "1597-royal-judgment",
+   "year": 1597,
+   "year_to": null,
+   "place": "Jaktorów village and forest",
+   "party": "Royal judgment in the name of Sigismund III",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "No count. Peasants forbidden to graze cattle or cut hay where the tury have their pastures; the starosta of Sochaczew to keep the forest from being laid waste."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "M. Baliński and T. Lipiński, Starożytna Polska, vol. I (Warsaw, 1843)",
+     "page": "pp. 584-585",
+     "url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n584/mode/1up",
+     "quote": "skazuiemy, aby poddani wsi pomienionei, tam gdzie Turowie bywaią y pastwiska swoie abo stanowiska maią, bydła swego nieganiali y traw na pozytek swoy niekosili",
+     "translation": "We adjudge that the subjects of the said village shall not drive their cattle, nor mow grass for their own use, where the tury stay and have their pastures or haunts. (trans. Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Known only from the 1843 quotation; no archival reference. Shows grazing conflict as a contemporary concern. In the atlas as royal-judgment-1597-jaktorow."
+  },
+  {
+   "id": "1599-lustration",
+   "year": 1599,
+   "year_to": null,
+   "place": "Jaktorów forest",
+   "party": "Royal lustrators ('Lustratorowie 1599 r.')",
+   "kind": "inspection",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 24,
+    "basis": "number stated by the inspectors; the text does not say whether they saw the animals or were told",
+    "note": "'Tych Turow teraz nimasz więcey wszitkich tylko 24 z młodemi' - 24 in all, including the young. Causes given by the Kozłowski huntsmen: the animals kill one another, and a good many died last winter."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "M. Baliński and T. Lipiński, Starożytna Polska, vol. I (Warsaw, 1843)",
+     "page": "p. 585",
+     "url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n585/mode/1up",
+     "quote": "Tych Turow teraz nimasz więcey wszitkich tylko 24 z młodemi. Kiedysmy pytali łowcow Kozłowskich, czoby za przycina tego ze ich mało, powiedzieli ze częsczią zabiaią sie sami, częsczią ich niemało pozdychało przesłey zimy",
+     "translation": "Of these tury there are now no more than 24 in all, with the young. When we asked the Kozłowski huntsmen what was the reason that there were so few of them, they said that partly they kill one another, and partly a good many of them died last winter. (trans. Claude, as in the atlas)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "1599 is not one of the general lustration rounds (1564-65, 1569-70, 1615-20, 1628-32); Kollinger 2025 (p. 107) shows that the AGAD search of 1950 found documents dated 1564, 1599, 1602 and 1620, so a 1599 record exists. Forest 2.5 miles long and 2 miles wide. In the atlas as lustration-1599-jaktorow."
+  },
+  {
+   "id": "1602-lustration",
+   "year": 1602,
+   "year_to": null,
+   "place": "Jaktorów forest",
+   "party": "Royal lustrators; dated 1602 by Jarocki and Wrześniowski, cited as 'lustracja 1601' by the 1620 lustrators",
+   "kind": "inspection",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 4,
+    "basis": "seen by the inspectors ('których my sami oglądali')",
+    "note": "3 bulls ('thurów trzy'), 1 cow ('thurzyca jedna'). Earlier more; many died of a pestilence caught from other cattle. Skins and horns sent to the king. Under the present starosta one shot, under investigation."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "F. P. Jarocki, Pisma rozmaite wierszem i prozą, vol. II (Warsaw, 1830), note (a) to pp. 279-280, printing excerpts from lustrations of Rawa voivodeship lent by Ignacy Paschalski",
+     "page": "p. 280",
+     "url": "https://polona.pl/item-view/7e31bd09-c8f3-4ff6-b3d4-f68b9616ab1c?page=279",
+     "quote": "W téy puszczy Jakturowskiéy chowają się Thurowie, których natenczas nié masz tylko 4, których my sami oglądali, tho jest thurów trzy, thurzyca jedna. Dawali nám sprawę Łowcy, że jch przedtém było więcéy; lecz powietrzem zarażone od jnnego bydła, nie mało jch pozdychało.",
+     "translation": "In this Jaktorów forest the tury are kept, of whom there are at present only 4, which we examined ourselves, that is, three tur bulls and one tur cow. The huntsmen informed us that there used to be more of them, but that, infected with a pestilence from other cattle, a good many of them died. (trans. Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "The 1620 lustration recalls this one as 'thurow 4, thurzica 1', which could be read as 4 + 1 = 5 or as 4 including 1 cow; Jarocki's 1602 text gives 4 in all. Jarocki prints the next sentence as a question: 'Czy jednak Thurowie pozdychali, gdy Starostwo było administrowane od administratorów do niego od Króla JMci danych?' (Did the tury die, however, while the starostwo was run by administrators appointed by the king?) and then 'Za dzisieyszego Pana Starosty tylko jeden jest przestrzelon, o czém inkwizycyą czyni' (Under the present starosta only one has been shot, about which he is holding an inquiry). (trans. Claude)"
+  },
+  {
+   "id": "1620-lustration",
+   "year": 1620,
+   "year_to": null,
+   "place": "Jaktorów forest",
+   "party": "Royal lustrators, general lustration of 1615-20 (Rawa voivodeship)",
+   "kind": "inspection",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "basis": "stated by the inspectors; the text does not say they saw the cow",
+    "note": "'Teraz nie masz jeno jedna thurzyca' - now only one tur cow. The same entry records the forest's bee-trees laid waste."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "F. P. Jarocki, Pisma rozmaite wierszem i prozą, vol. II (Warsaw, 1830), note (a) to pp. 279-280, printing excerpts from lustrations of Rawa voivodeship lent by Ignacy Paschalski",
+     "page": "p. 280",
+     "url": "https://polona.pl/item-view/7e31bd09-c8f3-4ff6-b3d4-f68b9616ab1c?page=279",
+     "quote": "Napisano w lustracyi 1601 roku, że miało bydź w puszczy Jakturowskiéy Thurów 4, Thurzyca 1. Teráz nié masz jeno jedna Thurzyca.",
+     "translation": "It was written in the lustration of 1601 that there were to be in the Jaktorów forest 4 tury, 1 tur cow. Now there is only one tur cow. (trans. Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "M. Baliński and T. Lipiński, Starożytna Polska, vol. I (Warsaw, 1843)",
+     "page": "p. 585",
+     "url": "https://archive.org/details/bub_gb_8dYPAQAAIAAJ/page/n585/mode/1up",
+     "quote": "napisano w lustratiei 1601 r., ze miało bydz w puszczy Jakturowskiei thurow 4, thurzica 1. Teras niemasz ieno iedna thurzica.",
+     "translation": "(same passage, older spelling)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Two independent nineteenth-century transcriptions agree on the count; they differ only in spelling. Baliński and Lipiński (1843) call this 'the final news of the existence of the tury', not knowing the 1630 entry."
+  },
+  {
+   "id": "1630-lustration",
+   "year": 1630,
+   "year_to": null,
+   "place": "Jaktorów village and forest",
+   "party": "Royal lustrators, general lustration of 1628-32 (Rawa voivodeship)",
+   "kind": "inspection",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "basis": "villagers' report to the inspectors",
+    "note": "The cow recorded in the previous lustration died 'three years ago' ('zdechła od lat trzech'), i.e. about 1627 counting from 1630."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "F. P. Jarocki, Pisma rozmaite wierszem i prozą, vol. II (Warsaw, 1830), note (a) to pp. 279-280, printing excerpts from lustrations of Rawa voivodeship lent by Ignacy Paschalski",
+     "page": "p. 280",
+     "url": "https://polona.pl/item-view/7e31bd09-c8f3-4ff6-b3d4-f68b9616ab1c?page=279",
+     "quote": "Napisano w przeszłéy lustracyi, że była Thurzyca jedna, ale teráz poddani téy wsi powiedzieli, że zdechła od lát trzech.",
+     "translation": "It was written in the previous lustration that there was one tur cow, but now the subjects of this village said that it died three years ago. (trans. Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "A. Wrześniowski, Studien zur Geschichte des polnischen Tur, Zeitschrift für wissenschaftliche Zoologie 30 Suppl. (1878)",
+     "page": "p. 546",
+     "url": "https://archive.org/details/zeitschriftfurw3018unse_1/page/546/mode/1up",
+     "quote": "in der Lustration 1630 endlich meldet man, dass diese einzige Turzyca bereits vor drei Jahren, d. h. 1627 gestorben sei",
+     "translation": "",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "The only primary text read for the end is Jarocki's 1830 excerpt; the manuscript was not seen and Jarocki gives no archival reference. The year 1627 is an inference (1630 minus three years); the month of the inspection and the precision of 'three years' are unknown, so the death could fall roughly 1626-1628. The cause is given only as 'zdechła' (died, of an animal); Rokosz 1995 (abstract) calls it a natural death. The 1950 AGAD search reported by Kollinger 2025 found copies of documents for 1510-1627, which suggests a document dated 1627 exists; not seen."
+  },
+  {
+   "id": "pre1634-swiecicki",
+   "year": 1634,
+   "year_to": null,
+   "place": "'Hectorea silva' = the Jaktorów forest between Bolimów, Wiskitki and Mszczonów",
+   "party": "Andrzej Święcicki, Topographia sive Masoviae descriptio, published posthumously by his son (Warsaw, 1634); reprinted in Mizler de Kolof, Historiarum Poloniae et Magni Ducatus Lithuaniae scriptorum collectio magna, vol. I, p. 484",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'urorum ingentium greges' - herds; no number."
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "A. Wrześniowski, Studien zur Geschichte des polnischen Tur, Zeitschrift für wissenschaftliche Zoologie 30 Suppl. (1878), quoting Święcicki from Mizler",
+     "page": "p. 520",
+     "url": "https://archive.org/details/zeitschriftfurw3018unse_1/page/520/mode/1up",
+     "quote": "in Hectorea vero silva urorum ingentium greges inerrant. Id unis Regibus dicatum est animal: eos enim a quopiam alio occidi proposita capitis poena, fas non est.",
+     "translation": "but in the Hectorean forest herds of huge uri roam. This animal is reserved to the kings alone: it is not lawful for anyone else to kill them, under pain of death. (trans. Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Written before publication; date of composition not established here (Wrześniowski says Święcicki visited the forest more than once). The present tense describes a time before the herd's collapse and must not be read as evidence of survival to 1634. Excluded from any dating run."
+  },
+  {
+   "id": "1755-pomerania-claim",
+   "year": 1755,
+   "year_to": null,
+   "place": "Eastern Pomerania",
+   "party": "Claim published by J. Goetz, 'Ostatnie tury na Pomorzu', in Łowiectwo na Pomorzu (Toruń, 1948), pp. 51-52",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "Not read."
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "K. Kollinger, 'Historia jednego artykułu o turze', Kwartalnik Historii Nauki i Techniki 70, no. 4 (2025): 101-116, doi:10.4467/0023589XKHNT.25.001.22776",
+     "page": "p. 107 and n. 26",
+     "url": "https://bazhum.muzhp.pl/media/texts/kwartalnik-historii-nauki-i-techniki/2025-tom-70-numer-4/6-kollinger_khnit-25-4.pdf",
+     "quote": "według którego tur przetrwał na Pomorzu Wschodnim do 1755 r.",
+     "translation": "according to whom the tur survived in Eastern Pomerania until 1755. (trans. Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Kollinger (n. 26), citing B. Ferens in Chrońmy Przyrodę Ojczystą 6 (1950): 59-60, states that the animal was in fact a żubr (wisent). The claim prompted the 1950 AGAD search of the Jaktorów lustrations. Listed so that it is not mistaken for an unexamined late record."
+  }
+ ]
+}

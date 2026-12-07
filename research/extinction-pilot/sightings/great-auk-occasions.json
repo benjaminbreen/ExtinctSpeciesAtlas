@@ -1,0 +1,3494 @@
+{
+ "species": "great-auk",
+ "area": "North Atlantic: Iceland, Faroe, Scotland, Ireland, Norway, Newfoundland, Gulf of St Lawrence, Labrador, Greenland, and at sea",
+ "compiled": "2026-12-07",
+ "scope": "Documented occasions 1780–1860 bearing on the presence of Pinguinus impennis: visits to breeding or likely sites (with whether birds were found, killed or stated absent), residences and inquiries by naturalists, captures, sightings and late claims. A few later-published recollections are included where they date events inside the period. Occasions before 1780 and after 1860 are left out (see the verification note). Extra fields: 'region'; 'landed' (true/false/null: whether anyone set foot on the rock; a landing failure is not a search). 'kind' adds 'capture_report' (a bird taken or found, reported without an account of a search) and 'sighting' to the schema list. 'year' is null where the source gives no date; 'year_to' then gives the latest possible year. Quotations are transcribed from Internet Archive OCR checked against the text; long s is printed as s, obvious OCR letter errors are corrected, and gaps are marked [...]. Translations from Danish, German and Icelandic are by Claude. Scottish, Faroese, Irish, western Atlantic, Greenland and Norwegian entries were compiled by two research subagents from the sources cited and checked for consistency here, not re-read page by page; Icelandic entries were read directly.",
+ "occasions": [
+  {
+   "id": "1780-olavius-east-geirfuglasker",
+   "year": 1780,
+   "year_to": null,
+   "place": "Geirfuglasker off Breiðdalsvík / Berufjörður (east Iceland)",
+   "region": "Iceland",
+   "party": "Olaus Olavius, economic survey (published 1780; German tr. 1787)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "expeditions described as a former practice"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862), quoting Olavius (German tr. 1787, p. 313)",
+     "page": "p. 343",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/343/mode/1up",
+     "quote": "das Geirfugleskjär, wo man vor Zeiten um Johannis hingezogen ist, Geirfugle und Seehunde zu fangen. Dergleichen Reisen sind nunmehro nicht mehr gebräuchlich",
+     "translation": "the Geirfugl skerry, where in former times people went about St John's Day to catch garefowl and seals. Such voyages are now no longer customary. (translation: Claude)",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 378",
+     "url": "https://archive.org/details/ibis03brit/page/378/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Olavius 1780 (Danish original ii. p. 547) not read; quoted through Preyer's German. No visit is recorded; the passage states that the voyages had stopped. Newton 1865 (p. 478) doubts Preyer's separate 'Geirfuglasker IV' off Breiðamerkursandur."
+  },
+  {
+   "id": "1780-mohr-djupivogur",
+   "year": 1780,
+   "year_to": 1781,
+   "place": "Djúpivogur, opposite the eastern Geirfuglasker; north Iceland",
+   "region": "Iceland",
+   "party": "N. Mohr, natural-history travels 1780–81 (two months at Djúpivogur, 1781)",
+   "kind": "residence",
+   "landed": null,
+   "duration_months": 2,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "never saw the bird alive; known in the north only by name"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 378",
+     "url": "https://archive.org/details/ibis03brit/page/378/mode/1up",
+     "quote": "another of them, the Faeroese, Mohr, was in 1781 for no less than two months at Djupivogr, on the mainland opposite, engaged in the pursuit of natural history",
+     "kind": "primary"
+    },
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862), quoting Mohr, Forsøg til en islandsk Naturhistorie (1786) p. 28",
+     "page": "p. 346–347",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/346/mode/1up",
+     "quote": "ist nur dem Namen nach im Nordlande bekannt, hat seinen Nistplatz auf den Geirfuglasker südlich vom Lande",
+     "translation": "is known in the north only by name, and has its breeding place on the Geirfuglasker south of the country. (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Newton notes that Mohr did not allude to the eastern skerry as a station. Mohr's own text not read; via Preyer's German. A residence that recorded fauna and does not report the bird near Djúpivogur."
+  },
+  {
+   "id": "1784-1800-reykjanes-fowling",
+   "year": 1784,
+   "year_to": 1800,
+   "place": "Geirfuglasker off Reykjanes",
+   "region": "Iceland",
+   "party": "Kirkjuvogur / Suðurnes fowling boats (remembered by one witness in 1858)",
+   "kind": "hunting_expedition",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "unknown",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 384",
+     "url": "https://archive.org/details/ibis03brit/page/384/mode/1up",
+     "quote": "After his time the practice seems to have died out ; but one witness informed us that, to the best of his recollection, people had made voyages between 1784 and 1800.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "'His time' refers to Hreiðar Jónsson (born 1719), who went yearly to the skerry for Kort Jónsson of Kirkjuból (fl. 1710–1760). The results of the 1784–1800 voyages are not given. Faber (1822, p. 48) says Icelanders had long stopped going. Treat as uncertain effort with unknown outcome."
+  },
+  {
+   "id": "1801c-westman-geirfuglasker-bird-on-egg",
+   "year": 1801,
+   "year_to": null,
+   "place": "Vestmannaeyjar, under the bird-cliff",
+   "region": "Iceland",
+   "party": "Westman Islands fowler (told Faber in 1821)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "one bird taken on its egg 'about twenty years' before 1821; the only one the informant ever saw"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 682",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "Ohngefähr vor zwanzig Jahren wurde ein Stück auf seinem Ey, das auf dem nackten Stein lag, unter dem Vogelberge der Westmanninseln ergriffen.",
+     "translation": "About twenty years ago one was seized on its egg, which lay on the bare rock, under the bird-cliff of the Westman Islands. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861), citing Faber 1822 p. 49",
+     "page": "p. 379 n.",
+     "url": "https://archive.org/details/ibis03brit/page/379/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Dated only as 'about twenty years' before Faber's 1821 visit, so c.1801. The skin and egg hung in the trading house but were gone by 1821. Steenstrup (1855, p. 76) and Newton infer the bird was already a great rarity there about 1800."
+  },
+  {
+   "id": "1803c-selvogur-shore",
+   "year": 1803,
+   "year_to": 1804,
+   "place": "shore at Selvogur, SW Iceland",
+   "region": "Iceland",
+   "party": "Thorwaldur Oddsson as a boy (born c.1793; testimony 1858)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "note": "'found one on the shore'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 384",
+     "url": "https://archive.org/details/ibis03brit/page/384/mode/1up",
+     "quote": "Thorwalder Oddsson, born about 1793, told us, that when he was a boy, some nine or eleven years old, he found one on the shore at Selvogr",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Year inferred from the informant's age (9–11), so c.1802–1804. Grieve (p. 21) prints 'about 1808 or 1805'."
+  },
+  {
+   "id": "1808-salamine-geirfuglasker",
+   "year": 1808,
+   "year_to": null,
+   "place": "Geirfuglasker off Reykjanes",
+   "region": "Iceland",
+   "party": "privateer Salamine (John Gilpin; Baron Hompesch aboard; Faroese pilot Peter Hansen)",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'killing many birds and treading down their eggs and young'; no number"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 384–385",
+     "url": "https://archive.org/details/ibis03brit/page/385/mode/1up",
+     "quote": "before they finally quitted the island paid a visit to the Geirfuglasker, where they remained a whole day, killing many birds and treading down their eggs and young.",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 19",
+     "url": "https://archive.org/details/cihm_06624/page/19/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Between arrival at Reykjavík on 24 July and departure on 8 August 1808. Newton's dates come from official records supplied by Dahlerup and Finsen; the visit itself rests on later testimony. 'Many birds' may include other species; the great auk is implied but not counted."
+  },
+  {
+   "id": "1809c-hellisknipa-two-shot",
+   "year": 1808,
+   "year_to": 1810,
+   "place": "Hellisknípa, between Skagi and Keflavík (shore rock)",
+   "region": "Iceland",
+   "party": "Erlendur Guðmundsson and Ásgrímur Símonarson, in a boat",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": null,
+    "note": "two sitting on a rock in September; both shot and eaten"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 384",
+     "url": "https://archive.org/details/ibis03brit/page/384/mode/1up",
+     "quote": "The Gare-fowls were sitting on a rock : A'sgrimur fired first, and killed one ; the other took to the water, and was shot by Erlendur. They each ate their respective birds",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Dated 'probably between 1808 and 1810'. Erlendur showed Wolley and Newton the gun in 1858. No specimen survives."
+  },
+  {
+   "id": "1812c-hellisknipa-jacob-jonsson",
+   "year": 1811,
+   "year_to": 1820,
+   "place": "near Hellisknípa, SW Iceland",
+   "region": "Iceland",
+   "party": "Jacob Jónsson",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'a third is said to have been shot a few years later'; eaten"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 384",
+     "url": "https://archive.org/details/ibis03brit/page/384/mode/1up",
+     "quote": "A third is said to have been shot a few years later, near the same spot, by one Jacob Jonsson, now dead ; this also was eaten.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Hearsay; the shooter was dead by 1858. 'A few years later' than 1808–10; year range is my bracket."
+  },
+  {
+   "id": "1813-faeroe-schooner-reykjanes",
+   "year": 1813,
+   "year_to": null,
+   "place": "one of the Reykjanes skerries (Geirfuglasker proper or Geirfugladrangur; uncertain)",
+   "region": "Iceland",
+   "party": "Faroese schooner Færoe, 12 guns, sent by Governor Löbner; pilot Peter Hansen; boat party",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 24,
+    "seen": null,
+    "note": "Newton: 24 on board on arrival at Reykjavík 'besides others which were already salted down', more left dead on the rock; Faber 1827: about 20 old birds on eggs; Steenstrup (Löbner's report): 'nogle og tyve' (twenty-odd); Wolley 1850: 'some fifty or sixty'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 385",
+     "url": "https://archive.org/details/ibis03brit/page/385/mode/1up",
+     "quote": "a party went off to one of the skerries, on which, as their Captain expected, they found abundance of birds, and among them many Great Auks. They killed all they could, and loading the boat quite full, yet left many dead ones on the rock",
+     "kind": "primary"
+    },
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 682",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "Die Leute ergriffen ohngefähr 20 alte große Alken auf den Eyern, wurden aber von ihnen blutig gebissen.",
+     "translation": "The men seized about 20 old great auks on their eggs, but were bitten till they bled. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 77",
+     "url": "https://archive.org/details/mobot31753002559539/page/n324",
+     "quote": "den gik iland og dræbte nogle og tyve, medens de øvrige bortskræmmedes",
+     "translation": "it [the boat] went ashore and killed twenty-odd, while the rest were scared away. (translation: Claude)",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Wolley, 'Some observations on the birds of the Faroe Islands', in Jardine, Contributions to Ornithology 1850",
+     "page": "p. 115–116",
+     "url": "https://archive.org/details/bub_gb_YuZaAAAAQAAJ/page/n341/mode/1up",
+     "quote": "brought back some fifty or sixty of the Gorrfugle",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Arrived Reykjavík 29 July 1813, about a week after the landing (Newton, from official records). Survivors Daniel Joensen (interviewed by Wolley 1849) and Paul Medjord (1858) were not sure which rock it was. Preyer (p. 348) also lists a Thorshavn ship taking 24–25 birds 'in 1831', and himself suspects this is 1813 misdated; I treat it as the same event. Feilden (Zoologist 1872 p. 3283, via the Scottish/Faroe compilation) prints Joensen's 1858 deposition, which gives a different date; not reconciled here."
+  },
+  {
+   "id": "1814-latrabjarg",
+   "year": 1814,
+   "year_to": null,
+   "place": "small skerry at Látrabjarg, NW Iceland",
+   "region": "Iceland",
+   "party": "farmer at Látrar and his farmhand (told Faber in September 1820)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 7,
+    "seen": 8,
+    "note": "8 seen sitting on a flat skerry, 7 caught, 1 escaped"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 682",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "daß er 1814, als er mit seinem Kerl nach dem Vogelberg gieng, auf einer flachen Scheere 8 große Alken habe sitzen sehen, welche sie beyde ... ergriffen ... mit Ausnahme eines einzigen, der entwischte.",
+     "translation": "that in 1814, when he went to the bird-cliff with his farmhand, he saw 8 great auks sitting on a flat skerry, which the two of them seized ... except a single one that escaped. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Faber, Prodromus der isländischen Ornithologie (1822)",
+     "page": "p. 49",
+     "url": "https://archive.org/details/10307137bsb",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 386",
+     "url": "https://archive.org/details/ibis03brit/page/386/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Single-informant testimony six years after the event. Newton knew no other record so far north in Iceland. Preyer (p. 342) adds that no garefowl was seen at Látravík afterwards."
+  },
+  {
+   "id": "1818-south-iceland-one-caught",
+   "year": 1818,
+   "year_to": null,
+   "place": "south Iceland (place not given)",
+   "region": "Iceland",
+   "party": "unknown; reported by Faber 1827 and Kjærbølling",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'noch einer ... gefangen'"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 682–683",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "Im Jahre 1818 wurde noch einer auf Südisland gefangen; und die Fischer bey den Rükjanes sahen ihn jeden Winter, doch sehr sparsam.",
+     "translation": "In 1818 one more was caught in south Iceland; and the fishermen at Reykjanes saw it every winter, though very sparingly. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 388",
+     "url": "https://archive.org/details/ibis03brit/page/388/mode/1up",
+     "quote": "we failed to gather any further information respecting a bird said by Dr. Kjaerbolling (Danmark's Fugle, p. 415) to have been killed in 1818 on a place in South Iceland",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Newton and Wolley could not confirm it in 1858. The winter sightings by Reykjanes fishermen are habitual, undated statements and are not entered as separate occasions."
+  },
+  {
+   "id": "1819c-french-vessel-skerries",
+   "year": 1819,
+   "year_to": null,
+   "place": "Reykjanes skerries",
+   "region": "Iceland",
+   "party": "a French vessel (rumour reported by Faber's 1821 crew)",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "unknown",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 387 and n.",
+     "url": "https://archive.org/details/ibis03brit/page/387/mode/1up",
+     "quote": "their opinion was that they must have been all killed by the French sailors, as they had heard a vessel of that nation had been seen there two summers before",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Rumour only: 'two summers before' 1821. Newton thought there might be some truth in it (a French-sourced egg reached Scales in 1816–17). Whether anyone landed or killed birds is unknown."
+  },
+  {
+   "id": "1821-westman-islanders-fulmar-trips",
+   "year": 1821,
+   "year_to": null,
+   "place": "Geirfuglasker, Vestmannaeyjar",
+   "region": "Iceland",
+   "party": "Westman Islanders, yearly trips for young fulmars (reported by Faber, on the islands July–August 1821)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "islanders go every year and 'never see this auk'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 682",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "Auf der Geirfuglaskjer bey den Westmanninseln ist sie längst nicht mehr. Die Einwohner seegelten eben zur Zeit, als ich da war, dorthin, um die Jungen des Eissturmvogels zu holen; sie thun dieses jedes Jahr, sehen aber nie diesen Alk.",
+     "translation": "On the Geirfuglasker by the Westman Islands it has long been absent. The inhabitants sailed there just while I was there, to fetch young fulmars; they do this every year, but never see this auk. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Faber, Prodromus der isländischen Ornithologie (1822)",
+     "page": "p. 49",
+     "url": "https://archive.org/details/10307137bsb",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Stands for a series of yearly landings; the 1821 trip is the dated one. Landing is inferred from the purpose (taking fulmar young). See also the 1843 parish description and Wolley's 1858 information (separate entries)."
+  },
+  {
+   "id": "1821-faber-raben-reykjanes",
+   "year": 1821,
+   "year_to": null,
+   "place": "Geirfuglasker proper and Geirfugladrangur ('Grenadiermütze'), off Reykjanes; Eldey passed",
+   "region": "Iceland",
+   "party": "F. Faber, Count F. C. Raben, Mörck; cutter Villingar of Jón Daníelsson with Icelandic crew",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "rowed round the Geirfuglasker several times and 'saw every bird' on it; no great auk; shot 14 gannets"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 687",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "Wir sahen jeden Vogel auf der niedrigen Oberfläche; sie hatte ein weiß und schwarz gewürfeltes Aussehen von den Rücken der brütenden Sula alba und Uria troile ... aber der so ängstlich gesuchte Vogel war nicht da",
+     "translation": "We saw every bird on the low surface; it had a black-and-white chequered look from the backs of the brooding gannets and guillemots ... but the bird we sought so anxiously was not there. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Faber, Prodromus der isländischen Ornithologie (1822)",
+     "page": "pp. 48–49",
+     "url": "https://archive.org/details/10307137bsb",
+     "quote": "Wir kreutzten zwei Tage unter der Schere ... wir konnten jeden Vogel übersehen, entdeckten aber keine A. impennis.",
+     "translation": "We cruised two days under the skerry ... we could survey every bird, but discovered no A. impennis. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 387",
+     "url": "https://archive.org/details/ibis03brit/page/387/mode/1up",
+     "quote": "They did not go near Eldey, saw no Gare-fowls",
+     "translation": "secondary (1858 testimony of Ólafur Pálsson)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Dates: Prodromus gives sailing on 25 June 1821; the fuller Isis account has the party embarking at midday on 29 June, at the Grenadiermütze on 30 June, and Raben landing on the Geirfuglasker at 3 a.m. the next morning; Grieve (p. 18) gives 29 June–2 July. Faber himself raised the possibility that the birds had already left with young. Eldey not examined. Grieve (p. 18) says Raben landed on Geirfugladrangur; Faber's Isis text has the Count landing on the Geirfuglasker."
+  },
+  {
+   "id": "1821-hellisknipa-gaff-two",
+   "year": 1821,
+   "year_to": null,
+   "place": "low rock near Hellisknípa, SW Iceland",
+   "region": "Iceland",
+   "party": "Jón Jónsson and his son Sigurður",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": null,
+    "note": "two sitting on a low rock, killed with a sprit or gaff; skins sold to Ásgrímur"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 387–388",
+     "url": "https://archive.org/details/ibis03brit/page/387/mode/1up",
+     "quote": "two birds were seen sitting on a low rock, close to the place where I have before mentioned that two or three were shot, and were killed with a sprit or gaff by another Jon Jonsson",
+     "kind": "primary"
+    }
+   ],
+   "notes": "The son, who skinned them, dated it to about the beginning of July 1821. Newton suggests these may be the two skins Reinhardt received in 1823 as from Eyrarbakki (see next entry)."
+  },
+  {
+   "id": "1823-eyrarbakki-boy",
+   "year": 1823,
+   "year_to": null,
+   "place": "skerry near the trading station Eyrarbakki",
+   "region": "Iceland",
+   "party": "a boy with a stick (reported by Faber 1827 and Reinhardt 1839)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": null,
+    "note": "'two old birds in breeding plumage'; skinned and sent to the Royal Museum, Copenhagen"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Faber, 'Beyträge zur arctischen Zoologie' [Alca impennis section], Isis von Oken 1827",
+     "page": "p. 683",
+     "url": "https://archive.org/details/isisvonoken1827oken",
+     "quote": "indem im Sommer 1823 zwey alte Vögel in Brüttracht auf einer Scheere beym Handelsplatz Oerebacke ... von einem Knaben mit einem Stock todtgeschlagen, abgebälgt und ans k. Museum in Copenhagen gesendet wurden.",
+     "translation": "since in summer 1823 two old birds in breeding dress were beaten to death with a stick by a boy on a skerry near the trading station Eyrarbakki, skinned, and sent to the Royal Museum in Copenhagen. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 388 n.",
+     "url": "https://archive.org/details/ibis03brit/page/388/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Newton doubts the place and date and suggests these were the July 1821 Hellisknípa skins, forwarded via Eyrarbakki. If so, this entry duplicates the previous one."
+  },
+  {
+   "id": "1828-skin-to-copenhagen",
+   "year": 1828,
+   "year_to": null,
+   "place": "Iceland (place not stated)",
+   "region": "Iceland",
+   "party": "skin sent from Reykjavík to Copenhagen (Reinhardt 1839)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": null
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862), citing Reinhardt, Kröyer's Naturhist. Tidsskr. 2",
+     "page": "p. 347",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/347/mode/1up",
+     "quote": "1828 wurde ein Balg von Reykjavik nach Kopenhagen eingesandt.",
+     "translation": "In 1828 a skin was sent from Reykjavík to Copenhagen. (translation: Claude)",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 388",
+     "url": "https://archive.org/details/ibis03brit/page/388/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Reinhardt's paper not read. The Thomas et al. 2019 sample table lists an NHMD bird 'Iceland – Killed 1821' (MK50); whether any NHMD skin is the 1828 bird is not established here."
+  },
+  {
+   "id": "1830-eldey-brandur-1",
+   "year": 1830,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "Brandur Guðmundsson of Kirkjuvogur (foreman); boat crew, all but two landed",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "Newton: in one 1830 voyage 12 or 13 were captured, in the other 8; he does not say which. Weather fine; many razorbills and guillemots also taken"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 389",
+     "url": "https://archive.org/details/ibis03brit/page/389/mode/1up",
+     "quote": "It seems that in that year he led two voyages to this new-found locality, in one of which twelve or thirteen, and in the other eight examples were captured.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "First recorded landing on Eldey for garefowl; residents said no rumour of birds breeding there before 1830. Testimony of Stefán and Jón Gunnarsson, 1858. Grieve/Blasius count 12–21 skins for 1830."
+  },
+  {
+   "id": "1830-eldey-brandur-2",
+   "year": 1830,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "Brandur Guðmundsson; four men went up",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "see previous entry: 12–13 or 8 birds; bad weather, the party 'had to come away very quickly'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 389",
+     "url": "https://archive.org/details/ibis03brit/page/389/mode/1up",
+     "quote": "The second time the weather was bad, and only four men went up. They had to come away very quickly.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Second 1830 voyage. Reinhardt (1839, via Steenstrup 1855 p. 77) received the first 1830 specimen with a report that the eruption had driven the birds to a skerry nearer land, where it and another were shot. Preyer (p. 347), from the merchant Siemsen, says 27 skins of 1830–31 came from various places in Faxaflói and Breiðafjörður; Newton calls Siemsen's information partly inaccurate."
+  },
+  {
+   "id": "1831-eldey-brandur",
+   "year": 1831,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "Brandur Guðmundsson (foreman)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 24,
+    "seen": null,
+    "note": "24 captured; one taken alive to Keflavík and killed or died there; all skinned by Sigríður Þorláksdóttir"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 389",
+     "url": "https://archive.org/details/ibis03brit/page/389/mode/1up",
+     "quote": "twenty-four were captured, of which one was brought off alive, and so taken to Keblavik, where, however, it was killed, or at least died.",
+     "kind": "primary"
+    },
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 78",
+     "url": "https://archive.org/details/mobot31753002559539/page/n325",
+     "quote": "at i Aaret 1831, fra hvilket alene de tyve Individer hidrørte, \"den hele Kolonie er blevet overrumplet paa Udrugningsstedet\"",
+     "translation": "that in the year 1831, from which alone the twenty individuals came, 'the whole colony was surprised at the hatching place' (Steenstrup quoting Reinhardt). (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Reinhardt gives 20 for 1831 and 27 for 1830–31 together. Grieve/Blasius: 24 skins for 1831."
+  },
+  {
+   "id": "1831c-grimsey-twenty",
+   "year": 1831,
+   "year_to": 1832,
+   "place": "Grímsey, north of Iceland",
+   "region": "Iceland",
+   "party": "Grímsey fishermen (report given to Preyer at Akureyri, c.1860)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 20,
+    "seen": null,
+    "note": "'about 20' clubbed on land 'about 30 years ago', i.e. after the 1830 eruption"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "pp. 342–343",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/342/mode/1up",
+     "quote": "dass vor etwa 30 Jahren (also nach der grossen submarinen vulcanischen Eruption bei Reykjanes 1830) ungefähr 20 Stück dieser Vögel daselbst erschlagen worden wären.",
+     "translation": "that about 30 years ago (so after the great submarine eruption off Reykjanes in 1830) roughly 20 of these birds had been killed there. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 22",
+     "url": "https://archive.org/details/cihm_06624/page/n192/mode/1up",
+     "quote": "I went to the northern part of Iceland in the year 1837 in search of it again, and travelled all through the northern parts as far as Grimsey Island ... but could not meet with it!",
+     "translation": "secondary (Proctor's 1861 letter)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Doubted: Proctor was weather-bound on Grímsey in 1837 and heard nothing of it (Newton 1865 p. 479; Grieve p. 22); Steenstrup in 1885 thought it 'more than doubtful' (Grieve p. 22 n. 50). Preyer himself excludes these 20 from his tally."
+  },
+  {
+   "id": "1832-reykjavik-three-skins",
+   "year": 1832,
+   "year_to": null,
+   "place": "Iceland (place not stated)",
+   "region": "Iceland",
+   "party": "skins offered for sale in Reykjavík (Preyer, from Siemsen)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 3,
+    "seen": null,
+    "note": "'3 schlechte Bälge' (3 poor skins)"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "p. 348",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/348/mode/1up",
+     "quote": "1832 kamen in Reykjavik noch 3 schlechte Bälge zum Verkauf.",
+     "translation": "In 1832 three more poor skins came up for sale in Reykjavík. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Only in Preyer. Possibly the same as the three birds Preyer lists for 1833, or left over from 1830–31. Not in Newton."
+  },
+  {
+   "id": "1833-eldey-or-karl",
+   "year": 1833,
+   "year_to": null,
+   "place": "Eldey (Newton); 'Karlsklippe' (Preyer)",
+   "region": "Iceland",
+   "party": "Kirkjuvogur / Reykjanes fishermen",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "Newton: 'thirteen birds were probably taken'; Preyer: 3 old birds and 1 egg, sold for 8 rigsdaler, later to Mechlenburg; Blasius (Grieve p. 97): 3–13"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 389",
+     "url": "https://archive.org/details/ibis03brit/page/389/mode/1up",
+     "quote": "It is not very easy for me to reconcile the various conflicting statements about the captures of the next two years, but in 1833, thirteen birds were probably taken",
+     "kind": "primary"
+    },
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "p. 348",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/348/mode/1up",
+     "quote": "1833 wurden auf der Karlsklippe 3 alte Vögel und 1 Ei erbeutet.",
+     "translation": "In 1833 three old birds and one egg were taken on the Karlsklippe. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Newton (1865 p. 477) rejects Preyer's Karl/Karlsklippe as a garefowl site: a stack 'hardly more than a stone's throw' from Cape Reykjanes. Preyer's informant was Siemsen. Effort and outcome agree (a landing that killed birds); place and count disagree."
+  },
+  {
+   "id": "1834-eldey",
+   "year": 1834,
+   "year_to": null,
+   "place": "Eldey (and Karl, per Preyer)",
+   "region": "Iceland",
+   "party": "large boat sent by a Reykjavík merchant (Preyer); birds bought by Dethlef Thomsen (Newton)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 9,
+    "seen": null,
+    "note": "Newton: 9 birds and 8 eggs; one bird given to the Crown Prince. Preyer: early June; nothing on the Karlsklippe; on Eldey 5 'nests' with 2 eggs each, one bird escaped, 9 birds and 8 eggs brought back (2 eggs broke)"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 389–390",
+     "url": "https://archive.org/details/ibis03brit/page/389/mode/1up",
+     "quote": "in 1834, nine birds, with eight eggs, seem to have been obtained, of which one bird was given to the Crown Prince",
+     "kind": "primary"
+    },
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "p. 348",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/348/mode/1up",
+     "quote": "Auf der Karlsklippe war nichts zu sehen, dagegen fand man auf Eldey 5 Nester mit je 2 Eiern.",
+     "translation": "On the Karlsklippe nothing was to be seen; on Eldey, however, five nests were found with two eggs each. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Thomsen's account books, seen by Wolley, record the purchase; the eight were sold to De Liagre of Hamburg. Two eggs per nest conflicts with the one-egg clutch reported elsewhere."
+  },
+  {
+   "id": "1835-eldey-egg",
+   "year": 1835,
+   "year_to": null,
+   "place": "Eldey (inferred)",
+   "region": "Iceland",
+   "party": "Kirkjuvogur fowlers (inferred from egg history)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "egg(s) taken; reached the Hamburg dealer Brandt, who sold three eggs to Gould, Leadbeater and Tucker on 6 Sept 1835; birds not recorded"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton (ed.), Ootheca Wolleyana vol. 2, pts 3–4 (1905–07)",
+     "page": "pp. 366–367",
+     "url": "https://archive.org/details/oothecawolleyana02wollfo/page/366/mode/1up",
+     "quote": "the probability is that it is an egg of 1835, in which year it reached Herr Brandt.",
+     "translation": "secondary (Newton's editorial reconstruction from Wolley's Egg-book and Brandt's letters)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 392",
+     "url": "https://archive.org/details/ibis03brit/page/392/mode/1up",
+     "quote": "in or since the year 1835, his father had had nine eggs, and I suppose birds to match.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "No account of an 1835 voyage survives in the sources read; the occasion is inferred from dated dealer transactions. Conflicts with Preyer's statement that 1835–1839 searches found nothing (next entry)."
+  },
+  {
+   "id": "1835-1839-preyer-searches",
+   "year": 1835,
+   "year_to": 1839,
+   "place": "Eldey and Karl",
+   "region": "Iceland",
+   "party": "boats from Reykjavík, yearly in the breeding season (Preyer, from Siemsen)",
+   "kind": "hunting_expedition",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'no trace of the birds'; voyages then given up"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "p. 349",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/349/mode/1up",
+     "quote": "1835—1839 wurden zwar von Reykjavik aus alljährlich Eldey und die Karlsklippe während der Brütezeit durchsucht; es fand sich aber keine Spur von den Vögeln, so dass die gefährlichen Bootfahrten ganz eingestellt wurden.",
+     "translation": "From 1835 to 1839 Eldey and the Karlsklippe were searched from Reykjavík every year during the breeding season, but no trace of the birds was found, so that the dangerous boat voyages were given up altogether. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Contested: contradicts Brandt's 1835 eggs, Steenstrup's 1839–40 information (about ten birds shot since 1831), the 1840–41 captures and 1844. Newton (1865 pp. 477–478) gives Preyer's Reykjavík information little credence. Five yearly searches if taken literally; I record them as one contested occasion."
+  },
+  {
+   "id": "1830s-utskalar-decked-boat",
+   "year": 1830,
+   "year_to": 1838,
+   "place": "Geirfuglasker 'in the western sea off Eldey'",
+   "region": "Iceland",
+   "party": "unnamed decked vessel (reported by Rev. S. B. Sivertsen, Útskálar parish description, 30 Aug 1839)",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "unknown",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "voyage 'came to little'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856), footnote quoting Sivertsen's Icelandic MS",
+     "page": "p. 79 n.",
+     "url": "https://archive.org/details/mobot31753002559539/page/n326",
+     "quote": "Geirfuglasker er i vestehafinu undan Eldey. þangad føru menn i fyrri daga til geirfugladráps, en nu eru engir uppi sem geti gefid vissar sögur um ardsemi þess eda lögun, lending eda afstödu. Fyrir n[...] var gjörd þangad ferd á þiljuskipi, og vard til litils.",
+     "translation": "Geirfuglasker is in the western sea off Eldey. Men went there in former days to kill garefowl, but now no one is alive who can give sure accounts of its yield or shape, landing or position. [Some years] ago a voyage was made there in a decked ship, and it came to little. (translation: Claude; OCR gap marked [...]; Steenstrup's Danish paraphrase gives 'for nogle Aar siden', some years ago)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Undated, 'some years' before 1839; years bracketed by me. Whether the vessel reached or landed on the skerry is not stated. This may be the same as one of Preyer's 1835–39 searches."
+  },
+  {
+   "id": "1833-proctor-iceland",
+   "year": 1833,
+   "year_to": null,
+   "place": "Iceland (unspecified districts)",
+   "region": "Iceland",
+   "party": "William Proctor, Durham University Museum",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885), printing Proctor's letter of 28 Feb 1861",
+     "page": "p. 22",
+     "url": "https://archive.org/details/cihm_06624/page/n192/mode/1up",
+     "quote": "I was in Iceland in the year 1833, and made every inquiry, and sought for it, but never saw a single bird.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Proctor did not visit the skerries as far as the letter says. Search by inquiry and general collecting."
+  },
+  {
+   "id": "1837-proctor-north-iceland-grimsey",
+   "year": 1837,
+   "year_to": null,
+   "place": "north Iceland and Grímsey",
+   "region": "Iceland",
+   "party": "William Proctor (weather-bound on Grímsey for several weeks)",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885), printing Proctor's letter",
+     "page": "p. 22",
+     "url": "https://archive.org/details/cihm_06624/page/n192/mode/1up",
+     "quote": "I went to the northern part of Iceland in the year 1837 in search of it again, and travelled all through the northern parts as far as Grimsey Island ... but could not meet with it! I found the Little Auk breeding there.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Newton 1865 (p. 479) uses this against Preyer's Grímsey report."
+  },
+  {
+   "id": "1839-1840-steenstrup-inquiries",
+   "year": 1839,
+   "year_to": 1840,
+   "place": "Iceland (inquiries)",
+   "region": "Iceland",
+   "party": "Japetus Steenstrup, resident in Iceland 1839–40",
+   "kind": "residence",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "about ten birds shot since 1830–31, skins mostly sold to dealers"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 78",
+     "url": "https://archive.org/details/mobot31753002559539/page/n325",
+     "quote": "thi i de Aar, som vare forløbne siden hin større Ødelæggelse i Aarene 1830 og 31, vare omtrent en halv Snes Individer skudte og deres Skind for største Delen bragte i Naturalhandelen.",
+     "translation": "for in the years since that greater destruction in 1830 and 31, about half a score individuals had been shot and their skins for the most part brought into the natural-history trade. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Steenstrup could not give an exact number because some skins had passed through several hands and been counted twice. Not a site visit."
+  },
+  {
+   "id": "1840-eldey-egg",
+   "year": 1840,
+   "year_to": null,
+   "place": "Eldey (inferred)",
+   "region": "Iceland",
+   "party": "Kirkjuvogur fowlers (inferred)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "egg sold to Tuke in May 1841 via Reid, Schulz, Brandt and Siemsen; Grieve/Blasius count 3 skins for 1840"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton (ed.), Ootheca Wolleyana vol. 2, pts 3–4 (1905–07)",
+     "page": "p. 376",
+     "url": "https://archive.org/details/oothecawolleyana02wollfo/page/376/mode/1up",
+     "quote": "It seems pretty safe te suppose that it was taken on Eldey in 1840.",
+     "kind": "secondary (Newton's inference)"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 97",
+     "url": "https://archive.org/details/cihm_06624/page/97/mode/1up",
+     "quote": "1840, three.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Inferred from the egg's dealer chain; no expedition narrative. Newton (1861 p. 390) gives Thaae's sale of three skins, three eggs and a body in spirit as 'August 1840 or 1841'; Ootheca (p. 375) fixes that sale to August 1841 and attaches it to Stefán Sveinsson's voyage."
+  },
+  {
+   "id": "1841-eldey-stefan-sveinsson",
+   "year": 1841,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "Stefán Sveinsson of Merkines (later Kalmanstjörn)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": null,
+    "note": "two birds and, by his memory, one egg, sold to factor C. F. Thaae at Keflavík"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton (ed.), Ootheca Wolleyana vol. 2, pts 3–4 (1905–07)",
+     "page": "p. 375",
+     "url": "https://archive.org/details/oothecawolleyana02wollfo/page/375/mode/1up",
+     "quote": "the people at Kyrkjuvogr did not visit Eldey in 1841, while that year accords with the date assigned by Stephan Sveinsson ... to his voyage thither, when two birds and, he said, one egg were obtained",
+     "kind": "secondary (Newton's summary of 1858 testimony and written evidence)"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 390",
+     "url": "https://archive.org/details/ibis03brit/page/390/mode/1up",
+     "quote": "Two of these birds, or else two more some other year, were obtained by one Stephan Sveinsson of Kalmanstjorn, whom the good people of Kyrkjuvogr seem to look upon as a kind of poacher",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "The Ootheca statement that Kirkjuvogur people did not go to Eldey in 1841 is a recorded non-visit, not an absence record. Newton 1861 was less sure of the year."
+  },
+  {
+   "id": "1842c-mechlenburg-pair",
+   "year": 1842,
+   "year_to": 1843,
+   "place": "island said to be 'at the north-east side of Iceland' (probably false; Eldey likely)",
+   "region": "Iceland",
+   "party": "unknown fowlers; birds and eggs bought by Mechlenburg of Flensburg",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": null,
+    "note": "a bird and an egg 'taken together with another bird and another egg, a year or two previously' (before April 1844)"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 392–393",
+     "url": "https://archive.org/details/ibis03brit/page/392/mode/1up",
+     "quote": "with the information that they were taken together with another bird and another egg, a year or two previously, on an island \"at the north-east side of Iceland.\" A wrong locality was probably furnished on purpose to mislead Herr Mechlenburg",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Hancock's bird and egg. Preyer (p. 349) has fishermen bringing two birds and a pair of eggs from the 'Karlsklippe' to Reykjavík in 1843, bought by Eschricht; this looks like a conflation with 1844 (Eschricht acquired the 1844 bodies) but could be the same as this pair. Not resolved."
+  },
+  {
+   "id": "1843-westman-parish-description",
+   "year": 1843,
+   "year_to": null,
+   "place": "Geirfuglasker, Vestmannaeyjar",
+   "region": "Iceland",
+   "party": "parish priest's description of Vestmannaeyjar, dated 17 July 1843 (Icelandic Literary Society archive)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856), footnote quoting the MS",
+     "page": "p. 76 n.",
+     "url": "https://archive.org/details/mobot31753002559539/page/n323",
+     "quote": "nafnid synir ad hér hefir Geirfugl einhverntima átt heima, en nu er hann alveg lagstur frá skerinu",
+     "translation": "the name shows that the garefowl once had its home here, but now it has entirely abandoned the skerry. (translation: Claude; Icelandic normalised from OCR)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "A local statement of absence; it rests on the islanders' regular visits to the skerry."
+  },
+  {
+   "id": "1843c-westman-young-bird",
+   "year": 1843,
+   "year_to": null,
+   "place": "Geirfuglasker, Vestmannaeyjar",
+   "region": "Iceland",
+   "party": "Westman Islanders (hearsay told to Wolley and Newton, 1858)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'a young bird had been obtained thence' some fifteen years before 1858"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 379",
+     "url": "https://archive.org/details/ibis03brit/page/379/mode/1up",
+     "quote": "we were told that some fifteen years before a young bird had been obtained thence, it was quite certain that no Great Auks resorted thither now.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Newton adds that even if true the bird need not have been bred there. Year is 1858 minus 'some fifteen'."
+  },
+  {
+   "id": "1844-eldey-vilhjalmur",
+   "year": 1844,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "14 men under Vilhjálmur Hákonarson in an eight-oared boat from Kirkjuvogur; Jón Brandsson, Sigurður Ísleifsson and Ketill Ketilsson landed",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": 14,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": 2,
+    "note": "two seen, both taken and strangled; one broken egg found and left"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 391",
+     "url": "https://archive.org/details/ibis03brit/page/391/mode/1up",
+     "quote": "As the men I have named clambered up, they saw two Gare-fowls sitting among the numberless other rock-birds (Uria troile and Alca torda), and at once gave chase.",
+     "kind": "primary"
+    },
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 78",
+     "url": "https://archive.org/details/mobot31753002559539/page/n325",
+     "quote": "De sidste Individer, som, mig vitterligen, ere blevne sete, ere to; en Han og en Hun, som i Aaret 1844 bleve skudte",
+     "translation": "The last individuals that to my knowledge have been seen are two, a male and a female, which were shot in the year 1844. (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Left Kirkjuvogur one evening between 2 and 5 June 1844. Commissioned by Carl F. Siemsen; sold to Christian Hansen. Steenstrup says 'shot'; Newton's informants say caught by hand and strangled. Newton interviewed 12 of the 14. The atlas passage 'newton' covers this event."
+  },
+  {
+   "id": "1845c-westman-harbour-shot",
+   "year": 1845,
+   "year_to": 1846,
+   "place": "harbour of the Vestmannaeyjar",
+   "region": "Iceland",
+   "party": "unknown (Preyer, from Siemsen)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'an old bird ... shot'"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "p. 349",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/349/mode/1up",
+     "quote": "1845 oder 1846 wurde im Hafen der Westmännerinseln ein alter, zweifelsohne von den Reykjaneseyjar dorthin verschlagener Vogel geschossen ... was denn das letzte ist, was man von Plautus impennis in Island gesehen oder gehört hat.",
+     "translation": "In 1845 or 1846 an old bird, no doubt driven there from the Reykjanes skerries, was shot in the harbour of the Westman Islands ... which is the last that has been seen or heard of Plautus impennis in Iceland. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Post-1844 claim. Only Preyer reports it; no specimen; Newton (1861) does not mention it, though he was told of the 1843-ish young bird, and in 1865 he discounts Preyer's Reykjavík informants. Grieve (p. 8, citing Thompson for Belfast) gives 1845 as a possible last date for other reasons."
+  },
+  {
+   "id": "1846-eldey-vilhjalmur",
+   "year": 1846,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "Vilhjálmur Hákonarson and a party",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 393–394",
+     "url": "https://archive.org/details/ibis03brit/page/393/mode/1up",
+     "quote": "In 1846 Eldey was visited by Vilhjalmur and a party, and no Gare-fowls could be found.",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 21",
+     "url": "https://archive.org/details/cihm_06624/page/21/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "'Visited' and 'could be found' imply a landing; Newton does not say so explicitly. The first explicit search after 1844 that found nothing."
+  },
+  {
+   "id": "1857-kjaerbolling-eggs-claim",
+   "year": 1857,
+   "year_to": null,
+   "place": "'Geirvogelscheren' SW of Iceland",
+   "region": "Iceland",
+   "party": "unknown (report by N. Kjærbølling, Naumannia 1857)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'4 eggs' said found in summer 1857"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862), citing Kjærbølling, Naumannia 7 (1857) p. 200",
+     "page": "p. 349",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/349/mode/1up",
+     "quote": "es hätten sich im Sommer 1857 \"4 Eier von Alca impennis auf den Geirvogelscheren im SW. von Island gefunden,\" scheint sich nicht bestätigt zu haben.",
+     "translation": "that in summer 1857 '4 eggs of Alca impennis were found on the Geirfugl skerries SW of Iceland' seems not to have been confirmed. (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Original not read. Unconfirmed per Preyer. Newton had already shown Kjærbølling wrong on the 1829 Mechlenburg pair (Ibis 1861 pp. 388, 393)."
+  },
+  {
+   "id": "1858-wolley-newton-kirkjuvogur",
+   "year": 1858,
+   "year_to": null,
+   "place": "Kirkjuvogur; target Eldey and Geirfugladrangur",
+   "region": "Iceland",
+   "party": "John Wolley and Alfred Newton, with hired boats and men; interpreter Geir Zoëga",
+   "kind": "visit",
+   "landed": false,
+   "duration_months": 1.8,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "unknown",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "no landing possible; no birds reported seen at sea"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 394",
+     "url": "https://archive.org/details/ibis03brit/page/394/mode/1up",
+     "quote": "In 1858 Mr. Wolley and I remained at Kyrkjuvogr, with two short intervals, from May 21st to July 14th. ... but not a single opportunity occurred when a landing would have been practicable.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Landing failure is not a search of the rocks. But the stay recorded much testimony and bird material (bones), and neither man reports seeing a great auk. Treat as weak effort at sea, none on the rocks."
+  },
+  {
+   "id": "1858-magnusson-east-geirfuglasker",
+   "year": 1858,
+   "year_to": null,
+   "place": "eastern Geirfuglasker (Hvalbakur), off Papey/Berufjörður",
+   "region": "Iceland",
+   "party": "Eiríkur Magnússon, sent by Wolley and Newton",
+   "kind": "visit",
+   "landed": false,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "rowed round the island close enough to satisfy himself there were none; could not land"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 378–379",
+     "url": "https://archive.org/details/ibis03brit/page/378/mode/1up",
+     "quote": "taking a boat, proceeded to the island, round which he rowed, quite close enough to satisfy himself that there were no Gare-fowls on it ; but he was prevented by the unfavourable state of the weather from landing.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "June 1858. An inspection from the water, not a landing. He also reported no local tradition of the bird there."
+  },
+  {
+   "id": "1858-westman-islanders-yearly",
+   "year": 1858,
+   "year_to": null,
+   "place": "Geirfuglasker, Vestmannaeyjar",
+   "region": "Iceland",
+   "party": "Westman Islanders' yearly visits (information gathered 1858)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 379",
+     "url": "https://archive.org/details/ibis03brit/page/379/mode/1up",
+     "quote": "we heard on all sides that it was yearly visited by people from the neighbouring islands",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Covers yearly landings in the 1840s–1850s; no individual visits are dated. Paired with the c.1843 young-bird hearsay."
+  },
+  {
+   "id": "1859-no-voyage",
+   "year": 1859,
+   "year_to": null,
+   "place": "Eldey / Geirfugladrangur",
+   "region": "Iceland",
+   "party": "Newton's arrangements at Kirkjuvogur",
+   "kind": "visit",
+   "landed": false,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "no",
+   "target": "unknown",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'no voyage could be attempted'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 394",
+     "url": "https://archive.org/details/ibis03brit/page/394/mode/1up",
+     "quote": "The following summer was equally tempestuous, and no voyage could be attempted.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Recorded only so that the year is not mistaken for unrecorded effort: no visit took place. Zero effort."
+  },
+  {
+   "id": "1860-eldey-vilhjalmur",
+   "year": 1860,
+   "year_to": null,
+   "place": "Eldey",
+   "region": "Iceland",
+   "party": "Vilhjálmur Hákonarson (for Newton)",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "'found no trace of a Great Auk'; weather prevented going on to Geirfugladrangur"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 394",
+     "url": "https://archive.org/details/ibis03brit/page/394/mode/1up",
+     "quote": "Last year (1860), on the 13th of June, Vilhjalmur successfully landed on Eldey, but he found no trace of a Great Auk, and the weather prevented his proceeding to the outer island.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Explicit landing and search. Geirfugladrangur was not reached; Newton (1861, 1865) and Preyer (p. 349, who says it had not been visited since 1831) both leave it unsearched."
+  },
+  {
+   "id": "1860-flyveposten-eggs-claim",
+   "year": 1860,
+   "year_to": null,
+   "place": "'one of the skerries' (Iceland)",
+   "region": "Iceland",
+   "party": "newspaper report, Flyveposten no. 273",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "two eggs said taken and sold in England"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 394",
+     "url": "https://archive.org/details/ibis03brit/page/394/mode/1up",
+     "quote": "to the effect that two eggs of this bird had been taken on one of the skerries and sold in England for fabulous prices. Through the kind interest of several friends, I think I am in a position to assert that the statement is utterly false.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Rejected by Newton after inquiry. Original newspaper not read."
+  },
+  {
+   "id": "1860-rae-iceland-inquiry",
+   "year": 1860,
+   "year_to": null,
+   "place": "Iceland",
+   "region": "Iceland",
+   "party": "John Rae (visit to Iceland 1860; letter of 26 Nov 1860)",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885), printing Rae's letter",
+     "page": "p. 26",
+     "url": "https://archive.org/details/cihm_06624/page/26/mode/1up",
+     "quote": "although I questioned many persons in Iceland about this rare if not extinct bird. An ineffectual search for them was made some time ago on an island or islands N. W. (sic S. W.) of Iceland",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Inquiry only. The 'ineffectual search' is undated and probably refers to 1858 or 1860; not counted separately."
+  },
+  {
+   "id": "1783-funk-attempt-cartwright",
+   "year": 1783,
+   "year_to": null,
+   "place": "course for Funk Island (island not sighted)",
+   "region": "Newfoundland",
+   "party": "George Cartwright, fifth voyage",
+   "kind": "visit",
+   "landed": false,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "no",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Cartwright, Journal of Transactions and Events ... on the Coast of Labrador (1792), vol. 3",
+     "page": "22 Oct 1783 entry (page not pinned)",
+     "url": "https://archive.org/details/journaloftransac03cart",
+     "quote": "in the morning we shaped a course for Funk Island, but did not see it.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Zero effort: the island was not seen."
+  },
+  {
+   "id": "1785-funk-fogo-boat-cartwright",
+   "year": 1785,
+   "year_to": null,
+   "place": "Funk Island (boat arriving at Fogo/Labrador station)",
+   "region": "Newfoundland",
+   "party": "Fogo crews' boat 'from Funk Island', reported by George Cartwright",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'laden with birds, chiefly penguins'; no number"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Cartwright, Journal (1792), vol. 3, 5 July 1785",
+     "page": "p. 55",
+     "url": "https://archive.org/details/journaloftransac03cart/page/55",
+     "quote": "A boat came in from Funk Island laden with birds, chiefly penguins",
+     "kind": "primary"
+    },
+    {
+     "citation": "same",
+     "page": "p. 55",
+     "url": "https://archive.org/details/journaloftransac03cart/page/55",
+     "quote": "for this is now the only island they have left to breed upon",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Atlas passage 'cartwright'. Cartwright describes the summer feather crews as a practice 'of late years', so the entry stands for c.1780–85 killing. The visit itself was by the Fogo boat, not Cartwright."
+  },
+  {
+   "id": "1791-1801-funk-slaughter-stuvitz-estimate",
+   "year": 1791,
+   "year_to": 1801,
+   "place": "Funk Island",
+   "region": "Newfoundland",
+   "party": "feather and food hunters (retrospective estimate by Stuvitz, 1841)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "no number; the date is Stuvitz's estimate from soil depth"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856), quoting Stuvitz's diary",
+     "page": "p. 65",
+     "url": "https://archive.org/details/mobot31753002559539/page/n312",
+     "quote": "I 40—50 Aar har altsaa ikke samlet sig et dybere Jordleie der paa Öen; saalænge er det nemlig, siden Slagteriet gik saa frisk for sig",
+     "translation": "In 40–50 years, then, no deeper layer of soil has gathered on the island; for it is that long since the slaughter went on so briskly. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Steenstrup thought the date 'far too recent'. Conflicts with Carroll (via Allen 1876), who put the feather hunt c.1826–31. An inference about when killing stopped, not an observation."
+  },
+  {
+   "id": "1819-anspach-newfoundland",
+   "year": 1819,
+   "year_to": null,
+   "place": "Newfoundland coast to the Great Bank",
+   "region": "Newfoundland",
+   "party": "L. A. Anspach, History of the Island of Newfoundland (resident c.1799–1812)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Anspach, A History of the Island of Newfoundland (1819)",
+     "page": "p. 393",
+     "url": "https://archive.org/details/cihm_35804",
+     "quote": "were once so abundant as to have given their name to several islands on that coast, but they are now utterly extinct.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Earliest open statement found that the Newfoundland 'penguin' was gone. Not tied to a visit."
+  },
+  {
+   "id": "1820-1834-newfoundland-wilson",
+   "year": 1820,
+   "year_to": 1834,
+   "place": "Newfoundland",
+   "region": "Newfoundland",
+   "party": "Rev. William Wilson, Methodist missionary in Newfoundland 1820–34 (book 1866)",
+   "kind": "residence",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'now but seldom seen'"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Wilson, Newfoundland and its Missionaries (1866)",
+     "page": "p. 64",
+     "url": "https://archive.org/details/newfoundlandmiss00wilsuoft",
+     "quote": "Half a century ago, the penguin was very plenty ... The penguin is now but seldom seen",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Written c.1864; his description copies the English Pilot sailing directions, so not independent observation. 'Seldom seen' is vague as to date."
+  },
+  {
+   "id": "1826-1831-funk-feather-hunt-carroll",
+   "year": 1826,
+   "year_to": 1831,
+   "place": "Funk Islands",
+   "region": "Newfoundland",
+   "party": "feather hunters; recollection of Michael Carroll of Bonavista (published by J. A. Allen 1876)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "hunted for feathers 'forty-five to fifty years ago', then exterminated; none seen 'for more than thirty years'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Allen, American Naturalist 10 (1876)",
+     "page": "p. 48",
+     "url": "https://archive.org/details/sim_american-naturalist_1876-01_10_1",
+     "quote": "forty-five to fifty years ago were hunted for their feathers, soon after which time they were wholly exterminated ... none having been seen there, according to Mr. Carroll, for more than thirty years",
+     "translation": "secondary (recollection published 1876)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Conflicts with Stuvitz (1841), Anspach (1819) and Jukes (1840), all of which imply the colony was gone well before 1830. Published after 1860; included because it is the latest-dating account of Funk Island killing."
+  },
+  {
+   "id": "1833-bird-rocks-audubon",
+   "year": 1833,
+   "year_to": null,
+   "place": "Bird Rocks and Magdalen Islands, Gulf of St Lawrence",
+   "region": "Gulf of St Lawrence",
+   "party": "J. J. Audubon's Labrador expedition (schooner Ripley), 13–14 June 1833",
+   "kind": "visit",
+   "landed": false,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Audubon and his Journals (1897), vol. 1",
+     "page": "pp. 359–361",
+     "url": "https://archive.org/details/cihm_06632",
+     "quote": "The discharge of the guns had no effect on those that were not touched by the shot, for the noise of the Gulls, Guillemots, etc., deadened the sound of the gun",
+     "kind": "primary"
+    }
+   ],
+   "notes": "The boat failed to land on the Bird Rocks. The Labrador journal (edited and abridged by Maria Audubon) nowhere mentions the penguin or great auk; silence in an abridged text is weak evidence."
+  },
+  {
+   "id": "1833-audubon-fishermen-report",
+   "year": 1833,
+   "year_to": null,
+   "place": "'a low rocky island to the south-east of Newfoundland' (Newton: Virgin Rocks?)",
+   "region": "Newfoundland",
+   "party": "Labrador and Newfoundland fishermen, as told to Audubon",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "said to breed there; young destroyed for bait"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Audubon, Ornithological Biography vol. 4 (1838)",
+     "page": "p. 316",
+     "url": "https://archive.org/details/ornithologicalbi04audu",
+     "quote": "many of the fishermen assured me that the 'Penguin,' as they name this bird, breeds on a low rocky island to the south-east of Newfoundland, where they destroy great numbers of the young for bait",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'The Gare-fowl and its historians', Natural History Review 5 (1865)",
+     "page": "p. 486",
+     "url": "https://archive.org/details/naturalhistoryre65belf/page/486/mode/1up",
+     "quote": "Audubon, we admit, is a very untrustworthy authority, but we are assured by a friend who has lately visited Newfoundland, that the belief still exists as in 1833",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Audubon could not check it. Newton (1865) identified the place with the Virgin Rocks on the Grand Bank; no one is recorded as having searched them before 1860. Lucas (1890 p. 495) stresses it was second-hand. Audubon's undated Havell bird 'hooked' on the Banks (Orn. Biog. iv. 316) is not entered as a separate occasion; Newton (1861 p. 398 n.) notes Audubon owned only one specimen, bought in London."
+  },
+  {
+   "id": "1839-gloucester-telegraph",
+   "year": 1839,
+   "year_to": null,
+   "place": "'islands on the eastern coast' (New England or Nova Scotia; unspecified)",
+   "region": "New England",
+   "party": "'A Fisherman' in the Salem Register, reprinted in the Gloucester Telegraph, 7 Aug 1839",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "plentiful before the Revolutionary War; destroyed during it for their fat"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Lucas, 'The expedition to Funk Island', Rep. U.S. Nat. Mus. for 1888 (1890), quoting the newspaper",
+     "page": "p. 495",
+     "url": "https://archive.org/details/cihm_29439",
+     "quote": "penguins ... which were so plenty before the Revolutionary War that our fishermen could take them with their gaffs",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Original newspaper not read. Refers to 1775–83."
+  },
+  {
+   "id": "1840-jukes-cape-freels",
+   "year": 1840,
+   "year_to": null,
+   "place": "Penguin Islands and Wadhams off Cape Freels; Funk Islands mentioned",
+   "region": "Newfoundland",
+   "party": "J. B. Jukes, geological survey of Newfoundland, 26 Aug 1840",
+   "kind": "visit",
+   "landed": false,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'none have been seen for many years'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Jukes, Excursions in and about Newfoundland during 1839 and 1840 (1842), vol. 2",
+     "page": "pp. 115–116",
+     "url": "https://archive.org/details/cihm_35753",
+     "quote": "Penguins were formerly so abundant on these shores, that their fat bodies have been used for fuel: they are, however, now all destroyed, and none have been seen for many years.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Sailed past; did not land on Funk Island. The absence is relayed local knowledge. His natural-history list (vol. 2 p. 185) has no great auk."
+  },
+  {
+   "id": "1841-funk-stuvitz",
+   "year": 1841,
+   "year_to": null,
+   "place": "Funk Island",
+   "region": "Newfoundland",
+   "party": "Peter Stuvitz, Norwegian fisheries commissioner",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "bones and pound walls only; live birds noted: black guillemot, terns, a few puffins"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856), quoting Stuvitz",
+     "page": "p. 64",
+     "url": "https://archive.org/details/mobot31753002559539/page/n311",
+     "quote": "en nu fra disse Egne fordreven Art, som fordum i talrig Mængde besögte denne Öe, og rugede paa samme, men af hvilken man nu kun finder Levninger af Skelettet",
+     "translation": "a species now driven from these parts, which formerly visited this island in great numbers and bred on it, but of which one now finds only remains of the skeleton. (translation: Claude)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 28",
+     "url": "https://archive.org/details/cihm_06624/page/28/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Steenstrup (p. 63) has Stuvitz leave St John's on 30 June and arrive 'on the 31st'; Grieve gives 31 July 1841. Lucas (1890) gives 1841 on p. 505 but 1844 on pp. 509–510. The first naturalist's landing on Funk Island in the sources read; explicit absence."
+  },
+  {
+   "id": "1842-bonnycastle-banks",
+   "year": 1842,
+   "year_to": null,
+   "place": "Newfoundland Banks",
+   "region": "Newfoundland",
+   "party": "Sir Richard Bonnycastle, Newfoundland in 1842",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'a sure sea-mark ... not fifty years ago'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Bonnycastle, Newfoundland in 1842 (1842), vol. 1",
+     "page": "p. 232",
+     "url": "https://archive.org/details/newfoundlandin00bonn",
+     "quote": "the large auk or penguin, (alca impennis,) which, not fifty years ago, was a sure sea-mark on the edge of and inside the banks, has totally disappeared",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Implies presence on the Banks until after c.1792. Not tied to a voyage."
+  },
+  {
+   "id": "1852-grand-banks-drummond-hay",
+   "year": 1852,
+   "year_to": null,
+   "place": "tail of the Newfoundland Banks",
+   "region": "at sea",
+   "party": "Col. H. M. Drummond-Hay, from a steamer, December 1852",
+   "kind": "sighting",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "note": "one bird, dived 30–40 yards from the steamer"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 397",
+     "url": "https://archive.org/details/ibis03brit/page/397/mode/1up",
+     "quote": "in December 1852, in passing over the tail of the Newfoundland banks, he saw what he fully believes to have been a Great Auk. At first he thought it was a Northern Diver ; but he could see the large bill and white patches",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 7",
+     "url": "https://archive.org/details/cihm_06624/page/7/mode/1up",
+     "quote": "from what is now known it is almost certain that all reported observations of the Great Auk since 1844 are mistakes.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Sight record by an experienced ornithologist (Newton 1865 p. 486 calls him 'a practical and veteran ornithologist'). Grieve 1885 rejects all post-1844 reports. Thomas et al. 2019 use 1852 as the latest sighting following BirdLife/IUCN while noting doubts. A winter at-sea record says nothing about a breeding site."
+  },
+  {
+   "id": "1853-trinity-bay-dead",
+   "year": 1853,
+   "year_to": null,
+   "place": "Trinity Bay, Newfoundland",
+   "region": "Newfoundland",
+   "party": "unknown finder; reported in a letter of 1854 from J. MacGregor of St John's to Drummond-Hay",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'a dead one was picked up'"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "pp. 397–398",
+     "url": "https://archive.org/details/ibis03brit/page/397/mode/1up",
+     "quote": "states that in the preceding year (1853) a dead one was picked up in Trinity Bay. My inquiries about this specimen have not yet resulted in obtaining any further information respecting it",
+     "kind": "primary"
+    }
+   ],
+   "notes": "No specimen known. Newton (1865 p. 486) calls it 'a more definite report' than 1852; Grieve (p. 7) rejects it. Thomas et al. 2019 omit it."
+  },
+  {
+   "id": "1860-bird-rocks-bryant",
+   "year": 1860,
+   "year_to": null,
+   "place": "Bird Rocks (Gannet Rock), Gulf of St Lawrence; Labrador north shore Romaine to Château Bay",
+   "region": "Gulf of St Lawrence",
+   "party": "Dr Henry Bryant",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Bryant, Proc. Boston Soc. Nat. Hist. 8 (1861)",
+     "page": "pp. 65–67",
+     "url": "https://archive.org/details/proceedingsofbos61bost",
+     "quote": "The birds breeding there, at the time of our visit, were Gannets, Puffins, three species of Guillemots, Razor-billed Auks, and Kittiwakes.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "23 June 1860. A naturalist's landing on a former great-auk site that lists breeding seabirds without the great auk: an informative silence, not a stated absence."
+  },
+  {
+   "id": "1861-newton-west-abandoned",
+   "year": 1861,
+   "year_to": null,
+   "place": "Labrador, Gulf of St Lawrence and Newfoundland breeding places",
+   "region": "Newfoundland",
+   "party": "Newton's summary of information to 1861",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 397",
+     "url": "https://archive.org/details/ibis03brit/page/397/mode/1up",
+     "quote": "Along the coast of Labrador nothing has been lately heard of him that I know of ... The formerly known breeding-places in the Gulf of St. Lawrence and off the coast of Newfoundland are ascertained to be abandoned",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Summary statement, not a visit. Included because it records the state of inquiry at the end of the period."
+  },
+  {
+   "id": "1815-fiskenaesset-heilmann",
+   "year": 1815,
+   "year_to": null,
+   "place": "Fiskenæsset (Qeqertarsuatsiaat), SW Greenland",
+   "region": "Greenland",
+   "party": "merchant Heilmann; reported by C. Holbøll (1843)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": null
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Holbøll, Kröyer's Naturhistorisk Tidsskrift 4 (1843)",
+     "page": "p. 457",
+     "url": "https://archive.org/details/naturhistoriskti04kjob/page/n464",
+     "quote": "er ikke fanget paa Grønlands Kyst siden 1815, da Kiøbmand Heilmann ved Fiskenæsset fik en.",
+     "translation": "has not been caught on the coast of Greenland since 1815, when the merchant Heilmann at Fiskenæsset got one. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Thomas et al. 2019 (Supp. file 1a) list an NHMD specimen 'Qeqertarsuatsiaat, Greenland – Killed 1815' (MK51). Reinhardt suspected this bird and the 'Disco 1821' bird were one and the same."
+  },
+  {
+   "id": "1821-disko",
+   "year": 1821,
+   "year_to": null,
+   "place": "Disko Island, W Greenland",
+   "region": "Greenland",
+   "party": "unknown; Copenhagen University Museum specimen (Reinhardt, Ibis 1861)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Reinhardt, 'List of the birds hitherto observed in Greenland', Ibis 3 (1861)",
+     "page": "p. 15",
+     "url": "https://archive.org/details/ibis03brit/page/15/mode/1up",
+     "quote": "a specimen is known to have been killed at Disco Island in 1821, and one more may perhaps have been captured some years earlier",
+     "kind": "primary"
+    },
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 376 n.",
+     "url": "https://archive.org/details/ibis03brit/page/376/mode/1up",
+     "quote": "whether the reported Disco specimen of 1821 has not been confounded with one asserted by the late lamented Governor Holboll ... to have been obtained at Fiskernaes (South Greenland) in 1815.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Thomas et al. 2019 list an NHMD bird 'Site location unknown, Iceland – Killed 1821' (MK50). My inference: the museum may now treat its 1821 bird as Icelandic, which would remove this Greenland record."
+  },
+  {
+   "id": "1824-1842-holboell-greenland",
+   "year": 1824,
+   "year_to": 1842,
+   "place": "West Greenland",
+   "region": "Greenland",
+   "party": "Carl Holbøll, Danish official in Greenland (about 18 years), offering 20 rixdollars for a specimen",
+   "kind": "residence",
+   "landed": null,
+   "duration_months": 216,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "reward offered without result; a reported sighting north of Sukkertoppen doubted"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Holbøll, Kröyer's Naturhistorisk Tidsskrift 4 (1843)",
+     "page": "p. 457",
+     "url": "https://archive.org/details/naturhistoriskti04kjob/page/n464",
+     "quote": "Man har fortalt mig at den skal være seet nord for Sukkertoppen, men da jeg har budt 20 Rd. for et Exemplar uden at erholde noget, tvivler jeg om Udsagnets Rigtighed",
+     "translation": "I have been told that it is supposed to have been seen north of Sukkertoppen, but as I have offered 20 rixdollars for a specimen without obtaining any, I doubt the truth of the statement. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Duration approximate (18 years). The Sukkertoppen report is undated and doubted by Holbøll himself; not entered separately. Steenstrup (1855 p. 42) adds that nothing could be confirmed despite efforts since 1814."
+  },
+  {
+   "id": "1835c-south-greenland-young-bird",
+   "year": 1835,
+   "year_to": null,
+   "place": "South Greenland",
+   "region": "Greenland",
+   "party": "unknown; hearsay told to F. L. M'Clintock",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'a young specimen was obtained' about 25 years before 1860"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885), printing M'Clintock's letter of 9 Jan 1860",
+     "page": "p. 26",
+     "url": "https://archive.org/details/cihm_06624/page/26/mode/1up",
+     "quote": "I was told in South Greenland that some twenty-five years ago a young specimen was obtained, but am not at all certain of the fact.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "M'Clintock himself was uncertain."
+  },
+  {
+   "id": "1859-godhavn-propert",
+   "year": 1859,
+   "year_to": null,
+   "place": "islet outside Godhavn harbour, Disko",
+   "region": "Greenland",
+   "party": "Johannes Propert, hunter; reported by R. Brown (PZS 1868) and quoted by Gurney (Zoologist 1872)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "shot one in winter; eaten"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Gurney jun., Zoologist 2nd ser. 7 (1872), quoting R. Brown",
+     "page": "pp. 3064–3065",
+     "url": "https://archive.org/details/zoologist72lond",
+     "quote": "Eight years ago (1859), on one of the little islands just outside of the harbour, in the winter time, a half-breed named Johannes Propert, shot a bird which he had never seen before, but which, from description, could be no other than the great auk.",
+     "translation": "secondary",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Brown adds that Propert 'bears the reputation of telling wonderful tales'. Brown's original not read. No specimen."
+  },
+  {
+   "id": "1860-arctic-voyages-mcclintock-young",
+   "year": 1860,
+   "year_to": null,
+   "place": "Iceland, South Greenland and Labrador waters",
+   "region": "Greenland",
+   "party": "F. L. M'Clintock (HMS Bulldog) and Allen Young (Fox), North Atlantic telegraph survey 1860",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885), printing the letters",
+     "page": "p. 26",
+     "url": "https://archive.org/details/cihm_06624/page/26/mode/1up",
+     "quote": "Nothing has come to my knowledge respecting the Great Auk during my late voyage to Iceland, Greenland, and Labrador.",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 26",
+     "url": "https://archive.org/details/cihm_06624/page/26/mode/1up",
+     "quote": "to the best of my knowledge the bird has not been seen for many years upon the south coast of Greenland.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Letters to R. Champley, Nov 1860. General voyages with some bird collecting; not searches of breeding sites."
+  },
+  {
+   "id": "1838-frederikstad",
+   "year": 1838,
+   "year_to": null,
+   "place": "near Frederikstad, SE Norway",
+   "region": "Norway",
+   "party": "stud. med. Schübler, reported by H. Rasch (Nyt Magazin for Naturvidensk. 1838)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'killed this winter' (Rasch); 'found dead' (Newton 1865)"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856), quoting Rasch 1838 p. 386",
+     "page": "p. 94 n.",
+     "url": "https://archive.org/details/mobot31753002559539/page/n341",
+     "quote": "Gjennem Stud. med. Schübler er jeg bleven underrettet om, at den i Vinter er bleven dræbt i Nærheden af Frederiksstad.",
+     "translation": "Through stud. med. Schübler I have been informed that this winter it was killed near Frederiksstad. (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Steenstrup did not know whether Schübler saw the bird; the same winter's Jutland 'Geirfugl' proved to be a diver. Rasch's original not read."
+  },
+  {
+   "id": "1848-vardo-brodtkorb",
+   "year": 1848,
+   "year_to": null,
+   "place": "flat skerry off Kjelnes/'Keenoe' near Vardø, Finnmark",
+   "region": "Norway",
+   "party": "Laurentz Brodtkorb of Vardø",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "shot 'a large diving-bird'; claimed a pair or two still among the guillemots"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 377",
+     "url": "https://archive.org/details/ibis03brit/page/377/mode/1up",
+     "quote": "he assured us that its beak was like a Guillemot's (Uria) — that is, narrow and pointed — and not like a Razor-bill's (Alca), thick and truncated.",
+     "kind": "primary"
+    },
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 95 n.",
+     "url": "https://archive.org/details/mobot31753002559539/page/n342",
+     "quote": "en stor ubekjendt Söfugl, som Hr. L. Brodtkorb i 1848 havde skudt ved Vardöe, rimeligen maatte være denne, efter den givne Beskrivelse",
+     "translation": "a large unknown seabird which Mr L. Brodtkorb had shot at Vardø in 1848 must probably be this one, from the description given. (translation: Claude)",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 69 n.",
+     "url": "https://archive.org/details/cihm_06624/page/69/mode/1up",
+     "quote": "Professor Steenstrup, writing us, 13th April 1885, says: \"Certainly not a Garefowl.\"",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Newton rejects it because of the narrow pointed bill; Steenstrup first accepted Nordvi's report (1855/56) and later rejected it (1885). Thomas et al. 2019 cite it as a later record of uncertain reliability. Their Vardø DNA samples are archaeological bones, not this bird."
+  },
+  {
+   "id": "1855-vardo-wolley",
+   "year": 1855,
+   "year_to": null,
+   "place": "guillemot colony on the skerry off Vardø",
+   "region": "Norway",
+   "party": "John Wolley (with Brodtkorb's directions), 1855",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'Abstract of Mr. J. Wolley's researches in Iceland respecting the Gare-fowl', Ibis 3 (1861)",
+     "page": "p. 377",
+     "url": "https://archive.org/details/ibis03brit/page/377/mode/1up",
+     "quote": "\"I could not see one; but some of the birds were off their eggs ;\"",
+     "kind": "primary"
+    }
+   ],
+   "notes": "A direct search of the place where Brodtkorb claimed a pair or two still bred. Newton also found no great-auk bone in the Vardø bird-bone bed."
+  },
+  {
+   "id": "1782-1790-stkilda-buchanan",
+   "year": 1782,
+   "year_to": 1790,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "Rev. John Lane Buchanan, Travels in the Western Hebrides from 1782 to 1790 (1793)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Buchanan, Travels in the Western Hebrides (1793)",
+     "page": "p. 131",
+     "url": "https://archive.org/details/travelsinwestern00buch/page/131/mode/1up",
+     "quote": "It appears in July, and even then but rarely, for it does not visit St. Kilda yearly.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Gray (1871 p. 444) doubted Buchanan ever reached St Kilda and judged the passage borrowed from Macaulay (1764). Not independent."
+  },
+  {
+   "id": "1798-fair-isle-sighting",
+   "year": 1798,
+   "year_to": null,
+   "place": "off Fair Isle, Shetland",
+   "region": "Scotland",
+   "party": "unnamed observer (Baikie & Heddle 1848)",
+   "kind": "sighting",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "note": null
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Gray, Birds of the West of Scotland (1871), quoting Baikie & Heddle, Historia Naturalis Orcadensis (1848)",
+     "page": "p. 450",
+     "url": "https://archive.org/details/birdsofwestofsco00grayrich/page/450/mode/1up",
+     "quote": "One was seen off Fair Isle in June, 1798.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Baikie & Heddle not read (Google Books full view blocked). Observer and circumstances unknown."
+  },
+  {
+   "id": "1808-stkilda-macdonald-agriculture",
+   "year": 1808,
+   "year_to": null,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "James MacDonald, General View of the Agriculture of the Hebrides (1811; journey 1808)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Gray (1871), quoting MacDonald 1811",
+     "page": "p. 444",
+     "url": "https://archive.org/details/birdsofwestofsco00grayrich/page/444/mode/1up",
+     "quote": "It arrives in St. Kilda early in May, and departs towards the latter end of June.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Gray suspected MacDonald followed Martin (1698) rather than observation. Original not read."
+  },
+  {
+   "id": "1805-1806-orkney-barry-neill",
+   "year": 1805,
+   "year_to": 1806,
+   "place": "Orkney and Shetland",
+   "region": "Scotland",
+   "party": "George Barry, History of the Orkney Islands (1805); Patrick Neill, Tour through ... Orkney and Shetland (1806)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Gray (1871)",
+     "page": "p. 449",
+     "url": "https://archive.org/details/birdsofwestofsco00grayrich/page/449/mode/1up",
+     "quote": "The Great Auk is not mentioned by Dr Patrick Neill ... nor is it alluded to by Dr John Barry",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Barry lists razorbill and little auk. Informative silence in two faunal accounts; neither was a search."
+  },
+  {
+   "id": "1811-1819-stkilda-macculloch",
+   "year": 1811,
+   "year_to": 1819,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "John Macculloch, Description of the Western Islands of Scotland (1819)",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Macculloch (1819), vol. 2",
+     "page": "pp. 30–31",
+     "url": "https://archive.org/details/descriptionofwes02macc/page/30/mode/1up",
+     "quote": "The various sea fowl which frequent the island have been enumerated by Martin; and more recent naturalists have not added any to his list.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Visit year not stated in the passage. No garefowl entry; refers readers to Martin."
+  },
+  {
+   "id": "1812-papa-westray-bullock",
+   "year": 1812,
+   "year_to": null,
+   "place": "Papa Westray, Orkney ('Auk Craig')",
+   "region": "Scotland",
+   "party": "William Bullock (collecting tour, six-oared boat) and local boatmen",
+   "kind": "hunting_expedition",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": 1,
+    "note": "female ('Queen of the Auks') killed just before Bullock arrived; male chased for hours without success, killed after he left and sent to him"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Montagu, Supplement to the Ornithological Dictionary (1813), Appendix, 'Auk, Great'",
+     "page": "unpaginated",
+     "url": "https://archive.org/details/b29323228/page/n446/mode/1up",
+     "quote": "one male only had made his appearance for a long time, which had regularly visited Papa Westra for several years. The female, (which the natives call the Queen of the Auks) was killed just before Mr. Bullock's arrival.",
+     "kind": "primary"
+    },
+    {
+     "citation": "same",
+     "page": "unpaginated",
+     "url": "https://archive.org/details/b29323228/page/n446/mode/1up",
+     "quote": "The King, or male, Mr. Bullock had the pleasure of chasing, for several hours, in a six oared boat, but without being able to kill him",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "p. 10",
+     "url": "https://archive.org/details/cihm_06624/page/10/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Latham (1824) and later writers give 1813; Montagu's Supplement of 1813 calls it Bullock's 'late tour' and other entries date his northern tour to June 1812. Accounts of how the birds died differ (oar, stones, shot). Male now BMNH; it went for £15 5s 6d at Bullock's 1819 sale."
+  },
+  {
+   "id": "1821-stkilda-maclellan-capture",
+   "year": 1821,
+   "year_to": null,
+   "place": "off St Kilda; bird delivered at Scalpa (Glas), Harris",
+   "region": "Scotland",
+   "party": "Maclellan, tacksman of Glas/Scalpa (capture); Rev. John Fleming aboard the lighthouse yacht",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "note": "one live bird; later escaped"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Fleming, 'Gleanings of natural history during a voyage along the coast of Scotland in 1821', Edinburgh Philosophical Journal 10 (1824)",
+     "page": "pp. 96–97",
+     "url": "https://archive.org/details/edinburghphilos101824brew/page/97/mode/1up",
+     "quote": "we got on board a live example of the Great Auk (Alca impennis), which Mr Maclellan, the tacksman of Glass, had captured some time before, off St Kilda.",
+     "kind": "primary"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "pp. 8–9",
+     "url": "https://archive.org/details/cihm_06624/page/8/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Fleming's History of British Animals (1828, p. 130) says 1822; Grieve settles on 1821 from the Lighthouse Commissioners' journal. MacGillivray (1852) has a capture by Murdoch M'Lellan 'in 1829', which Newton and Gray take to be the same bird. The bird escaped in the Clyde; a bird found dead near Gourock 'about fifty years' before 1871 may be it (Gray p. 447 n.). The MacQueen boat story (next entry) may be another version."
+  },
+  {
+   "id": "1821c-stkilda-macqueen-boat",
+   "year": 1821,
+   "year_to": null,
+   "place": "St Kilda (Hirta)",
+   "region": "Scotland",
+   "party": "Donald MacQueen, then 14; account by his son to Henry Evans (1880s)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "bird jumped into a boat when frightened by men on the cliff"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Harvie-Brown & Buckley, A Vertebrate Fauna of the Outer Hebrides (1888), quoting Newton's letter on Evans's interviews",
+     "page": "pp. 158–159",
+     "url": "https://archive.org/details/bub_gb_fkfPAAAAMAAJ/page/158/mode/1up",
+     "quote": "The bird, frightened by men on the cliff, jumped into a boat in which was a boy of fourteen years of age, named Donald MacQueen",
+     "kind": "secondary (oral, 60+ years later)"
+    }
+   ],
+   "notes": "Undated; Newton connects it with the 1821 capture. Probably not a separate event (my inference)."
+  },
+  {
+   "id": "1822-stkilda-jmacdonald",
+   "year": 1822,
+   "year_to": null,
+   "place": "St Kilda and Boreray",
+   "region": "Scotland",
+   "party": "Rev. John MacDonald of Ferintosh, with Mr M'Lellan",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Kennedy, The 'Apostle of the North' (1866), extracts from MacDonald's journal",
+     "page": "pp. 120–121",
+     "url": "https://archive.org/details/apostleofnorthli00kenn/page/120/mode/1up",
+     "quote": "Took a trip this day in one of the boats belonging to the island, with my kind friend Mr. M'Lellan, to Boreray.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "September 1822. A missionary journal that notes gannets but is not a natural-history record; weak silence. MacDonald's later visits (1824–30) not checked."
+  },
+  {
+   "id": "1829-pre-stkilda-mneill",
+   "year": 1829,
+   "year_to": null,
+   "place": "St Kilda; Lewis",
+   "region": "Scotland",
+   "party": "Mr M'Neill, former tacksman of St Kilda, informing William MacGillivray (published 1830)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'occurred there at irregular intervals of two or three years'; a specimen sent to Mr Adam in Lewis"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Gray (1871), quoting W. MacGillivray, Edinburgh Journal of Natural and Geographical Science (1830)",
+     "page": "p. 448",
+     "url": "https://archive.org/details/birdsofwestofsco00grayrich/page/448/mode/1up",
+     "quote": "The late Mr M'Neill, who was long tacksman of St. Kilda, informed me that it occurred there at irregular intervals of two or three years",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Covers M'Neill's tenure, before 1830; year is the latest possible. MacGillivray's original not read."
+  },
+  {
+   "id": "1829-1843-stkilda-nmackenzie",
+   "year": 1829,
+   "year_to": 1843,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "Rev. Neil Mackenzie, resident minister (notes 1840–41, published by his son 1905)",
+   "kind": "residence",
+   "landed": null,
+   "duration_months": 168,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'None of the natives then living had ever seen it'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "N. Mackenzie, 'Notes on the birds of St Kilda', ed. J. B. Mackenzie, Annals of Scottish Natural History 14 (1905)",
+     "page": "p. 75",
+     "url": "https://archive.org/details/annalsofscottish14edin/page/75/mode/1up",
+     "quote": "None of the natives then living had ever seen it, but they had heard of a bird of that kind, which they vaguely described.",
+     "translation": "secondary (son's recollection)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "The son's memory, published 62 years later; Neil Mackenzie's own notes contain 'nothing about the Great Auk'. Conflicts with MacGillivray's 1840 informants and the c.1840 Stac an Armin story."
+  },
+  {
+   "id": "1831-stkilda-atkinson",
+   "year": 1831,
+   "year_to": null,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "George Clayton Atkinson and his brother, arrived 31 May 1831",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Atkinson, 'A notice of the island of St Kilda', Trans. Nat. Hist. Soc. Northumberland 2 (1838; read 1832)",
+     "page": "p. 224",
+     "url": "https://archive.org/details/transactionsofna1838natu/page/n241/mode/1up",
+     "quote": "The birds, which we observed on St. Kilda, are as follows :— ... Great Auk, Alca impennis.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "The name appears in a list headed 'which we observed' with no further comment. Elwes (1869, in Gray p. 449) read it as a name only. Whether Atkinson saw a bird is uncertain; I type it 'named'."
+  },
+  {
+   "id": "1831-1835-shetland-orkney-dunn",
+   "year": 1831,
+   "year_to": 1835,
+   "place": "Papa Westray (Orkney) and Shetland",
+   "region": "Scotland",
+   "party": "Robert Dunn, bird collector (in Orkney 1832–33; Shetland 1831 and 1835)",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "told none seen since Bullock's bird; Shetland: 'no one knew it'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Dunn, The Ornithologist's Guide to the Islands of Orkney and Shetland (1837)",
+     "page": "p. 67",
+     "url": "https://archive.org/details/ornithologistsgu00dunn/page/n86/mode/1up",
+     "quote": "there was none of the Great Auk to be got, and also, that not one had been seen for many years, at all events not since the one which had been sent to Mr. Bullock",
+     "kind": "primary"
+    },
+    {
+     "citation": "same",
+     "page": "pp. 103–104",
+     "url": "https://archive.org/details/ornithologistsgu00dunn/page/n123/mode/1up",
+     "quote": "I have never seen a living specimen of this bird, nor do I believe it ever visits Shetland. I made inquiries at every place I visited, but no one knew it",
+     "kind": "primary"
+    }
+   ],
+   "notes": "A collector's search by inquiry, with explicit absence statements for both groups."
+  },
+  {
+   "id": "1834c-durness-findlater",
+   "year": 1834,
+   "year_to": null,
+   "place": "Durness, Sutherland",
+   "region": "Scotland",
+   "party": "Rev. Mr Findlater, New Statistical Account",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Wilson, Voyage round the Coasts of Scotland (1842), vol. 2",
+     "page": "p. 130 n.",
+     "url": "https://archive.org/details/avoyageroundcoa01unkngoog/page/n145/mode/1up",
+     "quote": "We think it may be safely taken for granted that Mr. Findlater intends to intimate the occurrence not of the great auk, but of the great northern diver",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Rejected by Wilson as a diver. Statistical Account not read."
+  },
+  {
+   "id": "1838-stkilda-maclean",
+   "year": 1838,
+   "year_to": null,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "Lachlan Maclean, Journal of an Excursion to St Kilda (1838)",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Gray (1871)",
+     "page": "p. 448",
+     "url": "https://archive.org/details/birdsofwestofsco00grayrich/page/448/mode/1up",
+     "quote": "There is not even the bare mention of it in the 'Journal of an Excursion to St. Kilda,' published in Glasgow in 1838, by L. Maclean",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Maclean not read; whether he recorded fauna at all is unknown, so the silence is weak."
+  },
+  {
+   "id": "1840c-stac-an-armin",
+   "year": 1840,
+   "year_to": null,
+   "place": "Stac an Armin, St Kilda",
+   "region": "Scotland",
+   "party": "about five St Kilda men on the stac for some days; Lachlan M'Kinnon (informant), Malcolm M'Donald, the elder Donald MacQueen",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "caught asleep on a ledge, kept alive three days, beaten to death as a supposed witch"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Harvie-Brown & Buckley (1888), quoting Newton's letter on Henry Evans's interviews",
+     "page": "p. 159",
+     "url": "https://archive.org/details/bub_gb_fkfPAAAAMAAJ/page/159/mode/1up",
+     "quote": "they found the bird on a ledge of rock, that they caught it asleep, tied its legs together, took it up to their bothy, kept it alive for three days, and then killed it with a stick, thinking it would be a witch",
+     "translation": "secondary (oral, c.40 years later)",
+     "kind": "primary"
+    },
+    {
+     "citation": "Dixon, 'The ornithology of St Kilda', Ibis 5th ser. 3 (1885)",
+     "page": "pp. 90–91",
+     "url": "https://archive.org/details/biostor-288606",
+     "quote": "the bird which the St.-Kildans stoned to death (as I was informed) forty years ago on Stack-an-Armin, thinking that it was an evil spirit, was nothing more than Colymbus glacialis.",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Month July; Evans 'could only get 1840 as an approximate estimate'. Dixon thought it a great northern diver, though the old man recognized the great auk plate; Newton answered that a diver could not have been halfway up the stac. Dixon's 'forty years ago' from 1884 gives about 1844. Not mentioned by Grieve 1885."
+  },
+  {
+   "id": "1840-stkilda-jmacgillivray",
+   "year": 1840,
+   "year_to": null,
+   "place": "St Kilda (Hirta; stacks not landed)",
+   "region": "Scotland",
+   "party": "John MacGillivray, four days ashore from 29–30 June 1840",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'Three or four specimens only have been ever procured during the memory of the oldest inhabitant'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "J. MacGillivray, 'Account of the island of St Kilda', Edinburgh New Philosophical Journal 32 (1842)",
+     "page": "p. 68",
+     "url": "https://archive.org/details/edinburghnewphi06rogegoog/page/n86/mode/1up",
+     "quote": "The Great Auk, Alca impennis, was declared by several of the inhabitants to be of not unfrequent occurrence about St Kilda, where, however, it has not been known to breed for many years back.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "A naturalist's visit that recorded birds and reports islanders' testimony, not a sighting. Conflicts with the Mackenzie recollection."
+  },
+  {
+   "id": "1840c-skye-two-shot",
+   "year": 1840,
+   "year_to": 1844,
+   "place": "coast of Skye (place not given)",
+   "region": "Scotland",
+   "party": "Malcolm Macleod, with Mr Mackenzie (factor for Macleod of Macleod)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 2,
+    "seen": null,
+    "note": "two shot on successive days; feet kept until 1860"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "pp. 24–25",
+     "url": "https://archive.org/details/cihm_06624/page/24/mode/1up",
+     "quote": "heard from him that in 1844 he saw shot at a place on the coast of the island of Skye what he now believed to be a Great Auk",
+     "kind": "secondary (1880 recollections)"
+    }
+   ],
+   "notes": "Mackenzie said 1844; Macleod's 'about forty years ago' (1880) gives c.1840. Grieve doubts both the date and the identification and suggests great northern divers."
+  },
+  {
+   "id": "1841-stkilda-wilson",
+   "year": 1841,
+   "year_to": null,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "James Wilson, Fishery Board cruise, August 1841",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Wilson, Voyage round the Coasts of Scotland (1842), vol. 2",
+     "page": "pp. 93–94",
+     "url": "https://archive.org/details/avoyageroundcoa01unkngoog/page/n108/mode/1up",
+     "quote": "We believe it to be a rare and only occasional species, even in St. Kilda.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Wilson cites earlier writers and records no inquiry of his own. In 1853 (North British Review, via Gray) he wrote that it 'has now ceased to frequent that lonely isle'."
+  },
+  {
+   "id": "1847-stkilda-milner",
+   "year": 1847,
+   "year_to": null,
+   "place": "St Kilda",
+   "region": "Scotland",
+   "party": "W. M. E. Milner, with Rev. Neil Mackenzie, landed Sunday 13 June",
+   "kind": "visit",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Milner, 'Some account of the people of St Kilda and of the birds of the Outer Hebrides', Zoologist 6 (1848)",
+     "page": "pp. 2054–2062",
+     "url": "https://archive.org/details/zoologist06lond/page/2056/mode/1up",
+     "quote": "Here the razor-bill, puffin, guillemot, black guillemot, oyster-catcher, eider duck, fulmar, herring gull, and the greater and lesser black-backed",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Full seabird list with no great auk: informative silence. Year inferred from publication date and the Sunday date."
+  },
+  {
+   "id": "1821c-gourock-found-dead",
+   "year": 1821,
+   "year_to": null,
+   "place": "near Gourock, Firth of Clyde",
+   "region": "Scotland",
+   "party": "compilers of a MS list of the birds of Renfrewshire (Paisley)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "note": "'washed ashore dead' about fifty years before 1871"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Gray (1871)",
+     "page": "p. 447 n.",
+     "url": "https://archive.org/details/birdsofwestofsco00grayrich/page/447/mode/1up",
+     "quote": "some vague recollections of the bird, which was washed ashore dead near Gourock about fifty years ago",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Gray suggests this was Fleming's escaped St Kilda bird, so probably not an independent occurrence."
+  },
+  {
+   "id": "1781-1782-faroe-svabo",
+   "year": 1781,
+   "year_to": 1782,
+   "place": "Faroe; a bird killed on Fugloy",
+   "region": "Faroe",
+   "party": "J. C. Svabo, official tour 1781–82 (MS, Royal Library Copenhagen)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "a bird killed on Fugloy, an egg extracted; never known to lay in Faroe"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Feilden, 'The birds of the Faroe Islands', Zoologist 2nd ser. 7 (1872)",
+     "page": "p. 3281",
+     "url": "https://archive.org/details/zoologist72lond/page/n428/mode/1up",
+     "quote": "he never knew of the \"Gorfuglir\" laying its egg in Feroe, but was aware of a bird being killed on the island of Fugloe from which an egg was extracted.",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 86 n.",
+     "url": "https://archive.org/details/mobot31753002559539/page/n333",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Kill undated, before 1782. Steenstrup quotes the Svabo MS (pp. 32–33): 'Gaarfuglur ... vides ikke at yngle her'."
+  },
+  {
+   "id": "1786-faroe-mohr",
+   "year": 1786,
+   "year_to": null,
+   "place": "Faroe (general)",
+   "region": "Faroe",
+   "party": "N. Mohr (Faroese), Forsøg til en islandsk Naturhistorie (1786)",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'in most summers a few single individuals are caught on land among the guillemots'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Mohr, Forsøg til en islandsk Naturhistorie (1786)",
+     "page": "p. 28",
+     "url": "https://archive.org/details/forsgtilenisland00mohr/page/n49/mode/1up",
+     "quote": "J Færøe, hvor dog de fleste Somre fanges nogle enkelte Stykker paa Landet mellem Svartfuglene",
+     "translation": "In Faroe, where in most summers a few single birds are nevertheless caught on land among the guillemots. (translation: Claude)",
+     "kind": "primary"
+    }
+   ],
+   "notes": "A habitual statement, not a dated occasion; describes the 1770s–80s."
+  },
+  {
+   "id": "1791-1798-faroe-landt",
+   "year": 1791,
+   "year_to": 1798,
+   "place": "Faroe",
+   "region": "Faroe",
+   "party": "Jørgen Landt, clergyman resident 1791–98 (book 1800)",
+   "kind": "residence",
+   "landed": null,
+   "duration_months": 84,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'It begins now to be scarce in these islands'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Landt, A Description of the Feroe Islands (English tr. 1810)",
+     "page": "p. 231",
+     "url": "https://archive.org/details/b2203397x/page/n256/mode/1up",
+     "quote": "It begins now to be scarce in these islands.",
+     "kind": "primary (anonymous translation)"
+    }
+   ],
+   "notes": "Danish original (1800, p. 254) not read. Steenstrup (p. 85) notes Landt describes birds with more and fewer bill furrows, i.e. young and old."
+  },
+  {
+   "id": "1799c-faroe-paul-joensen",
+   "year": 1799,
+   "year_to": null,
+   "place": "Faroe, low rocks among young guillemots (island not given)",
+   "region": "Faroe",
+   "party": "Paul Joensen, as told to Wolley in 1849",
+   "kind": "sighting",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 1,
+    "note": null
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Wolley, in Jardine, Contributions to Ornithology 1850",
+     "page": "p. 115",
+     "url": "https://archive.org/details/bub_gb_YuZaAAAAQAAJ/page/n341/mode/1up",
+     "quote": "An old man, Paul Joensen, had seen one fifty years ago, sitting among the Hedlafuglur, that is young Guillemots and other birds upon the low rocks",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Recollection after 50 years."
+  },
+  {
+   "id": "1808-faroe-stora-dimun",
+   "year": 1808,
+   "year_to": null,
+   "place": "Stóra Dímun, ledge at the base of the cliffs",
+   "region": "Faroe",
+   "party": "fowling crew including Jan Hansen of Skúvoy (aged 81 in 1872)",
+   "kind": "hunting_expedition",
+   "landed": true,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "single bird captured, 'weighed nine Danish pounds'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Feilden, Zoologist 2nd ser. 7 (1872)",
+     "page": "pp. 3282–3283",
+     "url": "https://archive.org/details/zoologist72lond/page/n429/mode/1up",
+     "quote": "on the 1st of July, 1808, he went with a crew to the Great Dimon for the purpose of catching rock-birds: upon a ledge at the base of the cliffs of that island they came across a single garfuglir, which was captured",
+     "kind": "secondary (oral, 64 years later)"
+    },
+    {
+     "citation": "Grieve, The Great Auk, or Garefowl (1885)",
+     "page": "pp. 10–11",
+     "url": "https://archive.org/details/cihm_06624/page/10/mode/1up",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Grieve doubts the precision of the date. Müller (1862, via Newton 1865 p. 475) put the last Faroe bird about 1802."
+  },
+  {
+   "id": "pre1828-faroe-vestmanna-on-egg",
+   "year": null,
+   "year_to": 1828,
+   "place": "Vestmannahavn (Vestmanna), Faroe",
+   "region": "Faroe",
+   "party": "Landfoged Hammershaimb (per Steenstrup), as told to Graba",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'killed with a stick an old one as it sat on its egg'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Newton, 'The Gare-fowl and its historians', Natural History Review 5 (1865)",
+     "page": "p. 476",
+     "url": "https://archive.org/details/naturalhistoryre65belf/page/476/mode/1up",
+     "quote": "one man, lately dead, told him he had there killed with a stick an old one as it sat on its egg",
+     "kind": "secondary"
+    },
+    {
+     "citation": "Steenstrup, 'Et Bidrag til Geirfuglens ... Naturhistorie', Vidensk. Meddel. for 1855 (1856)",
+     "page": "p. 86 n.",
+     "url": "https://archive.org/details/mobot31753002559539/page/n333",
+     "quote": "skal denne have slaaet en Gaarfugl paa Ægget i Nærheden af Westmannahavn",
+     "translation": "he is said to have struck down a garefowl on its egg near Westmannahavn. (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Undated (year null; latest possible 1828). Graba, Reise nach Färö (1830) pp. 198–199, not read."
+  },
+  {
+   "id": "1828-faroe-graba",
+   "year": 1828,
+   "year_to": null,
+   "place": "Faroe",
+   "region": "Faroe",
+   "party": "C. J. Graba, naturalist's visit",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "most natives did not know the bird by name"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Newton, 'The Gare-fowl and its historians', Natural History Review 5 (1865)",
+     "page": "p. 476",
+     "url": "https://archive.org/details/naturalhistoryre65belf/page/476/mode/1up",
+     "quote": "declared that most of the natives did not even know the bird by name, though some old people believed they had formerly seen it at Westmannshavn",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Graba's book not read; via Newton and Steenstrup. Steenstrup says Graba thought the bird extinct there by 1830."
+  },
+  {
+   "id": "1849-faroe-wolley",
+   "year": 1849,
+   "year_to": null,
+   "place": "Faroe (several islands)",
+   "region": "Faroe",
+   "party": "John Wolley",
+   "kind": "visit",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "absent_stated",
+   "count": {
+    "killed": null,
+    "seen": 0,
+    "note": "made 'the most diligent search and inquiry'"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Wolley, in Jardine, Contributions to Ornithology 1850",
+     "page": "pp. 113–115",
+     "url": "https://archive.org/details/bub_gb_YuZaAAAAQAAJ/page/n341/mode/1up",
+     "quote": "About Alca impennis I made inquiries whenever I had opportunity, but I could learn very little.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Wolley lists the species among those he searched for and did not find."
+  },
+  {
+   "id": "1802-londonderry-sampson",
+   "year": 1802,
+   "year_to": null,
+   "place": "rocks of Co. Londonderry and Co. Donegal",
+   "region": "Ireland",
+   "party": "G. V. Sampson, Statistical Survey of Londonderry",
+   "kind": "document",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "named",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Thompson, Natural History of Ireland: Birds vol. 3 (1851)",
+     "page": "p. 239",
+     "url": "https://archive.org/details/naturalhistoryof31851thom/page/239/mode/1up",
+     "quote": "we may fairly take for granted is the Alca torda, or razorbill",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Thompson rejects it as a razorbill. Sampson not read."
+  },
+  {
+   "id": "1834-waterford-ballymacaw",
+   "year": 1834,
+   "year_to": null,
+   "place": "mouth of Waterford Harbour, off Ballymacaw",
+   "region": "Ireland",
+   "party": "unnamed fisherman; Dr R. J. Burkitt",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "taken alive, almost starved; lived four months in captivity"
+   },
+   "identification": "certain",
+   "sources": [
+    {
+     "citation": "Thompson (1851) vol. 3",
+     "page": "p. 238",
+     "url": "https://archive.org/details/naturalhistoryof31851thom/page/238/mode/1up",
+     "quote": "it was taken in the preceding month of May (by the fisherman of whom he purchased it), at a short distance from the shore, at the mouth of Waterford Harbour, off Ballymacaw.",
+     "kind": "primary"
+    }
+   ],
+   "notes": "May 1834. Specimen in Trinity College Dublin."
+  },
+  {
+   "id": "1834c-waterford-second",
+   "year": 1834,
+   "year_to": null,
+   "place": "coast of Co. Waterford",
+   "region": "Ireland",
+   "party": "unknown",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'falling into ignorant hands, it was not preserved'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Thompson (1851) vol. 3",
+     "page": "p. 239",
+     "url": "https://archive.org/details/naturalhistoryof31851thom/page/239/mode/1up",
+     "quote": "a second great auk was procured on the coast of Waterford, about the same time as the one already noticed",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Hearsay via Davis."
+  },
+  {
+   "id": "pre1844-castle-freke",
+   "year": null,
+   "year_to": 1843,
+   "place": "Long Strand, Castle Freke, west Co. Cork",
+   "region": "Ireland",
+   "party": "Rev. Joseph Stopford to Dr Harvey (letter Feb 1844)",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "killed",
+   "count": {
+    "killed": 1,
+    "seen": null,
+    "note": "'water-soaked in a storm'"
+   },
+   "identification": "probable",
+   "sources": [
+    {
+     "citation": "Thompson (1851) vol. 3",
+     "page": "p. 239",
+     "url": "https://archive.org/details/naturalhistoryof31851thom/page/239/mode/1up",
+     "quote": "without any mention of date, that one of these birds had been \"obtained on the long strand of Castle Freke (in the west of the county of Cork); having been water-soaked in a storm.\"",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Undated (year null; before Feb 1844). Grieve: generally thought to be some years earlier."
+  },
+  {
+   "id": "1845-belfast-bay-bell",
+   "year": 1845,
+   "year_to": null,
+   "place": "Belfast Bay",
+   "region": "Ireland",
+   "party": "H. Bell, wildfowl shooter, 23 Sept 1845",
+   "kind": "sighting",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "yes",
+   "target": "seen",
+   "count": {
+    "killed": null,
+    "seen": 2,
+    "note": null
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Thompson (1851) vol. 3",
+     "page": "p. 239",
+     "url": "https://archive.org/details/naturalhistoryof31851thom/page/239/mode/1up",
+     "quote": "I have little doubt that two great auks were seen in Belfast Bay on the 23rd of September, 1845, by H. Bell, a wild-fowl shooter",
+     "kind": "primary"
+    }
+   ],
+   "notes": "Sight record only. Thompson believed it; Newton (1865 p. 486) mentions it as possible; Grieve (p. 23) notes it would postdate Eldey 1844; Grieve p. 7 rejects all post-1844 reports."
+  },
+  {
+   "id": "1830-normandy-drifted",
+   "year": 1830,
+   "year_to": null,
+   "place": "coast of Normandy",
+   "region": "France",
+   "party": "report in Isis 1833 (Michahelles), cited by Preyer",
+   "kind": "capture_report",
+   "landed": null,
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "relayed",
+   "count": {
+    "killed": null,
+    "seen": null,
+    "note": "'an example drifted ashore'"
+   },
+   "identification": "contested",
+   "sources": [
+    {
+     "citation": "Preyer, 'Ueber Plautus impennis', Journal für Ornithologie 10 (1862)",
+     "page": "p. 339",
+     "url": "https://archive.org/details/journalfrornith101862deut/page/339/mode/1up",
+     "quote": "weil 1830 ein Exemplar davon an die Küste der Normandie antrieb. (Isis 1833 S. 648.)",
+     "translation": "because in 1830 a specimen of it drifted onto the coast of Normandy. (translation: Claude)",
+     "kind": "secondary"
+    }
+   ],
+   "notes": "Isis 1833 not read. Steenstrup (p. 78 n.) links Michahelles's ten individuals to the 1830–31 Icelandic captures."
+  }
+ ]
+}
