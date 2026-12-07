@@ -15,6 +15,9 @@ Uncertain detections (identification "contested", or "probable" if asked) are ge
 probability `genuine`; every combination of genuine/false is weighed. A false detection
 counts as an occasion that did not detect the species.
 
+An occasion may carry a relative detection strength q (fifth element of a trial), so
+that p_t = p0 * q * decline; p0's prior is uniform on (0, 1 / max q).
+
 Only occasions that recorded animals ("recorded_fauna": "yes") count as searches by
 default; occasions with unknown coverage can be given a weight below 1.
 """
@@ -47,12 +50,14 @@ def occasions_to_trials(occasions, unknown_weight=0.0, uncertain=('contested',),
     return trials
 
 
-def posterior(trials, horizon, b=0.0, genuine=0.5, p_grid=200, start=None):
+def posterior(trials, horizon, b=0.0, genuine=0.5, p_grid=200, start=None, p_fixed=None):
     """Posterior over the extinction year T. Returns years, probabilities and summaries."""
     if not trials:
         raise ValueError('no trials')
     years = np.array([t[0] for t in trials], dtype=float)
     weights = np.array([t[1] for t in trials])
+    # Optional fifth element: relative detection strength q of the occasion (default 1).
+    q = np.array([t[4] if len(t) > 4 else 1.0 for t in trials], dtype=float)
     status = [t[2] for t in trials]
     start = min(years) if start is None else start
     certain = [y for y, s in zip(years, status) if s == 'detect']
@@ -60,7 +65,9 @@ def posterior(trials, horizon, b=0.0, genuine=0.5, p_grid=200, start=None):
         raise ValueError('no certain detection')
     first_T = int(max(certain)) + 1
     Ts = np.arange(first_T, horizon + 1)
-    ps = (np.arange(p_grid) + 0.5) / p_grid
+    ps = (np.arange(p_grid) + 0.5) / p_grid / q.max()  # keeps p0 * q within (0, 1)
+    if p_fixed is not None:  # detection of an occasion with q = 1, taken as known
+        ps = np.array([min(p_fixed, 1 / q.max())])
     unc = [i for i, s in enumerate(status) if s == 'uncertain']
     log_post = np.full(len(Ts), -np.inf)
     for combo in product([True, False], repeat=len(unc)):
@@ -73,7 +80,7 @@ def posterior(trials, horizon, b=0.0, genuine=0.5, p_grid=200, start=None):
             if last_hit >= T:
                 continue
             alive = years < T
-            frac = np.clip((T - years[alive]) / max(T - start, 1e-9), 0, 1) ** b
+            frac = np.clip((T - years[alive]) / max(T - start, 1e-9), 0, 1) ** b * q[alive]
             pt = np.outer(ps, frac)  # p_grid x occasions
             h = hit[alive]
             w = weights[alive]

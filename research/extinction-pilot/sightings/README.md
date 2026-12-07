@@ -20,3 +20,10 @@ python3 -m unittest discover -s research/extinction-pilot/tests -p 'test_sightin
 - `simulate.py`: tests OLE, Solow 1993 and the occasion model on simulated records (`--misspecified` for conditions the model does not assume). Output in `results/`.
 - The Steller's sea cow population model is in `../seacow/`.
 - Write-up: `../findings/2026-12-07-occasion-records-and-seacow.md`. Tests: `../tests/test_occasions.py`.
+
+## Document detection and the Snyderman et al. 2026 comparison (7 Dec 2026)
+
+- `document_detection.py`: mention rates of control animals (deer, pigs, goats, tortoises, geese, teal, red hen) by VOC document type; output `results/document-detection.*`.
+- `run_document_model.py`: occasion model with detection weighted by document type; checks on geese and the red hen; dodo runs, including detection borrowed from geese. Output `results/document-model.*`.
+- `solow_beet.py`: port of the Solow & Beet Model 2 R code used by Snyderman et al. 2026 (reproduces their curves). `snyderman_compare.py`: their sightings with and without our documented searches; output `results/snyderman-compare.*`. Their data are in `../data/raw/snyderman2026/` (Git-ignored); `si_003.json` is their sighting workbook converted from xlsx.
+- Write-up: `../findings/2026-12-07-document-detection-and-snyderman.md`.

@@ -37,6 +37,20 @@ class OccasionModel(unittest.TestCase):
         self.assertLessEqual(maybe['median'], keep['median'])
 
 
+    def test_weaker_searches_give_wider_intervals(self):
+        record = [(y, 1.0, 'detect', '', 1.0) for y in range(1700, 1740, 2)]
+        strong = averaged(record + [(y, 1.0, 'miss', '', 1.0) for y in range(1741, 1790)], horizon=1850)
+        weak = averaged(record + [(y, 1.0, 'miss', '', 0.2) for y in range(1741, 1790)], horizon=1850)
+        self.assertLess(strong['upper'], weak['upper'])
+
+    def test_fixed_detection_lower_means_later_upper_bound(self):
+        record = [(1700, 1.0, 'detect', ''), (1705, 1.0, 'detect', '')] + \
+                 [(y, 1.0, 'miss', '') for y in range(1706, 1760)]
+        high = averaged(record, horizon=1850, p_fixed=0.4, bs=(0.0,))
+        low = averaged(record, horizon=1850, p_fixed=0.05, bs=(0.0,))
+        self.assertLess(high['upper'], low['upper'])
+
+
 class SeaCowModel(unittest.TestCase):
     LIFE = {'maturity': 8, 'calving_interval': 3.5, 's_adult': 0.975, 's_calf': 0.90, 'max_age': 70}
 
@@ -61,6 +75,25 @@ class SeaCowModel(unittest.TestCase):
         for men, months, prov, kill in rows:
             self.assertEqual(math.ceil(5 * men * (months + 24 * prov) / 33), kill)
         self.assertEqual(sum(r[3] for r in rows), 2466)
+
+
+class SolowBeetPort(unittest.TestCase):
+    RAW = ROOT / 'data' / 'raw' / 'snyderman2026' / 'si_003.json'
+
+    @unittest.skipUnless(RAW.exists(), 'Snyderman et al. 2026 data not downloaded (Git-ignored)')
+    def test_port_reproduces_published_integrand(self):
+        import numpy as np
+        from solow_beet import solow_beet
+        d = json.loads(self.RAW.read_text())
+        data = [(int(float(r['A'])), int(float(r['B']))) for r in d['North-West Atlantic'][1:] if r.get('A')]
+        pub = [(float(r['B']), float(r['C'])) for r in d['Solow & Beet Extinction Estimat'][1:]
+               if r.get('A', '').strip() == 'North-West'] if 'Solow & Beet Extinction Estimat' in d else \
+              [(float(r['B']), float(r['C'])) for k, v in d.items() if k.startswith('Solow') for r in v[1:]
+               if (r.get('A') or '').strip() == 'North-West']
+        ours = solow_beet(data, end=1870)
+        a = np.array([x[1] for x in pub]); b = np.array(ours['integrand'])
+        self.assertEqual(len(a), len(b))
+        self.assertLess(np.max(np.abs(a / a.sum() - b / b.sum())), 1e-6)
 
 
 class OccasionFiles(unittest.TestCase):

@@ -1,0 +1,116 @@
+{
+ "reproduction": {
+  "range-wide": {
+   "max_integrand_year": 1859.71,
+   "median": 1856.28,
+   "lower": 1845.99,
+   "upper": 1866.5700000000002,
+   "last_certain": 1844.0,
+   "n": 96
+  },
+  "northwest": {
+   "max_integrand_year": 1859.71,
+   "median": 1852.85,
+   "lower": 1825.41,
+   "upper": 1866.5700000000002,
+   "last_certain": 1821.0,
+   "n": 49
+  },
+  "northeast": {
+   "max_integrand_year": 1850.74,
+   "median": 1853.95,
+   "lower": 1847.53,
+   "upper": 1866.79,
+   "last_certain": 1844.0,
+   "n": 55
+  }
+ },
+ "window": {
+  "range-wide": {
+   "sightings": 45,
+   "last_certain": 1844,
+   "solow_beet": {
+    "median": 1848.25,
+    "lower": 1844.77,
+    "upper": 1862.17
+   },
+   "occasion_sightings_only": {
+    "median": 1857,
+    "lower": 1845,
+    "upper": 1869,
+    "p_alive_after_1850": 0.7600022761453729
+   },
+   "occasion_with_searches": {
+    "median": 1854,
+    "lower": 1845,
+    "upper": 1866,
+    "p_alive_after_1850": 0.703422310950603
+   },
+   "searches_added": 26
+  },
+  "northwest": {
+   "sightings": 16,
+   "last_certain": 1821,
+   "solow_beet": {
+    "median": 1835.8,
+    "lower": 1822.12,
+    "upper": 1866.96
+   },
+   "occasion_sightings_only": {
+    "median": 1848,
+    "lower": 1823,
+    "upper": 1869,
+    "p_alive_after_1850": 0.4509460818734494
+   },
+   "occasion_with_searches": {
+    "median": 1835,
+    "lower": 1822,
+    "upper": 1865,
+    "p_alive_after_1850": 0.13051923104566868
+   },
+   "searches_added": 8
+  },
+  "northeast": {
+   "sightings": 37,
+   "last_certain": 1844,
+   "solow_beet": {
+    "median": 1849.12,
+    "lower": 1844.77,
+    "upper": 1860.43
+   },
+   "occasion_sightings_only": {
+    "median": 1857,
+    "lower": 1845,
+    "upper": 1869,
+    "p_alive_after_1850": 0.760007224991165
+   },
+   "occasion_with_searches": {
+    "median": 1853,
+    "lower": 1845,
+    "upper": 1868,
+    "p_alive_after_1850": 0.6150336179565099
+   },
+   "searches_added": 18
+  },
+  "northwest, 1821 Disko record uncertain": {
+   "last_certain": 1815,
+   "solow_beet": {
+    "median": 1838.08,
+    "lower": 1817.56,
+    "upper": 1867.72
+   },
+   "occasion_sightings_only": {
+    "median": 1847,
+    "lower": 1818,
+    "upper": 1868,
+    "p_alive_after_1850": 0.4276622116986698
+   },
+   "occasion_with_searches": {
+    "median": 1837,
+    "lower": 1816,
+    "upper": 1867,
+    "p_alive_after_1850": 0.25044677994708936
+   }
+  }
+ }
+}

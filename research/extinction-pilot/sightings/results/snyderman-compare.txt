@@ -1,0 +1,21 @@
+Solow & Beet, range-wide, 1527-1870: peak 1859.7, median 1856.3 (95% 1846.0-1866.6)
+Solow & Beet, northwest, 1527-1870: peak 1859.7, median 1852.8 (95% 1825.4-1866.6)
+Solow & Beet, northeast, 1527-1870: peak 1850.7, median 1854.0 (95% 1847.5-1866.8)
+
+range-wide, 1780-1870: 45 sighting years, last certain 1844, 26 searches that found nothing
+   Solow & Beet:                1848.2 (1844.8-1862.2)
+   occasion sightings only      1857 (1845-1869), P(alive after 1850) 0.76
+   occasion with searches       1854 (1845-1866), P(alive after 1850) 0.70
+northwest, 1780-1870: 16 sighting years, last certain 1821, 8 searches that found nothing
+   Solow & Beet:                1835.8 (1822.1-1867.0)
+   occasion sightings only      1848 (1823-1869), P(alive after 1850) 0.45
+   occasion with searches       1835 (1822-1865), P(alive after 1850) 0.13
+northeast, 1780-1870: 37 sighting years, last certain 1844, 18 searches that found nothing
+   Solow & Beet:                1849.1 (1844.8-1860.4)
+   occasion sightings only      1857 (1845-1869), P(alive after 1850) 0.76
+   occasion with searches       1853 (1845-1868), P(alive after 1850) 0.62
+
+northwest with the 1821 Disko record uncertain: last certain 1815
+   Solow & Beet: {'median': 1838.08, 'lower': 1817.56, 'upper': 1867.72}
+   occasion_sightings_only: {'median': 1847, 'lower': 1818, 'upper': 1868, 'p_alive_after_1850': 0.4276622116986698}
+   occasion_with_searches: {'median': 1837, 'lower': 1816, 'upper': 1867, 'p_alive_after_1850': 0.25044677994708936}

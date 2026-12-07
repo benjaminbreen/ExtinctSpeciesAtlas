@@ -1,0 +1,2643 @@
+{
+ "documents": [
+  {
+   "id": "1615-lam-letter",
+   "year": 1615,
+   "type": "other",
+   "pages": 217,
+   "words": 1423,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1615-wapen-van-amsterdam",
+   "year": 1615,
+   "type": "other",
+   "pages": 445,
+   "words": 2309,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": false,
+    "red_hen": true,
+    "doves": true,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1616-witten-beer",
+   "year": 1616,
+   "type": "other",
+   "pages": 83,
+   "words": 658,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1617-middelburch",
+   "year": 1617,
+   "type": "other",
+   "pages": 186,
+   "words": 799,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1629-le-febvre",
+   "year": 1629,
+   "type": "other",
+   "pages": 53,
+   "words": 375,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": true,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1638-gooyer-voc1127-170004",
+   "year": 1638,
+   "type": "letter",
+   "pages": 342,
+   "words": 2499,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "type": "letter",
+   "pages": 554,
+   "words": 3640,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": true,
+    "teal": false,
+    "red_hen": true,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1638-schaep-voc1128-5600",
+   "year": 1638,
+   "type": "letter",
+   "pages": 185,
+   "words": 990,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1639-gooyer-voc1131-5884",
+   "year": 1639,
+   "type": "letter",
+   "pages": 255,
+   "words": 1591,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1641-tonneman-voc1137-6487",
+   "year": 1641,
+   "type": "letter",
+   "pages": 1073,
+   "words": 8632,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1644-van-der-stel-voc1149-7506",
+   "year": 1644,
+   "type": "day register",
+   "pages": 164,
+   "words": 662,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1644-van-der-stel-voc1155-8150",
+   "year": 1644,
+   "type": "letter",
+   "pages": 702,
+   "words": 4534,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1644-van-der-stel-voc1155-8151",
+   "year": 1644,
+   "type": "letter",
+   "pages": 397,
+   "words": 2481,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1646-van-der-meersch-voc1162-8593",
+   "year": 1646,
+   "type": "letter",
+   "pages": 742,
+   "words": 4581,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1646-voc-voc1159-8391",
+   "year": 1646,
+   "type": "letter",
+   "pages": 443,
+   "words": 2762,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1647-japan",
+   "year": 1647,
+   "type": "other",
+   "pages": 145,
+   "words": 975,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": true,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1650-voc-voc1180-9502",
+   "year": 1650,
+   "type": "letter",
+   "pages": 836,
+   "words": 4034,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1651-por-voc1187-9726",
+   "year": 1651,
+   "type": "letter",
+   "pages": 264,
+   "words": 1951,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1652-voc-voc1195-9874",
+   "year": 1652,
+   "type": "letter",
+   "pages": 330,
+   "words": 1839,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "type": "resolutions",
+   "pages": 97,
+   "words": 531,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1654-de-jongh-voc1203-10069",
+   "year": 1654,
+   "type": "letter",
+   "pages": 376,
+   "words": 2049,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1657-voc-voc3991-170388",
+   "year": 1657,
+   "type": "letter",
+   "pages": 150,
+   "words": 931,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "type": "day register",
+   "pages": 5034,
+   "words": 22979,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1665-wreede-voc4000-170811",
+   "year": 1665,
+   "type": "letter",
+   "pages": 1167,
+   "words": 4930,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1666-voc-voc4001-170859",
+   "year": 1666,
+   "type": "letter",
+   "pages": 160,
+   "words": 794,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1667-van-laar-voc4003-170939",
+   "year": 1667,
+   "type": "day register",
+   "pages": 2765,
+   "words": 17012,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1667-voc-voc4002-170915",
+   "year": 1667,
+   "type": "day register",
+   "pages": 2510,
+   "words": 12557,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1667-wreede-voc4002-170913",
+   "year": 1667,
+   "type": "other",
+   "pages": 2247,
+   "words": 13158,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1668-smient-voc4004-171005",
+   "year": 1668,
+   "type": "day register",
+   "pages": 3321,
+   "words": 30227,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1668-voc-voc4004-171006",
+   "year": 1668,
+   "type": "resolutions",
+   "pages": 177,
+   "words": 920,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1668-voc-voc4005-171031",
+   "year": 1668,
+   "type": "letter",
+   "pages": 546,
+   "words": 3336,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1669-pretorius-voc4005-171033",
+   "year": 1669,
+   "type": "report or memorandum",
+   "pages": 400,
+   "words": 3494,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": true,
+    "red_hen": true,
+    "doves": true,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1669-smient-voc4005-171032",
+   "year": 1669,
+   "type": "report or memorandum",
+   "pages": 606,
+   "words": 5434,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "type": "day register",
+   "pages": 243,
+   "words": 1761,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1670-voc-voc4006-171063",
+   "year": 1670,
+   "type": "letter",
+   "pages": 1209,
+   "words": 8618,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1671-mauritius-day-register-voc4008",
+   "year": 1671,
+   "type": "other",
+   "pages": 3657,
+   "words": 32333,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1671-wreede-voc4008-letters",
+   "year": 1671,
+   "type": "other",
+   "pages": 1185,
+   "words": 9953,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1672-col-voc4010-171238",
+   "year": 1672,
+   "type": "letter",
+   "pages": 232,
+   "words": 2245,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1672-provisional-head-voc4008-letters",
+   "year": 1672,
+   "type": "other",
+   "pages": 631,
+   "words": 4359,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1673-hugo-voc4010-171229",
+   "year": 1673,
+   "type": "letter",
+   "pages": 3742,
+   "words": 25281,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": true,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1673-hugo-voc4010-171231",
+   "year": 1673,
+   "type": "day register",
+   "pages": 2765,
+   "words": 20869,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1673-voc-voc4011-171268",
+   "year": 1673,
+   "type": "day register",
+   "pages": 3532,
+   "words": 28124,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1674-danish-ship-voc4011-171258",
+   "year": 1674,
+   "type": "other",
+   "pages": 656,
+   "words": 3689,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1674-hugo-voc1313-18585",
+   "year": 1674,
+   "type": "letter",
+   "pages": 1043,
+   "words": 7887,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1674-hugo-voc4011-171266",
+   "year": 1674,
+   "type": "letter",
+   "pages": 723,
+   "words": 6491,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": true,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1675-hugo-voc1313-18584",
+   "year": 1675,
+   "type": "letter",
+   "pages": 675,
+   "words": 5867,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1675-hugo-voc1313-18587",
+   "year": 1675,
+   "type": "letter",
+   "pages": 468,
+   "words": 3809,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1675-hugo-voc1314-18732",
+   "year": 1675,
+   "type": "letter",
+   "pages": 234,
+   "words": 2003,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1676-hugo-voc1321-19414",
+   "year": 1676,
+   "type": "letter",
+   "pages": 579,
+   "words": 5532,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1676-hugo-voc4012-171316",
+   "year": 1676,
+   "type": "letter",
+   "pages": 2065,
+   "words": 9251,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1676-voc-voc4012-171328",
+   "year": 1676,
+   "type": "other",
+   "pages": 49,
+   "words": 170,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1676-voc-voc4013-171392",
+   "year": 1676,
+   "type": "letter",
+   "pages": 2072,
+   "words": 19915,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1677-hugo-voc1330-20574",
+   "year": 1677,
+   "type": "letter",
+   "pages": 489,
+   "words": 5197,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1677-hugo-voc1340-21238",
+   "year": 1677,
+   "type": "letter",
+   "pages": 744,
+   "words": 4389,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1677-lamotius-voc1330-20579",
+   "year": 1677,
+   "type": "letter",
+   "pages": 727,
+   "words": 4592,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1677-voc-voc4013-171391",
+   "year": 1677,
+   "type": "other",
+   "pages": 191,
+   "words": 1264,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1677-voc-voc4014-171416",
+   "year": 1677,
+   "type": "day register",
+   "pages": 2891,
+   "words": 20973,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": true,
+    "teal": true,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1677-voc-voc4014-171436",
+   "year": 1677,
+   "type": "other",
+   "pages": 719,
+   "words": 4039,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1678-lamotius-voc1340-21250",
+   "year": 1678,
+   "type": "letter",
+   "pages": 763,
+   "words": 7385,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1678-lamotius-voc4014-171395",
+   "year": 1678,
+   "type": "letter",
+   "pages": 2082,
+   "words": 14432,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1678-voc-voc4014-171423",
+   "year": 1678,
+   "type": "other",
+   "pages": 185,
+   "words": 1648,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1678-voc-voc4014-171430",
+   "year": 1678,
+   "type": "other",
+   "pages": 213,
+   "words": 1311,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1678-voc-voc4014-171433",
+   "year": 1678,
+   "type": "declaration or attestation",
+   "pages": 456,
+   "words": 4075,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1679-lamotius-voc1349-22167",
+   "year": 1679,
+   "type": "letter",
+   "pages": 196,
+   "words": 1302,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1679-lamotius-voc4015-171451",
+   "year": 1679,
+   "type": "letter",
+   "pages": 436,
+   "words": 2745,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1680-lamotius-voc1360-164501",
+   "year": 1680,
+   "type": "letter",
+   "pages": 442,
+   "words": 3035,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1680-voc-voc4018-171526",
+   "year": 1680,
+   "type": "resolutions",
+   "pages": 1549,
+   "words": 9148,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1681-lamotius-voc1379-24456",
+   "year": 1681,
+   "type": "letter",
+   "pages": 223,
+   "words": 1676,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1681-lamotius-voc4017-171501",
+   "year": 1681,
+   "type": "letter",
+   "pages": 1254,
+   "words": 8883,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1681-voc-voc4016-171491",
+   "year": 1681,
+   "type": "letter",
+   "pages": 465,
+   "words": 4847,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": true,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1681-voc-voc4018-171554",
+   "year": 1681,
+   "type": "other",
+   "pages": 1725,
+   "words": 8306,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1682-voc-voc4018-171527",
+   "year": 1682,
+   "type": "resolutions",
+   "pages": 441,
+   "words": 2458,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "type": "declaration or attestation",
+   "pages": 367,
+   "words": 1604,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1682-voc-voc4018-171530",
+   "year": 1682,
+   "type": "declaration or attestation",
+   "pages": 1149,
+   "words": 5848,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": true,
+    "teal": true,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1682-voc-voc4018-171533",
+   "year": 1682,
+   "type": "day register",
+   "pages": 393,
+   "words": 1722,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": true,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1683-lamotius-voc1388-25663",
+   "year": 1683,
+   "type": "letter",
+   "pages": 2766,
+   "words": 17544,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1683-voc-voc1404-27016",
+   "year": 1683,
+   "type": "letter",
+   "pages": 577,
+   "words": 4214,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1684-lamotius-voc1382-25202",
+   "year": 1684,
+   "type": "letter",
+   "pages": 357,
+   "words": 1913,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "type": "letter",
+   "pages": 582,
+   "words": 3243,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1684-lamotius-voc1405-27112",
+   "year": 1684,
+   "type": "other",
+   "pages": 874,
+   "words": 5858,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1684-lamotius-voc4019-171669",
+   "year": 1684,
+   "type": "letter",
+   "pages": 2460,
+   "words": 13172,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1684-voc-voc4024-171971",
+   "year": 1684,
+   "type": "other",
+   "pages": 4801,
+   "words": 18776,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "type": "day register",
+   "pages": 5126,
+   "words": 28480,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1685-voc-voc4024-171969",
+   "year": 1685,
+   "type": "other",
+   "pages": 2197,
+   "words": 9976,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1687-lamotius-voc1455-32722",
+   "year": 1687,
+   "type": "resolutions",
+   "pages": 429,
+   "words": 2824,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1688-lamotius-voc1455-32718",
+   "year": 1688,
+   "type": "letter",
+   "pages": 756,
+   "words": 5814,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1688-voc-voc1455-32720",
+   "year": 1688,
+   "type": "other",
+   "pages": 235,
+   "words": 1976,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1688-voc-voc1455-32723",
+   "year": 1688,
+   "type": "letter",
+   "pages": 144,
+   "words": 1163,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "type": "declaration or attestation",
+   "pages": 752,
+   "words": 6027,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1690-lamotius-voc1487-35805",
+   "year": 1690,
+   "type": "letter",
+   "pages": 763,
+   "words": 4134,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1690-lamotius-voc1500-36802",
+   "year": 1690,
+   "type": "report or memorandum",
+   "pages": 2113,
+   "words": 12259,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1690-lamotius-voc4027-172132",
+   "year": 1690,
+   "type": "letter",
+   "pages": 22,
+   "words": 49,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1690-ship-china-voc4027-172099",
+   "year": 1690,
+   "type": "letter",
+   "pages": 204,
+   "words": 1037,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1691-lamotius-voc1467-34274",
+   "year": 1691,
+   "type": "declaration or attestation",
+   "pages": 5496,
+   "words": 23933,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1692-diodati-voc1504-36945",
+   "year": 1692,
+   "type": "letter",
+   "pages": 1291,
+   "words": 7563,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1692-voc-voc1504-36948",
+   "year": 1692,
+   "type": "other",
+   "pages": 603,
+   "words": 3664,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1694-diodati-voc1560-41722",
+   "year": 1694,
+   "type": "letter",
+   "pages": 3617,
+   "words": 20190,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1695-diodati-voc4034-172451",
+   "year": 1695,
+   "type": "letter",
+   "pages": 591,
+   "words": 2980,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1695-voc-voc4039-172631",
+   "year": 1695,
+   "type": "day register",
+   "pages": 5205,
+   "words": 35649,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1696-voc-voc1575-43212",
+   "year": 1696,
+   "type": "letter",
+   "pages": 1241,
+   "words": 8335,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1697-voc-voc1588-44132",
+   "year": 1697,
+   "type": "other",
+   "pages": 7233,
+   "words": 43898,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1698-diodati-voc4039-172594",
+   "year": 1698,
+   "type": "letter",
+   "pages": 1503,
+   "words": 10067,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": true
+  },
+  {
+   "id": "1698-diodati-voc4039-172643",
+   "year": 1698,
+   "type": "letter",
+   "pages": 660,
+   "words": 4282,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1699-diodati-voc1626-46890",
+   "year": 1699,
+   "type": "letter",
+   "pages": 583,
+   "words": 6266,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1699-diodati-voc4043-172730",
+   "year": 1699,
+   "type": "letter",
+   "pages": 727,
+   "words": 4640,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1701-diodati-voc4046-172862",
+   "year": 1701,
+   "type": "other",
+   "pages": 1087,
+   "words": 6151,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1702-diodati-voc4048-172930",
+   "year": 1702,
+   "type": "letter",
+   "pages": 2245,
+   "words": 16449,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1702-voc-voc4048-172934",
+   "year": 1702,
+   "type": "resolutions",
+   "pages": 159,
+   "words": 905,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1703-diodati-voc1680-183906",
+   "year": 1703,
+   "type": "letter",
+   "pages": 1004,
+   "words": 5577,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1703-momber-voc1680-183910",
+   "year": 1703,
+   "type": "letter",
+   "pages": 1665,
+   "words": 11409,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1704-momber-voc4051-173062",
+   "year": 1704,
+   "type": "other",
+   "pages": 1220,
+   "words": 7973,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1704-voc-voc4051-173063",
+   "year": 1704,
+   "type": "resolutions",
+   "pages": 414,
+   "words": 2320,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "type": "report or memorandum",
+   "pages": 160,
+   "words": 876,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1705-momber-voc4051-173079",
+   "year": 1705,
+   "type": "letter",
+   "pages": 479,
+   "words": 1973,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1705-voc-voc1694-185007",
+   "year": 1705,
+   "type": "letter",
+   "pages": 415,
+   "words": 2854,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1706-voc-voc4056-173209",
+   "year": 1706,
+   "type": "letter",
+   "pages": 1768,
+   "words": 9561,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1706-voc-voc4056-173211",
+   "year": 1706,
+   "type": "resolutions",
+   "pages": 867,
+   "words": 5803,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": true
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1706-voc-voc4056-173215",
+   "year": 1706,
+   "type": "other",
+   "pages": 186,
+   "words": 1150,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1707-voc-voc4057-173273",
+   "year": 1707,
+   "type": "other",
+   "pages": 131,
+   "words": 421,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1707-voc-voc4059-173288",
+   "year": 1707,
+   "type": "other",
+   "pages": 618,
+   "words": 3737,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1707-voc-voc4059-173290",
+   "year": 1707,
+   "type": "declaration or attestation",
+   "pages": 113,
+   "words": 636,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1707-voc-voc4059-173301",
+   "year": 1707,
+   "type": "letter",
+   "pages": 440,
+   "words": 2650,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1708-momber-voc1735-188185",
+   "year": 1708,
+   "type": "letter",
+   "pages": 426,
+   "words": 2924,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "type": "letter",
+   "pages": 1594,
+   "words": 9543,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "no",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1708-voc-voc4059-173342",
+   "year": 1708,
+   "type": "letter",
+   "pages": 644,
+   "words": 3806,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1709-voc-voc4063-173408",
+   "year": 1709,
+   "type": "letter",
+   "pages": 1007,
+   "words": 5341,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  },
+  {
+   "id": "1710-momber-voc4064-173505",
+   "year": 1710,
+   "type": "report or memorandum",
+   "pages": 635,
+   "words": 5668,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal": false,
+    "red_hen": false,
+    "doves": false,
+    "birds_generic": false
+   },
+   "agent_recorded_fauna": "yes",
+   "agent_wild_birds": false
+  }
+ ],
+ "by_type": {
+  "day register": {
+   "documents": 12,
+   "documents_to_1690": 11,
+   "median_words": 20973,
+   "native_food_bird_to_1690": 0.273,
+   "any_bird_to_1690": 0.364,
+   "deer": 0.583,
+   "pigs": 0.667,
+   "goats": 0.583,
+   "tortoises": 0.333,
+   "geese": 0.273,
+   "teal": 0.091,
+   "red_hen": 0.0,
+   "doves": 0.0,
+   "birds_generic": 0.083
+  },
+  "declaration or attestation": {
+   "documents": 6,
+   "documents_to_1690": 4,
+   "median_words": 5848,
+   "native_food_bird_to_1690": 0.25,
+   "any_bird_to_1690": 0.25,
+   "deer": 0.333,
+   "pigs": 0.167,
+   "goats": 0.333,
+   "tortoises": 0.167,
+   "geese": 0.25,
+   "teal": 0.25,
+   "red_hen": 0.0,
+   "doves": 0.0,
+   "birds_generic": 0.0
+  },
+  "letter": {
+   "documents": 68,
+   "documents_to_1690": 49,
+   "median_words": 4389,
+   "native_food_bird_to_1690": 0.122,
+   "any_bird_to_1690": 0.184,
+   "deer": 0.397,
+   "pigs": 0.191,
+   "goats": 0.235,
+   "tortoises": 0.206,
+   "geese": 0.102,
+   "teal": 0.02,
+   "red_hen": 0.041,
+   "doves": 0.02,
+   "birds_generic": 0.074
+  },
+  "other": {
+   "documents": 28,
+   "documents_to_1690": 21,
+   "median_words": 3689,
+   "native_food_bird_to_1690": 0.286,
+   "any_bird_to_1690": 0.333,
+   "deer": 0.286,
+   "pigs": 0.357,
+   "goats": 0.357,
+   "tortoises": 0.214,
+   "geese": 0.19,
+   "teal": 0.0,
+   "red_hen": 0.143,
+   "doves": 0.048,
+   "birds_generic": 0.071
+  },
+  "report or memorandum": {
+   "documents": 5,
+   "documents_to_1690": 3,
+   "median_words": 5434,
+   "native_food_bird_to_1690": 0.333,
+   "any_bird_to_1690": 0.333,
+   "deer": 0.4,
+   "pigs": 0.6,
+   "goats": 0.4,
+   "tortoises": 0.2,
+   "geese": 0.333,
+   "teal": 0.333,
+   "red_hen": 0.333,
+   "doves": 0.333,
+   "birds_generic": 0.2
+  },
+  "resolutions": {
+   "documents": 8,
+   "documents_to_1690": 5,
+   "median_words": 2458,
+   "native_food_bird_to_1690": 0.0,
+   "any_bird_to_1690": 0.0,
+   "deer": 0.0,
+   "pigs": 0.0,
+   "goats": 0.0,
+   "tortoises": 0.125,
+   "geese": 0.0,
+   "teal": 0.0,
+   "red_hen": 0.0,
+   "doves": 0.0,
+   "birds_generic": 0.125
+  }
+ },
+ "note": "Introduced mammals and tortoises: all years. Geese, red hen, doves: documents to 1690."
+}

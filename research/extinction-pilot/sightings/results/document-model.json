@@ -1,0 +1,314 @@
+{
+ "relative_strength": {
+  "day register": 1.6336713995943204,
+  "report or memorandum": 1.200689655172414,
+  "resolutions": 0.45198938992042437,
+  "other": 1.0539184952978056,
+  "declaration or attestation": 0.9322884012539185,
+  "letter": 0.9083608880491261
+ },
+ "runs": [
+  {
+   "reading": "Geese, 1638 on; voyage accounts q=1.00",
+   "detections": 13,
+   "searches": 85,
+   "last": 1682,
+   "median": 1688,
+   "lower": 1683,
+   "upper": 1753,
+   "b_weights": {
+    "0.0": 0.5778,
+    "0.5": 0.2272,
+    "1.0": 0.1321,
+    "2.0": 0.0598,
+    "4.0": 0.0031
+   },
+   "p_alive_10y_after_last": 0.3937006499057789,
+   "ole": null
+  },
+  {
+   "reading": "Red hen, 1638 on; voyage accounts q=1.00",
+   "detections": 12,
+   "searches": 86,
+   "last": 1696,
+   "median": 1730,
+   "lower": 1699,
+   "upper": 1759,
+   "b_weights": {
+    "0.0": 0.0181,
+    "0.5": 0.0939,
+    "1.0": 0.2289,
+    "2.0": 0.4413,
+    "4.0": 0.2177
+   },
+   "p_alive_10y_after_last": 0.8747625270966712,
+   "ole": {
+    "estimate": 1704.6,
+    "lower": 1696.4,
+    "upper": 1740.6
+   }
+  },
+  {
+   "reading": "Geese, 1638 on; voyage accounts q=1.63",
+   "detections": 13,
+   "searches": 85,
+   "last": 1682,
+   "median": 1688,
+   "lower": 1683,
+   "upper": 1753,
+   "b_weights": {
+    "0.0": 0.6221,
+    "0.5": 0.2125,
+    "1.0": 0.118,
+    "2.0": 0.0459,
+    "4.0": 0.0015
+   },
+   "p_alive_10y_after_last": 0.3783705558502004,
+   "ole": null
+  },
+  {
+   "reading": "Red hen, 1638 on; voyage accounts q=1.63",
+   "detections": 12,
+   "searches": 86,
+   "last": 1696,
+   "median": 1730,
+   "lower": 1699,
+   "upper": 1759,
+   "b_weights": {
+    "0.0": 0.0215,
+    "0.5": 0.1064,
+    "1.0": 0.2461,
+    "2.0": 0.4341,
+    "4.0": 0.1919
+   },
+   "p_alive_10y_after_last": 0.869993061163681,
+   "ole": {
+    "estimate": 1704.6,
+    "lower": 1696.4,
+    "upper": 1740.6
+   }
+  },
+  {
+   "reading": "Dodo D, full record; voyage q=1.00",
+   "detections": 18,
+   "searches": 95,
+   "last": 1662,
+   "median": 1667,
+   "lower": 1663,
+   "upper": 1695,
+   "b_weights": {
+    "0.0": 0.1719,
+    "0.5": 0.577,
+    "1.0": 0.2111,
+    "2.0": 0.0313,
+    "4.0": 0.0086
+   },
+   "p_alive_10y_after_last": 0.1667614033754335,
+   "ole": {
+    "estimate": 1682.7,
+    "lower": 1667.3,
+    "upper": 1762.4
+   }
+  },
+  {
+   "reading": "Dodo D, 1638 on; voyage q=1.00",
+   "detections": 3,
+   "searches": 95,
+   "last": 1662,
+   "median": 1680,
+   "lower": 1663,
+   "upper": 1768,
+   "b_weights": {
+    "0.0": 0.1484,
+    "0.5": 0.1497,
+    "1.0": 0.1691,
+    "2.0": 0.2185,
+    "4.0": 0.3142
+   },
+   "p_alive_10y_after_last": 0.6329467327565328,
+   "ole": null
+  },
+  {
+   "reading": "Dodo E (mainland), full record; voyage q=1.00",
+   "detections": 16,
+   "searches": 97,
+   "last": 1638,
+   "median": 1641,
+   "lower": 1639,
+   "upper": 1660,
+   "b_weights": {
+    "0.0": 0.871,
+    "0.5": 0.1054,
+    "1.0": 0.0199,
+    "2.0": 0.0029,
+    "4.0": 0.0008
+   },
+   "p_alive_10y_after_last": 0.07070657083874818,
+   "ole": {
+    "estimate": 1643.9,
+    "lower": 1638.5,
+    "upper": 1666.3
+   }
+  },
+  {
+   "reading": "Dodo F (contested records uncertain), full record; voyage q=1.00",
+   "detections": 18,
+   "searches": 92,
+   "last": 1662,
+   "median": 1667,
+   "lower": 1663,
+   "upper": 1697,
+   "b_weights": {
+    "0.0": 0.1708,
+    "0.5": 0.5741,
+    "1.0": 0.2127,
+    "2.0": 0.033,
+    "4.0": 0.0094
+   },
+   "p_alive_10y_after_last": 0.1718576059140678,
+   "ole": {
+    "estimate": 1682.7,
+    "lower": 1667.3,
+    "upper": 1762.4
+   }
+  },
+  {
+   "reading": "Dodo D, full record; voyage q=1.63",
+   "detections": 18,
+   "searches": 95,
+   "last": 1662,
+   "median": 1668,
+   "lower": 1663,
+   "upper": 1704,
+   "b_weights": {
+    "0.0": 0.0367,
+    "0.5": 0.5917,
+    "1.0": 0.3068,
+    "2.0": 0.0508,
+    "4.0": 0.014
+   },
+   "p_alive_10y_after_last": 0.22465551581865223,
+   "ole": {
+    "estimate": 1682.7,
+    "lower": 1667.3,
+    "upper": 1762.4
+   }
+  },
+  {
+   "reading": "Dodo D, 1638 on; voyage q=1.63",
+   "detections": 3,
+   "searches": 95,
+   "last": 1662,
+   "median": 1680,
+   "lower": 1663,
+   "upper": 1772,
+   "b_weights": {
+    "0.0": 0.1543,
+    "0.5": 0.1521,
+    "1.0": 0.1697,
+    "2.0": 0.2169,
+    "4.0": 0.307
+   },
+   "p_alive_10y_after_last": 0.6413546913497409,
+   "ole": null
+  },
+  {
+   "reading": "Dodo E (mainland), full record; voyage q=1.63",
+   "detections": 16,
+   "searches": 97,
+   "last": 1638,
+   "median": 1642,
+   "lower": 1639,
+   "upper": 1668,
+   "b_weights": {
+    "0.0": 0.5914,
+    "0.5": 0.3321,
+    "1.0": 0.0642,
+    "2.0": 0.0098,
+    "4.0": 0.0025
+   },
+   "p_alive_10y_after_last": 0.18703513069957226,
+   "ole": {
+    "estimate": 1643.9,
+    "lower": 1638.5,
+    "upper": 1666.3
+   }
+  },
+  {
+   "reading": "Dodo F (contested records uncertain), full record; voyage q=1.63",
+   "detections": 18,
+   "searches": 92,
+   "last": 1662,
+   "median": 1668,
+   "lower": 1663,
+   "upper": 1707,
+   "b_weights": {
+    "0.0": 0.0363,
+    "0.5": 0.5866,
+    "1.0": 0.3076,
+    "2.0": 0.0539,
+    "4.0": 0.0157
+   },
+   "p_alive_10y_after_last": 0.23198479234310782,
+   "ole": {
+    "estimate": 1682.7,
+    "lower": 1667.3,
+    "upper": 1762.4
+   }
+  },
+  {
+   "reading": "Dodo D, 1638 on, detection fixed at 1 x geese",
+   "p_per_document": 0.20195704907217027,
+   "last": 1662,
+   "median": 1667,
+   "lower": 1663,
+   "upper": 1687,
+   "p_alive_10y_after_last": 0.2595098586659771
+  },
+  {
+   "reading": "Dodo E (mainland), 1638 on, detection fixed at 1 x geese",
+   "p_per_document": 0.20195704907217027,
+   "last": 1638,
+   "median": 1646,
+   "lower": 1639,
+   "upper": 1673,
+   "p_alive_10y_after_last": 0.3852187906637166
+  },
+  {
+   "reading": "Dodo D, 1638 on, detection fixed at 0.5 x geese",
+   "p_per_document": 0.10097852453608513,
+   "last": 1662,
+   "median": 1670,
+   "lower": 1663,
+   "upper": 1723,
+   "p_alive_10y_after_last": 0.4187983530978982
+  },
+  {
+   "reading": "Dodo E (mainland), 1638 on, detection fixed at 0.5 x geese",
+   "p_per_document": 0.10097852453608513,
+   "last": 1638,
+   "median": 1651,
+   "lower": 1639,
+   "upper": 1689,
+   "p_alive_10y_after_last": 0.5816234835817607
+  },
+  {
+   "reading": "Dodo D, 1638 on, detection fixed at 0.25 x geese",
+   "p_per_document": 0.05048926226804257,
+   "last": 1662,
+   "median": 1682,
+   "lower": 1663,
+   "upper": 1788,
+   "p_alive_10y_after_last": 0.6635101057137727
+  },
+  {
+   "reading": "Dodo E (mainland), 1638 on, detection fixed at 0.25 x geese",
+   "p_per_document": 0.05048926226804257,
+   "last": 1638,
+   "median": 1659,
+   "lower": 1639,
+   "upper": 1757,
+   "p_alive_10y_after_last": 0.7221582276509063
+  }
+ ]
+}

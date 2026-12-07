@@ -1,0 +1,137 @@
+"""Occasion model with detection measured by document type, for the dodo and two checks.
+
+python3 research/extinction-pilot/sightings/run_document_model.py
+
+Each VOC document's relative detection strength q is the mention rate of control animals
+known to be present (deer, pigs, goats, tortoises) for its document type, relative to all
+documents (from results/document-detection.json; small types are shrunk toward the
+overall rate). Published ship and travel accounts, which are not in the VOC corpus, get
+q = 1 (sensitivity: the highest VOC type). Runs:
+
+- geese and the red hen as checks: both were present into the 1690s, and a document of
+  1698 says the wild geese were gone;
+- the dodo, on the full record and on 1638 onward only (the pre-1638 voyage list was
+  compiled largely from accounts that mention the dodo, which inflates detection).
+Writes results/document-model.json.
+"""
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from effort_model import averaged, prob_extant  # noqa: E402
+from estimators import ole  # noqa: E402
+
+CONTROLS = ('deer', 'pigs', 'goats', 'tortoises')
+SHRINK = 5  # pseudo-documents at the overall rate
+
+
+def relative_strength():
+    det = json.loads((HERE / 'results' / 'document-detection.json').read_text())
+    docs = det['documents']
+    overall = {k: sum(d['mentions'][k] for d in docs) / len(docs) for k in CONTROLS}
+    base = sum(overall.values()) / len(CONTROLS)
+    rel = {}
+    for t in {d['type'] for d in docs}:
+        sub = [d for d in docs if d['type'] == t]
+        rates = [(sum(d['mentions'][k] for d in sub) + SHRINK * overall[k]) / (len(sub) + SHRINK) for k in CONTROLS]
+        rel[t] = sum(rates) / len(CONTROLS) / base
+    return {d['id']: d for d in docs}, rel
+
+
+def trials(occ, docs, rel, detect_fn, voyage_q=1.0, start=None, include=lambda o: True):
+    out = []
+    for o in occ:
+        if start and o['year'] < start or not include(o):
+            continue
+        y = o.get('year_to') or o['year']
+        q = rel[docs[o['id']]['type']] if o['id'] in docs else voyage_q
+        status = detect_fn(o)
+        if status:
+            out.append((y, 1.0, status, o['id'], q))
+        elif o['recorded_fauna'] == 'yes' or o['target'] == 'absent_stated':
+            out.append((y, 1.0, 'miss', o['id'], q))
+    return sorted(out)
+
+
+def run(name, tr, horizon, rows):
+    post = averaged(tr, horizon=horizon)
+    years = [t[0] for t in tr if t[2] == 'detect']
+    try:  # OLE fails when the latest sightings share a year
+        o = ole(years, k=min(10, len(years))) if len(years) >= 5 else None
+    except (ValueError, ZeroDivisionError):
+        o = None
+    row = {'reading': name, 'detections': len(years), 'searches': sum(t[2] == 'miss' for t in tr),
+           'last': post['last_certain'], 'median': post['median'], 'lower': post['lower'], 'upper': post['upper'],
+           'b_weights': post['b_weights'], 'p_alive_10y_after_last': prob_extant(post, post['last_certain'] + 10),
+           'ole': {k: round(o[k], 1) for k in ('estimate', 'lower', 'upper')} if o else None}
+    rows.append(row)
+    ole_txt = f"OLE {o['estimate']:.0f} ({o['lower']:.0f}-{o['upper']:.0f})" if o else 'OLE n/a'
+    print(f"{name}\n   detections {row['detections']}, searches {row['searches']}, last {row['last']}: "
+          f"{row['median']} ({row['lower']}-{row['upper']}), P(alive 10y after last) {row['p_alive_10y_after_last']:.2f} | {ole_txt}")
+
+
+def main():
+    occ = json.loads((HERE / 'dodo-occasions.json').read_text())['occasions']
+    docs, rel = relative_strength()
+    print('Relative detection strength by document type (controls: deer, pigs, goats, tortoises):')
+    for t, v in sorted(rel.items(), key=lambda x: -x[1]):
+        print(f'   {t:28s} {v:.2f}')
+    print()
+    rows = []
+
+    # Checks: geese and the red hen. A document mentions them per the text search (VOC) or
+    # the agent's reading (other accounts). Red hen includes "dodaersen" after 1664.
+    def mentions(o, key):
+        if any('gone' in w for w in (o.get('wild_birds') or [])):  # a statement of absence
+            return False
+        if o['id'] in docs:
+            return docs[o['id']]['mentions'][key]
+        return bool((o.get('birds_named') or {}).get('geese' if key == 'geese' else 'red_hen'))
+    geese = lambda o: 'detect' if mentions(o, 'geese') else None
+    red_hen = lambda o: 'detect' if mentions(o, 'red_hen') or (o['year'] >= 1664 and o['target'] in ('named', 'relayed')) else None
+    for vq in (1.0, max(rel.values())):
+        run(f'Geese, 1638 on; voyage accounts q={vq:.2f}', trials(occ, docs, rel, geese, vq, start=1638), 1760, rows)
+        run(f'Red hen, 1638 on; voyage accounts q={vq:.2f}', trials(occ, docs, rel, red_hen, vq, start=1638), 1760, rows)
+
+    # Dodo: as the pilot classifies the records (see run_occasions.py).
+    red = ('1668-marshall', '1669-pretorius', '1673-hoffmann')
+    contested = ('1674-hugo', '1681-harry', '1685-lamotius')
+    def dodo(o, islet=True, japan=True, contested_as=None):
+        if o['id'].startswith(red) or o['target'] not in ('killed', 'seen', 'named', 'described', 'relayed'):
+            return None
+        if o['id'].startswith(contested):
+            return contested_as
+        if (o['id'] == '1662-arnhem' and not islet) or (o['id'] == '1647-japan' and not japan):
+            return None
+        return 'detect'
+    for vq in (1.0, max(rel.values())):
+        run(f'Dodo D, full record; voyage q={vq:.2f}', trials(occ, docs, rel, dodo, vq), 1800, rows)
+        run(f'Dodo D, 1638 on; voyage q={vq:.2f}', trials(occ, docs, rel, dodo, vq, start=1638), 1800, rows)
+        run(f'Dodo E (mainland), full record; voyage q={vq:.2f}',
+            trials(occ, docs, rel, lambda o: dodo(o, islet=False, japan=False), vq), 1800, rows)
+        run(f'Dodo F (contested records uncertain), full record; voyage q={vq:.2f}',
+            trials(occ, docs, rel, lambda o: dodo(o, contested_as='uncertain'), vq), 1800, rows)
+    # Borrowed detection: the share of fauna-recording documents of 1638-1682 (q-weighted)
+    # that mention geese, while geese were certainly present. If the dodo had been mentioned
+    # as often as geese, or half or a quarter as often, what does the later silence imply?
+    tr = [t for t in trials(occ, docs, rel, geese, 1.0, start=1638) if t[0] <= 1682]
+    p_geese = sum(t[2] == 'detect' for t in tr) / sum(t[4] for t in tr)
+    print(f'\nGeese mentioned per unit of document strength, 1638-1682: {p_geese:.3f}')
+    for share in (1.0, 0.5, 0.25):
+        for label, kw in (('D', {}), ('E (mainland)', {'islet': False, 'japan': False})):
+            tr = trials(occ, docs, rel, lambda o: dodo(o, **kw), 1.0, start=1638)
+            # The mainland reading has no detection after 1638; use the 1638 record itself.
+            post = averaged(tr, horizon=1800, p_fixed=p_geese * share, bs=(0.0, 1.0))
+            row = {'reading': f'Dodo {label}, 1638 on, detection fixed at {share:g} x geese', 'p_per_document': p_geese * share,
+                   'last': post['last_certain'], 'median': post['median'], 'lower': post['lower'], 'upper': post['upper'],
+                   'p_alive_10y_after_last': prob_extant(post, post['last_certain'] + 10)}
+            rows.append(row)
+            print(f"{row['reading']}: last {row['last']}, {row['median']} ({row['lower']}-{row['upper']}), "
+                  f"P(alive 10y after last) {row['p_alive_10y_after_last']:.2f}")
+    (HERE / 'results' / 'document-model.json').write_text(json.dumps({'relative_strength': rel, 'runs': rows}, indent=1) + '\n')
+
+
+if __name__ == '__main__':
+    main()

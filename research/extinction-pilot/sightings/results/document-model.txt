@@ -1,0 +1,40 @@
+Relative detection strength by document type (controls: deer, pigs, goats, tortoises):
+   day register                 1.63
+   report or memorandum         1.20
+   other                        1.05
+   declaration or attestation   0.93
+   letter                       0.91
+   resolutions                  0.45
+
+Geese, 1638 on; voyage accounts q=1.00
+   detections 13, searches 85, last 1682: 1688 (1683-1753), P(alive 10y after last) 0.39 | OLE n/a
+Red hen, 1638 on; voyage accounts q=1.00
+   detections 12, searches 86, last 1696: 1730 (1699-1759), P(alive 10y after last) 0.87 | OLE 1705 (1696-1741)
+Geese, 1638 on; voyage accounts q=1.63
+   detections 13, searches 85, last 1682: 1688 (1683-1753), P(alive 10y after last) 0.38 | OLE n/a
+Red hen, 1638 on; voyage accounts q=1.63
+   detections 12, searches 86, last 1696: 1730 (1699-1759), P(alive 10y after last) 0.87 | OLE 1705 (1696-1741)
+Dodo D, full record; voyage q=1.00
+   detections 18, searches 95, last 1662: 1667 (1663-1695), P(alive 10y after last) 0.17 | OLE 1683 (1667-1762)
+Dodo D, 1638 on; voyage q=1.00
+   detections 3, searches 95, last 1662: 1680 (1663-1768), P(alive 10y after last) 0.63 | OLE n/a
+Dodo E (mainland), full record; voyage q=1.00
+   detections 16, searches 97, last 1638: 1641 (1639-1660), P(alive 10y after last) 0.07 | OLE 1644 (1638-1666)
+Dodo F (contested records uncertain), full record; voyage q=1.00
+   detections 18, searches 92, last 1662: 1667 (1663-1697), P(alive 10y after last) 0.17 | OLE 1683 (1667-1762)
+Dodo D, full record; voyage q=1.63
+   detections 18, searches 95, last 1662: 1668 (1663-1704), P(alive 10y after last) 0.22 | OLE 1683 (1667-1762)
+Dodo D, 1638 on; voyage q=1.63
+   detections 3, searches 95, last 1662: 1680 (1663-1772), P(alive 10y after last) 0.64 | OLE n/a
+Dodo E (mainland), full record; voyage q=1.63
+   detections 16, searches 97, last 1638: 1642 (1639-1668), P(alive 10y after last) 0.19 | OLE 1644 (1638-1666)
+Dodo F (contested records uncertain), full record; voyage q=1.63
+   detections 18, searches 92, last 1662: 1668 (1663-1707), P(alive 10y after last) 0.23 | OLE 1683 (1667-1762)
+
+Geese mentioned per unit of document strength, 1638-1682: 0.202
+Dodo D, 1638 on, detection fixed at 1 x geese: last 1662, 1667 (1663-1687), P(alive 10y after last) 0.26
+Dodo E (mainland), 1638 on, detection fixed at 1 x geese: last 1638, 1646 (1639-1673), P(alive 10y after last) 0.39
+Dodo D, 1638 on, detection fixed at 0.5 x geese: last 1662, 1670 (1663-1723), P(alive 10y after last) 0.42
+Dodo E (mainland), 1638 on, detection fixed at 0.5 x geese: last 1638, 1651 (1639-1689), P(alive 10y after last) 0.58
+Dodo D, 1638 on, detection fixed at 0.25 x geese: last 1662, 1682 (1663-1788), P(alive 10y after last) 0.66
+Dodo E (mainland), 1638 on, detection fixed at 0.25 x geese: last 1638, 1659 (1639-1757), P(alive 10y after last) 0.72
