@@ -42,6 +42,10 @@ def relative_strength():
 
 # Documents whose located scans the blind image reading showed to be another text
 # (results/recall-reading-*.json): Ceylon letters, a Surat letter, the Cape day register.
+# The runaway's report in Hugo's journal (VOC 4011, scan 0411): eleven years in the forest by
+# January 1674, so his sightings are dated to 1663 at the earliest.
+RUNAWAY = '1674-hugo-voc4011-171266'
+SIMON = {RUNAWAY: 1663}
 WILD = ('deer', 'pigs', 'goats', 'tortoises', 'geese', 'teal', 'red_hen', 'doves')
 
 
@@ -53,12 +57,12 @@ def strict(docs):
     return lambda o: o['id'] not in docs or any(docs[o['id']]['mentions'][k] for k in WILD)
 
 
-def trials(occ, docs, rel, detect_fn, voyage_q=1.0, start=None, include=lambda o: True):
+def trials(occ, docs, rel, detect_fn, voyage_q=1.0, start=None, include=lambda o: True, year_of=None):
     out = []
     for o in occ:
         if start and o['year'] < start or not include(o):
             continue
-        y = o.get('year_to') or o['year']
+        y = (year_of or {}).get(o['id']) or o.get('year_to') or o['year']
         q = rel[docs[o['id']]['type']] if o['id'] in docs else voyage_q
         status = detect_fn(o)
         if status:
@@ -68,8 +72,8 @@ def trials(occ, docs, rel, detect_fn, voyage_q=1.0, start=None, include=lambda o
     return sorted(out)
 
 
-def run(name, tr, horizon, rows):
-    post = averaged(tr, horizon=horizon)
+def run(name, tr, horizon, rows, genuine=0.5):
+    post = averaged(tr, horizon=horizon, genuine=genuine)
     years = [t[0] for t in tr if t[2] == 'detect']
     try:  # OLE fails when the latest sightings share a year
         o = ole(years, k=min(10, len(years))) if len(years) >= 5 else None
@@ -93,6 +97,7 @@ def main():
         print(f'   {t:28s} {v:.2f}')
     print()
     rows = []
+    names = json.loads((HERE / 'results' / 'dodo-names.json').read_text())['after_1662']['p_dodo_if_undescribed']
 
     # Checks: geese and the red hen. A document mentions them per the text search (VOC) or
     # the agent's reading (other accounts). Red hen includes "dodaersen" after 1664.
@@ -105,14 +110,17 @@ def main():
             return docs[o['id']]['mentions'][key]
         return bool((o.get('birds_named') or {}).get('geese' if key == 'geese' else 'red_hen'))
     geese = lambda o: 'detect' if mentions(o, 'geese') else None
-    red_hen = lambda o: 'detect' if mentions(o, 'red_hen') or (o['year'] >= 1664 and o['target'] in ('named', 'relayed')) else None
+    # The runaway's cassowary-sized 'dodeersen' (1674) is not counted as the red hen.
+    red_hen = lambda o: 'detect' if mentions(o, 'red_hen') or (o['year'] >= 1664 and o['target'] in ('named', 'relayed')
+                                                               and o['id'] != RUNAWAY) else None
     for vq in (1.0, max(rel.values())):
         run(f'Geese, 1638 on; voyage accounts q={vq:.2f}', trials(occ, docs, rel, geese, vq, start=1638), 1760, rows)
         run(f'Red hen, 1638 on; voyage accounts q={vq:.2f}', trials(occ, docs, rel, red_hen, vq, start=1638), 1760, rows)
 
     # Dodo: as the pilot classifies the records (see run_occasions.py).
     red = ('1668-marshall', '1669-pretorius', '1673-hoffmann')
-    contested = ('1674-hugo', '1681-harry', '1685-lamotius')
+    undescribed = ('1673-hugo-cape', '1681-harry', '1685-lamotius')
+    contested = undescribed + (RUNAWAY,)
     def dodo(o, islet=True, japan=True, contested_as=None):
         if o['id'].startswith(red) or o['target'] not in ('killed', 'seen', 'named', 'described', 'relayed'):
             return None
@@ -127,7 +135,12 @@ def main():
         run(f'Dodo E (mainland), full record; voyage q={vq:.2f}',
             trials(occ, docs, rel, lambda o: dodo(o, islet=False, japan=False), vq), 1800, rows)
         run(f'Dodo F (contested records uncertain), full record; voyage q={vq:.2f}',
-            trials(occ, docs, rel, lambda o: dodo(o, contested_as='uncertain'), vq), 1800, rows)
+            trials(occ, docs, rel, lambda o: dodo(o, contested_as='uncertain'), vq, year_of=SIMON), 1800, rows)
+        for key, label in (('settlers_and_visitors', 'F2'), ('all_described', 'F3')):
+            g = {o['id']: names[key]['p'] for o in occ if o['id'].startswith(undescribed)}
+            run(f"Dodo {label} (undescribed dodo-names genuine w.p. {names[key]['p']}, runaway 0.5), full record; voyage q={vq:.2f}",
+                trials(occ, docs, rel, lambda o: dodo(o, contested_as='uncertain'), vq, year_of=SIMON), 1800, rows,
+                genuine={**g, RUNAWAY: 0.5})
     # Borrowed detection: the share of fauna-recording documents of 1638-1682 (q-weighted)
     # that mention geese, while geese were certainly present. If the dodo had been mentioned
     # as often as geese, or half or a quarter as often, what does the later silence imply?

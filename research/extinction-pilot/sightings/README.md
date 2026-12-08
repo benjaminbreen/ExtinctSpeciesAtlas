@@ -33,5 +33,6 @@ python3 -m unittest discover -s research/extinction-pilot/tests -p 'test_sightin
 - `recall.py`: compares blind readings of 276 page images (`results/recall-reading-*.json`; sample in `results/recall-sample.json`, search hits in `results/recall-key.json`) with the text search; output `results/recall.*`.
 - `early-accounts-birds.json`: 35 accounts of calls at Mauritius, 1598–1639, from Commelin, Purchas, the VOC machine text and the existing record, with dodo and geese mentions and quotations. Notes in `../findings/verification/early-accounts-dodo-geese.md`.
 - `results/dodo-geese-ratio.json`: counts and the shares run by `run_document_model.py` (which also has a strict search rule).
+- `dodo-names.json`, `dodo_names.py`: every observation-based use of a dodo-name or hen-name for a Mauritius flightless bird, 1638–1696, with role, size statement and reading basis; output `results/dodo-names.*`, used for the dodo readings F2 and F3. Notes in `../findings/2026-12-08-dodo-red-hen-names.md`.
 - `scan_audit.py`: machine-text screen of each VOC scan range for Mauritius markers; output `results/scan-audit.json`. All ranges in `dodo-occasions.json` were checked on the images on 7 Dec 2026.
 - Write-up: `../findings/2026-12-07-recall-and-dodo-geese.md`.

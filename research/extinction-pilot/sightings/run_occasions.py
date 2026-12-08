@@ -55,16 +55,22 @@ def trials_for(occasions, detect, uncertain, level, year_of=None):
 
 
 def dodo_readings(occ):
-    ids = {o['id'] for o in occ}
     hits = {o['id'] for o in occ if o['target'] in DETECT}
     # Classifications follow the pilot (dodo.json): Pretorius, Marshall and Hoffmann describe
-    # the red hen; Simon (via Hugo), Harry and Lamotius are contested; 1662 is the islet record.
-    red_hen = {i for i in ids if i.startswith(('1668-marshall', '1669-pretorius', '1673-hoffmann'))}
-    contested = {i for i in ids if i.startswith(('1674-hugo', '1681-harry', '1685-lamotius'))}
+    # the red hen; the runaway's report (via Hugo, 1674), Hugo's 1673 letter to the Cape, Harry
+    # and Lamotius are contested; 1662 is the islet record. Only occasions that name the bird count.
+    red_hen = {i for i in hits if i.startswith(('1668-marshall', '1669-pretorius', '1673-hoffmann'))}
+    runaway = '1674-hugo-voc4011-171266'
+    undescribed = {i for i in hits if i.startswith(('1673-hugo-cape', '1681-harry', '1685-lamotius'))}
+    contested = undescribed | {runaway}
     base = hits - red_hen - contested
-    # Simon's claim reported by Hugo in 1674 is dated, as in the pilot, to 1664 at the earliest.
-    simon = {i: 1664 for i in contested if i.startswith('1674-hugo')}
+    # The runaway had spent eleven years in the forest by January 1674 (VOC 4011, scan 0411):
+    # his two sightings are dated to 1663 at the earliest.
+    simon = {runaway: 1663}
     mainland = base - {'1662-arnhem', '1647-japan'}
+    # Name study (dodo_names.py): probability that an undescribed dodo-name after 1662 meant a
+    # dodo-sized bird; the runaway's cassowary-sized bird keeps 0.5.
+    names = json.loads((HERE / 'results' / 'dodo-names.json').read_text())['after_1662']['p_dodo_if_undescribed']
     out = []
     for level in ('fauna', 'birds'):
         out += [
@@ -72,11 +78,17 @@ def dodo_readings(occ):
              'detect': base, 'uncertain': set(), 'genuine': 0.5},
             {'name': f'E. mainland only (no 1662 islet, no Japan bird); searches: {level}', 'level': level,
              'detect': mainland, 'uncertain': set(), 'genuine': 0.5},
-            {'name': f'F. D + Simon, Harry, Lamotius as uncertain (each genuine w.p. 0.5); searches: {level}',
+            {'name': f'F. D + runaway, Hugo 1673, Harry, Lamotius as uncertain (each genuine w.p. 0.5); searches: {level}',
              'level': level, 'detect': base, 'uncertain': contested, 'genuine': 0.5, 'year_of': simon},
-            {'name': f'F1. D + Simon, Harry, Lamotius as genuine; searches: {level}', 'level': level,
+            {'name': f'F1. D + runaway, Hugo 1673, Harry, Lamotius as genuine; searches: {level}', 'level': level,
              'detect': base | contested, 'uncertain': set(), 'genuine': 0.5, 'year_of': simon},
         ]
+        for key, label in (('settlers_and_visitors', 'F2'), ('all_described', 'F3')):
+            g = {i: names[key]['p'] for i in undescribed}
+            out.append({'name': f"{label}. as F, but Hugo 1673, Harry, Lamotius genuine w.p. {names[key]['p']} "
+                                f"(name study, {key.replace('_', ' ')}); runaway 0.5; searches: {level}",
+                        'level': level, 'detect': base, 'uncertain': contested, 'genuine': {**g, runaway: 0.5},
+                        'year_of': simon})
     return out
 
 

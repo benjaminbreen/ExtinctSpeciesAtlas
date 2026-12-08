@@ -1,23 +1,23 @@
 [
  {
   "reading": "D. certain and probable records, 1662 islet included; searches: fauna",
-  "searches": 78,
+  "searches": 79,
   "detections": 18,
   "last_certain": 1662,
   "occasion_model": {
-   "median": 1669,
+   "median": 1668,
    "lower": 1663,
-   "upper": 1719,
+   "upper": 1716,
    "mode": 1665,
    "b_weights": {
-    "0.0": 0.0093,
-    "0.5": 0.4147,
-    "1.0": 0.4518,
-    "2.0": 0.0974,
-    "4.0": 0.0267
+    "0.0": 0.0094,
+    "0.5": 0.4187,
+    "1.0": 0.4515,
+    "2.0": 0.0948,
+    "4.0": 0.0255
    }
   },
-  "p_alive_10y_after_last": 0.2825487546917199,
+  "p_alive_10y_after_last": 0.2750860682059637,
   "ole": {
    "estimate": 1682.7,
    "lower": 1667.3,
@@ -26,23 +26,23 @@
  },
  {
   "reading": "E. mainland only (no 1662 islet, no Japan bird); searches: fauna",
-  "searches": 80,
+  "searches": 81,
   "detections": 16,
   "last_certain": 1638,
   "occasion_model": {
    "median": 1645,
    "lower": 1639,
-   "upper": 1679,
+   "upper": 1678,
    "mode": 1641,
    "b_weights": {
-    "0.0": 0.1554,
-    "0.5": 0.6386,
+    "0.0": 0.1555,
+    "0.5": 0.6392,
     "1.0": 0.1668,
-    "2.0": 0.0314,
-    "4.0": 0.0079
+    "2.0": 0.0309,
+    "4.0": 0.0076
    }
   },
-  "p_alive_10y_after_last": 0.33307593654679574,
+  "p_alive_10y_after_last": 0.3324913417456561,
   "ole": {
    "estimate": 1643.9,
    "lower": 1638.5,
@@ -50,24 +50,24 @@
   }
  },
  {
-  "reading": "F. D + Simon, Harry, Lamotius as uncertain (each genuine w.p. 0.5); searches: fauna",
-  "searches": 73,
+  "reading": "F. D + runaway, Hugo 1673, Harry, Lamotius as uncertain (each genuine w.p. 0.5); searches: fauna",
+  "searches": 76,
   "detections": 18,
   "last_certain": 1662,
   "occasion_model": {
    "median": 1669,
    "lower": 1663,
-   "upper": 1731,
+   "upper": 1723,
    "mode": 1665,
    "b_weights": {
-    "0.0": 0.009,
-    "0.5": 0.4017,
-    "1.0": 0.4494,
-    "2.0": 0.1076,
-    "4.0": 0.0323
+    "0.0": 0.0092,
+    "0.5": 0.4137,
+    "1.0": 0.4498,
+    "2.0": 0.0991,
+    "4.0": 0.0282
    }
   },
-  "p_alive_10y_after_last": 0.3058388753393283,
+  "p_alive_10y_after_last": 0.2840113823980054,
   "ole": {
    "estimate": 1682.7,
    "lower": 1667.3,
@@ -75,49 +75,99 @@
   }
  },
  {
-  "reading": "F1. D + Simon, Harry, Lamotius as genuine; searches: fauna",
-  "searches": 73,
-  "detections": 23,
+  "reading": "F1. D + runaway, Hugo 1673, Harry, Lamotius as genuine; searches: fauna",
+  "searches": 76,
+  "detections": 22,
   "last_certain": 1688,
   "occasion_model": {
-   "median": 1721,
-   "lower": 1691,
-   "upper": 1797,
-   "mode": 1715,
+   "median": 1724,
+   "lower": 1692,
+   "upper": 1796,
+   "mode": 1712,
    "b_weights": {
     "0.0": 0.0,
-    "0.5": 0.0006,
-    "1.0": 0.1407,
-    "2.0": 0.5549,
-    "4.0": 0.3038
+    "0.5": 0.0002,
+    "1.0": 0.0728,
+    "2.0": 0.5304,
+    "4.0": 0.3966
    }
   },
-  "p_alive_10y_after_last": 0.8773331773646925,
+  "p_alive_10y_after_last": 0.926324134153856,
   "ole": {
-   "estimate": 1700.2,
-   "lower": 1689.0,
-   "upper": 1747.3
+   "estimate": 1702.0,
+   "lower": 1689.3,
+   "upper": 1754.0
+  }
+ },
+ {
+  "reading": "F2. as F, but Hugo 1673, Harry, Lamotius genuine w.p. 0.2 (name study, settlers and visitors); runaway 0.5; searches: fauna",
+  "searches": 76,
+  "detections": 18,
+  "last_certain": 1662,
+  "occasion_model": {
+   "median": 1668,
+   "lower": 1663,
+   "upper": 1718,
+   "mode": 1665,
+   "b_weights": {
+    "0.0": 0.0093,
+    "0.5": 0.418,
+    "1.0": 0.4507,
+    "2.0": 0.0958,
+    "4.0": 0.0262
+   }
+  },
+  "p_alive_10y_after_last": 0.2762233649654585,
+  "ole": {
+   "estimate": 1682.7,
+   "lower": 1667.3,
+   "upper": 1762.4
+  }
+ },
+ {
+  "reading": "F3. as F, but Hugo 1673, Harry, Lamotius genuine w.p. 0.333 (name study, all described); runaway 0.5; searches: fauna",
+  "searches": 76,
+  "detections": 18,
+  "last_certain": 1662,
+  "occasion_model": {
+   "median": 1668,
+   "lower": 1663,
+   "upper": 1720,
+   "mode": 1665,
+   "b_weights": {
+    "0.0": 0.0093,
+    "0.5": 0.4166,
+    "1.0": 0.4504,
+    "2.0": 0.0969,
+    "4.0": 0.0268
+   }
+  },
+  "p_alive_10y_after_last": 0.2787955584139981,
+  "ole": {
+   "estimate": 1682.7,
+   "lower": 1667.3,
+   "upper": 1762.4
   }
  },
  {
   "reading": "D. certain and probable records, 1662 islet included; searches: birds",
-  "searches": 12,
+  "searches": 13,
   "detections": 18,
   "last_certain": 1662,
   "occasion_model": {
    "median": 1669,
    "lower": 1663,
-   "upper": 1765,
+   "upper": 1755,
    "mode": 1669,
    "b_weights": {
-    "0.0": 0.4558,
-    "0.5": 0.3689,
-    "1.0": 0.1146,
-    "2.0": 0.0556,
-    "4.0": 0.0051
+    "0.0": 0.492,
+    "0.5": 0.3583,
+    "1.0": 0.0987,
+    "2.0": 0.0461,
+    "4.0": 0.0049
    }
   },
-  "p_alive_10y_after_last": 0.36693299383413636,
+  "p_alive_10y_after_last": 0.31397420272066245,
   "ole": {
    "estimate": 1682.7,
    "lower": 1667.3,
@@ -126,23 +176,23 @@
  },
  {
   "reading": "E. mainland only (no 1662 islet, no Japan bird); searches: birds",
-  "searches": 12,
+  "searches": 13,
   "detections": 16,
   "last_certain": 1638,
   "occasion_model": {
-   "median": 1664,
+   "median": 1663,
    "lower": 1641,
-   "upper": 1761,
+   "upper": 1753,
    "mode": 1669,
    "b_weights": {
-    "0.0": 0.3045,
-    "0.5": 0.4674,
-    "1.0": 0.1479,
-    "2.0": 0.0653,
-    "4.0": 0.015
+    "0.0": 0.3191,
+    "0.5": 0.4722,
+    "1.0": 0.1382,
+    "2.0": 0.0563,
+    "4.0": 0.0141
    }
   },
-  "p_alive_10y_after_last": 0.8593010998657309,
+  "p_alive_10y_after_last": 0.8523597614534418,
   "ole": {
    "estimate": 1643.9,
    "lower": 1638.5,
@@ -150,7 +200,7 @@
   }
  },
  {
-  "reading": "F. D + Simon, Harry, Lamotius as uncertain (each genuine w.p. 0.5); searches: birds",
+  "reading": "F. D + runaway, Hugo 1673, Harry, Lamotius as uncertain (each genuine w.p. 0.5); searches: birds",
   "searches": 11,
   "detections": 18,
   "last_certain": 1662,
@@ -167,7 +217,7 @@
     "4.0": 0.0053
    }
   },
-  "p_alive_10y_after_last": 0.42425150851751214,
+  "p_alive_10y_after_last": 0.42425150851751275,
   "ole": {
    "estimate": 1682.7,
    "lower": 1667.3,
@@ -175,28 +225,78 @@
   }
  },
  {
-  "reading": "F1. D + Simon, Harry, Lamotius as genuine; searches: birds",
+  "reading": "F1. D + runaway, Hugo 1673, Harry, Lamotius as genuine; searches: birds",
   "searches": 11,
-  "detections": 23,
+  "detections": 22,
   "last_certain": 1688,
   "occasion_model": {
-   "median": 1736,
+   "median": 1737,
    "lower": 1692,
    "upper": 1797,
    "mode": 1698,
    "b_weights": {
-    "0.0": 0.0025,
-    "0.5": 0.3934,
-    "1.0": 0.4963,
-    "2.0": 0.1076,
-    "4.0": 0.0001
+    "0.0": 0.0022,
+    "0.5": 0.3497,
+    "1.0": 0.5061,
+    "2.0": 0.1417,
+    "4.0": 0.0004
    }
   },
-  "p_alive_10y_after_last": 0.8860752704794144,
+  "p_alive_10y_after_last": 0.8916913067335438,
   "ole": {
-   "estimate": 1700.2,
-   "lower": 1689.0,
-   "upper": 1747.3
+   "estimate": 1702.0,
+   "lower": 1689.3,
+   "upper": 1754.0
+  }
+ },
+ {
+  "reading": "F2. as F, but Hugo 1673, Harry, Lamotius genuine w.p. 0.2 (name study, settlers and visitors); runaway 0.5; searches: birds",
+  "searches": 11,
+  "detections": 18,
+  "last_certain": 1662,
+  "occasion_model": {
+   "median": 1669,
+   "lower": 1663,
+   "upper": 1756,
+   "mode": 1669,
+   "b_weights": {
+    "0.0": 0.4692,
+    "0.5": 0.3756,
+    "1.0": 0.1039,
+    "2.0": 0.0465,
+    "4.0": 0.0048
+   }
+  },
+  "p_alive_10y_after_last": 0.3484359838596813,
+  "ole": {
+   "estimate": 1682.7,
+   "lower": 1667.3,
+   "upper": 1762.4
+  }
+ },
+ {
+  "reading": "F3. as F, but Hugo 1673, Harry, Lamotius genuine w.p. 0.333 (name study, all described); runaway 0.5; searches: birds",
+  "searches": 11,
+  "detections": 18,
+  "last_certain": 1662,
+  "occasion_model": {
+   "median": 1669,
+   "lower": 1663,
+   "upper": 1763,
+   "mode": 1669,
+   "b_weights": {
+    "0.0": 0.4527,
+    "0.5": 0.3766,
+    "1.0": 0.113,
+    "2.0": 0.0527,
+    "4.0": 0.005
+   }
+  },
+  "p_alive_10y_after_last": 0.3728630643475221,
+  "ole": {
+   "estimate": 1682.7,
+   "lower": 1667.3,
+   "upper": 1762.4
   }
  }
 ]

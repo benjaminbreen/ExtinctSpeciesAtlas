@@ -1,0 +1,791 @@
+[
+ {
+  "id": "mundy-1638-dodo",
+  "year_observed": "1638 (visit); dodos seen at Surat c.1628-34",
+  "year_written": "1638 (journal), MS Rawlinson A315",
+  "author": "Peter Mundy",
+  "source": "Mundy, travel journal, Relation XXVIII",
+  "edition": "R. C. Temple (ed.), The Travels of Peter Mundy, vol. III pt 2, Hakluyt Society, 1919",
+  "url": "https://archive.org/details/travelsofpetermu32mund",
+  "page": "p. 352",
+  "read_basis": "full text (Internet Archive OCR of the Temple edition)",
+  "names_used": [
+   "Dodo"
+  ],
+  "both_names_separately": true,
+  "quote": "The Dodo. Allthough wee now Mett with None, yett Divers tymes they are Found here, having seene 2 att Suratt broughtt From hence, and as I remember they are as bigge bodied as great Turkeyes, covered with Downe, having little hanguing wings like shortt sleeves, alltogether unuseffull to Fly withall, or any way with them to helpe themselves. Neither Can they swymme butt as other land Fowle Doe [when] on Necessity Forced into the water, beeing Cloven Footed as they are.",
+  "translation": "(English original)",
+  "features": {
+   "size": "as big-bodied as great turkeys (from memory of the Surat birds)",
+   "colour": null,
+   "flight": "small hanging wings, useless for flight; cannot swim",
+   "beak_legs": "cloven-footed",
+   "call": null,
+   "flesh": null,
+   "numbers": "none met with on this visit",
+   "place": "Mauritius; description from 2 birds seen at Surat",
+   "capture": null
+  },
+  "notes": "Negative record for 1638: Mundy saw no dodo on Mauritius. Same entry names the 'Mauritius hen' separately (next record). Temple's note 2 gives the outdated 'survived until 1681'."
+ },
+ {
+  "id": "mundy-1638-hen",
+  "year_observed": "1638",
+  "year_written": "1638",
+  "author": "Peter Mundy",
+  "source": "Mundy, travel journal, Relation XXVIII",
+  "edition": "Temple 1919, vol. III pt 2",
+  "url": "https://archive.org/details/travelsofpetermu32mund",
+  "page": "pp. 352-353",
+  "read_basis": "full text (Internet Archive OCR of the Temple edition)",
+  "names_used": [
+   "Mauritius henne",
+   "Mauritius hen"
+  ],
+  "both_names_separately": true,
+  "quote": "A Mauritius henne, a Fowle as bigge as our English hennes, of a yellowi[s]h Wheaten coullour, of which wee gotte only one. It hath a bigge long Crooked sharpe pointed bill, Feathered all over, butt on their wings they are soe Few and smalle thatt they cannott with them raise themselves From the ground. There is a pretty way off taking of them with a redde Cappe, butt this was strucke with a sticke. They bee very good Meat, and are allsoe Cloven Footed, soe thatt the[y] Can Neyther Fly nor swymme More then the Former. Off these 2 sorts off Fowle afforementioned, For oughtt wee yett know, Not any to bee Found out off this Iland",
+  "translation": "(English original)",
+  "features": {
+   "size": "as big as English hens",
+   "colour": "yellowish wheaten",
+   "flight": "cannot fly; cannot swim",
+   "beak_legs": "big, long, crooked, sharp-pointed bill; cloven-footed",
+   "call": null,
+   "flesh": "very good meat",
+   "numbers": "only one obtained",
+   "place": "Mauritius (landing place not stated here)",
+   "capture": "'a pretty way' with a red cap; this one struck with a stick"
+  },
+  "notes": "Mundy names dodo and Mauritius hen as two separate birds. Temple (note 3, from W. L. Sclater) identifies the hen as Aphanapteryx."
+ },
+ {
+  "id": "mundy-1656-reflection",
+  "year_observed": "1638 (recollection)",
+  "year_written": "7 June 1656",
+  "author": "Peter Mundy",
+  "source": "Mundy, journal",
+  "edition": "Temple & Anstey (eds), Travels of Peter Mundy, vol. V, 1936",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Temple & Anstey vol. V p. 83; Sourcebook p. 36",
+  "read_basis": "second-hand via Parish, Dodo Sourcebook",
+  "names_used": [
+   "Mauritius henns",
+   "dodos"
+  ],
+  "both_names_separately": true,
+  "quote": "I have heretofore asked the question concerning Mauritius henns and dodos, thatt seeing those could neither fly nor swymme, beeing cloven footed and withoutt wings on an iland far from any other land, and none to bee seence [sic] elce where, how they shold come thither? [...] In folio 162 read of the Mauritius hen, etts.",
+  "translation": "(English original)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": "neither fly nor swim; 'withoutt wings'",
+   "beak_legs": "cloven footed",
+   "call": null,
+   "flesh": null,
+   "numbers": null,
+   "place": null,
+   "capture": null
+  },
+  "notes": "Not an observation; shows that an English observer kept the two names apart. Vol. V not found openly on Internet Archive."
+ },
+ {
+  "id": "cauche-1638-nazaret",
+  "year_observed": "1638 (Cauche on Mauritius; Cheke & Parish think the details came from associates)",
+  "year_written": "1651 (published)",
+  "author": "François Cauche (ed. Morisot)",
+  "source": "Relation du voyage que François Cauche de Rouen a fait à Madagascar, in Relations véritables et curieuses de l'isle de Madagascar et du Brésil",
+  "edition": "Paris: Augustin Courbé, 1651",
+  "url": "https://archive.org/details/relationsveritab00unkn",
+  "page": "pp. 130-131",
+  "read_basis": "scan",
+  "names_used": [
+   "oiseaux de Nazaret"
+  ],
+  "both_names_separately": true,
+  "quote": "I'ay veu dans l'isle Maurice des oiseaux plus gros qu'vn cygne, sans plumes par le corps, qui est couuert d'vn duuet noir, il a le cul tout rond, le cropion orné de plumes crespues, autant en nombre que chaque oiseau a d'années, au lieu d'aisles ils ont pareilles plumes que ces dernieres, noires & recourbées, ils sont sans langues, le bec gros se courbant vn peu par dessous, hauts de iambes, qui sont escaillées, n'ayans que trois ergots à chaque pied. Il a vn cry comme l'oison, il n'est du tout si sauoureux à manger, que les fouches & feiques, desquelles nous venons de parler. Ils ne font qu'vn œuf, blanc, gros comme vn pain d'vn sol, contre lequel ils mettent vne pierre blanche de la grosseur d'vn œuf de poules. Ils ponnent sur de l'herbe qu'ils amassent, & font leurs nids dans les forests, si on tue le petit, on trouue vne pierre grise dans son gesier, nous les appellions, oiseaux de Nazaret. La graisse est excellente pour adoucir les muscles, & nerfs.",
+  "translation": "English 1710 translation (Stevens collection, pp. 54-55, via Parish Sourcebook): 'In Prince Maurice's Island I have seen Birds bigger than Swans, without any Feathers on their Bodies, which are cover'd with a black Down ... They make a Noise like a Goose, and are not so well relish'd as the Fouches and Feiques ... They lay but one Egg, as big as a Penny Loaf ... We call them Birds of Nazareth'.",
+  "features": {
+   "size": "bigger than a swan",
+   "colour": "black down; black curved wing feathers",
+   "flight": "no wings, only feathers in their place",
+   "beak_legs": "thick beak curving downward; long scaly legs; three toes",
+   "call": "cry like a gosling",
+   "flesh": "less tasty than flamingos and comb ducks; fat good for muscles and nerves",
+   "numbers": null,
+   "place": "forests of Mauritius; nests on gathered grass",
+   "capture": null
+  },
+  "notes": "Accepted as the last mainland dodo description by Cheke & Parish 2020; Mlíkovský 2004 doubts authorship and suggests cassowary contamination (three toes, no tongue). Cauche names a separate red bird (next record)."
+ },
+ {
+  "id": "cauche-1638-poules-rouges",
+  "year_observed": "1638",
+  "year_written": "1651",
+  "author": "François Cauche (ed. Morisot)",
+  "source": "as above",
+  "edition": "Paris: Courbé, 1651",
+  "url": "https://archive.org/details/relationsveritab00unkn",
+  "page": "p. 132",
+  "read_basis": "scan",
+  "names_used": [
+   "poules rouges"
+  ],
+  "both_names_separately": true,
+  "quote": "Il y a en l'isle Maurice & Madagascar des tourterelles blanches, d'autres noires, & aussi des rouges, Des ramiers, & bizais. Des poules rouges, au bec de becasse; pour les prendre il ne faut que leur presenter vne piece de drap rouge, elles suiuent, & se laissent prendre à la main: elles sont de la grosseur de nos poules, excellentes à manger.",
+  "translation": "In the isle Maurice and Madagascar there are white turtle doves, others black, and red ones too; wood pigeons and rock doves. Red hens with a woodcock's bill; to catch them you need only show them a piece of red cloth; they follow, and let themselves be taken by hand: they are the size of our hens, excellent to eat. (translation: Claude)",
+  "features": {
+   "size": "size of our hens",
+   "colour": "red",
+   "flight": null,
+   "beak_legs": "bill like a woodcock's",
+   "call": null,
+   "flesh": "excellent to eat",
+   "numbers": null,
+   "place": "'Mauritius and Madagascar' (the sentence does not separate the two islands)",
+   "capture": "shown a red cloth, they follow and are taken by hand"
+  },
+  "notes": "Hen-name used separately from 'oiseaux de Nazaret'. Geography is joint Mauritius/Madagascar."
+ },
+ {
+  "id": "batavia-1647",
+  "year_observed": "1647 (bird sent from Batavia; origin Mauritius)",
+  "year_written": "25 July 1647",
+  "author": "Governor-General Cornelis van der Lijn and Council of the Indies to Willem Verstegen",
+  "source": "Letter, Batavia to Verstegen (VOC)",
+  "edition": "Millies 1868, Natuurk. Verh. K. Akad. Wet. Amsterdam 11, p. 19",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Millies p. 19; Sourcebook p. 36",
+  "read_basis": "second-hand via Parish, Dodo Sourcebook (quoting Millies 1868)",
+  "names_used": [
+   "doddaers vogel"
+  ],
+  "both_names_separately": null,
+  "quote": "Van vreemde levende gedierten zijn jegenwoordigh onvoorsien, connen derhalve naer onze genegentheyt niets sonders senden als een wit hert, waervan de weergade, het manneke onlangs gestorven is, mitsgaders een doddaers vogel van 't Eylandt Mauritius",
+  "translation": "Of strange living animals we are at present unprovided, and so cannot, as we would wish, send anything special except a white deer, whose mate, the male, recently died, together with a doddaers bird from the island Mauritius. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "one bird",
+   "place": "from Mauritius, via Batavia, for Deshima (Japan)",
+   "capture": null
+  },
+  "notes": "A printed VOC letter. No description. Taken as a dodo by Winters & Hume 2014 and Cheke & Parish 2020 because it was sent as a rarity; Parish 2013 uses it to argue that the name stayed with the true dodo."
+ },
+ {
+  "id": "evertsz-1662",
+  "year_observed": "February-May 1662 (Arnhem shipwreck survivors)",
+  "year_written": "told to Olearius; published 1669 (German), Dutch translation 1670/71",
+  "author": "Volkert Evertsz, in Adam Olearius (ed.); Dutch trans. J. H. Glazemaker",
+  "source": "Verhaal van drie voorname reizen naar Oost-Indien ... Volkert Evertsz",
+  "edition": "Amsterdam: Rieuwertsz & Arentsz, 1671 (Glazemaker)",
+  "url": "https://archive.org/details/verhaalvandriev00evergoog",
+  "page": "p. 103",
+  "read_basis": "scan",
+  "names_used": [
+   "velthoenders",
+   "doddaerssen",
+   "berghoenders"
+  ],
+  "both_names_separately": true,
+  "quote": "Wy zagen wel vogels/ velthoenders/ wilde bokken/ en andere wilde beesten: maar wy waren zo afgemat/ dat wy hen niet konden najagen [...] Wy vonden hier ook veel wilde bokken/ en alderhande gevogelte/ 't welk niet zeer schuw was; dewijl zy misschien geen menschen/ die hen vervolgden/ gewent waren te zien. Zy zagen ons aan/ bleven staan/ en lieten ons naby hen komen. Onder andere vogelen waren 'er ook/ die men in Indiën doddaerssen noemt/ en groter dan ganzen zijn/ de welken niet konden vliegen: dewijl zy/ in plaats van vleugels/ slechs kleine vlimmen hebben; maar zeer snel lopen. Wy jaagden hen malkander toe; in voegen dat wy hen met de handen konden grijpen: en als wy een aan 't been vast hielden/ en deze vogel daar over groot getier maakte/ zo quamen anderen hier toe lopen/ om de gevangen te helpen; daar door zy zelven ook gevangen wierden. Wy kregen hier ook enige berghoenders; en wilde bokken konden wy krijgen zo veel/ als wy begeerden.",
+  "translation": "On the mainland: We did see birds, field-hens, wild goats and other wild beasts, but we were so exhausted that we could not chase them. [On the islet:] We also found here many wild goats and all sorts of birds, which were not very shy, since they were perhaps not used to seeing people pursue them. They looked at us, stood still, and let us come near them. Among other birds there were those which in the Indies are called doddaerssen, and are bigger than geese, which could not fly, since instead of wings they have only small flaps, but run very fast. We drove them towards each other so that we could grab them with our hands; and when we held one by the leg and this bird made a great noise, others came running to help the captive, and were themselves caught. We also got some mountain-hens here; and wild goats we could get as many as we wanted. (translation: Claude)",
+  "features": {
+   "size": "doddaerssen bigger than geese",
+   "colour": null,
+   "flight": "cannot fly; small flaps instead of wings",
+   "beak_legs": null,
+   "call": "caught bird cried loudly; others ran to it",
+   "flesh": null,
+   "numbers": "several (unspecified)",
+   "place": "doddaerssen and berghoenders on a small islet reachable by wading at low water (identified as Ile d'Ambre by Cheke 2004); velthoenders seen on the mainland",
+   "capture": "driven together and grabbed by hand; held by the leg"
+  },
+  "notes": "The last record accepted as a dodo by Cheke, Parish, Hume and Roberts & Solow. Mlíkovský 2004 doubts it ('swiftly running'). German original: Olearius, Orientalische Reise-Beschreibunge, Schleswig 1669, p. 195 ('so sie in Indien Dodderse nennen, seynd grösser als die Gänse ... aber gar schnell laufen'), second-hand via Behn 1868 in the Sourcebook p. 38; the German also has 'etliche Berghüner'. Van Quellenburgh 1684, pp. 116-117, reprints the Dutch."
+ },
+ {
+  "id": "stokram-1662-velthoenders",
+  "year_observed": "1662 (Arnhem survivors, mainland, June-Oct 1662)",
+  "year_written": "1663",
+  "author": "Andries Stokram",
+  "source": "Korte beschryvinge van de ongeluckige weer-om-reys van het schip Aernhem",
+  "edition": "Amsterdam, 1663 (Google copy on Internet Archive)",
+  "url": "https://archive.org/details/kortebeschryvin00stokgoog",
+  "page": "pp. 10-11",
+  "read_basis": "scan",
+  "names_used": [
+   "Velt-hoenders"
+  ],
+  "both_names_separately": false,
+  "quote": "p. 10: aten vleesch van Koeyen/ Bocken/ Verckens/ Gansen/ Velt-hoenders/ Duyven/ Enden/ en alderhande ghevogelte/ Landt en Zee Schildt-padden/ Zee-koeyen en alderhande soort van visch. -- p. 11: ooch zijn hier Duyven/ Reygers/ graeuwe Papegaeyen/ en sekere soort van vogels/ soo groot als Swanen met dicke koppen/ waer op vellen leggen als lappen/ in plaets van vleugels (want die hebbense niet) zijn hare zyden beset met drie of vier zwarte pennekens/ en/ voor de staert/ het achterste deel des lijfs/ met vier of vijf graeuwachtige gekrulde pluymkens",
+  "translation": "p. 10: [we] ate the meat of cows, goats, pigs, geese, field-hens, pigeons, ducks and all kinds of fowl, land and sea turtles, sea-cows and all kinds of fish. p. 11: there are also pigeons, herons, grey parrots, and a certain kind of bird as large as swans with thick heads on which skins lie like flaps; instead of wings (for they have none) their sides are set with three or four small black quills, and in place of a tail the hind part of the body has four or five greyish curled plumes. (translation: Claude)",
+  "features": {
+   "size": "unnamed bird: as large as swans; velt-hoenders: not described",
+   "colour": "black quills, greyish curled plumes (unnamed bird)",
+   "flight": "no wings",
+   "beak_legs": null,
+   "call": null,
+   "flesh": "velt-hoenders eaten",
+   "numbers": null,
+   "place": "mainland Mauritius",
+   "capture": null
+  },
+  "notes": "The unnamed swan-sized bird is copied from earlier printed accounts (Parish 2013 p. 45; Cheke & Parish Table A1 n. 6), so it is not an observation. 'Velt-hoenders' (red hens) were eaten. No dodo-name used."
+ },
+ {
+  "id": "kerckhooven-1662",
+  "year_observed": "1662",
+  "year_written": "1663",
+  "author": "Simon van den Kerckhooven",
+  "source": "Account of the Arnhem shipwreck",
+  "edition": "1663 edition, p. 15 (English via Parish 2013)",
+  "url": "https://archive.org/details/wijtloopigbreed00kercgoog",
+  "page": "1663 ed. p. 15; Parish 2013 p. 46",
+  "read_basis": "second-hand via Parish 2013 (English translation); the 1664 edition on Internet Archive was opened but the passage was not located",
+  "names_used": [
+   "Velt-hoenders"
+  ],
+  "both_names_separately": false,
+  "quote": "[English only, Parish 2013:] daily we also got birds, Velt-hoenders, turtledoves, and extraordinary bats ... found also many valleys that were so occupied with swans, geese, that it was unbelievable",
+  "translation": "(Parish's English)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": "eaten (implied)",
+   "numbers": null,
+   "place": "mainland Mauritius",
+   "capture": null
+  },
+  "notes": "'Swans' are not native; Parish says they might be a dodo but thinks neither Stokram nor Kerckhooven saw one."
+ },
+ {
+  "id": "granaet-1666",
+  "year_observed": "30 July - 15 Sept 1666",
+  "year_written": "1666",
+  "author": "Jacob Granaet",
+  "source": "Report to Commander van Quaelbergh on Mauritius",
+  "edition": "H. C. V. Leibbrandt, Precis of the Archives of the Cape of Good Hope: Journal 1662-1670 (1901), English summary",
+  "url": "https://archive.org/details/precisofarchives00cape_6",
+  "page": "p. 198",
+  "read_basis": "full text (Leibbrandt's English translation)",
+  "names_used": [],
+  "both_names_separately": null,
+  "quote": "Within those forests dwell the parrots, parroquetes, turtle and other wild doves, the mischievous and unusually large ravens, falcons, bats, and other birds, whose names the writer does not know, never before having seen any. [...] Waterfowls such as geese, teals, waterhens and flamingoes, are found among the marshes",
+  "translation": "(Leibbrandt's English)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": null,
+   "place": null,
+   "capture": null
+  },
+  "notes": "No flightless bird named. Hume 2006 treated it as negative evidence for the dodo; Parish 2013 (p. 47) objects because of the 'birds whose names I do not know'."
+ },
+ {
+  "id": "pretorius-1666-69",
+  "year_observed": "1666-1669",
+  "year_written": "c. 1669-70 (manuscript report)",
+  "author": "Johannes Pretorius",
+  "source": "Manuscript report on Mauritius",
+  "edition": "English translation in Hume & Winters 2015, Historical Biology 28: 812-822",
+  "url": "https://doi.org/10.3390/quat3010004",
+  "page": "Cheke & Parish 2020, p. 3",
+  "read_basis": "second-hand via Cheke & Parish 2020 (quoting Hume & Winters 2015)",
+  "names_used": [
+   "dodaers"
+  ],
+  "both_names_separately": false,
+  "quote": "[English only:] The dodaers is a red bird, as big as a fowl, has short wings and cannot fly. It scratches in the earth with its sharp claws like a fowl to find food such as worms under the fallen leaves. This bird is unbelievably stupid. When one waves a stocking cap and makes a sharp sound with the mouth, it immediately heads towards that person, and if one carries a stick, all of them can be killed with it without any escaping. They are fatty and greasy to eat. They have a long, sharp beak which is slightly curved at the end.",
+  "translation": "(Hume & Winters's English)",
+  "features": {
+   "size": "as big as a fowl",
+   "colour": "red",
+   "flight": "short wings; cannot fly",
+   "beak_legs": "long, sharp beak slightly curved at the end; sharp claws, scratches like a fowl",
+   "call": null,
+   "flesh": "fatty and greasy",
+   "numbers": "'all of them' killed: implies groups",
+   "place": "forest floor (fallen leaves)",
+   "capture": "lured by waving a cap and a sharp sound; killed with a stick"
+  },
+  "notes": "Dodo-name with a red-hen description. Pretorius was second-in-command of the settlement. The Dutch original has not been seen; Hume & Winters 2015 is closed."
+ },
+ {
+  "id": "marshall-1668",
+  "year_observed": "30 July - 7 Aug 1668 (ship Unicorn, Turtle Bay, NW coast)",
+  "year_written": "1668 (BL Harleian MS 4254)",
+  "author": "John Marshall",
+  "source": "Memorandums concerning India, Liber A",
+  "edition": "S. A. Khan (ed.), John Marshall in India (Oxford, 1927)",
+  "url": "https://archive.org/details/in.ernet.dli.2015.40124",
+  "page": "pp. 47-48",
+  "read_basis": "full text (Internet Archive OCR of Khan 1927)",
+  "names_used": [
+   "Dodos",
+   "red hens"
+  ],
+  "both_names_separately": false,
+  "quote": "Here are also great plenty of Dodos, or red hens, which are larger a little than our English henns, have long beakes and no, or very little, Tayles. Their fethers are like downe, and their wings so little that is not able to support their bodies; but they have long leggs and will runn very fast, that a man shall not take them, they will turne so about the trees. They are good meate when roasted, tasting somthing like pig, and their skin like pig skin when roosted, being hard.",
+  "translation": "(English original)",
+  "features": {
+   "size": "a little larger than English hens",
+   "colour": "'red hens' (name only)",
+   "flight": "wings too small to support the body",
+   "beak_legs": "long beaks; long legs; no or very little tail; downy feathers",
+   "call": null,
+   "flesh": "good roasted, tastes like pig; skin hard like pig skin",
+   "numbers": "great plenty",
+   "place": "near Turtle Bay (Port Louis area), forest",
+   "capture": "run fast and dodge around trees; hard to take by hand"
+  },
+  "notes": "Two names for one bird. Marshall thought the island uninhabited, so he probably had no contact with the Dutch settlers (Cheke 2014; Parish 2013 p. 52). Khan's note 49 identifies the bird as Aphanapteryx."
+ },
+ {
+  "id": "hugo-1673-letter",
+  "year_observed": "1673",
+  "year_written": "16 August 1673",
+  "author": "Hubert Hugo",
+  "source": "Letter to Isbrand Goske, Cape (Cape Archives C293 per Hume et al. 2004; C296 per Parish 2013 n. 35)",
+  "edition": "unpublished; cited in Hume et al. 2004",
+  "url": "https://doi.org/10.1038/nature02688",
+  "page": "Parish 2013 p. 47",
+  "read_basis": "second-hand via Parish 2013 and Cheke & Parish 2020 (no quotation available)",
+  "names_used": [
+   "dodaers (per Cheke & Parish)"
+  ],
+  "both_names_separately": null,
+  "quote": "[no text available; Parish's paraphrase:] hunters captured and killed dodos and other game for him",
+  "translation": "",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": null,
+   "place": null,
+   "capture": null
+  },
+  "notes": "Undescribed. Cheke & Parish 2020 (p. 4) say Hugo claimed a dodaers was caught in August 1673. They argue that his own 1674 remark shows he later did not believe settlers had seen a dodo. Hugo's late-1673 report (Panyandee 2002) names neither bird."
+ },
+ {
+  "id": "hoffmann-1673-75",
+  "year_observed": "13 Feb 1673 - 17 Mar 1675 (on Mauritius as preacher)",
+  "year_written": "1680 (published)",
+  "author": "Johann Christian Hoffmann",
+  "source": "Oost-Indianische Voyage",
+  "edition": "Cassel: im Verlag des Autoris, gedruckt bey Friedrich Hertzog, 1680; digitised by SLUB Dresden (digital.slub-dresden.de/ppn358293359), which blocks automated access",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "p. 52 (1680); Sourcebook pp. 142-143 (facsimile)",
+  "read_basis": "scan (facsimile of the 1680 page reproduced in Parish's Sourcebook)",
+  "names_used": [
+   "Toddärsche"
+  ],
+  "both_names_separately": false,
+  "quote": "endlich eine sonderliche Art rother Vögel/ die man Toddärsche nennet/ und in der Grösse eines gemeinen Huhns seynd/ welche/ weil sie nit fliegen/ nichtsdestoweniger aber sehr geschwind laufen können/ auff eine belächliche und zwar folgende Weise gefangen werden; Man nimbt in die rechte Hand ein Stöcklein/ die Lincke aber bewickelt man mit einem rothen Läplein/ die man solcher Gestalt denen Vögeln/ so sich gemeinlich Hauffen-weiß beysammen finden/ gleichsam lockend vorhält/ wornach sich diese thörichten Vögel fast ohne Scheu herbey machen (nicht weiss Ich/ ob sie diese Farbe so sehr hassen oder lieben) wann sie dann nahe gnug seyn/ schläget man zu und bekömmt sie also/ sobald man auch nur einen hat/ und selbigen in die Handt nimbt/ so laufen auch die anderen herzu/ den Gefangenen gleichsam zuerretten und werden mit gleicher Müntze bezahlet.",
+  "translation": "finally a peculiar kind of red birds, which are called Toddärsche and are the size of a common hen; since they do not fly but can nevertheless run very fast, they are caught in a laughable and sure way: one takes a little stick in the right hand and wraps the left in a small red rag, which one holds out to the birds, which are usually found together in flocks, as if luring them; these foolish birds then come up almost without fear (I do not know whether they hate or love this colour so much); when they are near enough one strikes and so gets them; as soon as one has one and takes it in the hand, the others also run up as if to rescue the captive, and are paid in the same coin. (translation: Claude)",
+  "features": {
+   "size": "size of a common hen",
+   "colour": "red",
+   "flight": "do not fly; run very fast",
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "usually in flocks",
+   "place": null,
+   "capture": "lured with a red rag and struck with a stick; a captive held in the hand draws the others"
+  },
+  "notes": "Dodo-name with a red-hen description. This is the basis of Newton's 1868 name-transfer argument. Hoffmann served under Hugo. The red-object lure matches Mundy 1638, Cauche and Pretorius."
+ },
+ {
+  "id": "simon-1674",
+  "year_observed": "sometime 1662/63-1674 (dates not given)",
+  "year_written": "1674 (Hugo's journal, January 1674 interrogation)",
+  "author": "Hubert Hugo, reporting the maroon Simon",
+  "source": "Journal of Hubert Hugo",
+  "edition": "(a) A. Pitot, T'Eylandt Mauritius (1905), French paraphrase; (b) L. Doyen's French translation in Papiers Doyen (2013) item 666, quoted in Cheke & Parish 2020, Suppl. S1 note 4",
+  "url": "https://archive.org/details/teylandtmauriti00pitogoog",
+  "page": "Pitot p. 171; Cheke & Parish 2020 p. 4 and S1",
+  "read_basis": "second-hand via Pitot 1905 (scan) and via Cheke & Parish 2020 S1 (Doyen's French)",
+  "names_used": [
+   "dodos (Pitot)",
+   "dodo",
+   "walgvogels (Doyen)"
+  ],
+  "both_names_separately": false,
+  "quote": "Pitot: 'Pendant son long séjour dans les bois, Simon assurait avoir vu des dodos, mais deux fois seulement, ceci est un indice précieux et prouve que de 1663 à 1674, époque de sa capture, cet oiseau existait encore, bien que devenu déjà très rare.' -- Doyen: 'Il nous raconta aussi que bien qu'il avait séjourné aussi longtemps dans le pays il n'avait vu que deux fois un dodo, de la grandeur d'un Casuaria ce seront apparemment des dodos \"walgvogels\" dont il a été fait mention lors de la première découverte de l'Ile toujours est-il qu'aucun Neerlandais quel que soit le temps qu'il ait passé ici qui puisse dire en vérité avoir vu un des ces oiseaux'",
+  "translation": "Pitot: During his long stay in the woods Simon claimed to have seen dodos, but only twice; this is a valuable indication and proves that from 1663 to 1674, the time of his capture, this bird still existed, though already very rare. Doyen: He also told us that although he had stayed so long in the country he had seen a dodo only twice, the size of a cassowary; these will apparently be the dodos 'walgvogels' mentioned at the first discovery of the island; the fact remains that no Netherlander, however long he has spent here, can truly say he has seen one of these birds. (translation: Claude; Cheke's English on p. 4 is similar)",
+  "features": {
+   "size": "size of a cassowary (Doyen only)",
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "seen twice in about 11 years",
+   "place": "interior/west of Mauritius (Simon's camp 7-8 leagues inland)",
+   "capture": null
+  },
+  "notes": "The Dutch original was not seen. Pitot's sentence after 'deux fois seulement' is his own comment. Pitot omits the cassowary comparison and Hugo's remark that no Netherlander had seen one. In Doyen's version Hugo links the birds to the walgvogels of 1598, which is what Cheke & Parish use to argue that Hugo knew the settlers' birds were not dodos."
+ },
+ {
+  "id": "harry-1681",
+  "year_observed": "July-September 1681 (Berkeley Castle wintering at Mauritius; description written c. 12 July 1681)",
+  "year_written": "1681 (copy in BL MS Sloane 3668, fol. 107r)",
+  "author": "Benjamin Harry",
+  "source": "'A Coppey of mr Benj: Harry's Journall when he was Cheif mate of the Shippe Berkly Castle'",
+  "edition": "Strickland & Melville, The Dodo and its Kindred (1848); Parish Sourcebook (MS transcription); Pitot 1905 (French paraphrase)",
+  "url": "https://archive.org/details/dodoitskindredor00stri",
+  "page": "Strickland 1848 p. 26; Sourcebook p. 41; Parish 2013 p. 48; Pitot p. 219",
+  "read_basis": "second-hand via Strickland 1848 and Parish (manuscript not seen)",
+  "names_used": [
+   "Dodos"
+  ],
+  "both_names_separately": false,
+  "quote": "Now having a little respitt I will make a little descripti: of ye Island first of its Producks and yn of itts parts -- ffirst of winged and feathered ffowle ye less passant, are Dodos whose fflesh is very hard, a small sort of Gees reasona[bly] good Teele, Curleues, Pasea fflemingos, Turtle-Doves large Batts many small Birds wch: are good",
+  "translation": "(English original). Pitot's French: 'Parmi les volatiles qu'on remarque, les moins agiles étaient les dodos, dont la chair est très dure'",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": "very hard",
+   "numbers": null,
+   "place": "near the NW harbour where the crew camped (Pitot's notes)",
+   "capture": null
+  },
+  "notes": "Undescribed apart from hard flesh. 'Less passant' is read as 'least agile' (Pitot), 'least good' (Barnwell via Parish) or 'excellent' (Cheke & Parish). 'Curleues' might be whimbrels or red hens (Parish 2013). Treated as the dodo by Strickland, Jackson 2013 and Parish (leaning); as the red hen by Cheke 1987 onward. The English log of the President, at the island at the same time, mentions no dodos (Cheke & Parish, via Barnwell 1950, not read)."
+ },
+ {
+  "id": "lamotius-1685-03-29",
+  "year_observed": "29 March 1685",
+  "year_written": "1685",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42",
+  "read_basis": "scan (manuscript facsimile in Parish Sourcebook, courtesy den Hengst) + den Hengst transcription",
+  "names_used": [
+   "dod aars"
+  ],
+  "both_names_separately": false,
+  "quote": "De Jagers retour neerden inden agter middag met 3 Bocken 1 geijt 4 varkens, 1 dod aars en 1 Land Schild pad.",
+  "translation": "The hunters returned in the afternoon with 3 he-goats, 1 she-goat, 4 pigs, 1 dodaars and 1 land tortoise. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "1",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1685-08-31",
+  "year_observed": "31 August 1685",
+  "year_written": "1685",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42; den Hengst 2009 p. 145",
+  "read_basis": "second-hand via Parish Sourcebook (from den Hengst 2009 p. 145)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "Des avonds quamen de jagers met 120 jonge cocos boomtjens van de west, nevens 4 dodaarsen, 3 varkens, 2 bocken en 1 hartebeest wijfje.",
+  "translation": "In the evening the hunters came from the west with 120 young coconut trees, together with 4 dodaarsen, 3 pigs, 2 he-goats and 1 female deer. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "4",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1685-12-02",
+  "year_observed": "2 December 1685",
+  "year_written": "1685",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42",
+  "read_basis": "second-hand via Parish Sourcebook (from den Hengst 2009 p. 145)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "De jagers vongen dees dag 1 hartebeest paay, 1 dito joosje, 4 varkens en 2 dodaarsen",
+  "translation": "The hunters caught today 1 male deer, 1 ditto young, 4 pigs and 2 dodaarsen. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "2",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1686-01-11",
+  "year_observed": "11 January 1686",
+  "year_written": "1686",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42",
+  "read_basis": "second-hand via Parish Sourcebook (from den Hengst 2009 p. 145)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "De jagers quamen te rug met 4 varkens, 2 geijten, 6 dodaarsen en 1 hartebeest koe of wijfje.",
+  "translation": "The hunters came back with 4 pigs, 2 goats, 6 dodaarsen and 1 deer cow or female. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "6",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1686-07-13",
+  "year_observed": "13 July 1686",
+  "year_written": "1686",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42",
+  "read_basis": "second-hand via Parish Sourcebook (from den Hengst 2009 p. 145)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "2 mannen quamen van de west met 1 hartebeest wijfje, 1 dito joosje, 1 dito jonge paay, 1 varken en 2 dodaarsen.",
+  "translation": "2 men came from the west with 1 female deer, 1 ditto young, 1 ditto young male, 1 pig and 2 dodaarsen. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "2",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1687-08-06",
+  "year_observed": "6 August 1687",
+  "year_written": "1687",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42; Moree 1998 pp. 87-88",
+  "read_basis": "second-hand via Parish Sourcebook (English paraphrase from Moree 1998 pp. 87-88)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "[English only:] the hunters had returned from the west (the interior) with two dodaarsen",
+  "translation": "",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "2",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1688-08-02",
+  "year_observed": "2 August 1688",
+  "year_written": "1688",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42; den Hengst 2003 p. 30",
+  "read_basis": "second-hand via Parish Sourcebook (English from den Hengst 2003 p. 30)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "[English only:] the hunters returned from the west with two \"fat arses\"",
+  "translation": "",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "2",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1688-10-02",
+  "year_observed": "2 October 1688",
+  "year_written": "1688",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 42",
+  "read_basis": "second-hand via Parish Sourcebook (from den Hengst 2009 p. 145)",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "De jagers vongen 4 geijten, 2 varkens, 2 hartebeeste joosjes en 2 dodaarsen",
+  "translation": "The hunters caught 4 goats, 2 pigs, 2 young deer and 2 dodaarsen. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "2",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "lamotius-1688-11",
+  "year_observed": "November 1688 (entry dated 25 Nov in Parish/den Hengst fig. 1; reads like a summary)",
+  "year_written": "1688",
+  "author": "Isaac Johannes Lamotius (day register)",
+  "source": "Dag-register van't principale gepasseerde op't Eyland Mauritius (Cape Archives C2238-C2240)",
+  "edition": "Parish, Dodo Sourcebook (transcriptions from den Hengst 2009, Moree 1998, den Hengst 2003)",
+  "url": "https://archive.org/details/parishdodomisc1a",
+  "page": "Sourcebook p. 43; den Hengst 2009 fig. 1",
+  "read_basis": "scan (manuscript facsimile in Parish Sourcebook, courtesy den Hengst) + transcription",
+  "names_used": [
+   "dodaarsen"
+  ],
+  "both_names_separately": false,
+  "quote": "Item door de Jagers waren gevangen, 2 harte beeste paaijen, 6 dito wijfjes 4 dito joosjens, 4 geijten, 2 dito joosjens, 14 varkens, 2 jonge zeekoe kalfjens en 3 dodaarsen.",
+  "translation": "Item, by the hunters had been caught 2 male deer, 6 ditto females, 4 ditto young, 4 goats, 2 ditto young, 14 pigs, 2 young sea-cow calves and 3 dodaarsen. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "3",
+   "place": "'van de west' (the west/interior) where stated",
+   "capture": "brought in by the settlement's hunters (dogs used, per Cheke 2014)"
+  },
+  "notes": "No description. A list of game alongside deer, goats, pigs, tortoise, sea-cow calves. No hen-name appears in the transcribed entries. Hume et al. 2004 counted 12 Lamotius records (per Mlíkovský 2004); Sleigh 2000 says over 50; Cheke & Parish 2020 say 20 birds on 7 occasions. A further 'two dodos, 25 November 1688' in the Sourcebook was withdrawn as an error by Cheke & Parish 2020."
+ },
+ {
+  "id": "leguat-1693-96",
+  "year_observed": "1693-1696 (Leguat on Mauritius, largely as a prisoner)",
+  "year_written": "1708",
+  "author": "François Leguat",
+  "source": "Voyage et avantures de François Leguat & de ses compagnons, tome second",
+  "edition": "Londres: David Mortier, 1708; English: A New Voyage to the East-Indies (London, 1708)",
+  "url": "https://archive.org/details/bub_gb_q452LJZQrE0C",
+  "page": "French t. II p. 71; English p. 171",
+  "read_basis": "scan",
+  "names_used": [
+   "Gelinotes"
+  ],
+  "both_names_separately": false,
+  "quote": "L'Isle étoit autrefois toute remplie & d'Oyes & de Canards sauvages; de Poules d'eau; de Gelinotes; de Tortues de mer & de terre; mais tout cela est devenu rare.",
+  "translation": "English 1708 (p. 171): 'This Island formerly abounded with wild Geese and Ducks, Moor-Hens, Water-Quails, Sea and Land-Tortoises, but now all these are become scarce.' Literal: The island was formerly full of geese and wild ducks, water-hens, gelinottes, sea and land tortoises; but all this has become rare. (translation: Claude)",
+  "features": {
+   "size": null,
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": "formerly abundant, now rare",
+   "place": "Mauritius",
+   "capture": null
+  },
+  "notes": "No dodo-name anywhere in Leguat's Mauritius account. The 1708 English renders 'Gelinotes' here as 'Water-Quails', but as 'Wood-hens' for the Rodrigues gelinottes (Erythromachus). The identification as the red hen rests on the name and on Leguat's own Rodrigues usage. Pitot (p. 274) paraphrases the passage; Cheke & Parish date it 1693-96 as the last mention of the red hen."
+ },
+ {
+  "id": "nieuhof-1682-compiled",
+  "year_observed": "none (compiled)",
+  "year_written": "1682",
+  "author": "Johan Nieuhof (posthumous)",
+  "source": "Gedenkweerdige Brasiliaense zee- en lant-reize",
+  "edition": "Amsterdam: weduwe Jacob van Meurs, 1682",
+  "url": "https://archive.org/details/johannieuhofsged00nieu",
+  "page": "pp. 282-283",
+  "read_basis": "second-hand via Parish Sourcebook (pp. 60-62)",
+  "names_used": [
+   "Dronte",
+   "Dodaers"
+  ],
+  "both_names_separately": false,
+  "quote": "Op het eilant Mauritius inzonderheit, houdt zeker vogel van een wonderlijke gestalte, Dronte, en by d'onzen Dodaers genoemt. Hy is van groote tusschen een vogel-struis en Indische hoen [...]",
+  "translation": "On the island of Mauritius in particular lives a certain bird of wondrous shape, called Dronte, and by our people Dodaers. It is in size between an ostrich and an Indian hen [i.e. turkey]... (translation: Claude)",
+  "features": {
+   "size": "between an ostrich and a turkey",
+   "colour": null,
+   "flight": null,
+   "beak_legs": null,
+   "call": null,
+   "flesh": null,
+   "numbers": null,
+   "place": null,
+   "capture": null
+  },
+  "notes": "Compiled from Bontius/Piso; not an observation. Included because it shows Dutch printed usage of 'Dodaers' for the dodo in 1682. Similar compiled works (Ogilby 1670, Dapper 1686, Lacroix 1688, Spaan 1694, Renneville 1705, Van Quellenburgh 1684 reprinting Evertsz) are listed in the Sourcebook and were not extracted."
+ }
+]

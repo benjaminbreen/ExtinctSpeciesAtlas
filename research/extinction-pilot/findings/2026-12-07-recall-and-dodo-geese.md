@@ -177,6 +177,8 @@ The stricter rule also requires a text-search hit for a wild control animal. It 
 - E, mainland: 1642 (1639–1666).
 - Plain occasion model, with every document recording wild animals as a search (`results/dodo-occasions-results.json`): D 1669 (1663–1719), against OLE 1683 (1667–1762).
 
+*Updated 8 Dec 2026* (`2026-12-08-dodo-red-hen-names.md`): with Hugo's letters of 1673 to Batavia read and a fault in the contested set fixed, the geese rate is 0.138; borrowed D is 1668 (1663–1704) at share 1 and 1670 (1663–1740) at 0.72; borrowed E 1651 (1639–1683) and 1654 (1639–1696); the plain occasion model gives D 1668 (1663–1716); the red hen check 1728 (1699–1759).
+
 **What changes.** The early accounts give a dodo-to-geese share close to 1. On the corrected record, that places the dodo's end in the 1660s or 1670s. The upper bound lies between about 1704 (share 1) and 1739 (share 0.72). The first version of this note gave 1687–1697, but those figures rested on the inflated geese rate.
 
 ## Limits

@@ -37,7 +37,7 @@ The same model is run on two native birds whose ends are roughly known. Output: 
 | Geese (Mauritius sheldgoose) | 1682 | 1714 (1684–1758) | Gone by 1698: a letter of that year says the wild geese are gone |
 | Red hen | 1696 (Leguat's stay, 1693–96) | 1729 (1699–1759) | Usually put at about 1700 |
 
-Both intervals contain the documented end, but both are wide. Wild geese are named in 8 VOC documents and accounts from 1638 to 1682, once kept and imported geese and misread words are removed (the first run counted 13). For the red hen the documented end sits at the lower edge of the interval.
+Both intervals contain the documented end, but both are wide. (*8 Dec 2026:* after Hugo's 1673 letters to Batavia were read, the checks are geese 1714 (1684–1758) and red hen 1728 (1699–1759); the runaway's cassowary-sized bird of 1674 is no longer counted as a red hen. See `2026-12-08-dodo-red-hen-names.md`.) Wild geese are named in 8 VOC documents and accounts from 1638 to 1682, once kept and imported geese and misread words are removed (the first run counted 13). For the red hen the documented end sits at the lower edge of the interval.
 
 ## 3. The dodo with document-type detection
 

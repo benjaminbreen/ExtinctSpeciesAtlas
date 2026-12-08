@@ -1,0 +1,165 @@
+{
+ "1598-1637": {
+  "accounts_describing_animals": 13,
+  "dodo_named": 13,
+  "hen_named_separately": 5
+ },
+ "1638-1696": [
+  {
+   "id": "batavia-1647",
+   "year": 1647,
+   "role": "official",
+   "dodo_name": "doddaers vogel",
+   "hen_name": null,
+   "described_as": "none",
+   "read_basis": "second-hand"
+  },
+  {
+   "id": "evertsz-1662",
+   "year": 1662,
+   "role": "shipwrecked",
+   "dodo_name": "doddaerssen",
+   "hen_name": "velthoenders; berghoenders",
+   "described_as": "dodo-sized",
+   "read_basis": "image"
+  },
+  {
+   "id": "stokram-1662",
+   "year": 1662,
+   "role": "shipwrecked",
+   "dodo_name": null,
+   "hen_name": "Velt-hoenders",
+   "described_as": "none",
+   "read_basis": "image"
+  },
+  {
+   "id": "kerckhooven-1662",
+   "year": 1662,
+   "role": "shipwrecked",
+   "dodo_name": null,
+   "hen_name": "Velt-hoenders",
+   "described_as": "none",
+   "read_basis": "second-hand"
+  },
+  {
+   "id": "granaet-1666",
+   "year": 1666,
+   "role": "resident",
+   "dodo_name": null,
+   "hen_name": null,
+   "described_as": "none",
+   "read_basis": "print"
+  },
+  {
+   "id": "marshall-1668",
+   "year": 1668,
+   "role": "visitor",
+   "dodo_name": "Dodos",
+   "hen_name": "red hens",
+   "described_as": "hen-sized",
+   "read_basis": "print"
+  },
+  {
+   "id": "pretorius-1669",
+   "year": 1669,
+   "role": "resident",
+   "dodo_name": "dodaersen; dodaers",
+   "hen_name": null,
+   "described_as": "hen-sized",
+   "read_basis": "image"
+  },
+  {
+   "id": "hugo-1673-cape",
+   "year": 1673,
+   "role": "resident",
+   "dodo_name": "dodaers",
+   "hen_name": null,
+   "described_as": "none",
+   "read_basis": "not seen"
+  },
+  {
+   "id": "hugo-1673-voc",
+   "year": 1673,
+   "role": "resident",
+   "dodo_name": null,
+   "hen_name": null,
+   "described_as": "none",
+   "read_basis": "image"
+  },
+  {
+   "id": "hoffmann-1673",
+   "year": 1673,
+   "role": "resident",
+   "dodo_name": "Toddärsche",
+   "hen_name": null,
+   "described_as": "hen-sized",
+   "read_basis": "image"
+  },
+  {
+   "id": "runaway-1674",
+   "year": 1674,
+   "role": "runaway",
+   "dodo_name": "dodeersen",
+   "hen_name": null,
+   "described_as": "dodo-sized",
+   "read_basis": "image"
+  },
+  {
+   "id": "harry-1681",
+   "year": 1681,
+   "role": "visitor",
+   "dodo_name": "Dodos",
+   "hen_name": null,
+   "described_as": "none",
+   "read_basis": "second-hand"
+  },
+  {
+   "id": "lamotius-1685",
+   "year": 1685,
+   "role": "resident",
+   "dodo_name": "dod aars; dodaarsen",
+   "hen_name": null,
+   "described_as": "none",
+   "read_basis": "second-hand"
+  },
+  {
+   "id": "leguat-1693",
+   "year": 1693,
+   "role": "resident",
+   "dodo_name": null,
+   "hen_name": "Gelinotes",
+   "described_as": "none",
+   "read_basis": "image"
+  }
+ ],
+ "after_1662": {
+  "dodo_name_uses": 7,
+  "described": {
+   "marshall-1668": "hen-sized",
+   "pretorius-1669": "hen-sized",
+   "hoffmann-1673": "hen-sized",
+   "runaway-1674": "dodo-sized"
+  },
+  "undescribed": [
+   "hugo-1673-cape",
+   "harry-1681",
+   "lamotius-1685"
+  ],
+  "hen_name_uses_by_settlers_or_visitors": [
+   "marshall-1668",
+   "leguat-1693"
+  ],
+  "p_dodo_if_undescribed": {
+   "settlers_and_visitors": {
+    "k": 0,
+    "n": 3,
+    "p": 0.2
+   },
+   "all_described": {
+    "k": 1,
+    "n": 4,
+    "p": 0.333
+   }
+  }
+ }
+}

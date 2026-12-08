@@ -2398,13 +2398,13 @@
      "citation": "Nationaal Archief, VOC 1.04.02, inv. 4005, fol. 0–0: Rapport van Joannes Pretorius [beschrijving van Mauritius].",
      "inventory": "4005",
      "scans": "0600–0606",
-     "page": "fol. 0–0; inv. 4005, scans 0603-0604 (machine text)",
+     "page": "inv. 4005, scan 0603 (right-hand page) to 0604 (left-hand page); no folio numbers visible",
      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4005/file/NL-HaNA_1.04.02_4005_0600",
-     "quote": "de dodaers, is een roode vogel, so groot als een haan, kort van vleugels zijnde kan met gp. vliegen",
-     "translation": "the dodaers is a red bird, as big as a cock, short in the wings, it cannot fly. (Translation: Claude, from the machine text; the passage is published and translated in Hume & Winters 2016.)",
+     "quote": "de dodaers, is een roode vogel, so groot als een haan, kort van vleugels zijnde kan niet vliegen, krabt met zijne scharpe klauwen in d' aerde als een hoen [...] dese vogel is ongelooffelijck dom, op 't weijffen van een roode muts, en schirpen met de mond, komt hij aanstonts [...] toelopen [...] zijn vet & speckagtig, hebben een Lange spitse snaevel, aan 't eijnde een weijnig krom.",
+     "translation": "The dodaers is a red bird, as large as a cock; being short of wing it cannot fly; it scratches in the earth with its sharp claws like a hen [...]. This bird is unbelievably stupid: at the waving of a red cap and chirping with the mouth it comes running at once [...]; they are fat and lardy, and have a long pointed bill, a little curved at the end. (Translation: Claude. An English translation of the report is published in Hume & Winters 2015.)",
      "kind": "primary",
      "catalogue_id": 171033,
-     "scan_location": "scan range checked on the images, 2026-12-07",
+     "scan_location": "scan range checked on the images, 2026-12-07; dodaers passage transcribed from the images, 2026-12-08",
      "first_page": "Scan 0600: report opens 'D'Eijland Mauritius, in sig selven aangemerckt, is zeer wild en woest ...' (right-hand page; left page blank). Scan 0599 is an outer sheet with the docket 'No. 2', probably the wrapper of this report.",
      "last_page": "Scan 0606: ends 'In 't jacht de Voerman desen 15 Decemb. Ao 1669 ... onderdanigen dienaer Joannes Pretorius'. Scan 0607 is a separate table.",
      "wild_animals_named": [
@@ -2418,7 +2418,7 @@
      ]
     }
    ],
-   "notes": "Earlier notes from the machine text of the estimated scan range removed 2026-12-07; the range was checked and corrected on the images. Johannes Pretorius's description of Mauritius, on the island 1666-1669, sent with Wreede's papers of 1669. Links to dodo.json 1666-pretorius. The name 'dodaers' is applied to a bird described as the red hen. Also names pigeons, parrots, 'Indian ravens', bats, 'canary birds', geese, teal and water-hens. Wild geese named (corrected scan range, read 2026-12-07).",
+   "notes": "Earlier notes from the machine text of the estimated scan range removed 2026-12-07; the range was checked and corrected on the images. Johannes Pretorius's description of Mauritius, on the island 1666-1669, sent with Wreede's papers of 1669. Links to dodo.json 1666-pretorius. The name 'dodaers' is applied to a bird described as the red hen. The machine text reads 'kan met gp. vliegen'; the image has 'kan niet vliegen' (8 Dec 2026). The report is signed and dated 'In 't jacht de Voerman desen 15 Decemb. Ao. 1669' (scan 0606). Also names pigeons, parrots, 'Indian ravens', bats, 'canary birds', geese, teal and water-hens. Wild geese named (corrected scan range, read 2026-12-07).",
    "geese_reading": "wild"
   },
   {
@@ -2893,6 +2893,43 @@
    "notes": "'toddärsche' described as the red hen. Pilot record: dodo.json 1673-hoffmann."
   },
   {
+   "id": "1673-hugo-cape-letter",
+   "year": 1673,
+   "year_to": null,
+   "place": "Mauritius",
+   "party": "Hubert Hugo to Governor Isbrand Goske at the Cape, 16 August 1673",
+   "kind": "document",
+   "duration_months": null,
+   "party_size": null,
+   "recorded_fauna": "unknown",
+   "target": "named",
+   "count": null,
+   "identification": "contested",
+   "birds_named": {
+    "dodo_name": true,
+    "red_hen": false,
+    "geese": null
+   },
+   "wild_birds": [
+    "dodaers (per Cheke & Parish 2020; no description)"
+   ],
+   "sources": [
+    {
+     "citation": "Western Cape Archives, Cape Town, C296 (Letters Received, 7 April-26 October 1673) per Parish 2013, p. 47 and n. 35; cited as C293 by Hume, Martill & Dewdney 2004.",
+     "inventory": null,
+     "scans": null,
+     "page": null,
+     "url": null,
+     "quote": null,
+     "translation": null,
+     "kind": "secondary",
+     "catalogue_id": null,
+     "scan_location": "not seen; known through Parish 2013 (p. 47) and Cheke & Parish 2020 (p. 4)"
+    }
+   ],
+   "notes": "Not seen. Parish 2013 paraphrases it as hunters capturing and killing dodos and other game; Cheke & Parish 2020 say the bird is called 'dodaers' and is not described. No copy found in the VOC archive (inv. 1295, 4010, 4011, 1313; 2026-12-08), and Hugo's own reports of 1673 to Batavia and the XVII name no dodo- or hen-name. Added 2026-12-08. Fauna coverage set to unknown because the letter has not been read: it counts as a dodo-name record but not as a search for other animals."
+  },
+  {
    "id": "1673-hugo-voc1295-17015",
    "year": 1673,
    "year_to": null,
@@ -2901,31 +2938,50 @@
    "kind": "document",
    "duration_months": null,
    "party_size": null,
-   "recorded_fauna": "unknown",
-   "target": "unknown",
+   "recorded_fauna": "yes",
+   "target": "not_mentioned",
    "count": null,
    "identification": null,
    "birds_named": {
-    "dodo_name": null,
-    "red_hen": null,
-    "geese": null
+    "dodo_name": false,
+    "red_hen": false,
+    "geese": false
    },
-   "wild_birds": null,
+   "wild_birds": [],
    "sources": [
     {
      "citation": "Nationaal Archief, VOC 1.04.02, inv. 1295, fol. 468–480: Missive van den Ed. commandeur Hubert Hugo en raedt van 't eijland Mauritius aende heer gouverneur generael Joan Maatsuijker ende d'Ed. heren raden van Nederlants India tot Batavia, in dato 24 April 1673.",
      "inventory": "1295",
-     "scans": null,
+     "scans": "1039–1068",
      "page": "fol. 468–480",
      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1295",
      "quote": null,
      "translation": null,
      "kind": "primary",
      "catalogue_id": 17015,
-     "scan_location": "not in the GLOBALISE machine-text corpus or not located"
+     "scan_location": "read on the images, 2026-12-08 (no machine text for inv. 1295)",
+     "first_page": "Scan 1039: fol. 467; fol. 468r is scan 1041 (scan 1043 is a second image of fol. 468r with the foldout opened).",
+     "last_page": "fol. 480r is scan 1065; the letter ends by scan 1068.",
+     "wild_animals_named": [
+      "harte beesten, verckens, geijten (deer, pigs, goats: smoked meat, the free hunt and hunting with dogs; fol. 472r, 473v, 478r-479r, scans 1051, 1054, 1063-1065)"
+     ]
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1295, fol. 481–483: private letter of Hubert Hugo to Batavia, 24 April 1673.",
+     "inventory": "1295",
+     "scans": "1071–1075",
+     "page": "fol. 481–483",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1295/file/NL-HaNA_1.04.02_1295_1071",
+     "quote": null,
+     "translation": null,
+     "kind": "primary",
+     "catalogue_id": null,
+     "scan_location": "read on the images, 2026-12-08",
+     "wild_animals_named": []
     }
    ],
-   "notes": "Not readable in the machine-text corpus (inventory missing from the corpus or document not located); fauna content unknown."
+   "notes": "Read on the images 2026-12-08. Deer, pigs and goats in passages on smoked meat, the free hunt and hunting with dogs; no bird named. The private letter of the same date (fol. 481-483) names no animal ('een rappen vogel' describes Philip Col).",
+   "geese_reading": "none"
   },
   {
    "id": "1673-hugo-voc4010-171229",
@@ -2956,14 +3012,14 @@
     {
      "citation": "Nationaal Archief, VOC 1.04.02, inv. 1295, fol. 729–739: Missive door den commandeur Hubert Hugo en raet aen 't eijlant Mauritius aende heer gouverneur generael Joan Maatsuijker ende d'Ed. heren raden van Nederlants India tot Batavia geschreven, in dato 30 November 1673.",
      "inventory": "1295",
-     "scans": null,
+     "scans": "1725–1745",
      "page": "fol. 729–739",
      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1295",
      "quote": null,
      "translation": null,
      "kind": "primary",
      "catalogue_id": 17142,
-     "scan_location": "not in the GLOBALISE machine-text corpus or not located"
+     "scan_location": "read on the images, 2026-12-08"
     },
     {
      "citation": "Nationaal Archief, VOC 1.04.02, inv. 1295, fol. 740–760: Missive door den commandeur Hubert Hugo en raet aen d'heeren seventiene in 't patria geschreven, in dato 30 November 1673.",
@@ -2975,7 +3031,7 @@
      "translation": null,
      "kind": "primary",
      "catalogue_id": 17143,
-     "scan_location": "not in the GLOBALISE machine-text corpus or not located"
+     "scan_location": "fol. 741r is scan 1751 and fol. 742r scan 1753 (bird passage checked on the image, 2026-12-08); remainder not read page by page"
     },
     {
      "citation": "Nationaal Archief, VOC 1.04.02, inv. 4010, fol. 765–780: Originele missive door den commandeur en de raet opt eijlant Mauritius van ultimo November 1673 aen de vergadering der Seventiene geschreven.",
@@ -3035,7 +3091,7 @@
      ]
     }
    ],
-   "notes": "Earlier notes from the machine text of the estimated scan range removed 2026-12-07; the range was checked and corrected on the images. Hubert Hugo and council, 30 Nov 1673. Lists wild birds and tortoises but no dodo or red hen. The Cheke & Parish baseline says Hugo used 'dodaers' in 1673; that use was not found in the HTR of this letter. The Batavia and XVII copies are in inv. Wild geese named (corrected scan range, read 2026-12-07).",
+   "notes": "Hubert Hugo and council, 30 Nov 1673. The wild-bird passage (inv. 4010 scan 0893, fol. 767r; Batavia copy inv. 1295 scan 1753, fol. 742r) names 'gansen Eijnden tortel„duijven spreeuwen bos mossen &:a'; no dodo-name and no hen-name. No document of Hugo's in the VOC archive is dated 16 August 1673 or refers to a letter of that date (inv. 1295, 4010, 4011 and 1313 read or searched, 2026-12-08); the 'dodaers' letter cited by Hume et al. 2004 is in the Cape Archives (see 1673-hugo-cape-letter). Wild geese named.",
    "geese_reading": "wild"
   },
   {
@@ -3302,21 +3358,21 @@
     "geese": false
    },
    "wild_birds": [
-    "dodeersen",
-    "walg vogels (relayed by Simon)"
+    "dodeersen, the size of a cassowary (seen twice by a runaway in eleven years in the forest)",
+    "walg vogels (Hugo's identification, 'aparentlijck')"
    ],
    "sources": [
     {
      "citation": "Nationaal Archief, VOC 1.04.02, inv. 4011, fol. 349–356: Extract uijt den commandeur Hugo dagelijxs gehouden verbael op het eijlandt Mauritius.",
      "inventory": "4011",
      "scans": "0408–0416",
-     "page": "fol. 349–356; inv. 4011, scan 0411; read from the image",
+     "page": "inv. 4011, scan 0411, fol. 352r, entry of primo January 1674 (informant described on scans 0410-0411)",
      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4011/file/NL-HaNA_1.04.02_4011_0408",
-     "quote": "verhaelden ons oock. dat soo lang op lant was geweest. maer / tweemael. dodeersen hat gesien. sijnde vande grootte. als een / casuaris. aparentlijck. sullen dit. de walg vogels wesen",
-     "translation": "[Simon] also told us that in all the time he had been on land he had seen dodos only twice, being of the size of a cassowary; apparently these will be the walghvogels. (Translation as in research/extinction-pilot/findings/verification/diodati-1698-and-hugo-1674-scan-checks.md.)",
+     "quote": "verhaelden ons oock. dat soo lang. op lant was geweest. maer twee mael. dodeersen. hat gesien. sijnde vande grootte. als een casuaris. aparentlijck. sullen dit. de walg vogels wesen. waer van. ind' eerste beginselen. doet Zijlant. ontdeckt wiert. gewagh gemaeckt is. altijts sijnder. geen nederlanders. hoe lang. oock opt' lant. gehouden hebben. die met waerheijt. seggen connen. sodanige vogels. bij hun te sijn. gesien.",
+     "translation": "He also told us that in all the time he had been on land he had seen dodeersen only twice, of the size of a cassowary. Apparently these will be the walg vogels mentioned when the island was first discovered. At any rate there are no Netherlanders, however long they have stayed on the island, who can truthfully say they have seen such birds in their time. (Translation: Claude.)",
      "kind": "primary",
      "catalogue_id": 171266,
-     "scan_location": "scan range checked on the images, 2026-12-07",
+     "scan_location": "scan range checked on the images, 2026-12-07; passage transcribed from the image, 2026-12-08",
      "first_page": "0408: right-hand page, fol. 349, 'Cort Extract uijt den E. Commandeurs dagelijcx gehouden verbael opt Eijlant Mauritius', opening 'van primo novemb. tot den 27e ... ' with a list of goods for Batavia and the Cape.",
      "last_page": "0416: left-hand page, text ends 'oock plantens is.' (weather and sowing; caterpillars and moths). Right-hand page blank; 0417 is a blank opening.",
      "wild_animals_named": [
@@ -3332,7 +3388,7 @@
      ]
     }
    ],
-   "notes": "Earlier notes from the machine text of the estimated scan range removed 2026-12-07; the range was checked and corrected on the images. Links to dodo.json 1662-simon and 1674-hugo. Hugo relays the maroon Simon's two sightings and says no current resident had seen such birds (absent_stated for 1674 itself).",
+   "notes": "Hugo's journal entry of 1 January 1674 on a runaway captured about 7-8 miles west of the lodge. He had first run away as a boy of 15 and had spent eleven years in the forest ('elff Jaeren int Bos', scan 0411), so his two sightings fall between about 1663 and 1673. The extract does not name him; the name Simon comes from the French of Pitot 1905 and Doyen. The runaway gives the name and the size; the link to the walg vogels is Hugo's. Hugo adds that no Netherlander had truthfully seen such birds. No other bird is named in scans 0408-0416. Links to dodo.json 1662-simon and 1674-hugo.",
    "geese_reading": "none"
   },
   {

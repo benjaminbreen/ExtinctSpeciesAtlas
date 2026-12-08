@@ -12,7 +12,8 @@ declines. p0 has a uniform prior, integrated numerically; T has a uniform prior 
 years from the last certain detection + 1 to `horizon`.
 
 Uncertain detections (identification "contested", or "probable" if asked) are genuine with
-probability `genuine`; every combination of genuine/false is weighed. A false detection
+probability `genuine` (a number, or a dict from occasion id to a number, 0.5 for ids not in
+it); every combination of genuine/false is weighed. A false detection
 counts as an occasion that did not detect the species.
 
 An occasion may carry a relative detection strength q (fifth element of a trial), so
@@ -69,12 +70,13 @@ def posterior(trials, horizon, b=0.0, genuine=0.5, p_grid=200, start=None, p_fix
     if p_fixed is not None:  # detection of an occasion with q = 1, taken as known
         ps = np.array([min(p_fixed, 1 / q.max())])
     unc = [i for i, s in enumerate(status) if s == 'uncertain']
+    g = {i: (genuine.get(trials[i][3], 0.5) if isinstance(genuine, dict) else genuine) for i in unc}
     log_post = np.full(len(Ts), -np.inf)
     for combo in product([True, False], repeat=len(unc)):
         hit = np.array([s == 'detect' for s in status])
         for i, real in zip(unc, combo):
             hit[i] = real
-        prior = np.prod([genuine if r else 1 - genuine for r in combo]) if unc else 1.0
+        prior = np.prod([g[i] if r else 1 - g[i] for i, r in zip(unc, combo)]) if unc else 1.0
         last_hit = years[hit].max()
         for k, T in enumerate(Ts):
             if last_hit >= T:

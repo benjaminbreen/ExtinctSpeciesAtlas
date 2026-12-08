@@ -1,0 +1,45 @@
+{"accounts_describing_animals": 13, "dodo_named": 13, "hen_named_separately": 5}
+1647  batavia-1647       official    dodo-name: doddaers vogel       hen-name: None                     size: none       [second-hand]
+1662  evertsz-1662       shipwrecked dodo-name: doddaerssen          hen-name: velthoenders; berghoenders size: dodo-sized [image]
+1662  stokram-1662       shipwrecked dodo-name: None                 hen-name: Velt-hoenders            size: none       [image]
+1662  kerckhooven-1662   shipwrecked dodo-name: None                 hen-name: Velt-hoenders            size: none       [second-hand]
+1666  granaet-1666       resident    dodo-name: None                 hen-name: None                     size: none       [print]
+1668  marshall-1668      visitor     dodo-name: Dodos                hen-name: red hens                 size: hen-sized  [print]
+1669  pretorius-1669     resident    dodo-name: dodaersen; dodaers   hen-name: None                     size: hen-sized  [image]
+1673  hugo-1673-cape     resident    dodo-name: dodaers              hen-name: None                     size: none       [not seen]
+1673  hugo-1673-voc      resident    dodo-name: None                 hen-name: None                     size: none       [image]
+1673  hoffmann-1673      resident    dodo-name: Toddärsche           hen-name: None                     size: hen-sized  [image]
+1674  runaway-1674       runaway     dodo-name: dodeersen            hen-name: None                     size: dodo-sized [image]
+1681  harry-1681         visitor     dodo-name: Dodos                hen-name: None                     size: none       [second-hand]
+1685  lamotius-1685      resident    dodo-name: dod aars; dodaarsen  hen-name: None                     size: none       [second-hand]
+1693  leguat-1693        resident    dodo-name: None                 hen-name: Gelinotes                size: none       [image]
+{
+ "dodo_name_uses": 7,
+ "described": {
+  "marshall-1668": "hen-sized",
+  "pretorius-1669": "hen-sized",
+  "hoffmann-1673": "hen-sized",
+  "runaway-1674": "dodo-sized"
+ },
+ "undescribed": [
+  "hugo-1673-cape",
+  "harry-1681",
+  "lamotius-1685"
+ ],
+ "hen_name_uses_by_settlers_or_visitors": [
+  "marshall-1668",
+  "leguat-1693"
+ ],
+ "p_dodo_if_undescribed": {
+  "settlers_and_visitors": {
+   "k": 0,
+   "n": 3,
+   "p": 0.2
+  },
+  "all_described": {
+   "k": 1,
+   "n": 4,
+   "p": 0.333
+  }
+ }
+}

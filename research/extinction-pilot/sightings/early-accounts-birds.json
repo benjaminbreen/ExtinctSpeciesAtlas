@@ -1135,7 +1135,7 @@
    "ships": "French ship (Saint-Alexis)",
    "author": "François Cauche",
    "edition": "Relations veritables et curieuses de l'isle de Madagascar (Paris, 1651)",
-   "pages": "pp. 8-9, 130-131",
+   "pages": "pp. 8-9, 130-132",
    "url": "https://archive.org/details/relationsveritab00unkn",
    "read_basis": "scan",
    "frame": "existing record",
@@ -1148,7 +1148,7 @@
    "mentions": {
     "dodo": true,
     "geese": false,
-    "red_hen": false,
+    "red_hen": true,
     "doves_pigeons": null,
     "parrots": null,
     "flamingos": null,
@@ -1164,9 +1164,15 @@
      "page": "p. 130",
      "text": "I'ay veu dans l'isle Maurice des oiseaux plus gros qu'vn cygne, sans plumes par le",
      "translation": "I saw on the island of Mauritius birds larger than a swan, without feathers on the ... (translation: Claude)"
+    },
+    {
+     "bird": "red hen",
+     "page": "p. 132",
+     "text": "Des poules rouges, au bec de becasse; pour les prendre il ne faut que leur presenter vne piece de drap rouge, elles suiuent, & se laissent prendre à la main: elles sont de la grosseur de nos poules",
+     "translation": "Red hens with a woodcock's bill; to catch them you need only show them a piece of red cloth; they follow, and let themselves be taken by hand: they are the size of our hens (translation: Claude). The passage opens 'Il y a en l'isle Maurice & Madagascar'."
     }
    ],
-   "notes": "Published 13 years later and partly derivative. 'Oison' appears only as a comparison within the dodo's description; no Mauritius goose named. Bird chapter is general to the Mascarenes and Madagascar."
+   "notes": "Published 13 years later and partly derivative. 'Oison' appears only as a comparison within the dodo's description; no Mauritius goose named. Bird chapter is general to the Mascarenes and Madagascar. 2026-12-08: 'poules rouges' (p. 132), in a passage on Mauritius and Madagascar together, added as a red-hen mention; earlier reading covered pp. 130-131 only."
   },
   {
    "id": "mundy-1638",

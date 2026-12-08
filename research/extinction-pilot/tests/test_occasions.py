@@ -127,5 +127,20 @@ class EarlyAccounts(unittest.TestCase):
             self.assertEqual(c['geese'], sum(bool((a.get('mentions') or {}).get('geese')) for a in rows), key)
 
 
+class DodoNames(unittest.TestCase):
+    def test_names_file_links_to_occasions_and_results_match(self):
+        occ = {o['id'] for o in json.loads((ROOT / 'sightings' / 'dodo-occasions.json').read_text())['occasions']}
+        uses = json.loads((ROOT / 'sightings' / 'dodo-names.json').read_text())['uses']
+        for u in uses:
+            self.assertIn(u['described_as'], ('dodo-sized', 'hen-sized', 'none'), u['id'])
+            self.assertIn(u['role'], ('resident', 'visitor', 'runaway', 'shipwrecked', 'official'), u['id'])
+            if u['occasion']:
+                self.assertIn(u['occasion'], occ, u['id'])
+        res = json.loads((ROOT / 'sightings' / 'results' / 'dodo-names.json').read_text())['after_1662']
+        late = [u for u in uses if u['year'] > 1662 and u['dodo_name']]
+        self.assertEqual(res['dodo_name_uses'], len(late))
+        self.assertEqual(sorted(res['undescribed']), sorted(u['id'] for u in late if u['described_as'] == 'none'))
+
+
 if __name__ == '__main__':
     unittest.main()
