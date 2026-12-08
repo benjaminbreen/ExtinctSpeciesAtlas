@@ -1,0 +1,335 @@
+{
+ "drawn": "2026-12-07, seed 20261207, stratified by document type",
+ "documents": [
+  {
+   "id": "1629-le-febvre",
+   "year": 1629,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1095: Le Febvre letter",
+     "inventory": "1095",
+     "scans": "0922",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1095/file/NL-HaNA_1.04.02_1095_0922"
+    }
+   ]
+  },
+  {
+   "id": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1128, fol. 251\u2013252: Originele missive van commandeur Gooijer aen bewinthebberen in dato 20 December 1638.",
+     "inventory": "1128",
+     "scans": "0359\u20130361",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0359"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1128, fol. 258\u2013258: Notitie van de provisien, vivres, amunitien et cetera op 't eijlant Mauritius gelaten voor 't guarnisoen, et cetera.",
+     "inventory": "1128",
+     "scans": "0374\u20130376",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0374"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1128, fol. 259\u2013259: Resolutie bij den raat op Mauritius genomen den 12 December 1638 over het paspoort van den Fransman Van Diepen, die aldaer partij ebbenhout had gehackt, 12 December 1638.",
+     "inventory": "1128",
+     "scans": "0374\u20130376",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0374"
+    }
+   ]
+  },
+  {
+   "id": "1644-van-der-stel-voc1155-8150",
+   "year": 1644,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1155, fol. 733\u2013741: Copie missive door den commandeur Adriaen van der Stel aen den gouverneur generael in dato 11 Junij 1644.",
+     "inventory": "1155",
+     "scans": "0704\u20130724",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1155/file/NL-HaNA_1.04.02_1155_0704"
+    }
+   ]
+  },
+  {
+   "id": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1203, fol. 916\u2013917: Copie resolutie en sententien door Maximilliaen de Jongh [op Mauritius], in datis 30 Augustus en 1 September 1653.",
+     "inventory": "1203",
+     "scans": "1202\u20131206",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1202"
+    }
+   ]
+  },
+  {
+   "id": "1657-voc-voc3991-170388",
+   "year": 1657,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 3991, fol. 470\u2013470: Copije missive door de opperhooffden vant schip 't Slod van Koningen leggende aen het eijlandt Mauritius van ultimo Julij 1657.",
+     "inventory": "3991",
+     "scans": "1056\u20131058",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3991/file/NL-HaNA_1.04.02_3991_1056"
+    }
+   ]
+  },
+  {
+   "id": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4000, fol. 689\u2013719: Daghregister off journael gehouden opt fluijtschepien 't Waterhoen bij den assistent P.Nieuwlandt zaliger ge- houden wegens het voorgevallene opt eijlant Mauritius.",
+     "inventory": "4000",
+     "scans": "1504\u20131574",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1504"
+    }
+   ]
+  },
+  {
+   "id": "1669-smient-voc4005-171032",
+   "year": 1669,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4005, fol. \u2013: Rapport van den vaendrick Smient.",
+     "inventory": "4005",
+     "scans": "0591\u20130598",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4005/file/NL-HaNA_1.04.02_4005_0591"
+    }
+   ]
+  },
+  {
+   "id": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4006, fol. 545\u2013548: Extract van twee journaelnbij den schipper en stuijrmar van gemelte hoeker op hun terugkeeren van Mauritius naar Cabo de bonne Esperance gehouden.",
+     "inventory": "4006",
+     "scans": "0665\u20130670",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0665"
+    }
+   ]
+  },
+  {
+   "id": "1671-mauritius-day-register-voc4008",
+   "year": 1671,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4008: catalogue item 171147, day register headed In't Comptoir Mauritius 1671-1672, fol. 727\u2013784",
+     "inventory": "4008",
+     "scans": "0851\u20130898",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4008/file/NL-HaNA_1.04.02_4008_0851"
+    }
+   ]
+  },
+  {
+   "id": "1672-col-voc4010-171238",
+   "year": 1672,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4010, fol. 876\u2013878: Copia missive door P.Philipse Col opt eijlant Mauritius van 12 November 1672 geschreven aen....",
+     "inventory": "4010",
+     "scans": "0997\u20131002",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0997"
+    }
+   ]
+  },
+  {
+   "id": "1673-hugo-voc4010-171229",
+   "year": 1673,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4010, fol. 765\u2013780: Originele missive door den commandeur en de raet opt eijlant Mauritius van ultimo November 1673 aen de vergadering der Seventiene geschreven.",
+     "inventory": "4010",
+     "scans": "0891\u20130911",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0891"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4010, fol. 866\u2013875: Copia missive door den commandeur Hubert Hugo ende raet opt eijlant Mauritius van ultimo November 1673 aen den gouverneur IJsbrant Goske ende raet aen de Caer geschreven.",
+     "inventory": "4010",
+     "scans": "1008\u20131020",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_1008"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4010, fol. 894\u2013898: Originele missive door den commandeur Hubert Hugo opt eijlant Maurtius van 25 November 1673 aen de camer Amsterdam particulier geschreven.",
+     "inventory": "4010",
+     "scans": "1034\u20131040",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_1034"
+    }
+   ]
+  },
+  {
+   "id": "1682-voc-voc4018-171533",
+   "year": 1682,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4018, fol. 145\u2013147: Extract uijt het daghregister van het opperhoofd des eijlandts Mauritius raeckende het door bijten der koebeesten van de vrije luijden door de honden enz.",
+     "inventory": "4018",
+     "scans": "0167\u20130171",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0167"
+    }
+   ]
+  },
+  {
+   "id": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4018, fol. 112\u2013116: Copia interrogatorien nevens sententie door ordre van den raet des eijlands Mauritius wegens seeckere slaeff gepronuncieert.",
+     "inventory": "4018",
+     "scans": "0132\u20130139",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0132"
+    }
+   ]
+  },
+  {
+   "id": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1396, fol. 550\u2013551: Een copia brief van 't opperhooft Isaac Joannes Lamotius en den raad op Mauritius eijland aen de raed ordinaris en gouverneur Laurens Pijl en den raed op Ceijlon in dato 7 September 1684.",
+     "inventory": "1396",
+     "scans": "1182\u20131200",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1182"
+    }
+   ]
+  },
+  {
+   "id": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4024, fol. 990\u20131045: Journael vant comptoir Mauritius sedert primo Julij 1684 tot ultimo Junij 1685.",
+     "inventory": "4024",
+     "scans": "0229\u20130284",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0229"
+    }
+   ]
+  },
+  {
+   "id": "1684-lamotius-voc1405-27112",
+   "year": 1684,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1405, fol. 1950\u20131961: Twee copia brieven door het opperhooft Isaacq Joannes Lamotius en den raet op Mauritius aen den commandeur en raet geschreven in dato 8 April en 22 Maij 1684.",
+     "inventory": "1405",
+     "scans": "1372\u20131396",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1405/file/NL-HaNA_1.04.02_1405_1372"
+    }
+   ]
+  },
+  {
+   "id": "1688-voc-voc1455-32720",
+   "year": 1688,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1455, fol. 1460\u20131461: Request van de vruijeluijden opt eijlant Mauritius aent opperhooft en raed aldaer gepresenteert, ongedateerd.",
+     "inventory": "1455",
+     "scans": "0194\u20130198",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0194"
+    }
+   ]
+  },
+  {
+   "id": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1455, fol. 1465\u20131466: Copie geschrift raeckende zeecker voorval tusschen 't opperhooft tot Mauritius ende opperhoofden van 't fluijtje Bharen dato 7 Februarij 1688.",
+     "inventory": "1455",
+     "scans": "0204\u20130208",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0204"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1455, fol. 1466\u20131468: Drie attestatien nopende 't gedoente van den schipper op 't fluijtje Bharen in datis 10 en 12 Februarij 1688 op 't eijlandt Mauritius gepasseert.",
+     "inventory": "1455",
+     "scans": "0206\u20130212",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0206"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1455, fol. 1468\u20131469: Drie brieven door d'opperhoofden vant fluijtje Bharen aent opperhooft en raedt tot Mauritius de datis 12 en 25 Februarij 1688.",
+     "inventory": "1455",
+     "scans": "0210\u20130214",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0210"
+    }
+   ]
+  },
+  {
+   "id": "1702-voc-voc4048-172934",
+   "year": 1702,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4048, fol. 102\u2013369: Copie resolutien genomen in raden op Mauritius van 9, 11 en 20 Januari en 20 Maert 1702 raackende de Engelse zeerovers op dat eijlant haer schip verloorer hebbende.",
+     "inventory": "4048",
+     "scans": "0112\u20130114",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4048/file/NL-HaNA_1.04.02_4048_0112"
+    }
+   ]
+  },
+  {
+   "id": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4051, fol. 667\u2013668: Ordonnantie op eenige personen tot het kappen van een groote masthout boom nevens haer rapport dieswegen op Mauritius.",
+     "inventory": "4051",
+     "scans": "0735\u20130739",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4051/file/NL-HaNA_1.04.02_4051_0735"
+    }
+   ]
+  },
+  {
+   "id": "1706-voc-voc4056-173209",
+   "year": 1706,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4056, fol. 780\u2013801: Copie brief door die van Mauritus aen den gouverneur en raed aen de Caap van 8 Maij 1706 geschreven.",
+     "inventory": "4056",
+     "scans": "0331\u20130354",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4056/file/NL-HaNA_1.04.02_4056_0331"
+    }
+   ]
+  },
+  {
+   "id": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 1763, fol. 2\u201312: Missive doort opperhooft van gemelt eijland Mauritius A.Momber benevens de raed aldaer aen haer Eds. de hoge Indische regering tot Batavia geschreven dato 20 November 1708.",
+     "inventory": "1763",
+     "scans": "0013\u20130030",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1763/file/NL-HaNA_1.04.02_1763_0013"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 8178, fol. 2\u201313: Missive door het opperhoofd van het eijland Mauritius Abraham Momber en raad aan haar Eds. tot Batavia geschreven dato 20 November 1708 (den 16 Januarij 1709 per het schip Carthago ontvangen).",
+     "inventory": "8178",
+     "scans": "0001\u20130030",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0001"
+    }
+   ]
+  },
+  {
+   "id": "1709-voc-voc4063-173408",
+   "year": 1709,
+   "sources": [
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4063, fol. 615\u2013615: Copie brief van den commandant der franse schepen Champolet le Brun aant opperhooft op Mauritius van 5 November 1709 geright.",
+     "inventory": "4063",
+     "scans": "0386\u20130388",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4063/file/NL-HaNA_1.04.02_4063_0386"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4063, fol. 625\u2013630: Copie brief sonder datum of onderteeckening van Mauritius aen den gouverneur en raed aen de Caap per het galjot de Mercurius.",
+     "inventory": "4063",
+     "scans": "0381\u20130388",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4063/file/NL-HaNA_1.04.02_4063_0381"
+    },
+    {
+     "citation": "Nationaal Archief, VOC 1.04.02, inv. 4063, fol. 631\u2013614: Copiebrief van Mauritius naar de Caap van 8 November 1709.",
+     "inventory": "4063",
+     "scans": "0382\u20130388",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4063/file/NL-HaNA_1.04.02_4063_0382"
+    }
+   ]
+  }
+ ]
+}

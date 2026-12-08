@@ -111,6 +111,20 @@ class OccasionFiles(unittest.TestCase):
                 self.assertIn(o['target'], self.TARGETS, (species, o['id']))
                 self.assertIn(o['recorded_fauna'], ('yes', 'no', 'unknown'), (species, o['id']))
                 self.assertTrue(o['sources'], (species, o['id']))
+                self.assertIn(o.get('geese_reading'), (None, 'wild', 'kept', 'unclear', 'none', 'absent_stated'), o['id'])
+
+
+class EarlyAccounts(unittest.TestCase):
+    def test_ratio_file_matches_account_counts(self):
+        accounts = json.loads((ROOT / 'sightings' / 'early-accounts-birds.json').read_text())['accounts']
+        ratio = json.loads((ROOT / 'sightings' / 'results' / 'dodo-geese-ratio.json').read_text())
+        read = [a for a in accounts if not a['read_basis'].startswith('not read')]
+        pre = [a for a in read if a['year'] < 1620]
+        for key, rows in (('all_read', read), ('pre_1620', pre)):
+            c = ratio['counts'][key]
+            self.assertEqual(c['accounts'], len(rows), key)
+            self.assertEqual(c['dodo'], sum(bool((a.get('mentions') or {}).get('dodo')) for a in rows), key)
+            self.assertEqual(c['geese'], sum(bool((a.get('mentions') or {}).get('geese')) for a in rows), key)
 
 
 if __name__ == '__main__':

@@ -40,6 +40,19 @@ def relative_strength():
     return {d['id']: d for d in docs}, rel
 
 
+# Documents whose located scans the blind image reading showed to be another text
+# (results/recall-reading-*.json): Ceylon letters, a Surat letter, the Cape day register.
+WILD = ('deer', 'pigs', 'goats', 'tortoises', 'geese', 'teal', 'red_hen', 'doves')
+
+
+def strict(docs):
+    """Stricter search rule: a VOC document counts only if the text search also finds a
+    hunted or wild animal in it (not cattle, rats or fish alone). Since 2026-12-07 the
+    scan ranges are checked on the images and recorded_fauna is set from reading them,
+    so this rule is a check on that reading."""
+    return lambda o: o['id'] not in docs or any(docs[o['id']]['mentions'][k] for k in WILD)
+
+
 def trials(occ, docs, rel, detect_fn, voyage_q=1.0, start=None, include=lambda o: True):
     out = []
     for o in occ:
@@ -86,6 +99,8 @@ def main():
     def mentions(o, key):
         if any('gone' in w for w in (o.get('wild_birds') or [])):  # a statement of absence
             return False
+        if key == 'geese' and o.get('geese_reading'):  # read on the images, 2026-12-07
+            return o['geese_reading'] == 'wild'
         if o['id'] in docs:
             return docs[o['id']]['mentions'][key]
         return bool((o.get('birds_named') or {}).get('geese' if key == 'geese' else 'red_hen'))
@@ -119,16 +134,26 @@ def main():
     tr = [t for t in trials(occ, docs, rel, geese, 1.0, start=1638) if t[0] <= 1682]
     p_geese = sum(t[2] == 'detect' for t in tr) / sum(t[4] for t in tr)
     print(f'\nGeese mentioned per unit of document strength, 1638-1682: {p_geese:.3f}')
-    for share in (1.0, 0.5, 0.25):
-        for label, kw in (('D', {}), ('E (mainland)', {'islet': False, 'japan': False})):
-            tr = trials(occ, docs, rel, lambda o: dodo(o, **kw), 1.0, start=1638)
+    ratio_path = HERE / 'results' / 'dodo-geese-ratio.json'
+    # Measured shares (early voyage accounts) are added from results/dodo-geese-ratio.json.
+    extra = json.loads(ratio_path.read_text())['shares_to_run'] if ratio_path.exists() else []
+    shares = sorted(set([1.0, 0.5, 0.25] + extra), reverse=True)
+    for share in shares:
+        for label, kw, rule in (('D', {}, None), ('E (mainland)', {'islet': False, 'japan': False}, None),
+                                ('D, strict searches', {}, strict(docs)),
+                                ('E (mainland), strict searches', {'islet': False, 'japan': False}, strict(docs))):
+            inc = rule or (lambda o: True)
+            gt = [t for t in trials(occ, docs, rel, geese, 1.0, start=1638, include=inc) if t[0] <= 1682]
+            p_g = sum(t[2] == 'detect' for t in gt) / sum(t[4] for t in gt)
+            tr = trials(occ, docs, rel, lambda o: dodo(o, **kw), 1.0, start=1638, include=inc)
             # The mainland reading has no detection after 1638; use the 1638 record itself.
-            post = averaged(tr, horizon=1800, p_fixed=p_geese * share, bs=(0.0, 1.0))
-            row = {'reading': f'Dodo {label}, 1638 on, detection fixed at {share:g} x geese', 'p_per_document': p_geese * share,
+            post = averaged(tr, horizon=1800, p_fixed=p_g * share, bs=(0.0, 1.0))
+            row = {'reading': f'Dodo {label}, 1638 on, detection fixed at {share:.3g} x geese', 'p_geese': p_g, 'p_per_document': p_g * share,
+                   'searches': sum(t[2] == 'miss' for t in tr),
                    'last': post['last_certain'], 'median': post['median'], 'lower': post['lower'], 'upper': post['upper'],
                    'p_alive_10y_after_last': prob_extant(post, post['last_certain'] + 10)}
             rows.append(row)
-            print(f"{row['reading']}: last {row['last']}, {row['median']} ({row['lower']}-{row['upper']}), "
+            print(f"{row['reading']} (geese rate {p_g:.3f}): last {row['last']}, {row['median']} ({row['lower']}-{row['upper']}), "
                   f"P(alive 10y after last) {row['p_alive_10y_after_last']:.2f}")
     (HERE / 'results' / 'document-model.json').write_text(json.dumps({'relative_strength': rel, 'runs': rows}, indent=1) + '\n')
 

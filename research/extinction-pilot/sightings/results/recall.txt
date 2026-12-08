@@ -1,0 +1,23 @@
+276 pages read, 270 legible or partly legible
+
+animal          reader+  search+   both  recall precision  (recall weighted to all pages)
+deer                 58       58     52     0.9       0.9
+pigs                 21       20     20    0.95       1.0
+goats                35       31     27    0.72      0.87
+tortoises            20       18     18     0.9       1.0
+geese                 4        6      4     1.0      0.67
+teal                  4        0      0     0.0      None
+red_hen               2        2      2     1.0       1.0
+doves                 4        3      3    0.75       1.0
+birds_generic        18        2      1    0.04       0.5
+
+Documents read in full: 15
+   deer           mentioned in 1, search found 1
+   pigs           mentioned in 4, search found 3
+   goats          mentioned in 4, search found 3
+   tortoises      mentioned in 3, search found 2
+   geese          mentioned in 1, search found 1
+   teal           mentioned in 1, search found 0
+   red_hen        mentioned in 2, search found 2
+   doves          mentioned in 1, search found 0
+   birds_generic  mentioned in 4, search found 1

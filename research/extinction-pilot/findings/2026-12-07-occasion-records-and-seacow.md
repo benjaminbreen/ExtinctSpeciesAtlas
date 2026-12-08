@@ -8,7 +8,7 @@ Internal research record. Calculations by Claude (Opus 5.5). The source records 
 
 | Species | Occasions | Span | Notes |
 |---|---|---|---|
-| Dodo | 159 | 1598–1710 | 137 from VOC documents; 113 record animals. `verification/dodo-effort-series.md` |
+| Dodo | 188 | 1598–1710 | 166 from VOC documents; 96 record wild animals (corrected 7–8 Dec 2026, see `2026-12-07-recall-and-dodo-geese.md`). `verification/dodo-effort-series.md` |
 | Great auk | 106 | 1780–1860 | 46 Icelandic expeditions; whether each landed. `verification/great-auk-occasion-record.md` |
 | Steller's sea cow | 45 | 1741–1883 | Every known party on the Commander Islands to 1801, and the later claims. `verification/seacow-voyage-record.md` |
 | Aurochs (Jaktorów) | 16 | 1533–1755 | Royal inspections with herd counts. `verification/aurochs-jaktorow-record.md` |
@@ -41,14 +41,15 @@ Each set of 200 simulated records had a known extinction year, a fixed pattern o
 
 | Reading | Searches | Occasion model | OLE |
 |---|---|---|---|
-| D. certain and probable records, 1662 islet included; every document recording animals counts as a search | 95 | 1670 (1663–1731) | 1683 (1667–1762) |
-| E. mainland only; same searches | 97 | 1643 (1639–1667) | 1644 (1638–1666) |
-| F1. D + Simon, Harry, Lamotius as genuine | 91 | 1722 (1695–1794) | 1704 (1690–1761) |
-| D, but only documents naming a wild bird count as searches | 10 | 1671 (1663–1780) | 1683 (1667–1762) |
-| E, the same | 10 | 1666 (1641–1774) | 1644 (1638–1666) |
+| D. certain and probable records, 1662 islet included; every document recording wild animals counts as a search | 78 | 1669 (1663–1719) | 1683 (1667–1762) |
+| E. mainland only; same searches | 80 | 1645 (1639–1679) | 1644 (1638–1666) |
+| F1. D + Simon, Harry, Lamotius as genuine | 73 | 1721 (1691–1797) | 1700 (1689–1747) |
+| D, but only documents naming a wild bird count as searches | 12 | 1669 (1663–1765) | 1683 (1667–1762) |
+| E, the same | 12 | 1664 (1641–1761) | 1644 (1638–1666) |
 
-- **Counting every document that records animals as a search narrows the dodo estimate to 1663–1731.** It moves the central date earlier than OLE (1670 against 1683). The probability of survival past 1680 falls to 0.19.
-- That reading is too generous. Most VOC letters record animals only as food or pests, and a writer listing game and tortoises would not necessarily mention a rare bird. Counting only documents that name a wild bird leaves ten searches after the last record, and intervals as wide as OLE's or wider. The mainland-only reading moves from 1643 (1639–1667) to 1666 (1641–1774), because almost no document from 1639–1661 names birds.
+- **Counting every document that records wild animals as a search narrows the dodo estimate to 1663–1719.** It moves the central date earlier than OLE (1669 against 1683). The probability of survival ten years past 1662 is 0.28.
+- *Corrected 7 Dec 2026.* These figures were first computed with VOC scan ranges estimated from folio numbers and a loose "records animals" flag (95 searches, 1670, 1663–1731). The ranges have since been checked on the images, and the flag now requires a named wild animal or game; 28 Mauritius documents missing from the record were added on 8 Dec; see `2026-12-07-recall-and-dodo-geese.md`.
+- That reading is too generous. Most VOC letters record animals only as food or pests, and a writer listing game and tortoises would not necessarily mention a rare bird. Counting only documents that name a wild bird leaves twelve searches after the last record, and intervals as wide as OLE's or wider. The mainland-only reading moves from 1645 (1639–1679) to 1664 (1641–1761), because almost no document from 1639–1661 names birds.
 - **What this shows:** the answer depends on how well each kind of document searched, more than on which estimator is used. The model makes that dependence explicit. The next step is to give each class of document its own detection rate, rather than treat all searches alike.
 - **Finds while building the series** (no new dodo mention):
   - Cornelis Gooyer to the directors, 20 Dec 1638 (VOC inv. 1.04.02 1128, scan 0360), describes a trip round the island in November 1638 and lists "bocken varkens koebeesten gansz velthoenderen eenden duijven" (bucks, pigs, cattle, geese, field-hens, ducks, doves) without the dodo. The agent read the image; I checked the machine text.

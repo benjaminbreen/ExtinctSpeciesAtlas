@@ -1,0 +1,1028 @@
+{
+ "pages": [
+  {
+   "document": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "inventory": "1128",
+   "scan": "0359",
+   "scan_id": "NL-HaNA_1.04.02_1128_0359",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0359"
+  },
+  {
+   "document": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "inventory": "1128",
+   "scan": "0360",
+   "scan_id": "NL-HaNA_1.04.02_1128_0360",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0360"
+  },
+  {
+   "document": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "inventory": "1128",
+   "scan": "0361",
+   "scan_id": "NL-HaNA_1.04.02_1128_0361",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0361"
+  },
+  {
+   "document": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "inventory": "1128",
+   "scan": "0374",
+   "scan_id": "NL-HaNA_1.04.02_1128_0374",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0374"
+  },
+  {
+   "document": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "inventory": "1128",
+   "scan": "0375",
+   "scan_id": "NL-HaNA_1.04.02_1128_0375",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0375"
+  },
+  {
+   "document": "1638-gooyer-voc1128-5597",
+   "year": 1638,
+   "inventory": "1128",
+   "scan": "0376",
+   "scan_id": "NL-HaNA_1.04.02_1128_0376",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1128/file/NL-HaNA_1.04.02_1128_0376"
+  },
+  {
+   "document": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "inventory": "1203",
+   "scan": "1202",
+   "scan_id": "NL-HaNA_1.04.02_1203_1202",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1202"
+  },
+  {
+   "document": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "inventory": "1203",
+   "scan": "1203",
+   "scan_id": "NL-HaNA_1.04.02_1203_1203",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1203"
+  },
+  {
+   "document": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "inventory": "1203",
+   "scan": "1204",
+   "scan_id": "NL-HaNA_1.04.02_1203_1204",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1204"
+  },
+  {
+   "document": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "inventory": "1203",
+   "scan": "1205",
+   "scan_id": "NL-HaNA_1.04.02_1203_1205",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1205"
+  },
+  {
+   "document": "1653-de-jongh-voc1203-10070",
+   "year": 1653,
+   "inventory": "1203",
+   "scan": "1206",
+   "scan_id": "NL-HaNA_1.04.02_1203_1206",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1203/file/NL-HaNA_1.04.02_1203_1206"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1507",
+   "scan_id": "NL-HaNA_1.04.02_4000_1507",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1507"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1508",
+   "scan_id": "NL-HaNA_1.04.02_4000_1508",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1508"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1509",
+   "scan_id": "NL-HaNA_1.04.02_4000_1509",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1509"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1511",
+   "scan_id": "NL-HaNA_1.04.02_4000_1511",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1511"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1512",
+   "scan_id": "NL-HaNA_1.04.02_4000_1512",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1512"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1513",
+   "scan_id": "NL-HaNA_1.04.02_4000_1513",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1513"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1514",
+   "scan_id": "NL-HaNA_1.04.02_4000_1514",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1514"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1515",
+   "scan_id": "NL-HaNA_1.04.02_4000_1515",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1515"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1516",
+   "scan_id": "NL-HaNA_1.04.02_4000_1516",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1516"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1517",
+   "scan_id": "NL-HaNA_1.04.02_4000_1517",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1517"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1518",
+   "scan_id": "NL-HaNA_1.04.02_4000_1518",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1518"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1519",
+   "scan_id": "NL-HaNA_1.04.02_4000_1519",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1519"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1520",
+   "scan_id": "NL-HaNA_1.04.02_4000_1520",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1520"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1522",
+   "scan_id": "NL-HaNA_1.04.02_4000_1522",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1522"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1523",
+   "scan_id": "NL-HaNA_1.04.02_4000_1523",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1523"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1525",
+   "scan_id": "NL-HaNA_1.04.02_4000_1525",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1525"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1530",
+   "scan_id": "NL-HaNA_1.04.02_4000_1530",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1530"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1531",
+   "scan_id": "NL-HaNA_1.04.02_4000_1531",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1531"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1537",
+   "scan_id": "NL-HaNA_1.04.02_4000_1537",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1537"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1538",
+   "scan_id": "NL-HaNA_1.04.02_4000_1538",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1538"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1539",
+   "scan_id": "NL-HaNA_1.04.02_4000_1539",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1539"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1545",
+   "scan_id": "NL-HaNA_1.04.02_4000_1545",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1545"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1546",
+   "scan_id": "NL-HaNA_1.04.02_4000_1546",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1546"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1548",
+   "scan_id": "NL-HaNA_1.04.02_4000_1548",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1548"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1549",
+   "scan_id": "NL-HaNA_1.04.02_4000_1549",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1549"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1550",
+   "scan_id": "NL-HaNA_1.04.02_4000_1550",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1550"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1551",
+   "scan_id": "NL-HaNA_1.04.02_4000_1551",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1551"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1553",
+   "scan_id": "NL-HaNA_1.04.02_4000_1553",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1553"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1555",
+   "scan_id": "NL-HaNA_1.04.02_4000_1555",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1555"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1557",
+   "scan_id": "NL-HaNA_1.04.02_4000_1557",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1557"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1559",
+   "scan_id": "NL-HaNA_1.04.02_4000_1559",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1559"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1562",
+   "scan_id": "NL-HaNA_1.04.02_4000_1562",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1562"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1563",
+   "scan_id": "NL-HaNA_1.04.02_4000_1563",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1563"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1566",
+   "scan_id": "NL-HaNA_1.04.02_4000_1566",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1566"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1570",
+   "scan_id": "NL-HaNA_1.04.02_4000_1570",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1570"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1572",
+   "scan_id": "NL-HaNA_1.04.02_4000_1572",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1572"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1573",
+   "scan_id": "NL-HaNA_1.04.02_4000_1573",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1573"
+  },
+  {
+   "document": "1664-waterhoen-voc4000-170810",
+   "year": 1664,
+   "inventory": "4000",
+   "scan": "1574",
+   "scan_id": "NL-HaNA_1.04.02_4000_1574",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4000/file/NL-HaNA_1.04.02_4000_1574"
+  },
+  {
+   "document": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "inventory": "4006",
+   "scan": "0665",
+   "scan_id": "NL-HaNA_1.04.02_4006_0665",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0665"
+  },
+  {
+   "document": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "inventory": "4006",
+   "scan": "0666",
+   "scan_id": "NL-HaNA_1.04.02_4006_0666",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0666"
+  },
+  {
+   "document": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "inventory": "4006",
+   "scan": "0667",
+   "scan_id": "NL-HaNA_1.04.02_4006_0667",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0667"
+  },
+  {
+   "document": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "inventory": "4006",
+   "scan": "0668",
+   "scan_id": "NL-HaNA_1.04.02_4006_0668",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0668"
+  },
+  {
+   "document": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "inventory": "4006",
+   "scan": "0669",
+   "scan_id": "NL-HaNA_1.04.02_4006_0669",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0669"
+  },
+  {
+   "document": "1670-voc-voc4006-171061",
+   "year": 1670,
+   "inventory": "4006",
+   "scan": "0670",
+   "scan_id": "NL-HaNA_1.04.02_4006_0670",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4006/file/NL-HaNA_1.04.02_4006_0670"
+  },
+  {
+   "document": "1672-col-voc4010-171238",
+   "year": 1672,
+   "inventory": "4010",
+   "scan": "0997",
+   "scan_id": "NL-HaNA_1.04.02_4010_0997",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0997"
+  },
+  {
+   "document": "1672-col-voc4010-171238",
+   "year": 1672,
+   "inventory": "4010",
+   "scan": "0998",
+   "scan_id": "NL-HaNA_1.04.02_4010_0998",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0998"
+  },
+  {
+   "document": "1672-col-voc4010-171238",
+   "year": 1672,
+   "inventory": "4010",
+   "scan": "0999",
+   "scan_id": "NL-HaNA_1.04.02_4010_0999",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0999"
+  },
+  {
+   "document": "1672-col-voc4010-171238",
+   "year": 1672,
+   "inventory": "4010",
+   "scan": "1000",
+   "scan_id": "NL-HaNA_1.04.02_4010_1000",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_1000"
+  },
+  {
+   "document": "1672-col-voc4010-171238",
+   "year": 1672,
+   "inventory": "4010",
+   "scan": "1001",
+   "scan_id": "NL-HaNA_1.04.02_4010_1001",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_1001"
+  },
+  {
+   "document": "1672-col-voc4010-171238",
+   "year": 1672,
+   "inventory": "4010",
+   "scan": "1002",
+   "scan_id": "NL-HaNA_1.04.02_4010_1002",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_1002"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0132",
+   "scan_id": "NL-HaNA_1.04.02_4018_0132",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0132"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0133",
+   "scan_id": "NL-HaNA_1.04.02_4018_0133",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0133"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0134",
+   "scan_id": "NL-HaNA_1.04.02_4018_0134",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0134"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0135",
+   "scan_id": "NL-HaNA_1.04.02_4018_0135",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0135"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0136",
+   "scan_id": "NL-HaNA_1.04.02_4018_0136",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0136"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0137",
+   "scan_id": "NL-HaNA_1.04.02_4018_0137",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0137"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0138",
+   "scan_id": "NL-HaNA_1.04.02_4018_0138",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0138"
+  },
+  {
+   "document": "1682-voc-voc4018-171528",
+   "year": 1682,
+   "inventory": "4018",
+   "scan": "0139",
+   "scan_id": "NL-HaNA_1.04.02_4018_0139",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4018/file/NL-HaNA_1.04.02_4018_0139"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1182",
+   "scan_id": "NL-HaNA_1.04.02_1396_1182",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1182"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1183",
+   "scan_id": "NL-HaNA_1.04.02_1396_1183",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1183"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1185",
+   "scan_id": "NL-HaNA_1.04.02_1396_1185",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1185"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1186",
+   "scan_id": "NL-HaNA_1.04.02_1396_1186",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1186"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1188",
+   "scan_id": "NL-HaNA_1.04.02_1396_1188",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1188"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1189",
+   "scan_id": "NL-HaNA_1.04.02_1396_1189",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1189"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1190",
+   "scan_id": "NL-HaNA_1.04.02_1396_1190",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1190"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1191",
+   "scan_id": "NL-HaNA_1.04.02_1396_1191",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1191"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1192",
+   "scan_id": "NL-HaNA_1.04.02_1396_1192",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1192"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1194",
+   "scan_id": "NL-HaNA_1.04.02_1396_1194",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1194"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1197",
+   "scan_id": "NL-HaNA_1.04.02_1396_1197",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1197"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1198",
+   "scan_id": "NL-HaNA_1.04.02_1396_1198",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1198"
+  },
+  {
+   "document": "1684-lamotius-voc1396-26319",
+   "year": 1684,
+   "inventory": "1396",
+   "scan": "1200",
+   "scan_id": "NL-HaNA_1.04.02_1396_1200",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1396/file/NL-HaNA_1.04.02_1396_1200"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0234",
+   "scan_id": "NL-HaNA_1.04.02_4024_0234",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0234"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0240",
+   "scan_id": "NL-HaNA_1.04.02_4024_0240",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0240"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0242",
+   "scan_id": "NL-HaNA_1.04.02_4024_0242",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0242"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0245",
+   "scan_id": "NL-HaNA_1.04.02_4024_0245",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0245"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0249",
+   "scan_id": "NL-HaNA_1.04.02_4024_0249",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0249"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0250",
+   "scan_id": "NL-HaNA_1.04.02_4024_0250",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0250"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0251",
+   "scan_id": "NL-HaNA_1.04.02_4024_0251",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0251"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0252",
+   "scan_id": "NL-HaNA_1.04.02_4024_0252",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0252"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0254",
+   "scan_id": "NL-HaNA_1.04.02_4024_0254",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0254"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0256",
+   "scan_id": "NL-HaNA_1.04.02_4024_0256",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0256"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0257",
+   "scan_id": "NL-HaNA_1.04.02_4024_0257",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0257"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0258",
+   "scan_id": "NL-HaNA_1.04.02_4024_0258",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0258"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0262",
+   "scan_id": "NL-HaNA_1.04.02_4024_0262",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0262"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0264",
+   "scan_id": "NL-HaNA_1.04.02_4024_0264",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0264"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0269",
+   "scan_id": "NL-HaNA_1.04.02_4024_0269",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0269"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0272",
+   "scan_id": "NL-HaNA_1.04.02_4024_0272",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0272"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0276",
+   "scan_id": "NL-HaNA_1.04.02_4024_0276",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0276"
+  },
+  {
+   "document": "1684-voc-voc4024-171973",
+   "year": 1684,
+   "inventory": "4024",
+   "scan": "0281",
+   "scan_id": "NL-HaNA_1.04.02_4024_0281",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4024/file/NL-HaNA_1.04.02_4024_0281"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0204",
+   "scan_id": "NL-HaNA_1.04.02_1455_0204",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0204"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0205",
+   "scan_id": "NL-HaNA_1.04.02_1455_0205",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0205"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0206",
+   "scan_id": "NL-HaNA_1.04.02_1455_0206",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0206"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0207",
+   "scan_id": "NL-HaNA_1.04.02_1455_0207",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0207"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0208",
+   "scan_id": "NL-HaNA_1.04.02_1455_0208",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0208"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0209",
+   "scan_id": "NL-HaNA_1.04.02_1455_0209",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0209"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0210",
+   "scan_id": "NL-HaNA_1.04.02_1455_0210",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0210"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0211",
+   "scan_id": "NL-HaNA_1.04.02_1455_0211",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0211"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0212",
+   "scan_id": "NL-HaNA_1.04.02_1455_0212",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0212"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0213",
+   "scan_id": "NL-HaNA_1.04.02_1455_0213",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0213"
+  },
+  {
+   "document": "1688-voc-voc1455-32724",
+   "year": 1688,
+   "inventory": "1455",
+   "scan": "0214",
+   "scan_id": "NL-HaNA_1.04.02_1455_0214",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1455/file/NL-HaNA_1.04.02_1455_0214"
+  },
+  {
+   "document": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "inventory": "4051",
+   "scan": "0735",
+   "scan_id": "NL-HaNA_1.04.02_4051_0735",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4051/file/NL-HaNA_1.04.02_4051_0735"
+  },
+  {
+   "document": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "inventory": "4051",
+   "scan": "0736",
+   "scan_id": "NL-HaNA_1.04.02_4051_0736",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4051/file/NL-HaNA_1.04.02_4051_0736"
+  },
+  {
+   "document": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "inventory": "4051",
+   "scan": "0737",
+   "scan_id": "NL-HaNA_1.04.02_4051_0737",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4051/file/NL-HaNA_1.04.02_4051_0737"
+  },
+  {
+   "document": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "inventory": "4051",
+   "scan": "0738",
+   "scan_id": "NL-HaNA_1.04.02_4051_0738",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4051/file/NL-HaNA_1.04.02_4051_0738"
+  },
+  {
+   "document": "1704-voc-voc4051-173065",
+   "year": 1704,
+   "inventory": "4051",
+   "scan": "0739",
+   "scan_id": "NL-HaNA_1.04.02_4051_0739",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4051/file/NL-HaNA_1.04.02_4051_0739"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "1763",
+   "scan": "0016",
+   "scan_id": "NL-HaNA_1.04.02_1763_0016",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1763/file/NL-HaNA_1.04.02_1763_0016"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "1763",
+   "scan": "0017",
+   "scan_id": "NL-HaNA_1.04.02_1763_0017",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1763/file/NL-HaNA_1.04.02_1763_0017"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "1763",
+   "scan": "0018",
+   "scan_id": "NL-HaNA_1.04.02_1763_0018",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1763/file/NL-HaNA_1.04.02_1763_0018"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "1763",
+   "scan": "0030",
+   "scan_id": "NL-HaNA_1.04.02_1763_0030",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1763/file/NL-HaNA_1.04.02_1763_0030"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0005",
+   "scan_id": "NL-HaNA_1.04.02_8178_0005",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0005"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0012",
+   "scan_id": "NL-HaNA_1.04.02_8178_0012",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0012"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0013",
+   "scan_id": "NL-HaNA_1.04.02_8178_0013",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0013"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0014",
+   "scan_id": "NL-HaNA_1.04.02_8178_0014",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0014"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0020",
+   "scan_id": "NL-HaNA_1.04.02_8178_0020",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0020"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0021",
+   "scan_id": "NL-HaNA_1.04.02_8178_0021",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0021"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0024",
+   "scan_id": "NL-HaNA_1.04.02_8178_0024",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0024"
+  },
+  {
+   "document": "1708-momber-voc1763-190123",
+   "year": 1708,
+   "inventory": "8178",
+   "scan": "0027",
+   "scan_id": "NL-HaNA_1.04.02_8178_0027",
+   "image": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8178/file/NL-HaNA_1.04.02_8178_0027"
+  }
+ ]
+}

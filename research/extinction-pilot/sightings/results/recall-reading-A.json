@@ -1,0 +1,3432 @@
+{
+ "reader": "Claude Opus (orchestrator read NL-HaNA_1.04.02_1095_0922; six Opus subagents read the remaining 147 pages from IIIF images at 2400 px, cut into three overlapping strips)",
+ "method": "Images fetched from service.archief.nl IIIF (URL taken from the JSON embedded in each viewer page). Blind: no HTR, database or results files consulted. Where a scan shows a two-page opening, some readers counted all written pages on the opening; the notes say which side each word is on.",
+ "pages": [
+  {
+   "scan_id": "NL-HaNA_1.04.02_1095_0922",
+   "document": "1629-le-febvre",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": true,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "goats": "om bocken te vangen ... van bocken ... 10: bocken levendigh",
+    "tortoises": "schiltpaddes",
+    "red_hen_or_dodo": "veltoenders, doddersen[?]",
+    "pigs": "verckens[?] (word after doddersen; reading uncertain)"
+   },
+   "notes": "Journal of the ship Nassau, January 1629 (entries 7, 12 and 16 January). Refreshment obtained on Mauritius listed: bocken, schiltpaddes, veltoenders, doddersen[?], verckens[?], palmyt, cocos nooten, fish. Pigs reading uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0704",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 25,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Docket/cover leaf, text rotated: 'Extract daghregister gehouden door den coopman Willem Bastinck[?] ... Mitsgaders extract daghregister ...', 'No 9'. Rest of leaf blank (show-through only)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0705",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 170,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "syn volck int bos begeerden te senden om vee te vangen"
+   },
+   "notes": "Opening of letter to the Gentlemen (Edele Gestrenge ...), folio 133; acknowledges letters of 2 Sept 1643 and 23 Feb; jacht Kleen Mauritius, Wesel/Welsinge, Commandeur Tasman. 'vee' = livestock (likely wild cattle/goats on the island)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0707",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 170,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "syn volck int bos begeerden te senden om vee te vangen"
+   },
+   "notes": "Same page as 0705 (folio 133, identical text); a second photograph of the same leaf, not a different page."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0708",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 280,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "game_general": "dat haer volck ... sonde jagen; wie heeft haer t'jagen verhindert",
+    "cattle": "10 a 12 man ... om vee te vangen; van quantiteyt vee gegeven hadde"
+   },
+   "notes": "Continuation of the letter (verso of f.133?): complaint about the Tasman crew hunting/catching livestock, the ship Bonaventura's lading."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0709",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 240,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "aldergande vis vee ende vlugen gedierte in groote menigte vanden storm wind doot gevonden",
+    "other_birds": "vlugen gedierte [flying creatures] in groote menigte ... doot gevonden"
+   },
+   "notes": "Folio 134: hurricane of 4-5 Feb, damage to houses and plantations; in the woods and on the beach fish, livestock and 'vliegend gedierte' found dead. other_birds based on 'vlugen gedierte' (= birds generally), reading slightly uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0710",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 260,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "tortoises": "inde rivier vande schildpadts-bay halen"
+   },
+   "notes": "Letter continued: jacht Cleen Mauritius damaged; schipper sent to fetch it in the river of the Schildpadts-bay (place name only); Van der Stel's salary and successor. Tortoise mention is a place name."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0713",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 270,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter continued, folio 136: English ship, fluit Berckhout at the north side, Commissaris Bievrwyck at island Diego Rodrigos, boat and crew left there to visit the island. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0714",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 250,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "tortoises": "vanden stierman dat inde schildpads bay maer voor een ancker ten ancker lagen"
+   },
+   "notes": "Letter continued (verso of f.136?): ship's anchors and cables; English president's request for militia; ebony from the slippery woods. Tortoise mention is the place name Schildpads bay only."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0716",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 260,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter continued: runaway (wegh geloopen) slaves, jacht Welsinge to Madagascar for slaves and rice. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0717",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter continued, folio 138: fluit Berckhout loaded with 1050 pieces of ebony, negro cloths, iron, slaves in chains, wish to be relieved. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0718",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 290,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter continued: people wish to be released, no rice for 5 months, slaves seek food in the woods; food 'met palmyt ... vis'. No category animals (fish only)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0719",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 230,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter continued, folio 139: Spanish wine and arrack, sugar, list of goods for Madagascar trade (rice, sipous), clothing for residents, medicines. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0721",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 280,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "hoe veel stucks vee de selfde genooten ... dat 116 stucks aen haer geaditioneerd ... aen boord gebragt"
+   },
+   "notes": "Letter continued, folio 140: ebony loading of Berckhout, smith Teunis Hendricksz, extracts from the day register showing how many head of 'vee' the jacht Heemskercke and fluit Zeehaen received (116 head)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0723",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 250,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "tortoises": "weder inde schildpads bay gevoerd"
+   },
+   "notes": "Letter continued, folio 141: goods taken from the fluit and carried back into the Schildpads bay (place name only); English ships to Surat; jacht Welsinge."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1155_0724",
+   "document": "1644-van-der-stel-voc1155-8150",
+   "legible": "yes",
+   "words": 110,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Close of the letter: voyage to Madagascar, salutation, dated 'Inde Houthackerij opt eyland Mauritius den 11en Juny Ao 1644', signed Adriaen vander Stel; docket 'No 5 Copie missive p. t fluyt Berckhout aen d'Ed. Heer Generael', endorsement 'Mauritius 1644'."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_3991_1056",
+   "document": "1657-voc-voc3991-170388",
+   "legible": "yes",
+   "words": 260,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter from a homeward ship (folio 131?): voyage from 23 April, latitude 33 deg 32 min, storms near Cabo de Aguilhas, decision to winter at the island Mauritius in the north-west harbour; storm of 21 May. No animal words found ('wilde baren' = waves)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_3991_1057",
+   "document": "1657-voc-voc3991-170388",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Same letter, folio 132: arrived in the harbour 2 July, sick crew (scurvy), no vegetables or tree fruit to be had; dated 'Uit schip 't Slot van Hoorningen [?], leggende geanckert inde noordwester haven van 't Eylandt Mauritius, den laesten July Ao 1657', signed J. Godwins[?], Claes Speelman, Abraham van Cleveste[i]n and others. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_3991_1058",
+   "document": "1657-voc-voc3991-170388",
+   "legible": "yes",
+   "words": 250,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "dat ons ... ter behoorlycker reede, 't vangen van vee, als andere behulpsaemheden niet qualick te stade quam"
+   },
+   "notes": "Letter (left-hand leaf, same document): meeting the Company's opperhoofd Abraham Evertsz on the island; English jacht 'den Olyftack' from Bantam; Persian and Bengal rice in the hold spoiled. 'vee' = livestock caught on the island."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0591",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "yes",
+   "words": 0,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Blank opening (two blank leaves, show-through only); a faded inverted docket line at the top edge is illegible. No text to read."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0592",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "partly",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "als seer weynig vee [wesen?] ofte omtrent de logie te syn; 't vee dat niet opgewassen verjaeght was; waer door 't vee omtrent de logie wederom ... begint aen te wassen ende hier ende daer met trouppen te vertoonen",
+    "game_general": "door al te veel jaghen omtrent de logie; door de separatie vande jacht; om vee te jaghen niet en hebben"
+   },
+   "notes": "Left leaf blank; right: report (small faded hand, top 4 lines water-damaged and largely illegible) on Mauritius: scarcity of 'vee' near the lodge caused by too much hunting, hunting moved to distant places (Croonenburgh?, near the great river, lemon trees), 'vee' now appearing again in troops; then ebony cutting by the Baas, length/thickness of logs, building a house at the lodge. 'vee' here is the hunted livestock/game near the lodge."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0593",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "partly",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "als seer weynig vee [wesen?] ofte omtrent de logie te syn; waer door 't vee omtrent de logie wederom ... begint aen te wassen ende hier ende daer met trouppen te vertoonen",
+    "game_general": "door al te veel jaghen omtrent de logie; om vee te jaghen niet en hebben"
+   },
+   "notes": "Same opening as 0592 (second photograph of the same leaves, identical text). Top of right leaf water-damaged."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0594",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "partly",
+   "words": 650,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "om 't selve door een waggen met beesten uyt te laten voeren; twee by de waegen ende een om de beesten te wachten",
+    "game_general": "met een pagger voor het wilde gedierte besloten"
+   },
+   "notes": "Two-page opening of the same report, top quarter of both leaves water-damaged. Left: carrying ebony from Croonenburgh to the lodge, building a storehouse 26 x 24 ft, cart road for ebony. Right: sawyers, wagons, gardens and plantations (trees, vines, potatoes, wheat), lemon-tree plot fenced with a pagger against 'het wilde gedierte', rats damaging crops. 'beesten' = draught animals drawing the wagons (species not stated); game_general rests on 'wilde gedierte' (wild animals) rather than 'wild/jagen', so a borderline case."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0595",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "partly",
+   "words": 650,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "game_general": "een huysie voor de jagers; sonder welcke al het werck door het wilde gedierte soude vruchteloos wesen",
+    "cattle": "een hoogh huysie voor menschen ende beesten, wanneer daer ploegende; waer de beesten (om daer te ploegen) door geleyt moeten worden; waer de beesten als vooren moeten doorgeleyt worden nae Croonenburgh"
+   },
+   "notes": "Next opening, tops water-damaged. Left: war rumours between the Dutch and French brought by an English ship, tobacco garden, list of works done this year (pagger 8 ft high round the lodge, house on the beach for ebony, houses at Croonenburgh). Right: house for the hunters ('jagers'), lemon-tree plot planted with potatoes and tobacco and fenced against wild animals, shelter for people and beasts when ploughing, footpaths for the beasts to the great river and Croonenburgh, palm trees. 'beesten' = draught/plough animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0596",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "partly",
+   "words": 700,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "game_general": "daer 't wild gedierte nae d'en regen [?] sich inde sonne schyn compt te baeckeren; een cleyn vaertuychjen om tot visschen ofte ... tot jagen gebruyckt te worden"
+   },
+   "notes": "Next opening, tops lightly water-damaged. Left: fear of attack, Company property on the island, a large cellar-pit 12 x 12 x 21 ft for ebony, tools (plough, harrow, two carts, wagons), small vessel for fishing or 'jagen'; description of the island ('seer wilt ende woest' = landscape, not counted), wild animals basking in the sun in clearings. Right: the 'groote limoens booms vlacte' (lemons, citrons, oranges, apples, figs?), palm trees, Croonenburgh, things growing wild on the island (tobacco, watermelons), rats overrunning the island, vines, hurricanes. 'tot jagen' could mean hunting or chasing; reading uncertain. Rats are not a category."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0597",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "partly",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "Verckens syn in groote abundantie te becommen",
+    "cattle": "Koebeesten [?] syn in redelycke quantiteyt",
+    "game_general": "verschoont is van t jagen, om de beesten aldaer niet schouw te maecken"
+   },
+   "notes": "Two-page opening of a letter/report on Mauritius (Smient): pigs, cattle, patatten, ebony, cocos/clappus trees, bays and harbours, ambergris; 'Extraordinary voorvallen' with French ship. Water staining top of left page. 'jagen' refers to hunting the cattle (beesten) on the plain, not game in general; cattle word reading slightly uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4005_0598",
+   "document": "1669-smient-voc4005-171032",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Continuation of the same letter: French ship, English ships (Unicorn/Eenhoorn), runaway blacks in the woods, signed Smient. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0851",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 230,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "game_general": "de Chialoup de Jager om de oost, om aen de vaste wal te jagen",
+    "cattle": "met 26 stux soo levent als doot vee retour"
+   },
+   "notes": "Opening of journal/day register kept by onderkoopman George Fredrich Wreede, Mauritius, 14-19 Dec 1671 (left page blank). 'de Jager' is also the name of the chaloup."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0852",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 520,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "5 Jan: ad idem, vangen een harte beest",
+    "cattle": "14 stux cleyn [?] vee wederom quam retourneren; 6 Jan: brengende 20 stux soo doot als levent vee",
+    "game_general": "sont de Jager om de west [?] uyt jagen; langs de vaste wal te jagen; int jagen"
+   },
+   "notes": "Day register Mauritius 20-31 Dec 1671 and 1-7 Jan 1672. 'cleyn vee' is small livestock (not necessarily cattle). 'de Jager' is also the chaloup's name."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0853",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "tortoises": "5 man gelaten, om Schiltpadt [?] ... te soecken",
+    "cattle": "brengende 14 stux vee; quam de Jager met 26 stux soo levent als doot vee",
+    "game_general": "om de west uyt jagen (15 and 23 Jan)"
+   },
+   "notes": "Day register Mauritius 10-25 Jan 1672. Word after 'Schiltpadt' not read."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0854",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "tortoises": "als int Schiltpadt [?] ... soucken (31 Jan)",
+    "game_general": "sont de Chialoup de Jager om de west uyt jagen (4 Feb)"
+   },
+   "notes": "Day register Mauritius 26 Jan - 4 Feb 1672. Also: 3 Feb 's'naghts kreegh een oy 3 jonge lammeren' (sheep, not a listed category); 'de Jagers' with Chialoup de Vrede. Word after 'Schiltpadt' not read."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0855",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "goats": "quam de Jager met 21 stux levent en 5 doode bocken en geyten; 2 jonge bockties tot clapaders gemaeckt",
+    "cattle": "medebrengende 29 stux cleyn vee, waer van 8 doode",
+    "game_general": "sont de Chialoup de Jager om de west uyt jagen (13 Feb)"
+   },
+   "notes": "Day register Mauritius 5-21 Feb 1672 (planting of grain, potatoes, ambergris searches). Also 'twee ramlammeren' (sheep) castrated, 17 Feb. 'cleyn vee' = small livestock, probably the goats."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0856",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 520,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "waren uyt jagen vingen een hartebeest (24 Feb); vingen een harte beest, met een varcken (29 Feb)",
+    "pigs": "vingen een varcken (27 Feb); met een varcken (29 Feb)",
+    "tortoises": "en Schiltpadden eylandt aen te doen (place name)",
+    "cattle": "5 stux cleyn vee (24 Feb); vingen 3 stux cleyn vee (26 Feb); met 4 werckbeesten [?]",
+    "game_general": "waren uyt jagen (24, 26, 27, 29 Feb)"
+   },
+   "notes": "Day register Mauritius 22-29 Feb 1672; right page begins the register kept by assistant Pieter Walrandt from 26 Feb 1672 after Wreede's departure. Tortoise mention is only the place name Schiltpadden eylandt. Also 'eenige Zeekoyen te schieten' (sea cows, 26 Feb; not cattle) and 'Morrey en Morryvisch' (fish). 'cleyn vee' = small livestock; 'werckbeesten' reading uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0857",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "de Smitte in het varkens schoot te brengen (2 Mar); uyt jagen vingen een Varcken (3 Mar)",
+    "cattle": "want het vee door dit alhier continu jagen seer schouw en weynigh is",
+    "game_general": "uyt jagen (3 Mar); continu jagen seer schouw"
+   },
+   "notes": "Day register Mauritius 1-5 Mar 1672: loss of the chaloup de Vrede with Wreede and others (list of drowned), shortage of food. 'varkens schoot' = pig shed used as smithy."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0858",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "game_general": "waren uyt jagen doch vingen niets (7 Mar); waren uyt jagen (8 Mar)"
+   },
+   "notes": "Left page: heading of a new journal kept by the provisional opperhoofd (name not read) from 5 Mar 1672; entries 5-9 Mar 1672 (chests of the drowned, timber cutting, a quarrel). Unclear word 'Pluime' (feathers?) in list of goods in chests, not marked."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0859",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 580,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "de hier geworpene ... Varckens der selver onder de voet te schieten (20 Mar); drie jonge Varckens onder de voet te schieten (21 Mar)",
+    "cattle": "vingen twee stx cleyn vee; vingen 3 stx cleyn vee; het beestestal (20 Mar)",
+    "game_general": "waren uyt jagen (10, 14, 18 Mar); niet konden jagen (20 Mar)"
+   },
+   "notes": "Day register Mauritius 10-23 Mar 1672 (storm damage, new boat built). 'cleyn vee' = small livestock; 'beestestal' = animal stall."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0860",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "vingen drie varckens (29 Mar); een varcken met een geytien gevangen (4 Apr); vingen een Varcken, met een bock (5 Apr)",
+    "goats": "een geytien (4 Apr); met een bock (5 Apr); vingen een bock (6 Apr)",
+    "cattle": "vingen 3 stux cleyn vee (25, 26, 31 Mar); vingen 4 stx vee (2 Apr); 10 stx vee (7 Apr)",
+    "game_general": "waren uyt jagen (passim); met de honden ... vant bos te jagen (7 Apr)"
+   },
+   "notes": "Day register Mauritius 24 Mar - 9 Apr 1672. 'cleyn vee' = small livestock."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0861",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 600,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "vingen een harte beest (19 Apr); uyt jagen vingen een harte beest (23 Apr)",
+    "pigs": "of van de wilde Varckens verslonden was (11 Apr)",
+    "cattle": "vingen 2 stx cleyn vee (10 Apr); vingen 2 stx vee (11 Apr); met 7 stx cleyn vee (13 Apr); vingen 4 stux cleyn vee (16 Apr)",
+    "game_general": "waren uyt jagen (passim)"
+   },
+   "notes": "Day register Mauritius 10-23 Apr 1672: a missing vrijburger feared drowned or eaten by wild pigs; ebony cutting. 'van harten leet' (22 Apr) is an idiom, not deer."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0862",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "een jonge Hartebeestien levendigh gevangen (26 Apr); een cleyn en een groot Hartebeest met een Varcken (27 Apr); een jonck eerst geworpen Hartebeestien gevangen (28 Apr)",
+    "pigs": "een groot Hartebeest met een Varcken (27 Apr)",
+    "cattle": "jagen te water, an de West, vingen 4 stx vee (30 Apr)",
+    "game_general": "waren uyt jagen (26, 27 Apr); jagen te water (30 Apr)"
+   },
+   "notes": "Day register Mauritius 24-30 Apr 1672 (left) and an entry 'ultimo' with a dispute with the stierman (right). Deer fawns kept alive and fed sweet milk. Animal word in 'vingen 2 joodies [?]' (26 Apr) not read."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0863",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 380,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "waren uyt jagen geweest, en een harte beest gevangen (4 May)",
+    "cattle": "noch geen vee gesien en hadden (4 May); vingen 12 stx vee, waervan 5 levent (6 May)",
+    "game_general": "na de droge rivier uyt jagen; de jagers met de honden; uyt jagen doch vingen niets (5 May)"
+   },
+   "notes": "Day register Mauritius 1-6 May 1672 (left page only; right page blank). Also 'onse jonge hengst doot geslagen' (horse, not a listed category)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0864",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "doch vingen maer een varcken (8 May)",
+    "goats": "vingen maer eenen bock (11 May)",
+    "cattle": "vingen ses stux cleyn vee (12 May)",
+    "game_general": "nae de Clappus eylanden jaegeden (8 May); om de west uyt jagen (11 May); waren uyt jagen (12 May)"
+   },
+   "notes": "Day register Mauritius 7-12 May 1672 (fol. 739, right; left page blank). A strip of a later leaf (14 Sept 1672) lies over the top of the page; no animal words there."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0865",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 640,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "met de honden uyt jagen vingen twee varckens; vingen daer oock een varcken twelck door den stierman gisteren den hals afgesneden (16 May)",
+    "cattle": "quam de Chialoup met 7 stx cleyn vee (14 May); sonder eenigh vee (15 May); t'vee twelck hier seer schaers (16 May); vingen 4 stux cleyn vee (17 May); een half jarigh bulcalf gevangen (19 May); het onlangs gevangen bulcalf (21 May)",
+    "game_general": "om de west uyt jagen (14 May); met de honden uyt jagen (16 May); waren uyt jagen (17 May)"
+   },
+   "notes": "Day register Mauritius 13-21 May 1672 (fol. 740); strip of 14 Sept 1672 leaf again overlies the top. Also sheep: 'een ooy twee moeder lammeren' (13 May), 'laetst geworpen lammeren' (17 May), 'soo tam als een van onse schapen' (19 May)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0866",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "vingen 6 stx cleyn vee en een paer [?] of slecht hartebeest (23 May); drij kloecke hartebeesten gevangen (27 May)",
+    "pigs": "alwaer twee Varckens door de honden liet vangen (26 May)",
+    "cattle": "vingen 6 stx cleyn vee (23 May)",
+    "game_general": "de jagers met de honden ... jaeghden voorts langs de wal (23 May)"
+   },
+   "notes": "Day register Mauritius 22-28 May 1672 (fol. 741); strip of 14 Sept 1672 leaf overlies the top. Search for wreck of chaloup de Vrede; three men sent to visit the island."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0867",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 640,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "vingen een groot en een kleyn Hartebeest (2 Jun); als een kleyn Hartebeestien (4 Jun); jaghden een harte beest int water (7 Jun); vingen een cloeck hartebeest (9 Jun)",
+    "goats": "een joodie [?] of een kleyn bockien [?] (4 Jun)",
+    "cattle": "quam sonder vee (29 May); sonder eenigh vee thuys quamen (6 Jun); vingen 3 stx cleyn vee (8 Jun); noch 2 werck beesten ... voor 4 beesten (10 Jun)",
+    "game_general": "waren uyt jagen (passim); een van de beste jaghhonden afgestorven (3 Jun); met de honden uyt jagen (4 Jun)"
+   },
+   "notes": "Day register Mauritius 29 May - 10 Jun 1672 (fol. 742); strip of 14 Sept 1672 leaf overlies top. Also 'een ooy' died (2 Jun; sheep) and 'groote menighte vande rotten' eating crops (10 Jun). 'werck beesten' = draught animals. Reading 'bockien' uncertain; 'joodie' unidentified."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0868",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 680,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "vingen een kloeck vett hartebeest (11 Jun); vingen een vett hartebeest (14, 19 Jun); een jonck hartebeest (17 Jun); een slecht hartebeest (18 Jun)",
+    "pigs": "een Varcken den hals afgesneden ... in plaets van het varcken (19 Jun)",
+    "cattle": "een jock voor de treckbeesten (11 Jun); de twee treckbeesten (12 Jun); met de treckbeesten (14 Jun)",
+    "game_general": "waren uyt jagen (passim); in jagen (14 Jun)"
+   },
+   "notes": "Day register Mauritius 11-19 Jun 1672 (fol. 743); strip of 14 Sept 1672 leaf overlies top. 'treckbeesten' = draught animals (yoked), presumably cattle."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0869",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 660,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "vingen een jonck Hartebeestien met een bock (21 Jun); vingen een hartebeest (27 Jun); een groot en twee kleyne harte beesten (29 Jun); vingen twee hartebeesten (30 Jun)",
+    "goats": "met een bock (21 Jun)",
+    "other_birds": "welck meest by de rotten en vogels opgegeten (20 Jun, beans)",
+    "cattle": "een levent jonck Coebeest twelck den 20 deser in Noortwester door de jagers ... gevangen (24 Jun); vingen 2 stx cleyn vee (23 Jun); twee stx cleyn vee (30 Jun)",
+    "game_general": "waren uyt jagen (passim); gingen uyt jagen (22 Jun)"
+   },
+   "notes": "Day register Mauritius 20-30 Jun 1672 (fol. 744); strip of 14 Sept 1672 leaf overlies top. 'vogels' = birds eating planted beans, unspecified."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0870",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 640,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "een halve aem van t hartebeeste vleys (1 Jul); vingen 2 hartebeesten (4 Jul); een partij hartebeeste vleys (5 Jul); vingen 4 hartebeesten te water (7 Jul); een vett hartebeest gevangen (8 Jul)",
+    "other_birds": "het hoeker de Goutvinck (ship name only, 8 Jul)",
+    "game_general": "waren uyt jagen (passim); gingen ... uyt jagen (6, 8 Jul)"
+   },
+   "notes": "Day register Mauritius 1-9 Jul 1672 (fol. 745); strip of 14 Sept 1672 leaf overlies top. Arrival of the hooker de Goutvinck; the bird word occurs only as a ship name."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0871",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Fol. 746: sworn attestation by survivors on the loss of the chaloup de Vrede at the Cronenburger gat on 29 Feb 1672, with list of those aboard; left page blank (show-through). Strip of 14 Sept 1672 leaf overlies top. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0872",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Fol. 747: continuation of the attestation on the wreck of the chaloup de Vrede, with list of the drowned (Wreede and others). Strip of 14 Sept 1672 leaf overlies top. No animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0873",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "Uyt Hartebeest waer mede met zons ondergank (place or vessel name, not the animal itself)",
+    "game_general": "arbeyders waren uyt jagen, dogh en deden niet"
+   },
+   "notes": "Opening of journal kept by Pieter Phillips Coolsman, begun 10 July 1672 (not 1671), entries 10-12 July 1672; left page mostly a closing note of previous register. Top-right strip shows an overlapping later leaf (Sept 1672, Woensdagh 14). 'Hartebeest' appears to be a place/vessel name (uyt Hartebeest), noted under deer as place-name case."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0874",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 650,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "Hartebeest thuys braghten; ooch en hartebeest door de honden gedoot",
+    "game_general": "waren uyt jagen en vangen niet; twee mannen op de Jagt gesonden",
+    "cattle": "goede quantiteyt Cleyn vee te bekomen was; des Melckboer[?] inde beeste stal"
+   },
+   "notes": "Day register 12-17 July 1672 (fols. 748v-749). Also overlapping Sept 1672 leaf strip at top. 'Cleyn vee' = small livestock (species not named; likely feral goats), counted under cattle/livestock. 'beeste stal' = cattle shed; preceding word possibly melckboer, uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0875",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 700,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "vinck een jonck harteb: met 2 bocken; hebben een Zee Koey met een jonck harteb: bekomen; vangen een harteb:",
+    "goats": "vinck een jonck harteb: met 2 bocken",
+    "cattle": "om eenigh vee te bekomen ... met 8 stx Cleyn vee; bragt ooch 4 stx Cleyn vee",
+    "game_general": "een man op de jagt gaende; des Vaartschepes volck uyt jagen siende"
+   },
+   "notes": "Day register 17-24 July 1672 (fols. 749v-750). 'Zee Koey' (sea cow, i.e. dugong) recorded 21 July - not marked as cattle. 'Cleyn vee' = small livestock, counted under cattle/livestock. 'bocken' could mean he-goats (reading fairly clear). 'thuinder en melckboer' (dairyman) also mentioned."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0876",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 720,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "braghten een jonck hartebeestien; waren uyt jagen, vangen een Hartebeest (25 and 29 July)",
+    "goats": "en een bockel[t]uyn[?] (word beginning 'bock-', reading uncertain)",
+    "cattle": "Mannen int bos uyt jagen op Cleyn vee",
+    "game_general": "twee man uyt jagen sijnde; waren uyt jagen; mannen int bos uyt jagen"
+   },
+   "notes": "Day register 24-30 July 1672 (fols. 750v-751). Goat reading uncertain: word after 'hartebeestien en een' begins 'bock-'. 'Cleyn vee' = small livestock, counted under cattle/livestock. 'bockweyt' (buckwheat) not counted."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0877",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 720,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "uyt jagen vangen een hartebeest (4 Aug); uyt jagen vangen een Hartebeest (5 Aug)",
+    "cattle": "int bos jagen op Cleyn vee, ende vingen 14 stx: soo levent als doot; braghten 8 stx Cleyn vee",
+    "game_general": "int bos jagen op Cleyn vee; uyt jagen vangen"
+   },
+   "notes": "Day register 30 July-6 Aug 1672 (fols. 751v-752). 'Cleyn vee' = small livestock (species not named), counted under cattle/livestock. Negroes searching for the 'Bottelier' with dogs on 6 Aug."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0878",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 760,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Day register 6-13 Aug 1672 (fols. 752v-753). No animal mentions found; fishery (visscherij) and a 'paggertien' (enclosure) that had fallen over ('omver gevallen', reading somewhat uncertain) are mentioned."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0879",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 780,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "goats": "oock een jonck geytjen levendigh; bragt 9 stx levende bocken",
+    "deer": "had ooch een hartebeestien ... gevangen",
+    "cattle": "een stuck Cleyn vee doot; om eenigh Cleyn vee te bekomen; met een jonck Mager[?] bulletien gevangen"
+   },
+   "notes": "Day register 13-19 Aug 1672 (fols. 753v-754). 'Cleyn vee' = small livestock; 'bulletien' (young bull?) reading uncertain, preceding word unclear. No explicit jagen on this page."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0880",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 780,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "is hier een Hartebeest by de logie int water gevangen",
+    "other_birds": "het schapen en hoender hock t geene seer ontramponeert was",
+    "cattle": "de bottelier uyt jagen sijnde heeft 2 stx Cleyn vee bekomen",
+    "game_general": "de bottelier uyt jagen sijnde"
+   },
+   "notes": "Day register 19-24 Aug 1672 (fols. 754v-755). A sheep and hen coop ('schapen en hoender hock') is mentioned; sheep have no category here. 'Cleyn vee' = small livestock."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0881",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 800,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "goats": "heden een levende geyt gevangen",
+    "deer": "vangen heden van des morgens een hartebeest; vangen dicht by de logie van des morgens een harbeest",
+    "other_birds": "lattijen decken aen t schapen en hoender hock; de bladeren op het schapen en hoender hock genaeyt",
+    "cattle": "bevrijt van het vee; tot Conservatie ende verbeteringe vant vee"
+   },
+   "notes": "Day register 24-30 Aug 1672 (fols. 755v-756). 'vee' here = livestock kept in enclosures (paggeren) at the great lemon-tree plain. Fish ('van haey'?) caught near the beach not counted. Sheep and hen coop mentioned."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0882",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 800,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "een hartebeestien gevangen; 2 man uyt jagen vangen een Hartebeest; waren wederom uyt jagen vangen een Hartebeest",
+    "game_general": "sont 2 man uyt jagen; waren wederom uyt jagen"
+   },
+   "notes": "Day register 30 Aug-6 Sept 1672 (fols. 756v-757). Lookouts sent to the mountains to watch for ships."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0883",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 820,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "2 man op de jagt, kregen een jonck Hartebeest; uyt jagen vangen twee hartebeestjes",
+    "cattle": "aldaer eene Coebeest met het Calf levent hadden gevangen; het Coebeest ende Calf alhier te brengen; ooch de trek beesten te sparen; Cleyn vee",
+    "tortoises": "tot het opsoecken van schiltpadden ... om ons van het selve te provianderen; landtoght te doen op schiltpadden",
+    "game_general": "gesonden 2 man op de jagt; gingen uyt jagen vangen twee stux Cleyn vee"
+   },
+   "notes": "Day register 6-11 Sept 1672 (fols. 757v-758). Caterpillars (rupsen) and rats damaging garden. A cow with calf captured alive at Noordwijk; men sent overland to search for tortoises (schiltpadden) for provisions."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0884",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 800,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "tortoises": "3 te voeten, tot het soecken van schiltpadden",
+    "deer": "waren twee man uyt jagen vangen een hartebeest (13 Sept); uyt jagen vangen een hartebeest (15 Sept)",
+    "cattle": "de pagger die ick daer hadde ... maken voor in bruck[?] van die wilde beesten",
+    "game_general": "waren twee man uyt jagen; uyt jagen vangen"
+   },
+   "notes": "Day register 11-17 Sept 1672 (fols. 758v-759). A ewe 'bragt van de nacht twee jonge ramlammeren voort' (sheep; no category). 'wilde beesten' to be kept in a pagger (enclosure) at Noordwijk - probably wild cattle, wording uncertain. A strip of an underlying leaf at bottom right shows '...wijse wilde C[?]... zijn, so waren wij genoodsaakt' - not counted (different document fragment, word unclear)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0885",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 780,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "deer": "is hier een Hartebeest gevonden die in een ijser[?] houte stomp geloopen was",
+    "cattle": "braghten ooch mede 4 stx vee; bragt ooch mede 2 stux levent vee"
+   },
+   "notes": "Day register 17-22 Sept 1672 (fols. 759v-760). Also mentions Pieter van Heldom, melckboer; horses (paarden) that had gone wild ('wilt waren geworden') recaptured; ewe produced two ram lambs ('twee jonge Ramlammeren'). Bottom-left/bottom-right strips repeat the previous leaf (fol. 759) and an underlying fragment ('wilde C...'), not counted. Horses and sheep have no category."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0886",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 850,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "waren uyt jagen, braghten 5 stx Cleyn vee; uyt jagen vangen 3 stx Cleyn vee",
+    "tortoises": "bragt met de Chialoup mede een half aam schiltpat smeer[?] t geene de lantgangers daer op uytgaende hadden bekomen",
+    "game_general": "waren uyt jagen; uyt jagen vangen 3 stx Cleyn vee",
+    "deer": "waren twee man uyt jagen vangen een hartebeest (in strip of underlying leaf fol. 758v at bottom left)"
+   },
+   "notes": "Day register 22-26 Sept 1672 (fols. 760v-761). Footprints of shod people seen near Zeylmakers hol; fear of enemy landing. 'Cleyn vee' = small livestock. Deer mention only in the visible strip of the earlier leaf (fol. 758v, already on scan 0884) beneath this opening. 'schiltpat' followed by a word read as smeer (fat), uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0887",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 800,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "braghten ... mede ooch [?] stux doot Cleyn vee; een man met de Honden om te bekomen eenigh vee voor onse nootdruft; drie stx Cleyn vee bekomen",
+    "deer": "twee man op de jagt sijnde hadden een hartebeest met drie stx Cleyn vee bekomen; een man op de jagt vangh een Hartebeest",
+    "game_general": "twee man op de jagt sijnde; een man op de jagt"
+   },
+   "notes": "Day register 26 Sept-4 Oct 1672 (fols. 761v-762). 'Cleyn vee' = small livestock. Bottom strips again show the underlying leaf (fol. 758v) with 'uyt jagen vangen een hartebeest'."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0888",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 780,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "en Hartebeest gevangen (5 Oct); heden een Hartebeest gevangen (6 Oct); heden een Hartebeest met den bo[?]ch gevangen (7 Oct)",
+    "game_general": "waren twee man uyt jagen vangen een hartebeest (only in the strip of underlying leaf fol. 758v)"
+   },
+   "notes": "Day register 4-8 Oct 1672 (fols. 762v-763). On 7 Oct the word after 'Hartebeest met den' is unclear (possibly 'hond', i.e. caught with the dog, or 'bock'); goats not marked. Game_general only from the bottom strip of the earlier leaf (fol. 758v); 'Hartebeest gevangen' entries on the main leaves."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0889",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 700,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "om de trekbeesten en hunden[?] te sparen; 2 stuck Cleyn vee",
+    "deer": "heden 2 jonge hartebeestiens gevangen; uyt jagen vangen 2 hartebeesten en 2 stuck Cleyn vee",
+    "game_general": "uyt jagen vangen 2 hartebeesten"
+   },
+   "notes": "Day register 8-12 Oct 1672 (fols. 763v-764). 'trekbeesten' = draught animals (oxen). 'Cleyn vee' = small livestock. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0890",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 750,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "een Hartebeest gevangen; 3 man uyt jagen vangen een Hartebeest met twee stux Cleyn vee",
+    "cattle": "selve te conserveren voor t vee; twee stux Cleyn vee gevangen; met twee stux Cleyn vee",
+    "game_general": "3 man uyt jagen vangen; 3 man waren met de honden uyt [jagen, continued]"
+   },
+   "notes": "Day register 12-17 Oct 1672 (fols. 764v-765). 'Cleyn vee' = small livestock. 'Jan de Cleyn' is a personal name, not counted. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0891",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 720,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "braghten 3 jonge hartebeestiens met 3 stx Cleyn vee; uyt jagen vangen een hartebeest",
+    "cattle": "om te bekomen eenigh vee tot onse subsistentie; 3 stx Cleyn vee; tot sekeringe vant vee aen het ompaggeren; uyt jagen bekomen 3 stx Cleyn vee",
+    "game_general": "uyt jagen vangen een hartebeest; uyt jagen bekomen 3 stx Cleyn vee"
+   },
+   "notes": "Day register 17-20 Oct 1672 (fols. 765v-766). Dried fish (5000 stx) brought from the first bay, not counted. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0892",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 680,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "uyt jagen vangen 3 stx Cleyn vee; een stx Cleyn vee; om aldaer te jagen op Cleyn vee tot onse nootdruft",
+    "deer": "vangen een jonck hartebeestien en een stx Cleyn vee",
+    "game_general": "uyt jagen vangen; waren uyt jagen; met de honden, om aldaer te jagen op Cleyn vee"
+   },
+   "notes": "Day register 21-25 Oct 1672 (fols. 766v-767). 'Cleyn vee' = small livestock. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0893",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 680,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "braghten ooch mede 6 stx Cleyn vee",
+    "deer": "uyt jagen vangen twee Harbeesten",
+    "game_general": "uyt jagen vangen twee Harbeesten"
+   },
+   "notes": "Day register 25-28 Oct 1672 (fols. 767v-768). Buckwheat ('boeckweyt') sowing not counted. 'Cleyn vee' = small livestock. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0894",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 720,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "uyt jagen vangen een hartebeest (29 Oct); uyt jagen vangen twee jonge hartebeestiens (31 Oct); 2 cleyne jonge hartebeestiens (1 Nov); uyt jagen vangen een hartebeest (2 Nov); twee jonge hartebeestiens (4 Nov)",
+    "cattle": "uyt jagen vangen 2 stx Cleyn vee (3 Nov)",
+    "game_general": "uyt jagen vangen (repeated daily)"
+   },
+   "notes": "Day register 29 Oct-4 Nov 1672 (fols. 768v-769). 'Cuyl op Cuyl' refers to ebony stacked in pits, not birds. 'Cleyn vee' = small livestock. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0895",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 720,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "uyt jagen vangen een Hartebeest (5 Nov)",
+    "cattle": "den voerman is met de treck ossen en drij man tot sijne hulpe daer mede getrocken",
+    "game_general": "uyt jagen vangen een Hartebeest"
+   },
+   "notes": "Day register 5-7 Nov 1672 (fols. 769v-770), including the commander's overland journey and ambergris finds. Draught oxen (treck ossen) used to haul the boat. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0896",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 650,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "uyt jagen vangen een Hartebeest (7, 8 and 9 Nov)",
+    "game_general": "uyt jagen vangen een Hartebeest"
+   },
+   "notes": "Day register 7-11 Nov 1672 (fols. 770v-771). On 10 Nov 'heden een jo[?]dien gevangen' - animal word unclear (perhaps a diminutive for a young animal); no category assigned. Bottom strips again show the earlier leaf (fol. 758v)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0897",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 190,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "waren tien man uyt jagen, vingen een hartebeest (bottom strip of the underlying register page, Woensdag 14de follows)",
+    "game_general": "waren tien man uyt jagen"
+   },
+   "notes": "Spread. Left: inserted sheet headed 'Int Comptoir Mauritius ao 1672', Saturday entry about men going to de groote rivier, Cappen/visiting the strands; no animals. Right page blank. The deer/hunting line is on the partly covered page beneath the insert (visible bottom strip, 4 lines), not on the inserted sheet; if only the inserted sheet counts, all false."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4008_0898",
+   "document": "1671-mauritius-day-register-voc4008",
+   "legible": "yes",
+   "words": 75,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "waren tien man uyt jagen, vingen een hartebeest (same underlying strip as scan 0897, bottom left)",
+    "game_general": "uyt jagen"
+   },
+   "notes": "Spread. Right page is a title page: 'Extract Journael gehouden by den schipper van 't fluytschip Marken[?] op de voyagie na Cabo de Boa Esperance over de eylanden ... St Thome, Anabon, Ascension &ca in den jare 1672' (foliated 772). Left page blank. Deer/hunting only on the same covered register strip visible in 0897; the titled page itself has no animals. Not the day register proper."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0892",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": true,
+    "pigs": true,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "een ongeloofflijck getal hartebeesten[?], bocken, geyten &ca op 't lant (right p. 766); nergens nae soo veel als bocken, harten en geyten (right p. 766)",
+    "pigs": "de groote menighte verckens vinden (right p. 766)",
+    "goats": "bocken, geyten; bockjens off geytjens (right p. 766)",
+    "cattle": "Onse troup bestaet jegenwoordigh omtrent hondert[?] stucx, jongh en out, daer onder veertigh koeyen ... schoone trekossen (left); om wilde beesten te krygen (left); bij 't vee gestaen (right)",
+    "game_general": "met jaeghonden moeylijck te krygen; de jaght op een geheel andere maniere (right); om wilde beesten te krygen moet kraght van volck uytgaen (left)"
+   },
+   "notes": "Spread of a letter/report on Mauritius under Gov. Goske: left page on salted/smoked meat, butter and the cattle herd; right page (fol. 766, with a fold of fol. 767 visible above) on taming captured wild cattle, deer/goats/pigs, hunting with dogs. Both pages counted; all mentions appear on the two main pages. 'hartebeesten' reading slightly uncertain (could be 'handbeesten')."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0893",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": true,
+    "geese": true,
+    "teal_ducks": true,
+    "red_hen_or_dodo": false,
+    "doves": true,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "en de verckens daer onder vindende (left, top)",
+    "tortoises": "Van schiltpadden[?], seer vet en smakelijck, krioelt den oever van de see, en comen jaarlycx op 't lant om hun eyeren te leggen (left, bottom)",
+    "geese": "soo van gansen[?], eynden, tortelduyven (left)",
+    "teal_ducks": "eynden[?] (left, in list of gevogelte)",
+    "doves": "torte[l]duyven (left)",
+    "other_birds": "uytermaaten veel gevogelte ... spreeuwen[?], bos mossen &a (left); birds damaging sown grain",
+    "cattle": "onder 't genoemde vee gevonden (left, top)",
+    "game_general": "d'honden welcke dagelycx met de jaegers uytgaen ... dickwils de jaght daer door bederven (left, top)"
+   },
+   "notes": "Spread, continuation of the same Mauritius report. Left page: hunting dogs spoiling the hunt, abundance of birds harming crops, turtles coming ashore to lay eggs (also fish, gesouten/gedrooghde visschen), vegetables. Right page fol. 767 plus a lower sheet: arrack/palm wine, sugar, slaves; no animals. Line with dogs reads 'sullen naer geen ander dan naer 't heert[?] loopen' - possibly 'hert' (deer) or 'heerd' (herd); too uncertain, deer left false. Spelling of 'gansen' and 'eynden' read with some uncertainty."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0894",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": true,
+    "geese": true,
+    "teal_ducks": true,
+    "red_hen_or_dodo": false,
+    "doves": true,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "en de verckens daer onder vindende (left, top)",
+    "tortoises": "Van schiltpadden[?], seer vet en smakelijck, krioelt den oever van de see, en comen jaarlycx op 't lant om hun eyeren te leggen (left, bottom)",
+    "geese": "soo van gansen[?], eynden, tortelduyven (left)",
+    "teal_ducks": "eynden[?] (left, in list of gevogelte)",
+    "doves": "torte[l]duyven (left)",
+    "other_birds": "uytermaaten veel gevogelte ... spreeuwen[?], bos mossen &a (left); birds damaging sown grain",
+    "cattle": "onder 't genoemde vee gevonden (left, top)",
+    "game_general": "d'honden welcke dagelycx met de jaegers uytgaen ... dickwils de jaght daer door bederven (left, top)"
+   },
+   "notes": "Same opening as scan 0893 (re-photographed; identical text and layout, checked left-page middle crop). Spread, continuation of the same Mauritius report. Left page: hunting dogs spoiling the hunt, abundance of birds harming crops, turtles coming ashore to lay eggs (also fish, gesouten/gedrooghde visschen), vegetables. Right page fol. 767 plus a lower sheet: arrack/palm wine, sugar, slaves; no animals. Line with dogs reads 'sullen naer geen ander dan naer 't heert[?] loopen' - possibly 'hert' (deer) or 'heerd' (herd); too uncertain, deer left false. Spelling of 'gansen' and 'eynden' read with some uncertainty."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0895",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": true,
+    "goats": false,
+    "tortoises": true,
+    "geese": true,
+    "teal_ducks": true,
+    "red_hen_or_dodo": false,
+    "doves": true,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "pigs": "en de verckens daer onder vindende (left, top)",
+    "tortoises": "Van schiltpadden[?], seer vet en smakelijck, krioelt den oever van de see, en comen jaarlycx op 't lant om hun eyeren te leggen (left, bottom)",
+    "geese": "soo van gansen[?], eynden, tortelduyven (left)",
+    "teal_ducks": "eynden[?] (left, in list of gevogelte)",
+    "doves": "torte[l]duyven (left)",
+    "other_birds": "uytermaaten veel gevogelte ... spreeuwen[?], bos mossen &a (left); birds damaging sown grain",
+    "cattle": "onder 't genoemde vee gevonden (left, top)",
+    "game_general": "d'honden welcke dagelycx met de jaegers uytgaen ... dickwils de jaght daer door bederven (left, top)"
+   },
+   "notes": "Same opening as scans 0893/0894 (re-photographed; identical text and layout on full-page comparison). Spread, continuation of the same Mauritius report. Left page: hunting dogs spoiling the hunt, abundance of birds harming crops, turtles coming ashore to lay eggs (also fish, gesouten/gedrooghde visschen), vegetables. Right page fol. 767 plus a lower sheet: arrack/palm wine, sugar, slaves; no animals. Line with dogs reads 'sullen naer geen ander dan naer 't heert[?] loopen' - possibly 'hert' (deer) or 'heerd' (herd); too uncertain, deer left false. Spelling of 'gansen' and 'eynden' read with some uncertainty."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0896",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "goats": "sullende eenige tamme geyten en bocken tot voortteelinge op deselve setten (right, fol. 768); bij hondert[?] bocken en schiltpadden (right)",
+    "tortoises": "bocken en schiltpadden aldaer den haes[?] afsnijden, en verrotten, uyt imaginatie dat deselve amber op aten (right, fol. 768, on Ambergrys eylant)"
+   },
+   "notes": "Spread. Left page: ebony and timber, palmetto, wheat/crops harmed; 'Ratten doende seer veel quaat'; 'Rupsen' (caterpillars). Right page fol. 768: sprinckhanen[?] (locusts), climate, nearby islands, ambergris island where goats and turtles were killed. Lower strip repeats text from scan 0893 (no target animals)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0899",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread. Left page: buildings, timber, proposals; opens 'tot proye van rotten' (rats). Right fol. 771 (with fold of fol. 775 above): timber work, ship Wiltenburgh from Batavia arriving 29 August, provisions, slaves from Madagascar (100 a 150 slaven), Cape. Lower strips repeat text seen in 0893. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0900",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread. Left page (with fold of the previous left page above, incl. 'tot proye van rotten'): Madagascar voyage for slaves, reals of eight, an Englishman, Batavia. Right fol. 772 (fold of fol. 775 above): seeds and plants from Batavia, sugar canes, '100 pont suycker', seeds of rice, coriander, mustard, kers. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0901",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 600,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread. Left page: crops (cotton, tobacco), island timber, ship-building, ships Tidena and Wiltenburgh; fold of preceding page above ('tot proye van rotten'). Right fol. 773 (fold of 775 above): timber, ebony felling, black stone; ebony 1200 a 1400 [pieces]. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0902",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 620,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "tortoises": "Den seer groote menighte van see schilpadden van goeden aert (left, bottom), coming ashore to lay eggs",
+    "cattle": "want het wilde vee ontbreeckt hier niet (left); van beestiael krielt[?]; sonder eenige d'minste uytroyinge van vee kan men hier oock jaerlijcx de quantiteyt van 2000 stx [?] vee (left); soo vol van vee krielt (left); welckers vleys soo smaeckelijck als 't beste lant vee is (left); d'swaerste beesten tot trekossen gemaeckt (right, fol. 774)",
+    "game_general": "plaetsen int lant ... daer niet off weynigh gejaeght[?] were (left); het wilde vee (left)"
+   },
+   "notes": "Spread. Left page: wild cattle abundance, yearly offtake, fish and a sea animal whose meat yields 6, 7 a 800 lb (reads like 'seekoe'[?], i.e. dugong; uncertain), sea turtles laying eggs. Right fol. 774 (fold of 775 above): ebony and timber, draught oxen, planks, ambergris. Word after '2000 stx' unclear (possibly 'Spaans'[?])."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0906",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread. Left page: Madagascar slaves, their treatment ('niet gelijck beesten te tracteren' - beesten here means animals generally, not cattle), marriages, children. Right fol. 778: trade (Cassumba, afion), colonists (vrije luyden), women from Batavia; lower strip about a sailor of the fluyt Tidena. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_0910",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread. Left page: escaped/condemned men, an execution, crops; fold of a previous page above. Right fol. 780 (fold of fol. 783 above, different hand): train oil (traan) for the leather-tannery (leerbereyderie) and the fluyt Tidena, hides/skins ('wel gegrayneerde vellen'[?]) sent to the Cape; species of hide not legible to me; end of letter. No target animal words found."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1009",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 200,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread; left page blank (cover slip 'Copia No 12' above). Right fol. 866: opening of letter to 'Sijn Edle heer Ysbrant Goske, raet van India ... ende Commandeur van de Caap', dated arrival of fluyt Tidena in July, the island's southern side, its breadth in miles. Fold of fol. 868 above. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1011",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "partly",
+   "words": 480,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread of Hugo's letter (small cursive, legible with zoom but some words uncertain). Left page: whether the island should be supplied from the Cape, cost to the Company, timber/ebony felling, materials and provisions. Right fol. 868: costs, settlement of the colony, importance of the island; lower strip on corporal Pieter ... as commander. No target animal words seen."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1012",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "partly",
+   "words": 540,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "goats": "tot eenige vet genoeghsaeme geyten naer hun fantasie gevangen hadden, bocken wilden niet aensien, maer lieten die ... van hun honden doot gebeten ... in de bossen ... leggen rotten (left)",
+    "tortoises": "moesten daer nog landschiltpadden vet by hebben (left)",
+    "cattle": "want te Zuydwaert krioelt het van vee (right, fol. 869)",
+    "game_general": "alleenigh hun met de vrye jaght tracghten te generen[?] (left); gedurigh op de jacht gaen (left); met de Comps jaegers te gaen, soodatter maer een jaght geschiet (right); 't vangen en jaegen (right)"
+   },
+   "notes": "Spread of Hugo's letter (small cursive; read with zoom, some words uncertain). Left page: freemen from Batavia who would not farm but lived by free hunting, killing goats with dogs and leaving meat to rot, also land tortoises. Right fol. 869: hunting by the freemen vs Company hunters on different sides of the island; south side full of cattle. Lower strip repeats text from 1011."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1013",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "partly",
+   "words": 520,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread of Hugo's letter (small cursive, partly uncertain). Left page: ebony shipments to the Netherlands, costs, materials. Right fol. 870: black ebony, timber planks, sawyers (saegers), lime, provisions. Lower strips repeat text from 1011. No target animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1017",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "partly",
+   "words": 560,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "tortoises": "Wanneer de see schiltpadden hier opcomen, welcke hun ... by duysenden aende lij cant somtyts vertoonen (left); met 30 a 40 lasten sout ... elck last schiltpads vleesch[?] (left)"
+   },
+   "notes": "Spread of Hugo's letter (small cursive). Left page: slaves from Madagascar, sea turtles coming ashore by thousands to lay eggs, salting turtle meat and fish as slave rations. Right fol. 874 (fold of fol. 876, a new letter 'Edele Achtbare ... heeren', above): fishing with a small seine, crops (rice, barley, peas, beans), cotton, indigo, tobacco. A word read 'wilt'[?] in left-page line 'met wilt en(?) ... van Batavia gecomen' is too uncertain to count."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1018",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "partly",
+   "words": 560,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "deer": "waere het mogelijck ons met eenige jonge slaeven ooch caapse hartebeesten[?] [te] gerieven (right, fol. 875) - reading of 'hartebeesten' uncertain; refers to Cape animals/hides, not Mauritius deer"
+   },
+   "notes": "Spread of Hugo's letter (small cursive). Left page: ships Tidena and Wiltenburgh, provisions, lime kiln, timber, 3 a 4000 lb. Right fol. 875 (fold of fol. 876 above): materials, request for young slaves and possibly 'caapse hartebeesten'[?] in connection with something prepared 'seer costelijck' (perhaps leather); defence against enemies. Deer reading uncertain."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1020",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "partly",
+   "words": 480,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread; different, faint hand (letter signed G. Wolphaerts[?]). Left page: Commander Hubert Hugo's absence, ship papers, journals and ledgers, Cape. Right fol. 877: account books, free burghers sent with the ship, soldier Pieter Jansz; lower strip: attestation of copy dated June 1672 signed Philippe Col[?]. Administrative; no target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1036",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 500,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread; personal complaint letter about Col's conduct (beatings, ship's skipper Cornelis, Jan Schelvis[?] the upper-steersman, ambergris 4 lb on Mauritius). Right fol. 891 with fold of fol. 894 (address to the Bewindhebbers of the VOC) above. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1037",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 520,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread; continuation of the complaint letter about Col: ambergris 20 a 28 ounces, Pieter Walraven/Walrant[?] the bandit, theft of goods, Col wanting to run into the woods ('int bosch loopen'). Right fol. 892. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1038",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 520,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "other_birds": "de Constapel heeft zoo veel verstant als een uyl (right, fol. 893; owl, figurative insult, not an observation)"
+   },
+   "notes": "Spread; continuation of the complaint letter about Col (tyranny of officers, Goske, Jan Westphalen[?]). Right fol. 893 (fold of 894 above): 'het eylant is een schoon vruchtbaar landt'. Only animal word is the figurative 'uyl' (owl)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1039",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread. Left page: end of the complaint letter, signed Maria Hugo, Mauritius 27 November 1673 (with 'No 12' below). Right fol. 894: opening of a letter to the Heren XVII (Kamer Amsterdam) about Mozambique trade, slave trade, Malagasy trade; lower strip mentions 'Schaaps'[?] (sheep?) in an unclear phrase. No target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4010_1040",
+   "document": "1673-hugo-voc4010-171229",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Two-page spread plus a folded insert sheet at lower right. Target taken as the foliated right page (fol. 895): letter about sending to Madagascar/Cape for slaves, ebony ('Swart Ebben'), the French on Madagascar, English traders. Left page (advantages of the island, Wittenberg, Batavia) also read; no animal words on either page."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4018_0167",
+   "document": "1682-voc-voc4018-171533",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Two-page spread of a requisition list (eisch) of goods: textiles, tobacco pipes, paper, sealing wax ('Zegel lack' [?]), tin and copper ware, distilling supplies, smiths' and carpenters' tools (fol. 143 on right). Both pages read; no animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4018_0168",
+   "document": "1682-voc-voc4018-171533",
+   "legible": "yes",
+   "words": 430,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "600 lb fijn [kruit] tot het schieten van groff vee [?] en gevogelte",
+    "other_birds": "tot het schieten van groff vee [?] en gevogelte (gevogelte, general)"
+   },
+   "notes": "Two-page spread continuing the requisition list: nails, dispensary (wines, oils), Wapencamer (gunpowder, shot), cash, Hovenier's seeds and plants, garrison personnel, slaves, tile-bakers (fol. 144 right). The only animal words are in the gunpowder entry 'fine powder for shooting groff vee [?] en gevogelte' (left page, 2nd column); 'vee' reading uncertain (could be 'wee'), and the context is shooting, i.e. large game rather than domestic cattle. No other animal words on either page."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4018_0169",
+   "document": "1682-voc-voc4018-171533",
+   "legible": "yes",
+   "words": 90,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Left page: list of persons to be settled with on their accounts (names), signed by Isaacq Johannes Lamotius, collated at Castle Goede Hoop 27 May 1683 [?]. Right page blank. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4018_0170",
+   "document": "1682-voc-voc4018-171533",
+   "legible": "yes",
+   "words": 190,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "heading: 'het doot slaen van eenige koebeesten der vrijluyden uyt de 2e Baay door de handen vande E. Comp.'; text: 'dat de E. Comp.s Jagers [?] 7 st[ucks] koebeesten soo groot als kleen vande vrijluyden uyt de 2e Baay hadden doot geschooten'",
+    "game_general": "quam den Jaegers over landt vande 3e Baay met bericht ..."
+   },
+   "notes": "Right page (fol. 145): 'Extract getrocken uyt het dagregister van het opperhooft des Eylants Mauritius Isaacq Joannes Lamotius', April 1682, 1 April: company hunters (Jaegers) came overland from the 3rd bay reporting that 7 cattle of the free burghers from the 2nd bay had been shot; complaint of free burghers Jan Harmensz [?] Kartsboom and Dingeman Arentsz. Left page carries only a docket ('Copia Extract uyt 't dagh register ... Eylant Mauritius'). One uncertain word in 'wat doende met gansen [?]/hansen [?] en werck tot tollen' (work by the carpenters; context suggests a material, not geese) - geese left false."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4018_0171",
+   "document": "1682-voc-voc4018-171533",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "left: 'vrijluyden ... altijt hunne beesten sonder harders off hoeders laten loopen'; right: 'gevraeght ... wanneer de koebeesten die op gisteren doot geschoten waren'",
+    "game_general": "left: 'soo sondt gedachte Jagers weder terugh naer de groote revier'; 'quamen de Jagers terugh'; right: 'gingen de Jagers ... naer 't gebergte ten Jacht [?]'; 'den Jaeger, die den dienst van Kuijpier ook waernam'"
+   },
+   "notes": "Spread continuing the 1682 Lamotius dagregister extract on the shooting of free burghers' cattle (left = verso of fol. 145, right = fol. 146). Both pages read. Left: free burghers let their cattle run without herdsmen; hunters (Jagers) sent to the Groote Rivier; free burgher Jan Harmensz [?] struck by falling sickness. Right: 2 April, hunters go to the mountains; repairs of planks by carpenters; slaves and 'hattattos' (?) sent to Noordwijk [?]; Bartolomeus Born[?] asked when the cattle were shot. Also 'met het Compagnies honden [?]' (dogs) on left page."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1372",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Letter from the Cape of Good Hope dated 15 October 1684 [?]: illness of a commissioner (ankle/hand swelling, medicines), ships arriving from patria with sick and dead, 200 sick sent to hospital. Not about Mauritius on this page. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1375",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 290,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 (fol. 195), continued: letters from Batavia, prosperity of the Cape colony and free burghers, cargo, tobacco cultivation. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1376",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 continued (verso): tobacco cultivation by free burghers (leaves per stalk), smiths, iron and smiths' tools for free burghers. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1379",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 280,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 (fol. 1953 [?]) on Mauritius matters: slaves needed by free burghers (36 slaves and 10-12 female slaves for the island's needs), arrack distillation contract with free burghers Jacob Baldin [?], Daniel Zaayman and Jan Dircksz, distilling kettle idle 23 months. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1381",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 260,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 (fol. 1954 [?]) on Mauritius: flute/ship ('fluytje') sent for ebony wood ('Ebben houten') felled at the Zwarte Rivier, contrary current and wind, ebony planks and tobacco of the free burghers. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1382",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 continued (verso), on Mauritius: loss of the ship Europa's provisions, repairs to the lodge, a new wagon for free burghers, a large sluice, potato (pattattos) fields, a new plough and harrow (ploeg en Egh) for the land, ebony sawmill sluice damaged. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1383",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 290,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 (fol. 1955) on Mauritius: sawmill idle 13 Sept.-23 Feb. for lack of water, ebony felled, new smithy, buildings repaired (lodge, corps de garde, kitchen, slave house, 'slagthuys' (slaughterhouse), mill house, palisades); piece of ambergris ('ambergrijs') from the ship Europa, 13 oz. No animal names in the target categories ('slagthuys' and 'ambergrijs' noted only)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1387",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 270,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 (fol. 1957) on Mauritius: Noordwijk lease contract, free burgher Zaayman ('Foetje' [?]) living near the ebony sawmill selling liquor, drinking free burghers and fire risk at the mill. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1388",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 270,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape letter dated 15 Oct. 1684 continued (verso), Mauritius personnel: an insubordinate man, Jacobus Urbanus [?] and Cornelis Vaillant [?] wrecked on the ship Europa, Abraham [?] Steven van der Lin wagon-maker employed as ebony-wood chopper, request for pay rise. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1389",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 220,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape copy (fol. 1958): end of the Mauritius letter, pay of the sawmill boss Claas Jansz [?] and Robbert Hendricksz, price list of goods, signed Isaacq Joannes Lamotius, Theunis Jansz de Koop and Abraham Jacobsz, Compstoir Mauritius 8 [?] April 1684; then address of a new letter to Simon van der Stel, commander at the Cape. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1391",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 270,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape copy (fol. 1959) of a Mauritius letter: tobacco quality and prices, cash requested for the office (400-500 rix-dollars), arrack distillers requesting 6-8 leaguers / martavanen for 'tarwacq or suri' (palm wine) collected daily in the mountains. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1394",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 270,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape copy (Mauritius letter continued, verso): complaints against a person serving free burghers rather than the Company, replacement personnel, sailors' and soldiers' wages (9-12 guilders per month). No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1405_1395",
+   "document": "1684-lamotius-voc1405-27112",
+   "legible": "yes",
+   "words": 220,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape copy (fol. 1961) of the end of a Mauritius letter: smith's mate Jacob Hendricksz of Amsterdam made corporal, pay, half a last of rice for the flute, signed Isaacq Joannes Lamotius, Theunis de Koop, Abraham Jacobsz, Zwarte Rivier Baay, Mauritius, 22 May 1684. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1455_0194",
+   "document": "1688-voc-voc1455-32720",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Copy of a letter 'Van Mauritius onder dato 27 February 1688 [?]': arrack/brandy, Mauritius tobacco (c. 8000 lb in store, unsaleable to Hottentots and slaves at the Cape), samples, 59 lb sent in a chest. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1455_0195",
+   "document": "1688-voc-voc1455-32720",
+   "legible": "yes",
+   "words": 320,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Copy of the Mauritius letter of 27 Feb. 1688 [?] continued (fol. 1460): tobacco in the Cape magazines, arrack distilling and copper kettles, English landings on the south side of the island and the need for more Company servants, a new stone building begun in 1688 [?] with a carpenter and slaves. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1455_0196",
+   "document": "1688-voc-voc1455-32720",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Copy of the Mauritius letters: end of letter of 27 Feb. 1688 [?] (Turkish beans, cotton, free burghers' land requests, banished lieutenant Jan Baptist [?]), signed Lamotius, Abraham Jacobsz, A. Steen [?], Claas van Wieningen, Mauritius 16 [?] January 1688; then a new letter to Isaak Joannes Lamotius and council by the ship Westerwijk [?] about free burghers' tobacco and petitions. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1455_0197",
+   "document": "1688-voc-voc1455-32720",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Copy of Mauritius correspondence dated 27 Feb. 1688 [?] (fol. 1461): free burghers' petition about tobacco, slaves and land, list of petitioners with their marks (Jan Harmansz Wolhering [?], Hendrik Kartsboom, Roeloff Diepenbroek [?] etc.), signed Abraham Jacobsz. Rats noted: 'rattenscha[de] [?] ondervonden' (line 3). 'uyt wilt woest bosch' = wild forest (adjective, not game) - game_general left false. No target animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_1455_0198",
+   "document": "1688-voc-voc1455-32720",
+   "legible": "yes",
+   "words": 340,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Copy of Mauritius papers dated 27 Feb. 1688 [?]: attestation of 21 Feb. 1687 [?] by Jacobus Craan [?], junior assistant, and others about the cook's mate (Baas Tuynier [?]) and the banished Jan Baptista Dibelin [?] (fight, threats, drinking, complaints against Lamotius), signed J. Craan, Johannes Ossenbuijl, Francois [?]; then heading of an entry of 30 June 1687. Surname 'Ossenbuijl' contains 'Ossen' but is a personal name - cattle left false. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4048_0112",
+   "document": "1702-voc-voc4048-172934",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Two-page spread of the Cape daily register ('Jn't Casteel de Goede Hoop, 1702', June 1702, fol. 101): weather, English warships, news of war, Whitsunday services. Not a Mauritius text; both facing pages are the same register and equal size. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4048_0113",
+   "document": "1702-voc-voc4048-172934",
+   "legible": "yes",
+   "words": 300,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape daily register, June 1702 (fols. 101v-102): rain, English ships, frigate Noordgouw to be sent via Mauritius to Madagascar. Only animal word: 'lammeren der schaapen' (lambs of sheep, sheep - noted, not a target category)."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4048_0114",
+   "document": "1702-voc-voc4048-172934",
+   "legible": "yes",
+   "words": 290,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Cape daily register, June 1702 (fols. 102v-103): English ship from China, Council of Justice, loading of Cape wheat for Batavia, Noordgouw. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0332",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 90,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Right-hand page only has text (fol. 780): opening of letter from Mauritius to Gov. Willem Adriaan van der Stel and Council at the Cape, by galjoot de Bamen, acknowledging letter of 25 Oct. 1705; rice shortfall (16 lasten). Left page blank. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0333",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "'geen een goet hartebeest[?] (als wel voor desen gehad hebben) gevangen'; 'een overvloet van vee en hartebeesten geweest heeft'",
+    "cattle": "'het wilt en tam vee bij groote meenigte is gestorven'; 'zijnde het wild en tam vee ... in groote meenigte over al doot gevonden'; 'overvloet van vee'",
+    "game_general": "'het wilt en tam vee'; 'het wild en tam vee'; 'en hoewel daar niet gejaagt wert'"
+   },
+   "notes": "Spread, fols. 780v-781: drought on Mauritius over 14-15 months; rivers dry, 'vis, paling en garnalen' (fish, eel, shrimp) stinking in rivers; wild and tame cattle dying; men sent to a river to hunt and salt meat ('vleesch[?] konde insouten'), under 400 lb brought home in 3 weeks. First hartebeest reading slightly uncertain; second is clear."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0334",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 400,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "deer": "'verklaart ... niet meer als vier hartebeesten gesien te hebben'",
+    "cattle": "'dat het vee door de bijsondere droogte landwaarde is vertrocken'"
+   },
+   "notes": "Spread, fols. 781v-782: men must eat fish for lack of meat ('bij gebrek van vleesch haar maeltijd met vis hebben moeten houden'); Corporal Anthony Borsshum's [?] 9-day inland expedition saw only four hartebeest; 'vee' moved inland in drought (vee here may mean livestock/wild cattle). Sale of 'de wilde bogten aende swarte rivier' [reading of 'wilde' uncertain; 'bogten' = holdings/enclosures] once held by Diodati, bought by Layman for 150 Rds; English ships Martha and Howland. 'vis' noted."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0336",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 430,
+   "mentions": {
+    "deer": true,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "deer": "'om de oost altemets de hartebeesten comen in 't water jagen'",
+    "cattle": "'dat al de beesten aende swarte rivier van honger souden komen te sterven'; 'aldaer van beesten soo goed als quaed kleyn of groot'; 'dat men de beesten bij 7 a 8 stucx ... dood vond leggen'; 'de vrijluyden haer beesten'; 'geen levendig stuk wilt of tam vee'; 'wat aenbelangt het wilt vee'; 'sonder van tam vee te bestaen'",
+    "game_general": "''t altemael wilde beesten zijn'; 'wilt of tam vee'; 'het wilt vee'; 'blijvende de jagers dikwils twee a dree dagen uyt, en jagen agt a negen uuren veer, sonder dat een mondvol vleysch thuys brengen'; 'twee jagers'; 'des jagers'; 'hartebeesten comen in 't water jagen'"
+   },
+   "notes": "Spread, fols. 783v-784: drought; cattle ('beesten') at Black River dying, catching of wild cattle ('wilde beesten') for the post, 3 beasts sold for 16 Rds; free burghers' cattle; wild cattle ('wilt vee') so plagued island-wide that hunters bring back nothing; plan to send 4-5 men with the chiampan to hunt hartebeest in the water or fish with hook; seine nets rotted. 'beesten' here = cattle (tame and wild). Fishing ('vissen') noted."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0337",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 430,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": true,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {
+    "tortoises": "'de cost om de west tusschen de swarte rivier en schilpad baay te soeken' (place name Schildpad Baai)"
+   },
+   "notes": "Spread, fols. 784v-785: Company servants given leave to seek food on west coast between Black River and 'Schilpad baay' (tortoise word only as place name); potatoes (pattattes) failing in drought; men complain of lean meat ('mager vleesch'); living on bad potatoes and fish ('vis') without oil or fat; olive oil requests. No other target animals."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0339",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": true
+   },
+   "evidence": {
+    "cattle": "'haer oude jongen en beestewagter genaemt Citia' (cattle-herder)",
+    "game_general": "'alwaer op sijn tijd gekomen zijnde het jagers vaertuyg'"
+   },
+   "notes": "Spread, fols. 786v-787: no pirates seen; murder case: skull found by a marsh, believed to be the free burgher's boy and cattle-keeper Citia, missing since April; slave Pieter [?] of Madagascar accused; officer sent to Grand River where the hunters' vessel ('jagers vaertuyg') was to take him; Hans Jacob van Romsburg wounded. 'beestewagter' is a compound, counted as cattle."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0340",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 410,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 787v-788: runaway slaves ('wilde lopen in 't bos'), complaints of free burghers, boys of Daniel Zaijman fled, plot to burn burghers' houses; Corporal Anthony Borshum [?]. 'wilde' refers to slaves running wild, not game. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0343",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 400,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": true
+   },
+   "evidence": {
+    "game_general": "'daer [Piet?] van te vooren mede plegt te jagen:) bij haar die voort begonden te blaffen' (hunting, with dogs that began barking)"
+   },
+   "notes": "Spread, fols. 790v-791: search for runaway slaves; their dogs (implied by 'blaffen', barking; the noun is on the previous page if anywhere) gave the alarm and they escaped over a muddy creek; free burghers live in fear; captured slaves (Jan de Caffer van Goa, Louis van Bengalen, Jak van Madagascar) to be sent to the Cape. 'jagen' refers to hunting (subject of the clause partly uncertain). No other animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0344",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "cattle": "'door dien wij 't tam vee naer vermogen tragten te verschoonen'; 'datter nog beesten waren, en egter de helft vande tijd vis moesten eeten'"
+   },
+   "notes": "Spread, fols. 791v-792: men's rations; fish ('vis') served in place of meat to spare the tame cattle, causing murmuring; Corporal Anthony Borshum [?] to guard Pieter de Fransman at the lemon grove ('liemoenbos'); death of Philippe de la Fontaine (second), his drinking of arak. Fish noted."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0345",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 430,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 792v-793: continuation of La Fontaine's drunkenness, arak, swearing, the lemon grove ('Liemoenbos'), his claims about the Devil and his uncle La Comte. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0347",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 794v-795: duel between La Fontaine and Master Andries with side-arms, corporal and smith intervene. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0348",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 795v-796: La Fontaine wounded, bleeding, demands arak; boat signalled from galjoot; Anthony from the lemon grove. No animal words ('wilde' = 'wanted')."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0349",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 430,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 796v-797: La Fontaine's arm amputated above the elbow; recovery then lockjaw. Other animal: 'wasser een Zeekoe gevangen die op 't hooft lij' (a sea cow caught, lying at the head/point; the scheepsvrienden went to see it) - sea cow/dugong [?], not a target category. No target animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0350",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 420,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 797v-798: death of La Fontaine (5 May), request for a replacement bookkeeper; ebony cutting ('swart ebbenhout'), wagon road, poor timber, felling hampered by scarcity of meat ('schaarsheijt van vlees'). No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0352",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 400,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 799v-800: Capt. Godtman's boat stolen by runaways (found in a bay), pirates; wagon timber for 100 wagons, 12 complete wagons sent; free burghers' requests to leave for the Cape (Bendrik Schroder, Jan Hendrik Tanke, Hendrik van Baden). No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4056_0354",
+   "document": "1706-voc-voc4056-173209",
+   "legible": "yes",
+   "words": 170,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 801v-802: left page is the end of the Mauritius letter ('op 't Eyland Mauritius adij den 8 Meij Ao 1706', Accordeert, signature, No. 17); right page begins a copy of a second letter (from Mauritius, via jagt ter Aa) to Gov. W.A. van der Stel acknowledging order of 31 July 1706: salt, Spanish soap, wheat wet. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0381",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 380,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fol. 625v-626 (bundle 'anno 1709/10' visible behind): Mauritius letter; ship arrivals at NW harbour/Black River; 'aan vlees nog vis hebben wij (gode zij gedankt) nog nooyt geen gebrek geleden', half rations of potatoes; men without clothing; runaway slaves in the woods; soldier Adam van Lier of Keulen. 'vlees'/'vis' only; no target animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0382",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 380,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 626v-627: insubordination of soldier Adam van Lier (threatened to 'het opperhoofd de zaalberg[?] op te willen jagen' - 'jagen' = chase/drive, not hunting, so not counted), tobacco stolen, refusal to fell a tree, put in stocks; no English ships; good rain, fruit trees abundant but garden vegetables failed. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0383",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 390,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 627v-628: beans bitten off at the ground by rats ('wierden by de grond vande rotten afgebeeten') - rats noted; no hurricanes since 2 May 1702; ship Cartago to take free burghers, slaves and Company garrison (114 souls) to Batavia, abandonment of the island; Noordwijk flats. No target animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0384",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 390,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 628v-629: delays of ships at the lodge, hurricanes in November, transfer to Batavia; money (f 1140) of orphans of Jacob Michielsz Heijlont, Orphan Masters. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0385",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 230,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 629v-630: estates of deceased residents without heirs, Orphan Chamber, bills of exchange; end of letter with 'Accordeert' and signature (Boulle[?]). No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0386",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 130,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": false,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": false,
+    "cattle": false,
+    "game_general": false
+   },
+   "evidence": {},
+   "notes": "Spread, fols. 630v-631: left page only 'No. 17'; right page opens a new letter from Mauritius to Gov. Louis van Assenburg at the Cape, by galjoot de Meerman: four French royal ships anchored behind an island on the lee side with over 100 men captured from Company vessels. No animal words."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0387",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 330,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "goats": "'om Coebeesten, Cabrietten, en Hoenders'",
+    "other_birds": "'Hoenders' (fowls/chickens): 'om Coebeesten, Cabrietten, en Hoenders'",
+    "cattle": "'met daar bij aan ons te versoeken om Coebeesten, Cabrietten, en Hoenders'"
+   },
+   "notes": "Spread, fols. 631v-632: French commandant's officer brings a letter to the flats asking for cattle, goats and fowls ('Coebeesten, Cabrietten, en Hoenders'), offering the prisoners; request politely refused; Sr. Wybrandsz; letter dated at the lodge on Mauritius 8 Oct. 1709, signed G. Wybrandsz and G. Bastro[?]; 'Accordeert' signature."
+  },
+  {
+   "scan_id": "NL-HaNA_1.04.02_4063_0388",
+   "document": "1709-voc-voc4063-173408",
+   "legible": "yes",
+   "words": 180,
+   "mentions": {
+    "deer": false,
+    "pigs": false,
+    "goats": true,
+    "tortoises": false,
+    "geese": false,
+    "teal_ducks": false,
+    "red_hen_or_dodo": false,
+    "doves": false,
+    "other_birds": true,
+    "cattle": true,
+    "game_general": false
+   },
+   "evidence": {
+    "goats": "'bij aldien U Ed: ons wilt besorgen koebeesten, Cabrietan, Hoenderen'",
+    "other_birds": "'Hoenderen' (fowls/chickens), same passage",
+    "cattle": "'ons wilt besorgen koebeesten, Cabrietan, Hoenderen, dewelke wij nodig hebben'"
+   },
+   "notes": "Spread, fols. 632v-633: left page only 'No. 18'; right page is a copy of the French commander's letter ('Mijn Heer') offering prisoners in exchange for cattle, goats and fowls. 'wilt' here is the verb, not game."
+  }
+ ]
+}

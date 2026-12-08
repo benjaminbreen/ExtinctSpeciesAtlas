@@ -1,0 +1,49 @@
+{
+ "source": "sightings/early-accounts-birds.json (compiled 2026-12-07); counts recomputed by this session",
+ "counting": "Accounts read (32 of 35). A mention is a written naming of the bird as present; drawings, comparisons and statements of absence excluded.",
+ "counts": {
+  "all_read": {
+   "accounts": 32,
+   "dodo": 14,
+   "geese": 11,
+   "both": 9
+  },
+  "pre_1620": {
+   "accounts": 22,
+   "dodo": 9,
+   "geese": 8,
+   "both": 8
+  },
+  "commelin_frame": {
+   "accounts": 10,
+   "dodo": 4,
+   "geese": 4,
+   "both": 4
+  },
+  "not_selected_for_dodo": {
+   "accounts": 18,
+   "dodo": 1,
+   "geese": 2,
+   "both": 1
+  },
+  "1620_1639": {
+   "accounts": 10,
+   "dodo": 5,
+   "geese": 3,
+   "both": 1
+  }
+ },
+ "ratio": 1.0,
+ "ratio_basis": "Commelin frame 4:4; all pre-1620 accounts 9:8.",
+ "p_dodo_given_geese_pre1620": {
+  "k": 8,
+  "n": 8,
+  "median": 0.926,
+  "lower_5pct": 0.717,
+  "prior": "Beta(1,1)"
+ },
+ "shares_to_run": [
+  1.0,
+  0.72
+ ]
+}

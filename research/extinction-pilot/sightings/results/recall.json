@@ -1,0 +1,108 @@
+{
+ "pages_read": 276,
+ "pages_legible": 270,
+ "by_animal": {
+  "deer": {
+   "reader_pages": 58,
+   "search_pages": 58,
+   "both": 52,
+   "recall_weighted": 0.896551724137931,
+   "precision": 0.896551724137931
+  },
+  "pigs": {
+   "reader_pages": 21,
+   "search_pages": 20,
+   "both": 20,
+   "recall_weighted": 0.9523809523809523,
+   "precision": 1.0
+  },
+  "goats": {
+   "reader_pages": 35,
+   "search_pages": 31,
+   "both": 27,
+   "recall_weighted": 0.7152317880794702,
+   "precision": 0.8709677419354839
+  },
+  "tortoises": {
+   "reader_pages": 20,
+   "search_pages": 18,
+   "both": 18,
+   "recall_weighted": 0.9,
+   "precision": 1.0
+  },
+  "geese": {
+   "reader_pages": 4,
+   "search_pages": 6,
+   "both": 4,
+   "recall_weighted": 1.0,
+   "precision": 0.6666666666666666
+  },
+  "teal": {
+   "reader_pages": 4,
+   "search_pages": 0,
+   "both": 0,
+   "recall_weighted": 0.0,
+   "precision": null
+  },
+  "red_hen": {
+   "reader_pages": 2,
+   "search_pages": 2,
+   "both": 2,
+   "recall_weighted": 1.0,
+   "precision": 1.0
+  },
+  "doves": {
+   "reader_pages": 4,
+   "search_pages": 3,
+   "both": 3,
+   "recall_weighted": 0.75,
+   "precision": 1.0
+  },
+  "birds_generic": {
+   "reader_pages": 18,
+   "search_pages": 2,
+   "both": 1,
+   "recall_weighted": 0.0392156862745098,
+   "precision": 0.5
+  }
+ },
+ "documents_read_in_full": 15,
+ "document_level": {
+  "deer": {
+   "documents_mentioning": 1,
+   "found_by_search": 1
+  },
+  "pigs": {
+   "documents_mentioning": 4,
+   "found_by_search": 3
+  },
+  "goats": {
+   "documents_mentioning": 4,
+   "found_by_search": 3
+  },
+  "tortoises": {
+   "documents_mentioning": 3,
+   "found_by_search": 2
+  },
+  "geese": {
+   "documents_mentioning": 1,
+   "found_by_search": 1
+  },
+  "teal": {
+   "documents_mentioning": 1,
+   "found_by_search": 0
+  },
+  "red_hen": {
+   "documents_mentioning": 2,
+   "found_by_search": 2
+  },
+  "doves": {
+   "documents_mentioning": 1,
+   "found_by_search": 0
+  },
+  "birds_generic": {
+   "documents_mentioning": 4,
+   "found_by_search": 1
+  }
+ }
+}

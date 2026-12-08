@@ -2,28 +2,31 @@
 
 Internal research record. Calculations by Claude (Opus 5.5). The Snyderman et al. data and code were located and compared with our record by an Opus subagent (`verification/snyderman-2026-great-auk.md`). Nothing here has been checked by a historian or statistician. Follows `2026-12-07-occasion-records-and-seacow.md`.
 
+*Corrected 7 Dec 2026.* Sections 1–3 were first computed with VOC scan ranges estimated from folio numbers. Most of those ranges were wrong in part, and some pointed at other documents. All have since been checked on the page images, geese mentions were reread to separate wild from kept geese, and 28 missing Mauritius documents were added (8 Dec). The figures in sections 1–3 below are the corrected ones. Details in `2026-12-07-recall-and-dodo-geese.md`.
+
 ## 1. How often each kind of Mauritius document mentions animals known to be present
 
-`sightings/document_detection.py` reads the machine text (HTR) of the 127 VOC documents in the dodo occasion record. It classes each document by its catalogue description and records whether it mentions control animals that were certainly on the island. The deer, pigs and goats were introduced; the giant tortoises, geese, teal and red hen are native. Output: `sightings/results/document-detection.json` and `.txt`.
+`sightings/document_detection.py` reads the machine text (HTR) of the 156 VOC documents with machine text in the dodo occasion record. It classes each document by its catalogue description and records whether it mentions control animals that were certainly on the island. The deer, pigs and goats were introduced; the giant tortoises, geese, teal and red hen are native. Output: `sightings/results/document-detection.json` and `.txt`.
 
 Share of documents mentioning each animal. Native birds are counted to 1690, while they were still present.
 
 | Document type | Documents | Deer | Pigs | Goats | Tortoises | Geese, teal or red hen (to 1690) |
 |---|---|---|---|---|---|---|
-| Day register | 12 | 0.58 | 0.67 | 0.58 | 0.33 | 0.27 |
+| Day register | 12 | 0.67 | 0.67 | 0.58 | 0.33 | 0.27 |
 | Report or memorandum | 5 | 0.40 | 0.60 | 0.40 | 0.20 | 0.33 |
-| Other | 28 | 0.29 | 0.36 | 0.36 | 0.21 | 0.29 |
-| Declaration or attestation | 6 | 0.33 | 0.17 | 0.33 | 0.17 | 0.25 |
-| Letter | 68 | 0.40 | 0.19 | 0.24 | 0.21 | 0.12 |
+| Other | 53 | 0.25 | 0.26 | 0.26 | 0.13 | 0.15 |
+| Declaration or attestation | 8 | 0.25 | 0.13 | 0.25 | 0.13 | 0.17 |
+| Letter | 70 | 0.39 | 0.19 | 0.23 | 0.19 | 0.14 |
 | Resolutions | 8 | 0 | 0 | 0 | 0.13 | 0 |
 
 - **Single documents rarely mention a given animal**, even common and hunted ones. A day register of about 20,000 words names geese in about a quarter of cases while geese were plentiful. A letter to the directors names them in about one case in eight.
 - So the silence of any one document about the dodo is weak evidence, and silence across a series is what matters.
-- Day registers search about 1.6 times as well as the average document; resolutions about half as well. These are the "relative strength" figures used below, averaged over the four control mammals and tortoises.
+- The bird column comes from the text search and includes some kept geese and misread words.
+- Day registers search about 1.85 times as well as the average document; resolutions about half as well. These are the "relative strength" figures used below, averaged over the four control mammals and tortoises.
 - **Text search problems found and fixed.**
   - The machine text writes "Hartte Beesten" and "harte beesten" for deer; bare "hart" usually means hard or heart, and "gans" usually means whole.
-  - The search terms were tuned against the full readings of the Hugo 1673 and Lamotius 1677–78 registers. Deer mentions in day registers rose from 33% to 58% as a result.
-  - The remaining misses include short documents and scan ranges estimated from folio numbers. All rates are lower bounds.
+  - The search terms were tuned against the full readings of the Hugo 1673 and Lamotius 1677–78 registers. Deer mentions in day registers rose from 33% to 58% as a result (67% after the scan ranges were corrected).
+  - The remaining misses include short documents and words the machine text misreads (recall about 0.9; see the recall check). All rates are lower bounds.
 
 ## 2. Checks: geese and the red hen
 
@@ -31,34 +34,34 @@ The same model is run on two native birds whose ends are roughly known. Output: 
 
 | Species | Last mention in this series | Estimate | Documented end |
 |---|---|---|---|
-| Geese (Mauritius sheldgoose) | 1682 | 1688 (1683–1753) | Gone by 1698: a letter of that year says the wild geese are gone |
-| Red hen | 1696 (Leguat's stay, 1693–96) | 1730 (1699–1759) | Usually put at about 1700 |
+| Geese (Mauritius sheldgoose) | 1682 | 1714 (1684–1758) | Gone by 1698: a letter of that year says the wild geese are gone |
+| Red hen | 1696 (Leguat's stay, 1693–96) | 1729 (1699–1759) | Usually put at about 1700 |
 
-Both intervals contain the documented end. For geese the central estimate falls before 1698. For the red hen the interval is wide and the documented end sits at its lower edge.
+Both intervals contain the documented end, but both are wide. Wild geese are named in 8 VOC documents and accounts from 1638 to 1682, once kept and imported geese and misread words are removed (the first run counted 13). For the red hen the documented end sits at the lower edge of the interval.
 
 ## 3. The dodo with document-type detection
 
-- **Relative strength by document type.** Each VOC document's relative strength comes from the table above. Published ship and travel accounts, which are not in the VOC corpus, get the average strength (1.0), or that of a day register (1.6) as a test of sensitivity.
+- **Relative strength by document type.** Each VOC document's relative strength comes from the table above. Published ship and travel accounts, which are not in the VOC corpus, get the average strength (1.0), or that of a day register (1.85) as a test of sensitivity.
 
 | Reading | Estimate | P(alive 10 years after last record) |
 |---|---|---|
-| D. Certain and probable records, 1662 islet included, full record | 1667 (1663–1695) | 0.17 |
-| D, with travel accounts at day-register strength | 1668 (1663–1704) | 0.22 |
-| E. Mainland only | 1641 (1639–1660) | 0.07 |
-| F. D + Simon, Harry, Lamotius as uncertain | 1667 (1663–1697) | 0.17 |
-| D, 1638 onward only | 1680 (1663–1768) | 0.63 |
+| D. Certain and probable records, 1662 islet included, full record | 1665 (1663–1679) | 0.06 |
+| D, with travel accounts at day-register strength | 1667 (1663–1708) | 0.20 |
+| E. Mainland only | 1642 (1639–1666) | 0.15 |
+| F. D + Simon, Harry, Lamotius as uncertain | 1665 (1663–1679) | 0.06 |
+| D, 1638 onward only | 1676 (1663–1764) | 0.57 |
 
 - **Bias in the early voyage list.** The pre-1638 list was compiled largely from accounts that mention the dodo (Cheke & Parish's table of records), with only a few calls whose accounts do not. That makes the dodo look easy to detect, which makes later silence look more informative. Using only 1638 onward removes the bias, but leaves too few dodo records to estimate how often it would have been mentioned, so the interval is wide.
-- **Borrowing the rate from geese.** From 1638 to 1682 the documents name geese at a rate of 0.20 per unit of document strength. The table asks what follows if the dodo was mentioned as often as geese, or half or a quarter as often.
+- **Borrowing the rate from geese.** From 1638 to 1682 the documents name wild geese at a rate of 0.14 per unit of document strength. The table asks what follows if the dodo was mentioned as often as geese, or half or a quarter as often.
 
 | Dodo mentioned... | D (1662 islet included) | E (mainland) |
 |---|---|---|
-| as often as geese | 1667 (1663–1687) | 1646 (1639–1673) |
-| half as often | 1670 (1663–1723) | 1651 (1639–1689) |
-| a quarter as often | 1682 (1663–1788) | 1659 (1639–1757) |
+| as often as geese | 1668 (1663–1704) | 1651 (1639–1682) |
+| half as often | 1676 (1663–1779) | 1657 (1639–1732) |
+| a quarter as often | 1701 (1664–1794) | 1667 (1640–1786) |
 
 - **Reading these figures.**
-  - If the dodo was mentioned as readily as the geese, the documents rule out survival much past the 1680s on any reading. If it was mentioned a quarter as often, they say little.
+  - If the dodo was mentioned as readily as the geese, the documents make survival past about 1704 unlikely on any reading. If it was mentioned a quarter as often, they say little.
   - The question has become how conspicuous a bird in the dodo's state would have been to these writers, relative to geese. That is a question the sources can address. Gooyer's 1638 list names geese, field-hens, ducks and doves but no dodo, and Mundy says in 1638 that he saw none. Both suggest that by 1638 the dodo was already much rarer than the geese.
   - The method turns the dispute over the dodo's end into one explicit, arguable number, a historical judgment, in place of the estimator's hidden assumption of a constant sighting rate.
 
@@ -111,7 +114,7 @@ Same sightings, 1780–1870. The occasion model is run first on their sightings 
 
 ## What these two steps show
 
-- **Measuring document detection with control animals works on this corpus, and the geese check passes.** It shows how weak single-document silence is, and turns the dodo question into one parameter that historians can argue about.
+- **Measuring document detection with control animals works on this corpus, and the geese check passes, though with a wide interval (1684–1758).** It shows how weak single-document silence is, and turns the dodo question into one parameter that historians can argue about.
 - **Documented searches change a published result.** For the Northwest Atlantic, where landings on Funk Island and the Bird Rocks are recorded, survival after 1850 goes from about even odds to about one in five or less. Range-wide the change is small, because few post-1844 searches reached the Icelandic skerries.
 - **Neither result needs new statistics.** Both come from treating archival visits that found nothing as data.
 
